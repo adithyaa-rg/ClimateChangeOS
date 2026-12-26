@@ -1,0 +1,63 @@
+# NetCDF C Configuration Summary
+==============================
+
+# General
+-------
+NetCDF Version:		4.10.1
+Dispatch Version:       5
+Configured On:		Tue Nov 17 07:55:20 GMT 2026
+Host System:		arm64-Darwin-22.6.0
+Build Directory: 	
+Install Prefix:         /Users/adi/Documents/ClimateChangeOS/envs
+
+# Compiling Options
+-----------------
+C Compiler:		/Users/ec2-user/croot/libnetcdf_1794902046563/_build_env/bin/arm64-apple-darwin20.0.0-clang
+CFLAGS:			-ftree-vectorize -fPIC -fstack-protector-strong -O2 -pipe -isystem /Users/adi/Documents/ClimateChangeOS/envs/include -fdebug-prefix-map=/Users/ec2-user/croot/libnetcdf_1794902046563/work=/usr/local/src/conda/libnetcdf-4.10.1 -fdebug-prefix-map=/Users/adi/Documents/ClimateChangeOS/envs=/usr/local/src/conda-prefix -D_LARGEFILE64_SOURCE -D_FILE_OFFSET_BITS=64 -ftree-vectorize -fPIC -fstack-protector-strong -O2 -pipe -isystem /Users/adi/Documents/ClimateChangeOS/envs/include -fdebug-prefix-map=/Users/ec2-user/croot/libnetcdf_1794902046563/work=/usr/local/src/conda/libnetcdf-4.10.1 -fdebug-prefix-map=/Users/adi/Documents/ClimateChangeOS/envs=/usr/local/src/conda-prefix
+CPPFLAGS:		 
+LDFLAGS:		-Wl,-headerpad_max_install_names  -Wl,-rpath,/Users/adi/Documents/ClimateChangeOS/envs/lib -L/Users/adi/Documents/ClimateChangeOS/envs/lib 
+AM_CFLAGS:		
+AM_CPPFLAGS:		
+AM_LDFLAGS:		
+Shared Library:		yes
+Static Library:		no
+Extra libraries:	 -lmfhdf -ldf -lhdf5 -lhdf5_hl -lm -lz -lzip -lblosc -lzstd -lbz2 -lsz -lcurl -lxml2
+XML Parser:             libxml2
+Legacy Macros:          yes
+
+# Features
+--------
+Benchmarks:		no
+NetCDF-2 API:		yes
+HDF4 Support:		yes
+HDF5 Support:		yes
+CDF5 Support:		yes
+NC-4 Parallel Support:	no
+PnetCDF Support:	no
+
+DAP2 Support:		yes
+DAP4 Support:		yes
+Byte-Range Support:	yes
+
+S3 Support:	        no
+S3 SDK:  	        none
+
+NCZarr Support:		yes
+NCZarr Zip Support:     yes
+
+Diskless Support:	yes
+MMap Support:		yes
+ERANGE Fill Support:	yes
+Relaxed Boundary Check:	yes
+
+Plugins Enabled:        yes
+Plugin Install Dir:     /Users/adi/Documents/ClimateChangeOS/envs/hdf5/lib/plugin
+Plugin Search Path:     /Users/adi/Documents/ClimateChangeOS/envs/hdf5/lib/plugin:/usr/local/hdf5/lib/plugin
+UDF Self-Load:          yes
+
+Quantization:		yes
+Logging:     		yes
+SZIP Write Support:     yes
+Standard Filters:       deflate szip blosc zstd bz2
+ZSTD Support:           yes
+Parallel Filters:       yes

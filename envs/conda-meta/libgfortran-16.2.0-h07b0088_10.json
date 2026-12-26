@@ -1,0 +1,33 @@
+{
+  "name": "libgfortran",
+  "version": "16.2.0",
+  "build": "h07b0088_10",
+  "build_number": 10,
+  "channel": "https://conda.anaconda.org/conda-forge/osx-arm64",
+  "subdir": "osx-arm64",
+  "fn": "libgfortran-16.2.0-h07b0088_10.conda",
+  "md5": "8bb2c4fe00e27d0be094695053956659",
+  "url": "https://conda.anaconda.org/conda-forge/osx-arm64/libgfortran-16.2.0-h07b0088_10.conda",
+  "sha256": "06f08c3931bcbb0a2d09d4839f739625ce65e546586fc970f8e7ce3f31673157",
+  "depends": [
+    "libgfortran5 16.2.0 hdb7a957_10"
+  ],
+  "constrains": [
+    "libgfortran-ng ==16.2.0 *_10"
+  ],
+  "license": "GPL-3.0-only WITH GCC-exception-3.1",
+  "timestamp": 1797948657000,
+  "size": 103219,
+  "requested_spec": "None",
+  "package_tarball_full_path": "/Users/adi/miniconda3/pkgs/libgfortran-16.2.0-h07b0088_10.conda",
+  "extracted_package_dir": "/Users/adi/miniconda3/pkgs/libgfortran-16.2.0-h07b0088_10",
+  "files": [],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": []
+  },
+  "link": {
+    "source": "/Users/adi/miniconda3/pkgs/libgfortran-16.2.0-h07b0088_10",
+    "type": 1
+  }
+}

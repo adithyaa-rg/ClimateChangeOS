@@ -1,0 +1,121 @@
+{
+  "name": "multimethod",
+  "version": "2.1",
+  "build": "pyhd8ed1ab_0",
+  "build_number": 0,
+  "channel": "https://conda.anaconda.org/conda-forge/noarch",
+  "subdir": "noarch",
+  "fn": "multimethod-2.1-pyhd8ed1ab_0.conda",
+  "md5": "db7ee8d878c55881399ec65e7a66c137",
+  "url": "https://conda.anaconda.org/conda-forge/noarch/multimethod-2.1-pyhd8ed1ab_0.conda",
+  "sha256": "bca0b9d5f1a224d3e9d74f596030daaabe8bab8efda05b3f19372184a56ada92",
+  "depends": [
+    "python >=3.11"
+  ],
+  "constrains": [],
+  "noarch": "python",
+  "license": "Apache-2.0",
+  "package_type": "noarch_python",
+  "timestamp": 1785333691000,
+  "size": 16431,
+  "requested_spec": "None",
+  "package_tarball_full_path": "/Users/adi/miniconda3/pkgs/multimethod-2.1-pyhd8ed1ab_0.conda",
+  "extracted_package_dir": "/Users/adi/miniconda3/pkgs/multimethod-2.1-pyhd8ed1ab_0",
+  "files": [
+    "lib/python3.13/site-packages/multimethod-2.1.dist-info/INSTALLER",
+    "lib/python3.13/site-packages/multimethod-2.1.dist-info/METADATA",
+    "lib/python3.13/site-packages/multimethod-2.1.dist-info/RECORD",
+    "lib/python3.13/site-packages/multimethod-2.1.dist-info/REQUESTED",
+    "lib/python3.13/site-packages/multimethod-2.1.dist-info/WHEEL",
+    "lib/python3.13/site-packages/multimethod-2.1.dist-info/direct_url.json",
+    "lib/python3.13/site-packages/multimethod-2.1.dist-info/licenses/LICENSE.txt",
+    "lib/python3.13/site-packages/multimethod-2.1.dist-info/top_level.txt",
+    "lib/python3.13/site-packages/multimethod/__init__.py",
+    "lib/python3.13/site-packages/multimethod/py.typed",
+    "lib/python3.13/site-packages/multimethod/__pycache__/__init__.cpython-313.pyc"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "site-packages/multimethod-2.1.dist-info/INSTALLER",
+        "path_type": "hardlink",
+        "sha256": "d0edee15f91b406f3f99726e44eb990be6e34fd0345b52b910c568e0eef6a2a8",
+        "size_in_bytes": 5,
+        "sha256_in_prefix": "d0edee15f91b406f3f99726e44eb990be6e34fd0345b52b910c568e0eef6a2a8"
+      },
+      {
+        "_path": "site-packages/multimethod-2.1.dist-info/METADATA",
+        "path_type": "hardlink",
+        "sha256": "2b1013bc3fcdb95e1e27e1e21a60f388a7d73f27e0b78611518f70f8f568d684",
+        "size_in_bytes": 8310,
+        "sha256_in_prefix": "2b1013bc3fcdb95e1e27e1e21a60f388a7d73f27e0b78611518f70f8f568d684"
+      },
+      {
+        "_path": "site-packages/multimethod-2.1.dist-info/RECORD",
+        "path_type": "hardlink",
+        "sha256": "4853d3904b22d42de016cc228d377e9203dc9837f096c3015d913e45c5bb1309",
+        "size_in_bytes": 900,
+        "sha256_in_prefix": "4853d3904b22d42de016cc228d377e9203dc9837f096c3015d913e45c5bb1309"
+      },
+      {
+        "_path": "site-packages/multimethod-2.1.dist-info/REQUESTED",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "site-packages/multimethod-2.1.dist-info/WHEEL",
+        "path_type": "hardlink",
+        "sha256": "2b6eb4118ce7cd7b09601406aa623c553c4476265836f0d9c16f5c061f7efcc0",
+        "size_in_bytes": 91,
+        "sha256_in_prefix": "2b6eb4118ce7cd7b09601406aa623c553c4476265836f0d9c16f5c061f7efcc0"
+      },
+      {
+        "_path": "site-packages/multimethod-2.1.dist-info/direct_url.json",
+        "path_type": "hardlink",
+        "sha256": "a530b7679008a8092cef4552a825e78e5711faa2cd4224284b68bc1a3498df94",
+        "size_in_bytes": 107,
+        "sha256_in_prefix": "a530b7679008a8092cef4552a825e78e5711faa2cd4224284b68bc1a3498df94"
+      },
+      {
+        "_path": "site-packages/multimethod-2.1.dist-info/licenses/LICENSE.txt",
+        "path_type": "hardlink",
+        "sha256": "50477e9b01163e9f1754d3318cc38059278cc6586316c4e627de3076691c8bea",
+        "size_in_bytes": 576,
+        "sha256_in_prefix": "50477e9b01163e9f1754d3318cc38059278cc6586316c4e627de3076691c8bea"
+      },
+      {
+        "_path": "site-packages/multimethod-2.1.dist-info/top_level.txt",
+        "path_type": "hardlink",
+        "sha256": "64621f7e2fc195d4d2c0a566f1eb728e3926dc7e3e68c9282af80853aa246ba2",
+        "size_in_bytes": 12,
+        "sha256_in_prefix": "64621f7e2fc195d4d2c0a566f1eb728e3926dc7e3e68c9282af80853aa246ba2"
+      },
+      {
+        "_path": "site-packages/multimethod/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "5fa6c1f5f0c6a5cafe4273a02d3301aff498e6f73ee01e2c91c3725e15d2f774",
+        "size_in_bytes": 17173,
+        "sha256_in_prefix": "5fa6c1f5f0c6a5cafe4273a02d3301aff498e6f73ee01e2c91c3725e15d2f774"
+      },
+      {
+        "_path": "site-packages/multimethod/py.typed",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/multimethod/__pycache__/__init__.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 32825
+      }
+    ]
+  },
+  "link": {
+    "source": "/Users/adi/miniconda3/pkgs/multimethod-2.1-pyhd8ed1ab_0",
+    "type": 1
+  }
+}

@@ -1,0 +1,94 @@
+        SUMMARY OF THE HDF5 CONFIGURATION
+        =================================
+
+General Information:
+-------------------
+                   HDF5 Version: 2.2.0
+                  Configured on: 2026-10-02
+                  Configured by: Ninja
+                    Host system: Darwin-24.6.0
+              Uname information: Darwin
+                       Byte sex: little-endian
+             Installation point: /Users/adi/Documents/ClimateChangeOS/envs
+
+Compiling Options:
+------------------
+                     Build Mode: Release
+              Debugging Symbols: OFF
+                        Asserts: OFF
+                      Profiling: OFF
+             Optimization Level: OFF
+
+Linking Options:
+----------------
+                      Libraries: 
+  Statically Linked Executables: OFF
+                        LDFLAGS: -Wl,-headerpad_max_install_names -Wl,-dead_strip_dylibs -Wl,-rpath,/Users/adi/Documents/ClimateChangeOS/envs/lib -L/Users/adi/Documents/ClimateChangeOS/envs/lib
+                     H5_LDFLAGS: 
+                     AM_LDFLAGS: 
+                Extra libraries: -lm;-ldl;-laws-c-s3;-laws-c-auth;-laws-c-sdkutils;-laws-c-common;-lpthread;-framework CoreFoundation;-laws-c-cal;-framework Security -framework CoreFoundation;-laws-c-http;-laws-c-io;-ls2n;-lcrypto;-lc;-laws-c-compression;-laws-checksums;-lz;-lsz;-laec
+                       Archiver: /Users/runner/miniforge3/conda-bld/hdf5_1790972889032/_build_env/bin/arm64-apple-darwin20.0.0-ar
+                       AR_FLAGS:
+                         Ranlib: /Users/runner/miniforge3/conda-bld/hdf5_1790972889032/_build_env/bin/arm64-apple-darwin20.0.0-ranlib
+
+Languages:
+----------
+                              C: YES
+                     C Compiler: /Users/runner/miniforge3/conda-bld/hdf5_1790972889032/_build_env/bin/arm64-apple-darwin20.0.0-clang 21.1.8
+                       CPPFLAGS: 
+                    H5_CPPFLAGS: 
+                    AM_CPPFLAGS: 
+                         CFLAGS:  -std=c11 -ftree-vectorize -fPIC -fstack-protector-strong -O2 -pipe -isystem /Users/adi/Documents/ClimateChangeOS/envs/include -fdebug-prefix-map=/Users/runner/miniforge3/conda-bld/hdf5_1790972889032/work=/usr/local/src/conda/hdf5-2.2.0 -fdebug-prefix-map=/Users/adi/Documents/ClimateChangeOS/envs=/usr/local/src/conda-prefix -O3 -DNDEBUG
+                      H5_CFLAGS: -Wall;-Warray-bounds;-Wcast-qual;-Wconversion;-Wdouble-promotion;-Wextra;-Wformat=2;-Wformat-nonliteral;-Wframe-larger-than=16384;-Wimplicit-fallthrough;-Wnull-dereference;-Wunused-const-variable;-Wwrite-strings;-Wpedantic;-Wvolatile-register-var;-Wno-c++-compat;-Wbad-function-cast;-Wimplicit-function-declaration;-Wincompatible-pointer-types;-Wmissing-declarations;-Wpacked;-Wshadow;-Wswitch;-Wno-error=incompatible-pointer-types-discards-qualifiers;-Wunused-function;-Wunused-variable;-Wunused-parameter;-Wcast-align;-Wformat;-Wno-missing-noreturn
+                      AM_CFLAGS: 
+               Shared C Library: YES
+               Static C Library: NO
+
+                        Fortran: ON
+               Fortran Compiler: /Users/runner/miniforge3/conda-bld/hdf5_1790972889032/_build_env/bin/arm64-apple-darwin20.0.0-gfortran 
+                  Fortran Flags: -march=armv8.3-a -ftree-vectorize -fPIC -fno-stack-protector -O2 -pipe -fno-merge-constants -isystem /Users/adi/Documents/ClimateChangeOS/envs/include -I/Users/runner/miniforge3/conda-bld/hdf5_1790972889032/_build_env/include -fdebug-prefix-map=/Users/runner/miniforge3/conda-bld/hdf5_1790972889032/work=/usr/local/src/conda/hdf5-2.2.0 -fdebug-prefix-map=/Users/adi/Documents/ClimateChangeOS/envs=/usr/local/src/conda-prefix 
+               H5 Fortran Flags: 
+               AM Fortran Flags: 
+         Shared Fortran Library: YES
+         Static Fortran Library: NO
+               Module Directory: /Users/runner/miniforge3/conda-bld/hdf5_1790972889032/work/build/mod
+
+                            C++: ON
+                   C++ Compiler: /Users/runner/miniforge3/conda-bld/hdf5_1790972889032/_build_env/bin/arm64-apple-darwin20.0.0-clang++ 21.1.8
+                      C++ Flags:  -ftree-vectorize -fPIC -fstack-protector-strong -O2 -pipe -stdlib=libc++ -fvisibility-inlines-hidden -fmessage-length=0 -isystem /Users/adi/Documents/ClimateChangeOS/envs/include -fdebug-prefix-map=/Users/runner/miniforge3/conda-bld/hdf5_1790972889032/work=/usr/local/src/conda/hdf5-2.2.0 -fdebug-prefix-map=/Users/adi/Documents/ClimateChangeOS/envs=/usr/local/src/conda-prefix -O3 -DNDEBUG
+                   H5 C++ Flags: -Wall;-Warray-bounds;-Wcast-qual;-Wconversion;-Wdouble-promotion;-Wextra;-Wformat=2;-Wformat-nonliteral;-Wframe-larger-than=16384;-Wimplicit-fallthrough;-Wnull-dereference;-Wunused-const-variable;-Wwrite-strings;-Wpedantic;-Wvolatile-register-var;-Wno-c++-compat;-Wno-missing-noreturn
+                   AM C++ Flags: 
+             Shared C++ Library: YES
+             Static C++ Library: NO
+
+                           JAVA: OFF
+                  JAVA Compiler:  
+
+Features:
+---------
+                     Parallel HDF5: OFF
+  Parallel Filtered Dataset Writes: 
+                Large Parallel I/O: 
+                High-level library: ON
+Dimension scales w/ new references: 
+                  Build HDF5 Tests: ON
+                  Build HDF5 Tools: ON
+                           Threads: ON
+                      Threadsafety: ON
+                       Concurrency: OFF
+               Default API mapping: v200
+    With deprecated public symbols: ON
+            I/O filters (external): DEFLATE(ZLIB) LIBAEC
+                  _Float16 support: OFF
+                     Map (H5M) API: OFF
+                        Direct VFD: OFF
+                        Mirror VFD: OFF
+                     Subfiling VFD: OFF
+                (Read-Only) S3 VFD: ON
+              (Read-Only) HDFS VFD: OFF
+    Packages w/ extra debug output: 
+                       API Tracing: OFF
+              Using memory checker: OFF
+                  Use file locking: best-effort
+         Strict File Format Checks: OFF
+      Optimization Instrumentation: 

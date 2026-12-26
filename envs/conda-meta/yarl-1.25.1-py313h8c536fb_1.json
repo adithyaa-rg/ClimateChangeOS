@@ -1,0 +1,262 @@
+{
+  "name": "yarl",
+  "version": "1.25.1",
+  "build": "py313h8c536fb_1",
+  "build_number": 1,
+  "channel": "https://conda.anaconda.org/conda-forge/noarch",
+  "subdir": "osx-arm64",
+  "fn": "yarl-1.25.1-py313h8c536fb_1.conda",
+  "md5": "5654fd7563fdfd3119371d946842913c",
+  "url": "https://conda.anaconda.org/conda-forge/osx-arm64/yarl-1.25.1-py313h8c536fb_1.conda",
+  "sha256": "cf7bf1245277064093f8e93716780972b234c28a4d4cf6b7fe1304272f894312",
+  "depends": [
+    "__osx >=11.0",
+    "python_abi 3.13.* *_cp313",
+    "python >=3.13,<3.14.0a0",
+    "idna >=2.0",
+    "multidict >=4.0",
+    "propcache >=0.2.1"
+  ],
+  "constrains": [],
+  "license": "Apache-2.0",
+  "timestamp": 1794500563000,
+  "size": 177982,
+  "requested_spec": "None",
+  "package_tarball_full_path": "/Users/adi/miniconda3/pkgs/yarl-1.25.1-py313h8c536fb_1.conda",
+  "extracted_package_dir": "/Users/adi/miniconda3/pkgs/yarl-1.25.1-py313h8c536fb_1",
+  "files": [
+    "lib/python3.13/site-packages/yarl-1.25.1.dist-info/INSTALLER",
+    "lib/python3.13/site-packages/yarl-1.25.1.dist-info/METADATA",
+    "lib/python3.13/site-packages/yarl-1.25.1.dist-info/RECORD",
+    "lib/python3.13/site-packages/yarl-1.25.1.dist-info/REQUESTED",
+    "lib/python3.13/site-packages/yarl-1.25.1.dist-info/WHEEL",
+    "lib/python3.13/site-packages/yarl-1.25.1.dist-info/direct_url.json",
+    "lib/python3.13/site-packages/yarl-1.25.1.dist-info/licenses/LICENSE",
+    "lib/python3.13/site-packages/yarl-1.25.1.dist-info/licenses/NOTICE",
+    "lib/python3.13/site-packages/yarl-1.25.1.dist-info/top_level.txt",
+    "lib/python3.13/site-packages/yarl/__init__.py",
+    "lib/python3.13/site-packages/yarl/__pycache__/__init__.cpython-313.pyc",
+    "lib/python3.13/site-packages/yarl/__pycache__/_parse.cpython-313.pyc",
+    "lib/python3.13/site-packages/yarl/__pycache__/_path.cpython-313.pyc",
+    "lib/python3.13/site-packages/yarl/__pycache__/_query.cpython-313.pyc",
+    "lib/python3.13/site-packages/yarl/__pycache__/_quoters.cpython-313.pyc",
+    "lib/python3.13/site-packages/yarl/__pycache__/_quoting.cpython-313.pyc",
+    "lib/python3.13/site-packages/yarl/__pycache__/_quoting_py.cpython-313.pyc",
+    "lib/python3.13/site-packages/yarl/__pycache__/_url.cpython-313.pyc",
+    "lib/python3.13/site-packages/yarl/_parse.py",
+    "lib/python3.13/site-packages/yarl/_path.py",
+    "lib/python3.13/site-packages/yarl/_query.py",
+    "lib/python3.13/site-packages/yarl/_quoters.py",
+    "lib/python3.13/site-packages/yarl/_quoting.py",
+    "lib/python3.13/site-packages/yarl/_quoting_c.cpython-313-darwin.so",
+    "lib/python3.13/site-packages/yarl/_quoting_c.pyx",
+    "lib/python3.13/site-packages/yarl/_quoting_py.py",
+    "lib/python3.13/site-packages/yarl/_url.py",
+    "lib/python3.13/site-packages/yarl/py.typed"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "lib/python3.13/site-packages/yarl-1.25.1.dist-info/INSTALLER",
+        "path_type": "hardlink",
+        "sha256": "d0edee15f91b406f3f99726e44eb990be6e34fd0345b52b910c568e0eef6a2a8",
+        "size_in_bytes": 5,
+        "sha256_in_prefix": "d0edee15f91b406f3f99726e44eb990be6e34fd0345b52b910c568e0eef6a2a8"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/yarl-1.25.1.dist-info/METADATA",
+        "path_type": "hardlink",
+        "sha256": "fd6baa258a11c4d7e7008272a69180d4d34aa04a6a5afda36ac5e55aa0aa4f41",
+        "size_in_bytes": 111629,
+        "sha256_in_prefix": "fd6baa258a11c4d7e7008272a69180d4d34aa04a6a5afda36ac5e55aa0aa4f41"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/yarl-1.25.1.dist-info/RECORD",
+        "path_type": "hardlink",
+        "sha256": "b90b9d358b2c7ae9ed2fc43c66b3f977a85e4e4c6cb76e0960be1816298e203d",
+        "size_in_bytes": 1932,
+        "sha256_in_prefix": "b90b9d358b2c7ae9ed2fc43c66b3f977a85e4e4c6cb76e0960be1816298e203d"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/yarl-1.25.1.dist-info/REQUESTED",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/yarl-1.25.1.dist-info/WHEEL",
+        "path_type": "hardlink",
+        "sha256": "8f08733d862afde94eae59464bfbbeb309ce1bca0e5cac989702d1da32d5d951",
+        "size_in_bytes": 109,
+        "sha256_in_prefix": "8f08733d862afde94eae59464bfbbeb309ce1bca0e5cac989702d1da32d5d951"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/yarl-1.25.1.dist-info/direct_url.json",
+        "path_type": "hardlink",
+        "sha256": "774934944374b1641427589ce5278c89e4f5776648d2e7410853e7e0d1915c5a",
+        "size_in_bytes": 92,
+        "sha256_in_prefix": "774934944374b1641427589ce5278c89e4f5776648d2e7410853e7e0d1915c5a"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/yarl-1.25.1.dist-info/licenses/LICENSE",
+        "path_type": "hardlink",
+        "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+        "size_in_bytes": 11358,
+        "sha256_in_prefix": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/yarl-1.25.1.dist-info/licenses/NOTICE",
+        "path_type": "hardlink",
+        "sha256": "56d6ac6c8105c0a51304c21db060e361af9a8ea0af9a75c239c28b5d13693838",
+        "size_in_bytes": 609,
+        "sha256_in_prefix": "56d6ac6c8105c0a51304c21db060e361af9a8ea0af9a75c239c28b5d13693838"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/yarl-1.25.1.dist-info/top_level.txt",
+        "path_type": "hardlink",
+        "sha256": "bdfdd226e421fa4ed8b6fb14ad5fce3cead3f4aaa7d023a593b20f63286d1a44",
+        "size_in_bytes": 5,
+        "sha256_in_prefix": "bdfdd226e421fa4ed8b6fb14ad5fce3cead3f4aaa7d023a593b20f63286d1a44"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/yarl/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "87d51a4c308a11572f243d21ca8834625eba25bd7d6d4c1e07d17ee87f7276e7",
+        "size_in_bytes": 338,
+        "sha256_in_prefix": "87d51a4c308a11572f243d21ca8834625eba25bd7d6d4c1e07d17ee87f7276e7"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/yarl/__pycache__/__init__.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "d213c6bdf67662f8b17eeb1671fa2c5a95dfb27289efbfbff5a68e2eccf46f94",
+        "size_in_bytes": 473,
+        "sha256_in_prefix": "d213c6bdf67662f8b17eeb1671fa2c5a95dfb27289efbfbff5a68e2eccf46f94"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/yarl/__pycache__/_parse.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "6bd8caf8b5e8a2749f69efb76e416b0d104e3a446974ee532937c8c0bf668b4c",
+        "size_in_bytes": 9125,
+        "sha256_in_prefix": "6bd8caf8b5e8a2749f69efb76e416b0d104e3a446974ee532937c8c0bf668b4c"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/yarl/__pycache__/_path.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "589ed83f91230aa8de06985eb036df7222312e8da924bb001662c5c251f3eecf",
+        "size_in_bytes": 1416,
+        "sha256_in_prefix": "589ed83f91230aa8de06985eb036df7222312e8da924bb001662c5c251f3eecf"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/yarl/__pycache__/_query.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "20038b3a05b4b86a33ccc47f7cbcc47b45fe8dfb2518b1fc1c3bbe423ad829c6",
+        "size_in_bytes": 5363,
+        "sha256_in_prefix": "20038b3a05b4b86a33ccc47f7cbcc47b45fe8dfb2518b1fc1c3bbe423ad829c6"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/yarl/__pycache__/_quoters.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "f323b057f42d4927fd71c9968786de9270fb72682825454f8fd502d60697ca70",
+        "size_in_bytes": 1834,
+        "sha256_in_prefix": "f323b057f42d4927fd71c9968786de9270fb72682825454f8fd502d60697ca70"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/yarl/__pycache__/_quoting.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "bfa1a4276fde64fed2f0f31209d05e2cf482e793657bc1c0b8c05dc9c113938a",
+        "size_in_bytes": 740,
+        "sha256_in_prefix": "bfa1a4276fde64fed2f0f31209d05e2cf482e793657bc1c0b8c05dc9c113938a"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/yarl/__pycache__/_quoting_py.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "903d2c7ce770565563207ff6503bc31316c5aafee810c8fbce9e2d1619481210",
+        "size_in_bytes": 9887,
+        "sha256_in_prefix": "903d2c7ce770565563207ff6503bc31316c5aafee810c8fbce9e2d1619481210"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/yarl/__pycache__/_url.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "f6aafbabc42294eaade9739ef65499e35ededa912e7e06226abe9778a9d66525",
+        "size_in_bytes": 65344,
+        "sha256_in_prefix": "f6aafbabc42294eaade9739ef65499e35ededa912e7e06226abe9778a9d66525"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/yarl/_parse.py",
+        "path_type": "hardlink",
+        "sha256": "966b4640e8fb7175f022160528b8959056f41d9e579a0476a05e0cfa4384d25a",
+        "size_in_bytes": 10160,
+        "sha256_in_prefix": "966b4640e8fb7175f022160528b8959056f41d9e579a0476a05e0cfa4384d25a"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/yarl/_path.py",
+        "path_type": "hardlink",
+        "sha256": "034149532959cb39a54f46b75033816caf84cd95c2018b90401bc6f5e002f61b",
+        "size_in_bytes": 1291,
+        "sha256_in_prefix": "034149532959cb39a54f46b75033816caf84cd95c2018b90401bc6f5e002f61b"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/yarl/_query.py",
+        "path_type": "hardlink",
+        "sha256": "e6e769cfda6ecb46eb79f079d2558fbaedf04dd6c481763f325a865f3b9789e1",
+        "size_in_bytes": 4304,
+        "sha256_in_prefix": "e6e769cfda6ecb46eb79f079d2558fbaedf04dd6c481763f325a865f3b9789e1"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/yarl/_quoters.py",
+        "path_type": "hardlink",
+        "sha256": "5f30729a84ea7b78b098b8ba099ec61592d44a35947796b81d98a62bf7219196",
+        "size_in_bytes": 1088,
+        "sha256_in_prefix": "5f30729a84ea7b78b098b8ba099ec61592d44a35947796b81d98a62bf7219196"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/yarl/_quoting.py",
+        "path_type": "hardlink",
+        "sha256": "c8a22a153cc5cd62d56f4f31cb50d2c4a363170a387fea0b973c53b8ac02e7b3",
+        "size_in_bytes": 506,
+        "sha256_in_prefix": "c8a22a153cc5cd62d56f4f31cb50d2c4a363170a387fea0b973c53b8ac02e7b3"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/yarl/_quoting_c.cpython-313-darwin.so",
+        "path_type": "hardlink",
+        "sha256": "7c6058f6eeeb40f9762092c688487e115f5367132ea9c7d8e239d4d3bed46a8d",
+        "size_in_bytes": 128544,
+        "sha256_in_prefix": "7c6058f6eeeb40f9762092c688487e115f5367132ea9c7d8e239d4d3bed46a8d"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/yarl/_quoting_c.pyx",
+        "path_type": "hardlink",
+        "sha256": "ba945a5c0adc152921ef02c4c2b7776acdc80a55b74d3498f16999d6c7cf62af",
+        "size_in_bytes": 24386,
+        "sha256_in_prefix": "ba945a5c0adc152921ef02c4c2b7776acdc80a55b74d3498f16999d6c7cf62af"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/yarl/_quoting_py.py",
+        "path_type": "hardlink",
+        "sha256": "372f7a62a6a1973c1699bdbb148f217f9d350cabb9188adcdb5154b8396b96f3",
+        "size_in_bytes": 9037,
+        "sha256_in_prefix": "372f7a62a6a1973c1699bdbb148f217f9d350cabb9188adcdb5154b8396b96f3"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/yarl/_url.py",
+        "path_type": "hardlink",
+        "sha256": "ff63bc9a8e46ef2df05711b4333e0755ebdbc2f0458d87332e3f3686f1062ca7",
+        "size_in_bytes": 63680,
+        "sha256_in_prefix": "ff63bc9a8e46ef2df05711b4333e0755ebdbc2f0458d87332e3f3686f1062ca7"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/yarl/py.typed",
+        "path_type": "hardlink",
+        "sha256": "6b2e4e30ee3be4f95c67f15bba7f666875bb63a3014e4d145cbe33b47c7722e8",
+        "size_in_bytes": 14,
+        "sha256_in_prefix": "6b2e4e30ee3be4f95c67f15bba7f666875bb63a3014e4d145cbe33b47c7722e8"
+      }
+    ]
+  },
+  "link": {
+    "source": "/Users/adi/miniconda3/pkgs/yarl-1.25.1-py313h8c536fb_1",
+    "type": 1
+  }
+}

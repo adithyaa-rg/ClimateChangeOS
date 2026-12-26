@@ -1,0 +1,130 @@
+{
+  "name": "simdjson",
+  "version": "5.1.1",
+  "build": "he80e296_0",
+  "build_number": 0,
+  "channel": "https://conda.anaconda.org/conda-forge/osx-arm64",
+  "subdir": "osx-arm64",
+  "fn": "simdjson-5.1.1-he80e296_0.conda",
+  "md5": "5294d12b4f048e89ba06d8bf8883626d",
+  "url": "https://conda.anaconda.org/conda-forge/osx-arm64/simdjson-5.1.1-he80e296_0.conda",
+  "sha256": "64f7d9c227bff8117c219ecc0a01868449748fb654d6477de441890166796534",
+  "depends": [
+    "__osx >=11.0",
+    "libcxx >=21"
+  ],
+  "constrains": [],
+  "license": "Apache-2.0",
+  "timestamp": 1793516492000,
+  "size": 450479,
+  "requested_spec": "None",
+  "package_tarball_full_path": "/Users/adi/miniconda3/pkgs/simdjson-5.1.1-he80e296_0.conda",
+  "extracted_package_dir": "/Users/adi/miniconda3/pkgs/simdjson-5.1.1-he80e296_0",
+  "files": [
+    "etc/conda/test-files/simdjson/0/test/CMakeLists.txt",
+    "etc/conda/test-files/simdjson/0/test/test.cpp",
+    "etc/conda/test-files/simdjson/0/test/test.json",
+    "include/simdjson.h",
+    "lib/cmake/simdjson/simdjson-config-version.cmake",
+    "lib/cmake/simdjson/simdjson-config.cmake",
+    "lib/cmake/simdjson/simdjsonTargets-release.cmake",
+    "lib/cmake/simdjson/simdjsonTargets.cmake",
+    "lib/libsimdjson.36.0.0.dylib",
+    "lib/libsimdjson.36.dylib",
+    "lib/libsimdjson.dylib",
+    "lib/pkgconfig/simdjson.pc"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "etc/conda/test-files/simdjson/0/test/CMakeLists.txt",
+        "path_type": "hardlink",
+        "sha256": "dabceda75c3599961948a706c734816d9431b9236719161a7d6c3bb5786c884e",
+        "size_in_bytes": 327,
+        "sha256_in_prefix": "dabceda75c3599961948a706c734816d9431b9236719161a7d6c3bb5786c884e"
+      },
+      {
+        "_path": "etc/conda/test-files/simdjson/0/test/test.cpp",
+        "path_type": "hardlink",
+        "sha256": "07893fd5f4e121fa62c516759e6926f533e5c5f2d148adbe16cb32c7010bc014",
+        "size_in_bytes": 172,
+        "sha256_in_prefix": "07893fd5f4e121fa62c516759e6926f533e5c5f2d148adbe16cb32c7010bc014"
+      },
+      {
+        "_path": "etc/conda/test-files/simdjson/0/test/test.json",
+        "path_type": "hardlink",
+        "sha256": "6d1e67d8cc0b224013028e2ea565f168666ebbb0128616c53965fbf781ec4cb5",
+        "size_in_bytes": 81,
+        "sha256_in_prefix": "6d1e67d8cc0b224013028e2ea565f168666ebbb0128616c53965fbf781ec4cb5"
+      },
+      {
+        "_path": "include/simdjson.h",
+        "path_type": "hardlink",
+        "sha256": "f3e5ee5f39051960b5ce65762ee4b6919caf270675eb52240ebd92f21a5bcefd",
+        "size_in_bytes": 10071593,
+        "sha256_in_prefix": "f3e5ee5f39051960b5ce65762ee4b6919caf270675eb52240ebd92f21a5bcefd"
+      },
+      {
+        "_path": "lib/cmake/simdjson/simdjson-config-version.cmake",
+        "path_type": "hardlink",
+        "sha256": "e671a5898f97817deb4a8a0825a83c5550e39dceb3e2008d1d1a5fa0d696d815",
+        "size_in_bytes": 3675,
+        "sha256_in_prefix": "e671a5898f97817deb4a8a0825a83c5550e39dceb3e2008d1d1a5fa0d696d815"
+      },
+      {
+        "_path": "lib/cmake/simdjson/simdjson-config.cmake",
+        "path_type": "hardlink",
+        "sha256": "7112e60de69e538cfa37bccf32295cd0bddfe1618226e08b2cdabbdbe006ca79",
+        "size_in_bytes": 213,
+        "sha256_in_prefix": "7112e60de69e538cfa37bccf32295cd0bddfe1618226e08b2cdabbdbe006ca79"
+      },
+      {
+        "_path": "lib/cmake/simdjson/simdjsonTargets-release.cmake",
+        "path_type": "hardlink",
+        "sha256": "00b2eec86508c5e9bd0b562706b39807769eb4e20cd8cec65f4fdeaa29266480",
+        "size_in_bytes": 895,
+        "sha256_in_prefix": "00b2eec86508c5e9bd0b562706b39807769eb4e20cd8cec65f4fdeaa29266480"
+      },
+      {
+        "_path": "lib/cmake/simdjson/simdjsonTargets.cmake",
+        "path_type": "hardlink",
+        "sha256": "bc4af9fca51c95c8dab315fcb665bea3383373e78e6af6b10a5c5bd8de823de9",
+        "size_in_bytes": 4335,
+        "sha256_in_prefix": "bc4af9fca51c95c8dab315fcb665bea3383373e78e6af6b10a5c5bd8de823de9"
+      },
+      {
+        "_path": "lib/libsimdjson.36.0.0.dylib",
+        "path_type": "hardlink",
+        "sha256": "c3c79d0d38991b497c96cd2cfe69a81f5014a60dffdf78382cc0f5016e591ff7",
+        "size_in_bytes": 228848,
+        "sha256_in_prefix": "c3c79d0d38991b497c96cd2cfe69a81f5014a60dffdf78382cc0f5016e591ff7"
+      },
+      {
+        "_path": "lib/libsimdjson.36.dylib",
+        "path_type": "softlink",
+        "sha256": "c3c79d0d38991b497c96cd2cfe69a81f5014a60dffdf78382cc0f5016e591ff7",
+        "size_in_bytes": 24
+      },
+      {
+        "_path": "lib/libsimdjson.dylib",
+        "path_type": "softlink",
+        "sha256": "c3c79d0d38991b497c96cd2cfe69a81f5014a60dffdf78382cc0f5016e591ff7",
+        "size_in_bytes": 20
+      },
+      {
+        "_path": "lib/pkgconfig/simdjson.pc",
+        "prefix_placeholder": "/Users/runner/miniforge3/conda-bld/bld/rattler-build_simdjson_he80e296_1793516492/host_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_plac",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "90a8b9b6fc939b7130b66654b4e7a02f114c23f18385030816da3de209e8467c",
+        "size_in_bytes": 504,
+        "sha256_in_prefix": "ac6cecff454850e4a3f8f50141b6d3a051e2c5bb002e0dcb727b528a8175bf34"
+      }
+    ]
+  },
+  "link": {
+    "source": "/Users/adi/miniconda3/pkgs/simdjson-5.1.1-he80e296_0",
+    "type": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "name": "cpython",
+  "version": "3.13.18",
+  "build": "py313hd8ed1ab_101",
+  "build_number": 101,
+  "channel": "https://conda.anaconda.org/conda-forge/osx-arm64",
+  "subdir": "noarch",
+  "fn": "cpython-3.13.18-py313hd8ed1ab_101.conda",
+  "md5": "cf3d798da2bf75d963a156293e061b0c",
+  "url": "https://conda.anaconda.org/conda-forge/noarch/cpython-3.13.18-py313hd8ed1ab_101.conda",
+  "sha256": "db80c825c9ba1d2939767c5eda28cb289c31920c733cb5c2333f9f42a670ef68",
+  "depends": [
+    "python >=3.13,<3.14.0a0",
+    "python_abi * *_cp313"
+  ],
+  "constrains": [],
+  "noarch": "generic",
+  "license": "Python-2.0",
+  "package_type": "noarch_generic",
+  "timestamp": 1795752144000,
+  "size": 49833,
+  "requested_spec": "None",
+  "package_tarball_full_path": "/Users/adi/miniconda3/pkgs/cpython-3.13.18-py313hd8ed1ab_101.conda",
+  "extracted_package_dir": "/Users/adi/miniconda3/pkgs/cpython-3.13.18-py313hd8ed1ab_101",
+  "files": [],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": []
+  },
+  "link": {
+    "source": "/Users/adi/miniconda3/pkgs/cpython-3.13.18-py313hd8ed1ab_101",
+    "type": 1
+  }
+}

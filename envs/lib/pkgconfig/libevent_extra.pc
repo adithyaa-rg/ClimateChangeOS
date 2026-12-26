@@ -1,0 +1,16 @@
+#libevent pkg-config source file
+
+prefix=/Users/adi/Documents/ClimateChangeOS/envs
+exec_prefix=/Users/adi/Documents/ClimateChangeOS/envs
+libdir=/Users/adi/Documents/ClimateChangeOS/envs/lib
+includedir=/Users/adi/Documents/ClimateChangeOS/envs/include
+
+Name: libevent_extra
+Description: libevent_extra
+Version: 2.1.13
+Requires:
+Conflicts:
+Libs: -L${libdir} -levent_extra
+Libs.private: 
+Cflags: -I${includedir}
+

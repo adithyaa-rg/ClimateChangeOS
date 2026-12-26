@@ -1,0 +1,2961 @@
+{
+  "name": "distributed",
+  "version": "2026.11.0",
+  "build": "pyhc364b38_0",
+  "build_number": 0,
+  "channel": "https://conda.anaconda.org/conda-forge/osx-arm64",
+  "subdir": "noarch",
+  "fn": "distributed-2026.11.0-pyhc364b38_0.conda",
+  "md5": "9455198b50495669f1266484a311e87b",
+  "url": "https://conda.anaconda.org/conda-forge/noarch/distributed-2026.11.0-pyhc364b38_0.conda",
+  "sha256": "2fc150574893a61de38a3a0d6b96524220c063b73907a3b35e8ef53bef8d074d",
+  "depends": [
+    "python >=3.10",
+    "click >=8.0",
+    "cloudpickle >=3.0.0",
+    "cytoolz >=0.12.0",
+    "dask-core >=2026.11.0,<2026.11.1.0a0",
+    "jinja2 >=2.10.3",
+    "locket >=1.0.0",
+    "msgpack-python >=1.0.2",
+    "packaging >=20.0",
+    "psutil >=5.8.0",
+    "pyyaml >=5.4.1",
+    "sortedcontainers >=2.0.5",
+    "tblib >=1.6.0",
+    "toolz >=0.12.0",
+    "tornado >=6.2.0",
+    "zict >=3.0.0",
+    "python"
+  ],
+  "constrains": [
+    "openssl !=1.1.1e"
+  ],
+  "noarch": "python",
+  "license": "BSD-3-Clause",
+  "package_type": "noarch_python",
+  "timestamp": 1795470490000,
+  "size": 840375,
+  "requested_spec": "None",
+  "package_tarball_full_path": "/Users/adi/miniconda3/pkgs/distributed-2026.11.0-pyhc364b38_0.conda",
+  "extracted_package_dir": "/Users/adi/miniconda3/pkgs/distributed-2026.11.0-pyhc364b38_0",
+  "files": [
+    "lib/python3.13/site-packages/distributed/__init__.py",
+    "lib/python3.13/site-packages/distributed/_async_taskgroup.py",
+    "lib/python3.13/site-packages/distributed/_asyncio.py",
+    "lib/python3.13/site-packages/distributed/_concurrent_futures_thread.py",
+    "lib/python3.13/site-packages/distributed/_signals.py",
+    "lib/python3.13/site-packages/distributed/_stories.py",
+    "lib/python3.13/site-packages/distributed/_version.py",
+    "lib/python3.13/site-packages/distributed/active_memory_manager.py",
+    "lib/python3.13/site-packages/distributed/actor.py",
+    "lib/python3.13/site-packages/distributed/batched.py",
+    "lib/python3.13/site-packages/distributed/bokeh.py",
+    "lib/python3.13/site-packages/distributed/broker.py",
+    "lib/python3.13/site-packages/distributed/cfexecutor.py",
+    "lib/python3.13/site-packages/distributed/chaos.py",
+    "lib/python3.13/site-packages/distributed/cli/__init__.py",
+    "lib/python3.13/site-packages/distributed/cli/dask_scheduler.py",
+    "lib/python3.13/site-packages/distributed/cli/dask_spec.py",
+    "lib/python3.13/site-packages/distributed/cli/dask_ssh.py",
+    "lib/python3.13/site-packages/distributed/cli/dask_worker.py",
+    "lib/python3.13/site-packages/distributed/cli/utils.py",
+    "lib/python3.13/site-packages/distributed/client.py",
+    "lib/python3.13/site-packages/distributed/cluster_dump.py",
+    "lib/python3.13/site-packages/distributed/collections.py",
+    "lib/python3.13/site-packages/distributed/comm/__init__.py",
+    "lib/python3.13/site-packages/distributed/comm/addressing.py",
+    "lib/python3.13/site-packages/distributed/comm/core.py",
+    "lib/python3.13/site-packages/distributed/comm/inproc.py",
+    "lib/python3.13/site-packages/distributed/comm/registry.py",
+    "lib/python3.13/site-packages/distributed/comm/tcp.py",
+    "lib/python3.13/site-packages/distributed/comm/ucx.py",
+    "lib/python3.13/site-packages/distributed/comm/utils.py",
+    "lib/python3.13/site-packages/distributed/comm/ws.py",
+    "lib/python3.13/site-packages/distributed/compatibility.py",
+    "lib/python3.13/site-packages/distributed/config.py",
+    "lib/python3.13/site-packages/distributed/core.py",
+    "lib/python3.13/site-packages/distributed/counter.py",
+    "lib/python3.13/site-packages/distributed/dashboard/__init__.py",
+    "lib/python3.13/site-packages/distributed/dashboard/components/__init__.py",
+    "lib/python3.13/site-packages/distributed/dashboard/components/nvml.py",
+    "lib/python3.13/site-packages/distributed/dashboard/components/rmm.py",
+    "lib/python3.13/site-packages/distributed/dashboard/components/scheduler.py",
+    "lib/python3.13/site-packages/distributed/dashboard/components/shared.py",
+    "lib/python3.13/site-packages/distributed/dashboard/components/worker.py",
+    "lib/python3.13/site-packages/distributed/dashboard/core.py",
+    "lib/python3.13/site-packages/distributed/dashboard/export_tool.js",
+    "lib/python3.13/site-packages/distributed/dashboard/export_tool.py",
+    "lib/python3.13/site-packages/distributed/dashboard/scheduler.py",
+    "lib/python3.13/site-packages/distributed/dashboard/templates/__init__.py",
+    "lib/python3.13/site-packages/distributed/dashboard/templates/file.html",
+    "lib/python3.13/site-packages/distributed/dashboard/templates/performance_report.html",
+    "lib/python3.13/site-packages/distributed/dashboard/theme.yaml",
+    "lib/python3.13/site-packages/distributed/dashboard/utils.py",
+    "lib/python3.13/site-packages/distributed/dashboard/worker.py",
+    "lib/python3.13/site-packages/distributed/deploy/__init__.py",
+    "lib/python3.13/site-packages/distributed/deploy/adaptive.py",
+    "lib/python3.13/site-packages/distributed/deploy/adaptive_core.py",
+    "lib/python3.13/site-packages/distributed/deploy/cluster.py",
+    "lib/python3.13/site-packages/distributed/deploy/local.py",
+    "lib/python3.13/site-packages/distributed/deploy/old_ssh.py",
+    "lib/python3.13/site-packages/distributed/deploy/spec.py",
+    "lib/python3.13/site-packages/distributed/deploy/ssh.py",
+    "lib/python3.13/site-packages/distributed/deploy/subprocess.py",
+    "lib/python3.13/site-packages/distributed/deploy/utils.py",
+    "lib/python3.13/site-packages/distributed/diagnostics/__init__.py",
+    "lib/python3.13/site-packages/distributed/diagnostics/cluster_dump.py",
+    "lib/python3.13/site-packages/distributed/diagnostics/cudf.py",
+    "lib/python3.13/site-packages/distributed/diagnostics/eventstream.py",
+    "lib/python3.13/site-packages/distributed/diagnostics/graph_layout.py",
+    "lib/python3.13/site-packages/distributed/diagnostics/memory_sampler.py",
+    "lib/python3.13/site-packages/distributed/diagnostics/memray.py",
+    "lib/python3.13/site-packages/distributed/diagnostics/nvml.py",
+    "lib/python3.13/site-packages/distributed/diagnostics/plugin.py",
+    "lib/python3.13/site-packages/distributed/diagnostics/progress.py",
+    "lib/python3.13/site-packages/distributed/diagnostics/progress_stream.py",
+    "lib/python3.13/site-packages/distributed/diagnostics/progressbar.py",
+    "lib/python3.13/site-packages/distributed/diagnostics/rmm.py",
+    "lib/python3.13/site-packages/distributed/diagnostics/task_stream.py",
+    "lib/python3.13/site-packages/distributed/diagnostics/websocket.py",
+    "lib/python3.13/site-packages/distributed/diskutils.py",
+    "lib/python3.13/site-packages/distributed/distributed-schema.yaml",
+    "lib/python3.13/site-packages/distributed/distributed.yaml",
+    "lib/python3.13/site-packages/distributed/event.py",
+    "lib/python3.13/site-packages/distributed/exceptions.py",
+    "lib/python3.13/site-packages/distributed/gc.py",
+    "lib/python3.13/site-packages/distributed/http/__init__.py",
+    "lib/python3.13/site-packages/distributed/http/health.py",
+    "lib/python3.13/site-packages/distributed/http/prometheus.py",
+    "lib/python3.13/site-packages/distributed/http/proxy.py",
+    "lib/python3.13/site-packages/distributed/http/routing.py",
+    "lib/python3.13/site-packages/distributed/http/scheduler/__init__.py",
+    "lib/python3.13/site-packages/distributed/http/scheduler/api.py",
+    "lib/python3.13/site-packages/distributed/http/scheduler/info.py",
+    "lib/python3.13/site-packages/distributed/http/scheduler/json.py",
+    "lib/python3.13/site-packages/distributed/http/scheduler/missing_bokeh.py",
+    "lib/python3.13/site-packages/distributed/http/scheduler/prometheus/__init__.py",
+    "lib/python3.13/site-packages/distributed/http/scheduler/prometheus/core.py",
+    "lib/python3.13/site-packages/distributed/http/scheduler/prometheus/semaphore.py",
+    "lib/python3.13/site-packages/distributed/http/scheduler/prometheus/stealing.py",
+    "lib/python3.13/site-packages/distributed/http/static/__init__.py",
+    "lib/python3.13/site-packages/distributed/http/static/css/__init__.py",
+    "lib/python3.13/site-packages/distributed/http/static/css/base.css",
+    "lib/python3.13/site-packages/distributed/http/static/css/gpu.css",
+    "lib/python3.13/site-packages/distributed/http/static/css/individual-cluster-map.css",
+    "lib/python3.13/site-packages/distributed/http/static/css/sortable.min.css",
+    "lib/python3.13/site-packages/distributed/http/static/css/sortable.min.css.map",
+    "lib/python3.13/site-packages/distributed/http/static/css/status.css",
+    "lib/python3.13/site-packages/distributed/http/static/images/__init__.py",
+    "lib/python3.13/site-packages/distributed/http/static/images/dask-logo.svg",
+    "lib/python3.13/site-packages/distributed/http/static/images/fa-bars.svg",
+    "lib/python3.13/site-packages/distributed/http/static/images/favicon.ico",
+    "lib/python3.13/site-packages/distributed/http/static/images/jupyter.svg",
+    "lib/python3.13/site-packages/distributed/http/static/images/numpy.png",
+    "lib/python3.13/site-packages/distributed/http/static/images/pandas.png",
+    "lib/python3.13/site-packages/distributed/http/static/images/python.png",
+    "lib/python3.13/site-packages/distributed/http/static/individual-cluster-map.html",
+    "lib/python3.13/site-packages/distributed/http/static/js/__init__.py",
+    "lib/python3.13/site-packages/distributed/http/static/js/anime.min.js",
+    "lib/python3.13/site-packages/distributed/http/static/js/individual-cluster-map.js",
+    "lib/python3.13/site-packages/distributed/http/static/js/reconnecting-websocket.min.js",
+    "lib/python3.13/site-packages/distributed/http/static/js/sortable.min.js",
+    "lib/python3.13/site-packages/distributed/http/statics.py",
+    "lib/python3.13/site-packages/distributed/http/templates/__init__.py",
+    "lib/python3.13/site-packages/distributed/http/templates/base.html",
+    "lib/python3.13/site-packages/distributed/http/templates/call-stack.html",
+    "lib/python3.13/site-packages/distributed/http/templates/exceptions.html",
+    "lib/python3.13/site-packages/distributed/http/templates/gpu.html",
+    "lib/python3.13/site-packages/distributed/http/templates/json-index.html",
+    "lib/python3.13/site-packages/distributed/http/templates/logs.html",
+    "lib/python3.13/site-packages/distributed/http/templates/main.html",
+    "lib/python3.13/site-packages/distributed/http/templates/simple.html",
+    "lib/python3.13/site-packages/distributed/http/templates/status.html",
+    "lib/python3.13/site-packages/distributed/http/templates/task.html",
+    "lib/python3.13/site-packages/distributed/http/templates/worker-table.html",
+    "lib/python3.13/site-packages/distributed/http/templates/worker.html",
+    "lib/python3.13/site-packages/distributed/http/templates/workers.html",
+    "lib/python3.13/site-packages/distributed/http/utils.py",
+    "lib/python3.13/site-packages/distributed/http/worker/__init__.py",
+    "lib/python3.13/site-packages/distributed/http/worker/prometheus/__init__.py",
+    "lib/python3.13/site-packages/distributed/http/worker/prometheus/core.py",
+    "lib/python3.13/site-packages/distributed/itertools.py",
+    "lib/python3.13/site-packages/distributed/lock.py",
+    "lib/python3.13/site-packages/distributed/metrics.py",
+    "lib/python3.13/site-packages/distributed/multi_lock.py",
+    "lib/python3.13/site-packages/distributed/nanny.py",
+    "lib/python3.13/site-packages/distributed/node.py",
+    "lib/python3.13/site-packages/distributed/objects.py",
+    "lib/python3.13/site-packages/distributed/preloading.py",
+    "lib/python3.13/site-packages/distributed/process.py",
+    "lib/python3.13/site-packages/distributed/proctitle.py",
+    "lib/python3.13/site-packages/distributed/profile.py",
+    "lib/python3.13/site-packages/distributed/protocol/__init__.py",
+    "lib/python3.13/site-packages/distributed/protocol/arrow.py",
+    "lib/python3.13/site-packages/distributed/protocol/compression.py",
+    "lib/python3.13/site-packages/distributed/protocol/core.py",
+    "lib/python3.13/site-packages/distributed/protocol/cuda.py",
+    "lib/python3.13/site-packages/distributed/protocol/cupy.py",
+    "lib/python3.13/site-packages/distributed/protocol/h5py.py",
+    "lib/python3.13/site-packages/distributed/protocol/keras.py",
+    "lib/python3.13/site-packages/distributed/protocol/netcdf4.py",
+    "lib/python3.13/site-packages/distributed/protocol/numba.py",
+    "lib/python3.13/site-packages/distributed/protocol/numpy.py",
+    "lib/python3.13/site-packages/distributed/protocol/pickle.py",
+    "lib/python3.13/site-packages/distributed/protocol/rmm.py",
+    "lib/python3.13/site-packages/distributed/protocol/scipy.py",
+    "lib/python3.13/site-packages/distributed/protocol/serialize.py",
+    "lib/python3.13/site-packages/distributed/protocol/sparse.py",
+    "lib/python3.13/site-packages/distributed/protocol/torch.py",
+    "lib/python3.13/site-packages/distributed/protocol/utils.py",
+    "lib/python3.13/site-packages/distributed/protocol/utils_test.py",
+    "lib/python3.13/site-packages/distributed/publish.py",
+    "lib/python3.13/site-packages/distributed/py.typed",
+    "lib/python3.13/site-packages/distributed/queues.py",
+    "lib/python3.13/site-packages/distributed/recreate_tasks.py",
+    "lib/python3.13/site-packages/distributed/scheduler.py",
+    "lib/python3.13/site-packages/distributed/security.py",
+    "lib/python3.13/site-packages/distributed/semaphore.py",
+    "lib/python3.13/site-packages/distributed/shuffle/__init__.py",
+    "lib/python3.13/site-packages/distributed/shuffle/_arrow.py",
+    "lib/python3.13/site-packages/distributed/shuffle/_buffer.py",
+    "lib/python3.13/site-packages/distributed/shuffle/_comms.py",
+    "lib/python3.13/site-packages/distributed/shuffle/_core.py",
+    "lib/python3.13/site-packages/distributed/shuffle/_disk.py",
+    "lib/python3.13/site-packages/distributed/shuffle/_exceptions.py",
+    "lib/python3.13/site-packages/distributed/shuffle/_limiter.py",
+    "lib/python3.13/site-packages/distributed/shuffle/_memory.py",
+    "lib/python3.13/site-packages/distributed/shuffle/_merge.py",
+    "lib/python3.13/site-packages/distributed/shuffle/_pickle.py",
+    "lib/python3.13/site-packages/distributed/shuffle/_rechunk.py",
+    "lib/python3.13/site-packages/distributed/shuffle/_scheduler_plugin.py",
+    "lib/python3.13/site-packages/distributed/shuffle/_shuffle.py",
+    "lib/python3.13/site-packages/distributed/shuffle/_worker_plugin.py",
+    "lib/python3.13/site-packages/distributed/sizeof.py",
+    "lib/python3.13/site-packages/distributed/spans.py",
+    "lib/python3.13/site-packages/distributed/spill.py",
+    "lib/python3.13/site-packages/distributed/stealing.py",
+    "lib/python3.13/site-packages/distributed/system.py",
+    "lib/python3.13/site-packages/distributed/system_monitor.py",
+    "lib/python3.13/site-packages/distributed/threadpoolexecutor.py",
+    "lib/python3.13/site-packages/distributed/utils.py",
+    "lib/python3.13/site-packages/distributed/utils_comm.py",
+    "lib/python3.13/site-packages/distributed/utils_test.py",
+    "lib/python3.13/site-packages/distributed/variable.py",
+    "lib/python3.13/site-packages/distributed/versions.py",
+    "lib/python3.13/site-packages/distributed/widgets/__init__.py",
+    "lib/python3.13/site-packages/distributed/widgets/templates/__init__.py",
+    "lib/python3.13/site-packages/distributed/widgets/templates/client.html.j2",
+    "lib/python3.13/site-packages/distributed/widgets/templates/cluster.html.j2",
+    "lib/python3.13/site-packages/distributed/widgets/templates/computation.html.j2",
+    "lib/python3.13/site-packages/distributed/widgets/templates/future.html.j2",
+    "lib/python3.13/site-packages/distributed/widgets/templates/has_what.html.j2",
+    "lib/python3.13/site-packages/distributed/widgets/templates/local_cluster.html.j2",
+    "lib/python3.13/site-packages/distributed/widgets/templates/log.html.j2",
+    "lib/python3.13/site-packages/distributed/widgets/templates/logs.html.j2",
+    "lib/python3.13/site-packages/distributed/widgets/templates/process_interface.html.j2",
+    "lib/python3.13/site-packages/distributed/widgets/templates/scheduler.html.j2",
+    "lib/python3.13/site-packages/distributed/widgets/templates/scheduler_info.html.j2",
+    "lib/python3.13/site-packages/distributed/widgets/templates/security.html.j2",
+    "lib/python3.13/site-packages/distributed/widgets/templates/task_state.html.j2",
+    "lib/python3.13/site-packages/distributed/widgets/templates/who_has.html.j2",
+    "lib/python3.13/site-packages/distributed/widgets/templates/worker_state.html.j2",
+    "lib/python3.13/site-packages/distributed/worker.py",
+    "lib/python3.13/site-packages/distributed/worker_client.py",
+    "lib/python3.13/site-packages/distributed/worker_memory.py",
+    "lib/python3.13/site-packages/distributed/worker_state_machine.py",
+    "lib/python3.13/site-packages/distributed-2026.11.0.dist-info/INSTALLER",
+    "lib/python3.13/site-packages/distributed-2026.11.0.dist-info/METADATA",
+    "lib/python3.13/site-packages/distributed-2026.11.0.dist-info/RECORD",
+    "lib/python3.13/site-packages/distributed-2026.11.0.dist-info/REQUESTED",
+    "lib/python3.13/site-packages/distributed-2026.11.0.dist-info/WHEEL",
+    "lib/python3.13/site-packages/distributed-2026.11.0.dist-info/direct_url.json",
+    "lib/python3.13/site-packages/distributed-2026.11.0.dist-info/entry_points.txt",
+    "lib/python3.13/site-packages/distributed-2026.11.0.dist-info/licenses/LICENSE.txt",
+    "lib/python3.13/site-packages/distributed-2026.11.0.dist-info/top_level.txt",
+    "lib/python3.13/site-packages/distributed/__pycache__/__init__.cpython-313.pyc",
+    "lib/python3.13/site-packages/distributed/__pycache__/_async_taskgroup.cpython-313.pyc",
+    "lib/python3.13/site-packages/distributed/__pycache__/_asyncio.cpython-313.pyc",
+    "lib/python3.13/site-packages/distributed/__pycache__/_concurrent_futures_thread.cpython-313.pyc",
+    "lib/python3.13/site-packages/distributed/__pycache__/_signals.cpython-313.pyc",
+    "lib/python3.13/site-packages/distributed/__pycache__/_stories.cpython-313.pyc",
+    "lib/python3.13/site-packages/distributed/__pycache__/_version.cpython-313.pyc",
+    "lib/python3.13/site-packages/distributed/__pycache__/active_memory_manager.cpython-313.pyc",
+    "lib/python3.13/site-packages/distributed/__pycache__/actor.cpython-313.pyc",
+    "lib/python3.13/site-packages/distributed/__pycache__/batched.cpython-313.pyc",
+    "lib/python3.13/site-packages/distributed/__pycache__/bokeh.cpython-313.pyc",
+    "lib/python3.13/site-packages/distributed/__pycache__/broker.cpython-313.pyc",
+    "lib/python3.13/site-packages/distributed/__pycache__/cfexecutor.cpython-313.pyc",
+    "lib/python3.13/site-packages/distributed/__pycache__/chaos.cpython-313.pyc",
+    "lib/python3.13/site-packages/distributed/cli/__pycache__/__init__.cpython-313.pyc",
+    "lib/python3.13/site-packages/distributed/cli/__pycache__/dask_scheduler.cpython-313.pyc",
+    "lib/python3.13/site-packages/distributed/cli/__pycache__/dask_spec.cpython-313.pyc",
+    "lib/python3.13/site-packages/distributed/cli/__pycache__/dask_ssh.cpython-313.pyc",
+    "lib/python3.13/site-packages/distributed/cli/__pycache__/dask_worker.cpython-313.pyc",
+    "lib/python3.13/site-packages/distributed/cli/__pycache__/utils.cpython-313.pyc",
+    "lib/python3.13/site-packages/distributed/__pycache__/client.cpython-313.pyc",
+    "lib/python3.13/site-packages/distributed/__pycache__/cluster_dump.cpython-313.pyc",
+    "lib/python3.13/site-packages/distributed/__pycache__/collections.cpython-313.pyc",
+    "lib/python3.13/site-packages/distributed/comm/__pycache__/__init__.cpython-313.pyc",
+    "lib/python3.13/site-packages/distributed/comm/__pycache__/addressing.cpython-313.pyc",
+    "lib/python3.13/site-packages/distributed/comm/__pycache__/core.cpython-313.pyc",
+    "lib/python3.13/site-packages/distributed/comm/__pycache__/inproc.cpython-313.pyc",
+    "lib/python3.13/site-packages/distributed/comm/__pycache__/registry.cpython-313.pyc",
+    "lib/python3.13/site-packages/distributed/comm/__pycache__/tcp.cpython-313.pyc",
+    "lib/python3.13/site-packages/distributed/comm/__pycache__/ucx.cpython-313.pyc",
+    "lib/python3.13/site-packages/distributed/comm/__pycache__/utils.cpython-313.pyc",
+    "lib/python3.13/site-packages/distributed/comm/__pycache__/ws.cpython-313.pyc",
+    "lib/python3.13/site-packages/distributed/__pycache__/compatibility.cpython-313.pyc",
+    "lib/python3.13/site-packages/distributed/__pycache__/config.cpython-313.pyc",
+    "lib/python3.13/site-packages/distributed/__pycache__/core.cpython-313.pyc",
+    "lib/python3.13/site-packages/distributed/__pycache__/counter.cpython-313.pyc",
+    "lib/python3.13/site-packages/distributed/dashboard/__pycache__/__init__.cpython-313.pyc",
+    "lib/python3.13/site-packages/distributed/dashboard/components/__pycache__/__init__.cpython-313.pyc",
+    "lib/python3.13/site-packages/distributed/dashboard/components/__pycache__/nvml.cpython-313.pyc",
+    "lib/python3.13/site-packages/distributed/dashboard/components/__pycache__/rmm.cpython-313.pyc",
+    "lib/python3.13/site-packages/distributed/dashboard/components/__pycache__/scheduler.cpython-313.pyc",
+    "lib/python3.13/site-packages/distributed/dashboard/components/__pycache__/shared.cpython-313.pyc",
+    "lib/python3.13/site-packages/distributed/dashboard/components/__pycache__/worker.cpython-313.pyc",
+    "lib/python3.13/site-packages/distributed/dashboard/__pycache__/core.cpython-313.pyc",
+    "lib/python3.13/site-packages/distributed/dashboard/__pycache__/export_tool.cpython-313.pyc",
+    "lib/python3.13/site-packages/distributed/dashboard/__pycache__/scheduler.cpython-313.pyc",
+    "lib/python3.13/site-packages/distributed/dashboard/templates/__pycache__/__init__.cpython-313.pyc",
+    "lib/python3.13/site-packages/distributed/dashboard/__pycache__/utils.cpython-313.pyc",
+    "lib/python3.13/site-packages/distributed/dashboard/__pycache__/worker.cpython-313.pyc",
+    "lib/python3.13/site-packages/distributed/deploy/__pycache__/__init__.cpython-313.pyc",
+    "lib/python3.13/site-packages/distributed/deploy/__pycache__/adaptive.cpython-313.pyc",
+    "lib/python3.13/site-packages/distributed/deploy/__pycache__/adaptive_core.cpython-313.pyc",
+    "lib/python3.13/site-packages/distributed/deploy/__pycache__/cluster.cpython-313.pyc",
+    "lib/python3.13/site-packages/distributed/deploy/__pycache__/local.cpython-313.pyc",
+    "lib/python3.13/site-packages/distributed/deploy/__pycache__/old_ssh.cpython-313.pyc",
+    "lib/python3.13/site-packages/distributed/deploy/__pycache__/spec.cpython-313.pyc",
+    "lib/python3.13/site-packages/distributed/deploy/__pycache__/ssh.cpython-313.pyc",
+    "lib/python3.13/site-packages/distributed/deploy/__pycache__/subprocess.cpython-313.pyc",
+    "lib/python3.13/site-packages/distributed/deploy/__pycache__/utils.cpython-313.pyc",
+    "lib/python3.13/site-packages/distributed/diagnostics/__pycache__/__init__.cpython-313.pyc",
+    "lib/python3.13/site-packages/distributed/diagnostics/__pycache__/cluster_dump.cpython-313.pyc",
+    "lib/python3.13/site-packages/distributed/diagnostics/__pycache__/cudf.cpython-313.pyc",
+    "lib/python3.13/site-packages/distributed/diagnostics/__pycache__/eventstream.cpython-313.pyc",
+    "lib/python3.13/site-packages/distributed/diagnostics/__pycache__/graph_layout.cpython-313.pyc",
+    "lib/python3.13/site-packages/distributed/diagnostics/__pycache__/memory_sampler.cpython-313.pyc",
+    "lib/python3.13/site-packages/distributed/diagnostics/__pycache__/memray.cpython-313.pyc",
+    "lib/python3.13/site-packages/distributed/diagnostics/__pycache__/nvml.cpython-313.pyc",
+    "lib/python3.13/site-packages/distributed/diagnostics/__pycache__/plugin.cpython-313.pyc",
+    "lib/python3.13/site-packages/distributed/diagnostics/__pycache__/progress.cpython-313.pyc",
+    "lib/python3.13/site-packages/distributed/diagnostics/__pycache__/progress_stream.cpython-313.pyc",
+    "lib/python3.13/site-packages/distributed/diagnostics/__pycache__/progressbar.cpython-313.pyc",
+    "lib/python3.13/site-packages/distributed/diagnostics/__pycache__/rmm.cpython-313.pyc",
+    "lib/python3.13/site-packages/distributed/diagnostics/__pycache__/task_stream.cpython-313.pyc",
+    "lib/python3.13/site-packages/distributed/diagnostics/__pycache__/websocket.cpython-313.pyc",
+    "lib/python3.13/site-packages/distributed/__pycache__/diskutils.cpython-313.pyc",
+    "lib/python3.13/site-packages/distributed/__pycache__/event.cpython-313.pyc",
+    "lib/python3.13/site-packages/distributed/__pycache__/exceptions.cpython-313.pyc",
+    "lib/python3.13/site-packages/distributed/__pycache__/gc.cpython-313.pyc",
+    "lib/python3.13/site-packages/distributed/http/__pycache__/__init__.cpython-313.pyc",
+    "lib/python3.13/site-packages/distributed/http/__pycache__/health.cpython-313.pyc",
+    "lib/python3.13/site-packages/distributed/http/__pycache__/prometheus.cpython-313.pyc",
+    "lib/python3.13/site-packages/distributed/http/__pycache__/proxy.cpython-313.pyc",
+    "lib/python3.13/site-packages/distributed/http/__pycache__/routing.cpython-313.pyc",
+    "lib/python3.13/site-packages/distributed/http/scheduler/__pycache__/__init__.cpython-313.pyc",
+    "lib/python3.13/site-packages/distributed/http/scheduler/__pycache__/api.cpython-313.pyc",
+    "lib/python3.13/site-packages/distributed/http/scheduler/__pycache__/info.cpython-313.pyc",
+    "lib/python3.13/site-packages/distributed/http/scheduler/__pycache__/json.cpython-313.pyc",
+    "lib/python3.13/site-packages/distributed/http/scheduler/__pycache__/missing_bokeh.cpython-313.pyc",
+    "lib/python3.13/site-packages/distributed/http/scheduler/prometheus/__pycache__/__init__.cpython-313.pyc",
+    "lib/python3.13/site-packages/distributed/http/scheduler/prometheus/__pycache__/core.cpython-313.pyc",
+    "lib/python3.13/site-packages/distributed/http/scheduler/prometheus/__pycache__/semaphore.cpython-313.pyc",
+    "lib/python3.13/site-packages/distributed/http/scheduler/prometheus/__pycache__/stealing.cpython-313.pyc",
+    "lib/python3.13/site-packages/distributed/http/static/__pycache__/__init__.cpython-313.pyc",
+    "lib/python3.13/site-packages/distributed/http/static/css/__pycache__/__init__.cpython-313.pyc",
+    "lib/python3.13/site-packages/distributed/http/static/images/__pycache__/__init__.cpython-313.pyc",
+    "lib/python3.13/site-packages/distributed/http/static/js/__pycache__/__init__.cpython-313.pyc",
+    "lib/python3.13/site-packages/distributed/http/__pycache__/statics.cpython-313.pyc",
+    "lib/python3.13/site-packages/distributed/http/templates/__pycache__/__init__.cpython-313.pyc",
+    "lib/python3.13/site-packages/distributed/http/__pycache__/utils.cpython-313.pyc",
+    "lib/python3.13/site-packages/distributed/http/worker/__pycache__/__init__.cpython-313.pyc",
+    "lib/python3.13/site-packages/distributed/http/worker/prometheus/__pycache__/__init__.cpython-313.pyc",
+    "lib/python3.13/site-packages/distributed/http/worker/prometheus/__pycache__/core.cpython-313.pyc",
+    "lib/python3.13/site-packages/distributed/__pycache__/itertools.cpython-313.pyc",
+    "lib/python3.13/site-packages/distributed/__pycache__/lock.cpython-313.pyc",
+    "lib/python3.13/site-packages/distributed/__pycache__/metrics.cpython-313.pyc",
+    "lib/python3.13/site-packages/distributed/__pycache__/multi_lock.cpython-313.pyc",
+    "lib/python3.13/site-packages/distributed/__pycache__/nanny.cpython-313.pyc",
+    "lib/python3.13/site-packages/distributed/__pycache__/node.cpython-313.pyc",
+    "lib/python3.13/site-packages/distributed/__pycache__/objects.cpython-313.pyc",
+    "lib/python3.13/site-packages/distributed/__pycache__/preloading.cpython-313.pyc",
+    "lib/python3.13/site-packages/distributed/__pycache__/process.cpython-313.pyc",
+    "lib/python3.13/site-packages/distributed/__pycache__/proctitle.cpython-313.pyc",
+    "lib/python3.13/site-packages/distributed/__pycache__/profile.cpython-313.pyc",
+    "lib/python3.13/site-packages/distributed/protocol/__pycache__/__init__.cpython-313.pyc",
+    "lib/python3.13/site-packages/distributed/protocol/__pycache__/arrow.cpython-313.pyc",
+    "lib/python3.13/site-packages/distributed/protocol/__pycache__/compression.cpython-313.pyc",
+    "lib/python3.13/site-packages/distributed/protocol/__pycache__/core.cpython-313.pyc",
+    "lib/python3.13/site-packages/distributed/protocol/__pycache__/cuda.cpython-313.pyc",
+    "lib/python3.13/site-packages/distributed/protocol/__pycache__/cupy.cpython-313.pyc",
+    "lib/python3.13/site-packages/distributed/protocol/__pycache__/h5py.cpython-313.pyc",
+    "lib/python3.13/site-packages/distributed/protocol/__pycache__/keras.cpython-313.pyc",
+    "lib/python3.13/site-packages/distributed/protocol/__pycache__/netcdf4.cpython-313.pyc",
+    "lib/python3.13/site-packages/distributed/protocol/__pycache__/numba.cpython-313.pyc",
+    "lib/python3.13/site-packages/distributed/protocol/__pycache__/numpy.cpython-313.pyc",
+    "lib/python3.13/site-packages/distributed/protocol/__pycache__/pickle.cpython-313.pyc",
+    "lib/python3.13/site-packages/distributed/protocol/__pycache__/rmm.cpython-313.pyc",
+    "lib/python3.13/site-packages/distributed/protocol/__pycache__/scipy.cpython-313.pyc",
+    "lib/python3.13/site-packages/distributed/protocol/__pycache__/serialize.cpython-313.pyc",
+    "lib/python3.13/site-packages/distributed/protocol/__pycache__/sparse.cpython-313.pyc",
+    "lib/python3.13/site-packages/distributed/protocol/__pycache__/torch.cpython-313.pyc",
+    "lib/python3.13/site-packages/distributed/protocol/__pycache__/utils.cpython-313.pyc",
+    "lib/python3.13/site-packages/distributed/protocol/__pycache__/utils_test.cpython-313.pyc",
+    "lib/python3.13/site-packages/distributed/__pycache__/publish.cpython-313.pyc",
+    "lib/python3.13/site-packages/distributed/__pycache__/queues.cpython-313.pyc",
+    "lib/python3.13/site-packages/distributed/__pycache__/recreate_tasks.cpython-313.pyc",
+    "lib/python3.13/site-packages/distributed/__pycache__/scheduler.cpython-313.pyc",
+    "lib/python3.13/site-packages/distributed/__pycache__/security.cpython-313.pyc",
+    "lib/python3.13/site-packages/distributed/__pycache__/semaphore.cpython-313.pyc",
+    "lib/python3.13/site-packages/distributed/shuffle/__pycache__/__init__.cpython-313.pyc",
+    "lib/python3.13/site-packages/distributed/shuffle/__pycache__/_arrow.cpython-313.pyc",
+    "lib/python3.13/site-packages/distributed/shuffle/__pycache__/_buffer.cpython-313.pyc",
+    "lib/python3.13/site-packages/distributed/shuffle/__pycache__/_comms.cpython-313.pyc",
+    "lib/python3.13/site-packages/distributed/shuffle/__pycache__/_core.cpython-313.pyc",
+    "lib/python3.13/site-packages/distributed/shuffle/__pycache__/_disk.cpython-313.pyc",
+    "lib/python3.13/site-packages/distributed/shuffle/__pycache__/_exceptions.cpython-313.pyc",
+    "lib/python3.13/site-packages/distributed/shuffle/__pycache__/_limiter.cpython-313.pyc",
+    "lib/python3.13/site-packages/distributed/shuffle/__pycache__/_memory.cpython-313.pyc",
+    "lib/python3.13/site-packages/distributed/shuffle/__pycache__/_merge.cpython-313.pyc",
+    "lib/python3.13/site-packages/distributed/shuffle/__pycache__/_pickle.cpython-313.pyc",
+    "lib/python3.13/site-packages/distributed/shuffle/__pycache__/_rechunk.cpython-313.pyc",
+    "lib/python3.13/site-packages/distributed/shuffle/__pycache__/_scheduler_plugin.cpython-313.pyc",
+    "lib/python3.13/site-packages/distributed/shuffle/__pycache__/_shuffle.cpython-313.pyc",
+    "lib/python3.13/site-packages/distributed/shuffle/__pycache__/_worker_plugin.cpython-313.pyc",
+    "lib/python3.13/site-packages/distributed/__pycache__/sizeof.cpython-313.pyc",
+    "lib/python3.13/site-packages/distributed/__pycache__/spans.cpython-313.pyc",
+    "lib/python3.13/site-packages/distributed/__pycache__/spill.cpython-313.pyc",
+    "lib/python3.13/site-packages/distributed/__pycache__/stealing.cpython-313.pyc",
+    "lib/python3.13/site-packages/distributed/__pycache__/system.cpython-313.pyc",
+    "lib/python3.13/site-packages/distributed/__pycache__/system_monitor.cpython-313.pyc",
+    "lib/python3.13/site-packages/distributed/__pycache__/threadpoolexecutor.cpython-313.pyc",
+    "lib/python3.13/site-packages/distributed/__pycache__/utils.cpython-313.pyc",
+    "lib/python3.13/site-packages/distributed/__pycache__/utils_comm.cpython-313.pyc",
+    "lib/python3.13/site-packages/distributed/__pycache__/utils_test.cpython-313.pyc",
+    "lib/python3.13/site-packages/distributed/__pycache__/variable.cpython-313.pyc",
+    "lib/python3.13/site-packages/distributed/__pycache__/versions.cpython-313.pyc",
+    "lib/python3.13/site-packages/distributed/widgets/__pycache__/__init__.cpython-313.pyc",
+    "lib/python3.13/site-packages/distributed/widgets/templates/__pycache__/__init__.cpython-313.pyc",
+    "lib/python3.13/site-packages/distributed/__pycache__/worker.cpython-313.pyc",
+    "lib/python3.13/site-packages/distributed/__pycache__/worker_client.cpython-313.pyc",
+    "lib/python3.13/site-packages/distributed/__pycache__/worker_memory.cpython-313.pyc",
+    "lib/python3.13/site-packages/distributed/__pycache__/worker_state_machine.cpython-313.pyc",
+    "bin/dask-scheduler",
+    "bin/dask-ssh",
+    "bin/dask-worker"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "site-packages/distributed/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "6fd1f748eab41099887e3b1e861501c870866d615438c0172207db8063cb2655",
+        "size_in_bytes": 3916,
+        "sha256_in_prefix": "6fd1f748eab41099887e3b1e861501c870866d615438c0172207db8063cb2655"
+      },
+      {
+        "_path": "site-packages/distributed/_async_taskgroup.py",
+        "path_type": "hardlink",
+        "sha256": "439e70f640f004f22a774fa985797ec57f965c0d40c088dae70802dc11729a99",
+        "size_in_bytes": 4579,
+        "sha256_in_prefix": "439e70f640f004f22a774fa985797ec57f965c0d40c088dae70802dc11729a99"
+      },
+      {
+        "_path": "site-packages/distributed/_asyncio.py",
+        "path_type": "hardlink",
+        "sha256": "31964b149e99b8b95f26e1a35db673340904ed47d0c03509e9d7c018a064352b",
+        "size_in_bytes": 2090,
+        "sha256_in_prefix": "31964b149e99b8b95f26e1a35db673340904ed47d0c03509e9d7c018a064352b"
+      },
+      {
+        "_path": "site-packages/distributed/_concurrent_futures_thread.py",
+        "path_type": "hardlink",
+        "sha256": "55fe557c093ede4edc3c781618de5f820ca42d3c866ada713452c4bb4d081f1f",
+        "size_in_bytes": 5484,
+        "sha256_in_prefix": "55fe557c093ede4edc3c781618de5f820ca42d3c866ada713452c4bb4d081f1f"
+      },
+      {
+        "_path": "site-packages/distributed/_signals.py",
+        "path_type": "hardlink",
+        "sha256": "897645adcf41442980a019658c028249305bc45d8952b4e249008da1a1318897",
+        "size_in_bytes": 1325,
+        "sha256_in_prefix": "897645adcf41442980a019658c028249305bc45d8952b4e249008da1a1318897"
+      },
+      {
+        "_path": "site-packages/distributed/_stories.py",
+        "path_type": "hardlink",
+        "sha256": "b69e3054fd80a7225f5c97f041c9c8a071bbafff069fd45fa24341962742e288",
+        "size_in_bytes": 1459,
+        "sha256_in_prefix": "b69e3054fd80a7225f5c97f041c9c8a071bbafff069fd45fa24341962742e288"
+      },
+      {
+        "_path": "site-packages/distributed/_version.py",
+        "path_type": "hardlink",
+        "sha256": "e270b77d3b84487f30cc14269042bf798f6d89c5103d6fa2f909fae40aba3fe2",
+        "size_in_bytes": 536,
+        "sha256_in_prefix": "e270b77d3b84487f30cc14269042bf798f6d89c5103d6fa2f909fae40aba3fe2"
+      },
+      {
+        "_path": "site-packages/distributed/active_memory_manager.py",
+        "path_type": "hardlink",
+        "sha256": "92b48896ae374989e4a507fed0cd2599a5fcde60e18d903483cb15f46f40d02a",
+        "size_in_bytes": 29603,
+        "sha256_in_prefix": "92b48896ae374989e4a507fed0cd2599a5fcde60e18d903483cb15f46f40d02a"
+      },
+      {
+        "_path": "site-packages/distributed/actor.py",
+        "path_type": "hardlink",
+        "sha256": "f40a14a2dffb77120890d934c98bab4b1fb7407f48c82d109285b28598d0a9d6",
+        "size_in_bytes": 9671,
+        "sha256_in_prefix": "f40a14a2dffb77120890d934c98bab4b1fb7407f48c82d109285b28598d0a9d6"
+      },
+      {
+        "_path": "site-packages/distributed/batched.py",
+        "path_type": "hardlink",
+        "sha256": "04d7d24fe5490845b2b823da59ec26aa22227feec60139cda51d2d58626b6585",
+        "size_in_bytes": 7340,
+        "sha256_in_prefix": "04d7d24fe5490845b2b823da59ec26aa22227feec60139cda51d2d58626b6585"
+      },
+      {
+        "_path": "site-packages/distributed/bokeh.py",
+        "path_type": "hardlink",
+        "sha256": "59f58f17fbc0f2f28b48e8f2ad6d5686b96ea49ed093a61defe60fdfe650b079",
+        "size_in_bytes": 121,
+        "sha256_in_prefix": "59f58f17fbc0f2f28b48e8f2ad6d5686b96ea49ed093a61defe60fdfe650b079"
+      },
+      {
+        "_path": "site-packages/distributed/broker.py",
+        "path_type": "hardlink",
+        "sha256": "83360ec0ed10724c12d9c6c8187f713645f34296459d4b59137fc97bd90b2cd9",
+        "size_in_bytes": 3140,
+        "sha256_in_prefix": "83360ec0ed10724c12d9c6c8187f713645f34296459d4b59137fc97bd90b2cd9"
+      },
+      {
+        "_path": "site-packages/distributed/cfexecutor.py",
+        "path_type": "hardlink",
+        "sha256": "859fb5ccce657179bd1a34da75d57d3f1084143e224417b296810183848f0499",
+        "size_in_bytes": 5690,
+        "sha256_in_prefix": "859fb5ccce657179bd1a34da75d57d3f1084143e224417b296810183848f0499"
+      },
+      {
+        "_path": "site-packages/distributed/chaos.py",
+        "path_type": "hardlink",
+        "sha256": "6df539e62babb1a13358e8a3266e1d620f8ce25423cf6937f27085d0e0398d39",
+        "size_in_bytes": 1947,
+        "sha256_in_prefix": "6df539e62babb1a13358e8a3266e1d620f8ce25423cf6937f27085d0e0398d39"
+      },
+      {
+        "_path": "site-packages/distributed/cli/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "site-packages/distributed/cli/dask_scheduler.py",
+        "path_type": "hardlink",
+        "sha256": "6c65b41dc71c8243db1167c704ff0dae3b70e66a2613fe9a3134bbfad344bf86",
+        "size_in_bytes": 7079,
+        "sha256_in_prefix": "6c65b41dc71c8243db1167c704ff0dae3b70e66a2613fe9a3134bbfad344bf86"
+      },
+      {
+        "_path": "site-packages/distributed/cli/dask_spec.py",
+        "path_type": "hardlink",
+        "sha256": "84817f32a07598b570f35824575c95869219b96b453bca39ff87b49a8762446b",
+        "size_in_bytes": 2104,
+        "sha256_in_prefix": "84817f32a07598b570f35824575c95869219b96b453bca39ff87b49a8762446b"
+      },
+      {
+        "_path": "site-packages/distributed/cli/dask_ssh.py",
+        "path_type": "hardlink",
+        "sha256": "acc8b1882920ad31455a3a0961bf360030623d11ca9da28473e33ff22abb940d",
+        "size_in_bytes": 5161,
+        "sha256_in_prefix": "acc8b1882920ad31455a3a0961bf360030623d11ca9da28473e33ff22abb940d"
+      },
+      {
+        "_path": "site-packages/distributed/cli/dask_worker.py",
+        "path_type": "hardlink",
+        "sha256": "33607bba2517e5131a526a207ac318e6c7e304c437a396945c1e7dba08306a0a",
+        "size_in_bytes": 16057,
+        "sha256_in_prefix": "33607bba2517e5131a526a207ac318e6c7e304c437a396945c1e7dba08306a0a"
+      },
+      {
+        "_path": "site-packages/distributed/cli/utils.py",
+        "path_type": "hardlink",
+        "sha256": "4a447ffd2bf2cd3985b1b49128fba87367803bc6f4f6fd98a95ccadc33088a2d",
+        "size_in_bytes": 489,
+        "sha256_in_prefix": "4a447ffd2bf2cd3985b1b49128fba87367803bc6f4f6fd98a95ccadc33088a2d"
+      },
+      {
+        "_path": "site-packages/distributed/client.py",
+        "path_type": "hardlink",
+        "sha256": "6e199919b3c403aa8816234650e10667fa757e8d6da503cad1ae9e9a27af0e98",
+        "size_in_bytes": 215805,
+        "sha256_in_prefix": "6e199919b3c403aa8816234650e10667fa757e8d6da503cad1ae9e9a27af0e98"
+      },
+      {
+        "_path": "site-packages/distributed/cluster_dump.py",
+        "path_type": "hardlink",
+        "sha256": "fab9c589da739649698b600b864152a9e63ccbed72fa7a5801679c99546d1124",
+        "size_in_bytes": 11067,
+        "sha256_in_prefix": "fab9c589da739649698b600b864152a9e63ccbed72fa7a5801679c99546d1124"
+      },
+      {
+        "_path": "site-packages/distributed/collections.py",
+        "path_type": "hardlink",
+        "sha256": "602912089da4559ee4db26c983ab234338a041e773a44e54c4c219ea98e3a5ec",
+        "size_in_bytes": 7102,
+        "sha256_in_prefix": "602912089da4559ee4db26c983ab234338a041e773a44e54c4c219ea98e3a5ec"
+      },
+      {
+        "_path": "site-packages/distributed/comm/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "267c65b626361e106520978aae3a2fb69aba8dbc0e5bc07d38ebd6f5482f82bb",
+        "size_in_bytes": 1008,
+        "sha256_in_prefix": "267c65b626361e106520978aae3a2fb69aba8dbc0e5bc07d38ebd6f5482f82bb"
+      },
+      {
+        "_path": "site-packages/distributed/comm/addressing.py",
+        "path_type": "hardlink",
+        "sha256": "081d8a52263e3a7612dc7dcb6d7d1c44c9cb97369ee77c9202d01ced65f8be06",
+        "size_in_bytes": 8598,
+        "sha256_in_prefix": "081d8a52263e3a7612dc7dcb6d7d1c44c9cb97369ee77c9202d01ced65f8be06"
+      },
+      {
+        "_path": "site-packages/distributed/comm/core.py",
+        "path_type": "hardlink",
+        "sha256": "049715928ac184a565c0f862aefca41a3610f4af08c9aa9f0f5bf81980b041d4",
+        "size_in_bytes": 12721,
+        "sha256_in_prefix": "049715928ac184a565c0f862aefca41a3610f4af08c9aa9f0f5bf81980b041d4"
+      },
+      {
+        "_path": "site-packages/distributed/comm/inproc.py",
+        "path_type": "hardlink",
+        "sha256": "7f29fadc22c81bfe3106bfd58381161789bf61362287d398e724c64654503831",
+        "size_in_bytes": 10569,
+        "sha256_in_prefix": "7f29fadc22c81bfe3106bfd58381161789bf61362287d398e724c64654503831"
+      },
+      {
+        "_path": "site-packages/distributed/comm/registry.py",
+        "path_type": "hardlink",
+        "sha256": "a7717323fed88a5be2200576e3387bb76b8e4701d52dc2c8911d128cd3f2996d",
+        "size_in_bytes": 2430,
+        "sha256_in_prefix": "a7717323fed88a5be2200576e3387bb76b8e4701d52dc2c8911d128cd3f2996d"
+      },
+      {
+        "_path": "site-packages/distributed/comm/tcp.py",
+        "path_type": "hardlink",
+        "sha256": "5ca354af0e06dda016ecb2a1a1110056ce13579034bc95f5aed618ba602075fa",
+        "size_in_bytes": 27006,
+        "sha256_in_prefix": "5ca354af0e06dda016ecb2a1a1110056ce13579034bc95f5aed618ba602075fa"
+      },
+      {
+        "_path": "site-packages/distributed/comm/ucx.py",
+        "path_type": "hardlink",
+        "sha256": "bbf7ecc50a943bcb66383fa5788e39dc8986e23fde7ca1d71aab4d1329c1f8c7",
+        "size_in_bytes": 2096,
+        "sha256_in_prefix": "bbf7ecc50a943bcb66383fa5788e39dc8986e23fde7ca1d71aab4d1329c1f8c7"
+      },
+      {
+        "_path": "site-packages/distributed/comm/utils.py",
+        "path_type": "hardlink",
+        "sha256": "85c5564ef8495ffa6d5cccb325268e0ad5843e7674c831c48ae889bffa1ff5fe",
+        "size_in_bytes": 3758,
+        "sha256_in_prefix": "85c5564ef8495ffa6d5cccb325268e0ad5843e7674c831c48ae889bffa1ff5fe"
+      },
+      {
+        "_path": "site-packages/distributed/comm/ws.py",
+        "path_type": "hardlink",
+        "sha256": "b764a1009e37e10bc8a2a4a392cc316f8e1e8968448518125d7f8ad61c118e48",
+        "size_in_bytes": 14903,
+        "sha256_in_prefix": "b764a1009e37e10bc8a2a4a392cc316f8e1e8968448518125d7f8ad61c118e48"
+      },
+      {
+        "_path": "site-packages/distributed/compatibility.py",
+        "path_type": "hardlink",
+        "sha256": "8aca4a68731c088ced1904bb82bb7dd2bf0031b3740a3c880d3d44e24f135366",
+        "size_in_bytes": 3575,
+        "sha256_in_prefix": "8aca4a68731c088ced1904bb82bb7dd2bf0031b3740a3c880d3d44e24f135366"
+      },
+      {
+        "_path": "site-packages/distributed/config.py",
+        "path_type": "hardlink",
+        "sha256": "30aaacdd282b003f8f477c074f3e43022f7dc6cf6f81b62925e6a4db864fa1d1",
+        "size_in_bytes": 7887,
+        "sha256_in_prefix": "30aaacdd282b003f8f477c074f3e43022f7dc6cf6f81b62925e6a4db864fa1d1"
+      },
+      {
+        "_path": "site-packages/distributed/core.py",
+        "path_type": "hardlink",
+        "sha256": "5cec08d8c95a4b5cbb741ec339187d2d6e5dcad9b6bb1ebba3453188ecbe96cb",
+        "size_in_bytes": 56017,
+        "sha256_in_prefix": "5cec08d8c95a4b5cbb741ec339187d2d6e5dcad9b6bb1ebba3453188ecbe96cb"
+      },
+      {
+        "_path": "site-packages/distributed/counter.py",
+        "path_type": "hardlink",
+        "sha256": "4eaa134644059700c0c8d246cc56118e3c8aceb1e27d092c1add016b1afa8893",
+        "size_in_bytes": 2134,
+        "sha256_in_prefix": "4eaa134644059700c0c8d246cc56118e3c8aceb1e27d092c1add016b1afa8893"
+      },
+      {
+        "_path": "site-packages/distributed/dashboard/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "site-packages/distributed/dashboard/components/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "519219edd190acec33d9e02a8102699c579af6df735dce8b3d955bf9123edea8",
+        "size_in_bytes": 1550,
+        "sha256_in_prefix": "519219edd190acec33d9e02a8102699c579af6df735dce8b3d955bf9123edea8"
+      },
+      {
+        "_path": "site-packages/distributed/dashboard/components/nvml.py",
+        "path_type": "hardlink",
+        "sha256": "3fa3e6faf99207e13ac67785155f25ddc5b0da29706b60ca33c28d364d2e165b",
+        "size_in_bytes": 5744,
+        "sha256_in_prefix": "3fa3e6faf99207e13ac67785155f25ddc5b0da29706b60ca33c28d364d2e165b"
+      },
+      {
+        "_path": "site-packages/distributed/dashboard/components/rmm.py",
+        "path_type": "hardlink",
+        "sha256": "4b0e820623eae287f2ed7af5b331cc7c712a4db74f66226975e1100853b59ed2",
+        "size_in_bytes": 7132,
+        "sha256_in_prefix": "4b0e820623eae287f2ed7af5b331cc7c712a4db74f66226975e1100853b59ed2"
+      },
+      {
+        "_path": "site-packages/distributed/dashboard/components/scheduler.py",
+        "path_type": "hardlink",
+        "sha256": "0cff893a41f3ae67ba5cafc300ae3dca9e9d53fcfafa8ad1bc7e9c56bd57f692",
+        "size_in_bytes": 162750,
+        "sha256_in_prefix": "0cff893a41f3ae67ba5cafc300ae3dca9e9d53fcfafa8ad1bc7e9c56bd57f692"
+      },
+      {
+        "_path": "site-packages/distributed/dashboard/components/shared.py",
+        "path_type": "hardlink",
+        "sha256": "5c8b86f77f545581706c200e8a4f96e8df2e6d0f7547c87fec41af4c4b2cbe34",
+        "size_in_bytes": 20315,
+        "sha256_in_prefix": "5c8b86f77f545581706c200e8a4f96e8df2e6d0f7547c87fec41af4c4b2cbe34"
+      },
+      {
+        "_path": "site-packages/distributed/dashboard/components/worker.py",
+        "path_type": "hardlink",
+        "sha256": "244a44a7b546c237ffb384dc1289944dffb6e76310ff659576b4375145404051",
+        "size_in_bytes": 15408,
+        "sha256_in_prefix": "244a44a7b546c237ffb384dc1289944dffb6e76310ff659576b4375145404051"
+      },
+      {
+        "_path": "site-packages/distributed/dashboard/core.py",
+        "path_type": "hardlink",
+        "sha256": "a5ee219c7d7a242e6cb9093683f32dad1a0f7aefb357767767a90c22e089072d",
+        "size_in_bytes": 2083,
+        "sha256_in_prefix": "a5ee219c7d7a242e6cb9093683f32dad1a0f7aefb357767767a90c22e089072d"
+      },
+      {
+        "_path": "site-packages/distributed/dashboard/export_tool.js",
+        "path_type": "hardlink",
+        "sha256": "336661cf1c2dc1e966fd0d4e2980573412c8f480ec75d7a77500234244a85d60",
+        "size_in_bytes": 2313,
+        "sha256_in_prefix": "336661cf1c2dc1e966fd0d4e2980573412c8f480ec75d7a77500234244a85d60"
+      },
+      {
+        "_path": "site-packages/distributed/dashboard/export_tool.py",
+        "path_type": "hardlink",
+        "sha256": "d70ad097ea8e29cbef355c4a7ceb259f863a1bd28c89603b5f96c0edcbb87783",
+        "size_in_bytes": 763,
+        "sha256_in_prefix": "d70ad097ea8e29cbef355c4a7ceb259f863a1bd28c89603b5f96c0edcbb87783"
+      },
+      {
+        "_path": "site-packages/distributed/dashboard/scheduler.py",
+        "path_type": "hardlink",
+        "sha256": "d15b73ada6557f34714da9e747e61c61facdfd6d6b5719ca57ac01adfb68c173",
+        "size_in_bytes": 6138,
+        "sha256_in_prefix": "d15b73ada6557f34714da9e747e61c61facdfd6d6b5719ca57ac01adfb68c173"
+      },
+      {
+        "_path": "site-packages/distributed/dashboard/templates/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "site-packages/distributed/dashboard/templates/file.html",
+        "path_type": "hardlink",
+        "sha256": "08d604bcf6a27073b4be223a135e92d6e93f08bd7bd28118098c60d43dbfaf27",
+        "size_in_bytes": 107,
+        "sha256_in_prefix": "08d604bcf6a27073b4be223a135e92d6e93f08bd7bd28118098c60d43dbfaf27"
+      },
+      {
+        "_path": "site-packages/distributed/dashboard/templates/performance_report.html",
+        "path_type": "hardlink",
+        "sha256": "033e6c29b5f4f55089d54aecd8ddb5a19c05ea1819a0b8bfe744cb350e9e55e0",
+        "size_in_bytes": 245,
+        "sha256_in_prefix": "033e6c29b5f4f55089d54aecd8ddb5a19c05ea1819a0b8bfe744cb350e9e55e0"
+      },
+      {
+        "_path": "site-packages/distributed/dashboard/theme.yaml",
+        "path_type": "hardlink",
+        "sha256": "b82f728a670a49403b80922d2138dc6ca40203b1f2ca39688cf160f8ea9a250b",
+        "size_in_bytes": 199,
+        "sha256_in_prefix": "b82f728a670a49403b80922d2138dc6ca40203b1f2ca39688cf160f8ea9a250b"
+      },
+      {
+        "_path": "site-packages/distributed/dashboard/utils.py",
+        "path_type": "hardlink",
+        "sha256": "98f9c1b5f08adc89a9c927234d59661c1faef2101349fd7960e4eca9c27e96ba",
+        "size_in_bytes": 1623,
+        "sha256_in_prefix": "98f9c1b5f08adc89a9c927234d59661c1faef2101349fd7960e4eca9c27e96ba"
+      },
+      {
+        "_path": "site-packages/distributed/dashboard/worker.py",
+        "path_type": "hardlink",
+        "sha256": "eb3cff2cfd1ff6b1d5e38560759358d77489e88b6973fcd5d61e75f81703b5ed",
+        "size_in_bytes": 840,
+        "sha256_in_prefix": "eb3cff2cfd1ff6b1d5e38560759358d77489e88b6973fcd5d61e75f81703b5ed"
+      },
+      {
+        "_path": "site-packages/distributed/deploy/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "f47c59d0b11acbb1c201bf122de4dc91fe92f9fd9b10f71d48d11e90009ce969",
+        "size_in_bytes": 354,
+        "sha256_in_prefix": "f47c59d0b11acbb1c201bf122de4dc91fe92f9fd9b10f71d48d11e90009ce969"
+      },
+      {
+        "_path": "site-packages/distributed/deploy/adaptive.py",
+        "path_type": "hardlink",
+        "sha256": "7374aab932881a2715aa0edd539d4c07ac1b08b349dcfa1ebde67db81486d829",
+        "size_in_bytes": 9397,
+        "sha256_in_prefix": "7374aab932881a2715aa0edd539d4c07ac1b08b349dcfa1ebde67db81486d829"
+      },
+      {
+        "_path": "site-packages/distributed/deploy/adaptive_core.py",
+        "path_type": "hardlink",
+        "sha256": "0604a75348604f30bce94239d84247847c58eb9156d00f1c438a346f8408845c",
+        "size_in_bytes": 6340,
+        "sha256_in_prefix": "0604a75348604f30bce94239d84247847c58eb9156d00f1c438a346f8408845c"
+      },
+      {
+        "_path": "site-packages/distributed/deploy/cluster.py",
+        "path_type": "hardlink",
+        "sha256": "8de44654b30e84379e5f427bd42dfe81acaf5595962da6c00b585e8b269b3c6f",
+        "size_in_bytes": 20813,
+        "sha256_in_prefix": "8de44654b30e84379e5f427bd42dfe81acaf5595962da6c00b585e8b269b3c6f"
+      },
+      {
+        "_path": "site-packages/distributed/deploy/local.py",
+        "path_type": "hardlink",
+        "sha256": "d5ffc85c3207c307e1bb2c5554294b1ec8939c9beac7d8c53874e677d791b246",
+        "size_in_bytes": 10388,
+        "sha256_in_prefix": "d5ffc85c3207c307e1bb2c5554294b1ec8939c9beac7d8c53874e677d791b246"
+      },
+      {
+        "_path": "site-packages/distributed/deploy/old_ssh.py",
+        "path_type": "hardlink",
+        "sha256": "6c26172f01663954084d901aeaa8c5079ff00637d628170ad307f1be75c9e441",
+        "size_in_bytes": 13919,
+        "sha256_in_prefix": "6c26172f01663954084d901aeaa8c5079ff00637d628170ad307f1be75c9e441"
+      },
+      {
+        "_path": "site-packages/distributed/deploy/spec.py",
+        "path_type": "hardlink",
+        "sha256": "e524dd031e8687c005b03cc925b517221a4b40c41c83828c04e417790e3526a6",
+        "size_in_bytes": 24294,
+        "sha256_in_prefix": "e524dd031e8687c005b03cc925b517221a4b40c41c83828c04e417790e3526a6"
+      },
+      {
+        "_path": "site-packages/distributed/deploy/ssh.py",
+        "path_type": "hardlink",
+        "sha256": "6675fade2eee7fb5b2e250fe7d4dbe79c5a66888ff7603325f3df162a4e0401b",
+        "size_in_bytes": 13824,
+        "sha256_in_prefix": "6675fade2eee7fb5b2e250fe7d4dbe79c5a66888ff7603325f3df162a4e0401b"
+      },
+      {
+        "_path": "site-packages/distributed/deploy/subprocess.py",
+        "path_type": "hardlink",
+        "sha256": "1a9c79224dc412d7e0550d384476b8de7d0305132deb650896669f4d8db74808",
+        "size_in_bytes": 8890,
+        "sha256_in_prefix": "1a9c79224dc412d7e0550d384476b8de7d0305132deb650896669f4d8db74808"
+      },
+      {
+        "_path": "site-packages/distributed/deploy/utils.py",
+        "path_type": "hardlink",
+        "sha256": "2642bce916296ccb809149ed2e59e6f3fac28512d4b997c466a03c66e1eefa0f",
+        "size_in_bytes": 888,
+        "sha256_in_prefix": "2642bce916296ccb809149ed2e59e6f3fac28512d4b997c466a03c66e1eefa0f"
+      },
+      {
+        "_path": "site-packages/distributed/diagnostics/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "5652154a325e8bc6233502392f6911f190acac414d65928fba0c871d2fc66f0e",
+        "size_in_bytes": 221,
+        "sha256_in_prefix": "5652154a325e8bc6233502392f6911f190acac414d65928fba0c871d2fc66f0e"
+      },
+      {
+        "_path": "site-packages/distributed/diagnostics/cluster_dump.py",
+        "path_type": "hardlink",
+        "sha256": "17845e1fc30b4f5f07277a859e21604cacd3a86017bc02e9750380a4deab86b9",
+        "size_in_bytes": 1302,
+        "sha256_in_prefix": "17845e1fc30b4f5f07277a859e21604cacd3a86017bc02e9750380a4deab86b9"
+      },
+      {
+        "_path": "site-packages/distributed/diagnostics/cudf.py",
+        "path_type": "hardlink",
+        "sha256": "fadfc836242e6d1e9456697c7ab63a0e6abdab09d82140cae796e3d9a38ba7f4",
+        "size_in_bytes": 564,
+        "sha256_in_prefix": "fadfc836242e6d1e9456697c7ab63a0e6abdab09d82140cae796e3d9a38ba7f4"
+      },
+      {
+        "_path": "site-packages/distributed/diagnostics/eventstream.py",
+        "path_type": "hardlink",
+        "sha256": "67b1def3380fc55fb26bf0b12182dd437a4d6f000427cb9ba391f1f946a34f7f",
+        "size_in_bytes": 2222,
+        "sha256_in_prefix": "67b1def3380fc55fb26bf0b12182dd437a4d6f000427cb9ba391f1f946a34f7f"
+      },
+      {
+        "_path": "site-packages/distributed/diagnostics/graph_layout.py",
+        "path_type": "hardlink",
+        "sha256": "1631c2dbdacb5e63c7630627b5823e5562f613f8e4913138ad24713c25084d84",
+        "size_in_bytes": 5201,
+        "sha256_in_prefix": "1631c2dbdacb5e63c7630627b5823e5562f613f8e4913138ad24713c25084d84"
+      },
+      {
+        "_path": "site-packages/distributed/diagnostics/memory_sampler.py",
+        "path_type": "hardlink",
+        "sha256": "57d3154f1fe435144d1b7f3398713f52bf33918da6f8177f87bbee206ba68547",
+        "size_in_bytes": 7456,
+        "sha256_in_prefix": "57d3154f1fe435144d1b7f3398713f52bf33918da6f8177f87bbee206ba68547"
+      },
+      {
+        "_path": "site-packages/distributed/diagnostics/memray.py",
+        "path_type": "hardlink",
+        "sha256": "ef12cbb9310a3fe2d4f93f891bdf7a74bd00e42d97a9b294c683b7d486098bee",
+        "size_in_bytes": 8457,
+        "sha256_in_prefix": "ef12cbb9310a3fe2d4f93f891bdf7a74bd00e42d97a9b294c683b7d486098bee"
+      },
+      {
+        "_path": "site-packages/distributed/diagnostics/nvml.py",
+        "path_type": "hardlink",
+        "sha256": "c74a537687c71bcec4954847969b3f747f9d7e6a06a1ed1976bc974c16b9d494",
+        "size_in_bytes": 12133,
+        "sha256_in_prefix": "c74a537687c71bcec4954847969b3f747f9d7e6a06a1ed1976bc974c16b9d494"
+      },
+      {
+        "_path": "site-packages/distributed/diagnostics/plugin.py",
+        "path_type": "hardlink",
+        "sha256": "b7dd16a61348b99190fa8fbe9e64cbbede46ee5be4666cb77accca4c1183c787",
+        "size_in_bytes": 36671,
+        "sha256_in_prefix": "b7dd16a61348b99190fa8fbe9e64cbbede46ee5be4666cb77accca4c1183c787"
+      },
+      {
+        "_path": "site-packages/distributed/diagnostics/progress.py",
+        "path_type": "hardlink",
+        "sha256": "0fc60b5e1b09846c22d3a3be9227db70a483d1c44bc5dcc572ab9be2d866a348",
+        "size_in_bytes": 13351,
+        "sha256_in_prefix": "0fc60b5e1b09846c22d3a3be9227db70a483d1c44bc5dcc572ab9be2d866a348"
+      },
+      {
+        "_path": "site-packages/distributed/diagnostics/progress_stream.py",
+        "path_type": "hardlink",
+        "sha256": "d39db175e89fad233152dcdf63a5dcc317625ebbb802774f2ab00c7c455d81e5",
+        "size_in_bytes": 6000,
+        "sha256_in_prefix": "d39db175e89fad233152dcdf63a5dcc317625ebbb802774f2ab00c7c455d81e5"
+      },
+      {
+        "_path": "site-packages/distributed/diagnostics/progressbar.py",
+        "path_type": "hardlink",
+        "sha256": "52024ae6ecc573a7ee7fc86c62d8c02b0075db130037bb2c8096c49cba24e7e8",
+        "size_in_bytes": 14974,
+        "sha256_in_prefix": "52024ae6ecc573a7ee7fc86c62d8c02b0075db130037bb2c8096c49cba24e7e8"
+      },
+      {
+        "_path": "site-packages/distributed/diagnostics/rmm.py",
+        "path_type": "hardlink",
+        "sha256": "891ceced35e92e45edad30268a68f9907256bbec66fa99d0b83e145b62effa1e",
+        "size_in_bytes": 1124,
+        "sha256_in_prefix": "891ceced35e92e45edad30268a68f9907256bbec66fa99d0b83e145b62effa1e"
+      },
+      {
+        "_path": "site-packages/distributed/diagnostics/task_stream.py",
+        "path_type": "hardlink",
+        "sha256": "0aa2b2c1cb3426943d4d1c587ebcb4f537a4443e6e9e8c36c1e096127bd3db46",
+        "size_in_bytes": 9888,
+        "sha256_in_prefix": "0aa2b2c1cb3426943d4d1c587ebcb4f537a4443e6e9e8c36c1e096127bd3db46"
+      },
+      {
+        "_path": "site-packages/distributed/diagnostics/websocket.py",
+        "path_type": "hardlink",
+        "sha256": "f2ec2286c00cc96385c95b9dad11c69f65697fb758d3f76a8bb834e6b5de4369",
+        "size_in_bytes": 2513,
+        "sha256_in_prefix": "f2ec2286c00cc96385c95b9dad11c69f65697fb758d3f76a8bb834e6b5de4369"
+      },
+      {
+        "_path": "site-packages/distributed/diskutils.py",
+        "path_type": "hardlink",
+        "sha256": "e9d71bd0d6d540f4007e5760ab687af95a11aab8f441363ad29d2cd2c270aac4",
+        "size_in_bytes": 9407,
+        "sha256_in_prefix": "e9d71bd0d6d540f4007e5760ab687af95a11aab8f441363ad29d2cd2c270aac4"
+      },
+      {
+        "_path": "site-packages/distributed/distributed-schema.yaml",
+        "path_type": "hardlink",
+        "sha256": "af7f71029ded840407f48d91b478b209f7607e1af530859579cace1ae5b60512",
+        "size_in_bytes": 48714,
+        "sha256_in_prefix": "af7f71029ded840407f48d91b478b209f7607e1af530859579cace1ae5b60512"
+      },
+      {
+        "_path": "site-packages/distributed/distributed.yaml",
+        "path_type": "hardlink",
+        "sha256": "52466411cbc996bf83e2dc4488e5098a018e15ada68ba2eef7df5ceaac5485ab",
+        "size_in_bytes": 15168,
+        "sha256_in_prefix": "52466411cbc996bf83e2dc4488e5098a018e15ada68ba2eef7df5ceaac5485ab"
+      },
+      {
+        "_path": "site-packages/distributed/event.py",
+        "path_type": "hardlink",
+        "sha256": "bddc5d47138bfc244930867cac7946d4d927b5a6a474a60ce6a9dd0e2dca0bae",
+        "size_in_bytes": 8532,
+        "sha256_in_prefix": "bddc5d47138bfc244930867cac7946d4d927b5a6a474a60ce6a9dd0e2dca0bae"
+      },
+      {
+        "_path": "site-packages/distributed/exceptions.py",
+        "path_type": "hardlink",
+        "sha256": "9353a56537035895c78b8fbade4315ac9ba96c4088f5e99d284c7c023c48c2ae",
+        "size_in_bytes": 1427,
+        "sha256_in_prefix": "9353a56537035895c78b8fbade4315ac9ba96c4088f5e99d284c7c023c48c2ae"
+      },
+      {
+        "_path": "site-packages/distributed/gc.py",
+        "path_type": "hardlink",
+        "sha256": "6815f14336a688bfb3d8ebc7112e02e31e47bd189bd1af5f993ae52a8e5937aa",
+        "size_in_bytes": 9207,
+        "sha256_in_prefix": "6815f14336a688bfb3d8ebc7112e02e31e47bd189bd1af5f993ae52a8e5937aa"
+      },
+      {
+        "_path": "site-packages/distributed/http/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "5490b329cae3f3f29555e3c46fea83f9d2ac9f987eec37273672cce1d1f98cf6",
+        "size_in_bytes": 84,
+        "sha256_in_prefix": "5490b329cae3f3f29555e3c46fea83f9d2ac9f987eec37273672cce1d1f98cf6"
+      },
+      {
+        "_path": "site-packages/distributed/http/health.py",
+        "path_type": "hardlink",
+        "sha256": "8afeafe72e0d65e357181d1c2ae43f4a0325ca75abadcbf1bb2a3f3e1af234c5",
+        "size_in_bytes": 273,
+        "sha256_in_prefix": "8afeafe72e0d65e357181d1c2ae43f4a0325ca75abadcbf1bb2a3f3e1af234c5"
+      },
+      {
+        "_path": "site-packages/distributed/http/prometheus.py",
+        "path_type": "hardlink",
+        "sha256": "5b08ead39a36d2c99bef0af6c69f66f6cfca2d82c5195f55a23a8936994fbb54",
+        "size_in_bytes": 1480,
+        "sha256_in_prefix": "5b08ead39a36d2c99bef0af6c69f66f6cfca2d82c5195f55a23a8936994fbb54"
+      },
+      {
+        "_path": "site-packages/distributed/http/proxy.py",
+        "path_type": "hardlink",
+        "sha256": "e8a47da45981cc2b8cec6626ebb3f221fbf6ef1d51e78201353e0afa709e6503",
+        "size_in_bytes": 4911,
+        "sha256_in_prefix": "e8a47da45981cc2b8cec6626ebb3f221fbf6ef1d51e78201353e0afa709e6503"
+      },
+      {
+        "_path": "site-packages/distributed/http/routing.py",
+        "path_type": "hardlink",
+        "sha256": "716007854cbc913ba15ab4c982101c5eeb9a5b6c1ca110531f4fc9b6dbcca895",
+        "size_in_bytes": 2547,
+        "sha256_in_prefix": "716007854cbc913ba15ab4c982101c5eeb9a5b6c1ca110531f4fc9b6dbcca895"
+      },
+      {
+        "_path": "site-packages/distributed/http/scheduler/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "site-packages/distributed/http/scheduler/api.py",
+        "path_type": "hardlink",
+        "sha256": "c7a08376657edc42d4e6b386afd70374e21c0c328ae4db32855f87d37124f575",
+        "size_in_bytes": 2981,
+        "sha256_in_prefix": "c7a08376657edc42d4e6b386afd70374e21c0c328ae4db32855f87d37124f575"
+      },
+      {
+        "_path": "site-packages/distributed/http/scheduler/info.py",
+        "path_type": "hardlink",
+        "sha256": "4b4f51df4cc7c9bfd9d3930a057792a77b76492be4f1b0c62d29937806940edf",
+        "size_in_bytes": 8576,
+        "sha256_in_prefix": "4b4f51df4cc7c9bfd9d3930a057792a77b76492be4f1b0c62d29937806940edf"
+      },
+      {
+        "_path": "site-packages/distributed/http/scheduler/json.py",
+        "path_type": "hardlink",
+        "sha256": "5bea6e118be5c0fff90bff8634d005549d2dcc967ba67a7d5774f3098608ee18",
+        "size_in_bytes": 2159,
+        "sha256_in_prefix": "5bea6e118be5c0fff90bff8634d005549d2dcc967ba67a7d5774f3098608ee18"
+      },
+      {
+        "_path": "site-packages/distributed/http/scheduler/missing_bokeh.py",
+        "path_type": "hardlink",
+        "sha256": "c027f076a53fd85931340403c20f5822c0cfaf59c8074acaac3385deb1fa7464",
+        "size_in_bytes": 629,
+        "sha256_in_prefix": "c027f076a53fd85931340403c20f5822c0cfaf59c8074acaac3385deb1fa7464"
+      },
+      {
+        "_path": "site-packages/distributed/http/scheduler/prometheus/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "964e8a6919b8adf03f4c15e2f327cf79736ff13e16297f0d3988c696d616fb6b",
+        "size_in_bytes": 291,
+        "sha256_in_prefix": "964e8a6919b8adf03f4c15e2f327cf79736ff13e16297f0d3988c696d616fb6b"
+      },
+      {
+        "_path": "site-packages/distributed/http/scheduler/prometheus/core.py",
+        "path_type": "hardlink",
+        "sha256": "d91fd62aaa94e9535737b0fc33d95a839a61a63fbce0c0e3243f2a4aefa01c87",
+        "size_in_bytes": 8647,
+        "sha256_in_prefix": "d91fd62aaa94e9535737b0fc33d95a839a61a63fbce0c0e3243f2a4aefa01c87"
+      },
+      {
+        "_path": "site-packages/distributed/http/scheduler/prometheus/semaphore.py",
+        "path_type": "hardlink",
+        "sha256": "b768c61625a892c115648f719cf07b54ed33cac7257cc60e0288cc7360a75dd6",
+        "size_in_bytes": 3513,
+        "sha256_in_prefix": "b768c61625a892c115648f719cf07b54ed33cac7257cc60e0288cc7360a75dd6"
+      },
+      {
+        "_path": "site-packages/distributed/http/scheduler/prometheus/stealing.py",
+        "path_type": "hardlink",
+        "sha256": "0386e9c88578dcdc996a8bf9a23356c5d0343d0d261dd5bb1923af402370cfcb",
+        "size_in_bytes": 1617,
+        "sha256_in_prefix": "0386e9c88578dcdc996a8bf9a23356c5d0343d0d261dd5bb1923af402370cfcb"
+      },
+      {
+        "_path": "site-packages/distributed/http/static/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "site-packages/distributed/http/static/css/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "site-packages/distributed/http/static/css/base.css",
+        "path_type": "hardlink",
+        "sha256": "61892364bd55a798d92516f1fe0827d2478ed73da28725cb4132bcc1052410ed",
+        "size_in_bytes": 2260,
+        "sha256_in_prefix": "61892364bd55a798d92516f1fe0827d2478ed73da28725cb4132bcc1052410ed"
+      },
+      {
+        "_path": "site-packages/distributed/http/static/css/gpu.css",
+        "path_type": "hardlink",
+        "sha256": "37a47f542e602be3f434518a58e77509e0869414319bae7de074ea90b0132f54",
+        "size_in_bytes": 250,
+        "sha256_in_prefix": "37a47f542e602be3f434518a58e77509e0869414319bae7de074ea90b0132f54"
+      },
+      {
+        "_path": "site-packages/distributed/http/static/css/individual-cluster-map.css",
+        "path_type": "hardlink",
+        "sha256": "042df790c85fd59334693620bfe99969517e48f8d33139f7dd022a391baa524d",
+        "size_in_bytes": 840,
+        "sha256_in_prefix": "042df790c85fd59334693620bfe99969517e48f8d33139f7dd022a391baa524d"
+      },
+      {
+        "_path": "site-packages/distributed/http/static/css/sortable.min.css",
+        "path_type": "hardlink",
+        "sha256": "50196f308de009aafb9169cebaf09c54f7cec7785f82232b10456e0774e7dfbb",
+        "size_in_bytes": 1557,
+        "sha256_in_prefix": "50196f308de009aafb9169cebaf09c54f7cec7785f82232b10456e0774e7dfbb"
+      },
+      {
+        "_path": "site-packages/distributed/http/static/css/sortable.min.css.map",
+        "path_type": "hardlink",
+        "sha256": "dc00f3b4aadc17c34d51c974fafd2d2bf644ae9b9a9fd7c2d6707d8b3510676c",
+        "size_in_bytes": 455,
+        "sha256_in_prefix": "dc00f3b4aadc17c34d51c974fafd2d2bf644ae9b9a9fd7c2d6707d8b3510676c"
+      },
+      {
+        "_path": "site-packages/distributed/http/static/css/status.css",
+        "path_type": "hardlink",
+        "sha256": "3104d6e2f187cb3ddfdc96bdd084bee98adfecf77ba772210b43039ee42d1dc7",
+        "size_in_bytes": 1012,
+        "sha256_in_prefix": "3104d6e2f187cb3ddfdc96bdd084bee98adfecf77ba772210b43039ee42d1dc7"
+      },
+      {
+        "_path": "site-packages/distributed/http/static/images/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "site-packages/distributed/http/static/images/dask-logo.svg",
+        "path_type": "hardlink",
+        "sha256": "c0e001f44db300a141d9f8f25e84da81c92e5149c42462b721ea6ae66941c547",
+        "size_in_bytes": 1607,
+        "sha256_in_prefix": "c0e001f44db300a141d9f8f25e84da81c92e5149c42462b721ea6ae66941c547"
+      },
+      {
+        "_path": "site-packages/distributed/http/static/images/fa-bars.svg",
+        "path_type": "hardlink",
+        "sha256": "584a2229fec31560f80a30e2cd8922e3ed2955ed14b58d1659da057e8d2ac782",
+        "size_in_bytes": 552,
+        "sha256_in_prefix": "584a2229fec31560f80a30e2cd8922e3ed2955ed14b58d1659da057e8d2ac782"
+      },
+      {
+        "_path": "site-packages/distributed/http/static/images/favicon.ico",
+        "path_type": "hardlink",
+        "sha256": "28f1afb28bbaf25c8fdbbd8d2039f672761dff411eae9474c086f72e51beda91",
+        "size_in_bytes": 15086,
+        "sha256_in_prefix": "28f1afb28bbaf25c8fdbbd8d2039f672761dff411eae9474c086f72e51beda91"
+      },
+      {
+        "_path": "site-packages/distributed/http/static/images/jupyter.svg",
+        "path_type": "hardlink",
+        "sha256": "fec84a811b702cea424fe63b10cdf85583f04a0bf3d738f2d184344acd2e1c02",
+        "size_in_bytes": 11002,
+        "sha256_in_prefix": "fec84a811b702cea424fe63b10cdf85583f04a0bf3d738f2d184344acd2e1c02"
+      },
+      {
+        "_path": "site-packages/distributed/http/static/images/numpy.png",
+        "path_type": "hardlink",
+        "sha256": "205f4244ddbaf4d7c2d7d7cf81992899243aeea771455bc862062d03648f26d5",
+        "size_in_bytes": 18663,
+        "sha256_in_prefix": "205f4244ddbaf4d7c2d7d7cf81992899243aeea771455bc862062d03648f26d5"
+      },
+      {
+        "_path": "site-packages/distributed/http/static/images/pandas.png",
+        "path_type": "hardlink",
+        "sha256": "d8f90ec2f6f4c58e5aab37e0f88b5532260fad21ac7d6b2cb773ade0ba3d054c",
+        "size_in_bytes": 1213,
+        "sha256_in_prefix": "d8f90ec2f6f4c58e5aab37e0f88b5532260fad21ac7d6b2cb773ade0ba3d054c"
+      },
+      {
+        "_path": "site-packages/distributed/http/static/images/python.png",
+        "path_type": "hardlink",
+        "sha256": "11e0f6930211727af6f9795e1fc06f9b4bfbca86c274caee26133ec759d7bf96",
+        "size_in_bytes": 830916,
+        "sha256_in_prefix": "11e0f6930211727af6f9795e1fc06f9b4bfbca86c274caee26133ec759d7bf96"
+      },
+      {
+        "_path": "site-packages/distributed/http/static/individual-cluster-map.html",
+        "path_type": "hardlink",
+        "sha256": "d4808aa672ca6eb89f46d0e8a302008e9b2c321061c4cc7610b338bfbaa610f1",
+        "size_in_bytes": 667,
+        "sha256_in_prefix": "d4808aa672ca6eb89f46d0e8a302008e9b2c321061c4cc7610b338bfbaa610f1"
+      },
+      {
+        "_path": "site-packages/distributed/http/static/js/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "site-packages/distributed/http/static/js/anime.min.js",
+        "path_type": "hardlink",
+        "sha256": "f7c439ef85646d5f8f9315c229280bea356af66ad56d2eee09d03ebedd2c2d2f",
+        "size_in_bytes": 17271,
+        "sha256_in_prefix": "f7c439ef85646d5f8f9315c229280bea356af66ad56d2eee09d03ebedd2c2d2f"
+      },
+      {
+        "_path": "site-packages/distributed/http/static/js/individual-cluster-map.js",
+        "path_type": "hardlink",
+        "sha256": "d02637c5a4013e7c29a9b56b4b67642a9c3ab8e3053af00de9d8a12303bf1304",
+        "size_in_bytes": 9337,
+        "sha256_in_prefix": "d02637c5a4013e7c29a9b56b4b67642a9c3ab8e3053af00de9d8a12303bf1304"
+      },
+      {
+        "_path": "site-packages/distributed/http/static/js/reconnecting-websocket.min.js",
+        "path_type": "hardlink",
+        "sha256": "89cae394586822d3d12c14a0283acf4dfd1c7a14f8965d8a0c5cc4b9c816024f",
+        "size_in_bytes": 3276,
+        "sha256_in_prefix": "89cae394586822d3d12c14a0283acf4dfd1c7a14f8965d8a0c5cc4b9c816024f"
+      },
+      {
+        "_path": "site-packages/distributed/http/static/js/sortable.min.js",
+        "path_type": "hardlink",
+        "sha256": "f47b4e1687b4982dbdc18fdc3d2dc4d787c32c1025c08d35c2c932f6a0921903",
+        "size_in_bytes": 1194,
+        "sha256_in_prefix": "f47b4e1687b4982dbdc18fdc3d2dc4d787c32c1025c08d35c2c932f6a0921903"
+      },
+      {
+        "_path": "site-packages/distributed/http/statics.py",
+        "path_type": "hardlink",
+        "sha256": "216c7aa235b85532f1793d8808695df99b84746e43f5a301869d48b187525ab2",
+        "size_in_bytes": 223,
+        "sha256_in_prefix": "216c7aa235b85532f1793d8808695df99b84746e43f5a301869d48b187525ab2"
+      },
+      {
+        "_path": "site-packages/distributed/http/templates/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "site-packages/distributed/http/templates/base.html",
+        "path_type": "hardlink",
+        "sha256": "d139532f20ef793de550a6d4aacd6dac0f04189b25df2de888d0329d90ee9002",
+        "size_in_bytes": 2930,
+        "sha256_in_prefix": "d139532f20ef793de550a6d4aacd6dac0f04189b25df2de888d0329d90ee9002"
+      },
+      {
+        "_path": "site-packages/distributed/http/templates/call-stack.html",
+        "path_type": "hardlink",
+        "sha256": "a1eb53f8367801aba6f03cf84e9a44da2b7bfd0fb2b17188f4be833689bd6443",
+        "size_in_bytes": 388,
+        "sha256_in_prefix": "a1eb53f8367801aba6f03cf84e9a44da2b7bfd0fb2b17188f4be833689bd6443"
+      },
+      {
+        "_path": "site-packages/distributed/http/templates/exceptions.html",
+        "path_type": "hardlink",
+        "sha256": "796a82c0e1e4314d788cdc25d38b66c0329718ca95257fc0bbe1135d430fa890",
+        "size_in_bytes": 1356,
+        "sha256_in_prefix": "796a82c0e1e4314d788cdc25d38b66c0329718ca95257fc0bbe1135d430fa890"
+      },
+      {
+        "_path": "site-packages/distributed/http/templates/gpu.html",
+        "path_type": "hardlink",
+        "sha256": "03429add51948c30d8ba695f879800c32e480119a26ae8f4c7daeb5ba465a99e",
+        "size_in_bytes": 404,
+        "sha256_in_prefix": "03429add51948c30d8ba695f879800c32e480119a26ae8f4c7daeb5ba465a99e"
+      },
+      {
+        "_path": "site-packages/distributed/http/templates/json-index.html",
+        "path_type": "hardlink",
+        "sha256": "7ae555ffefd7fe93c646555583d7d4fea59f9f5343660a28f9ead06cf0617b23",
+        "size_in_bytes": 276,
+        "sha256_in_prefix": "7ae555ffefd7fe93c646555583d7d4fea59f9f5343660a28f9ead06cf0617b23"
+      },
+      {
+        "_path": "site-packages/distributed/http/templates/logs.html",
+        "path_type": "hardlink",
+        "sha256": "5c685b35801a7c1bda963fc9d93d1afb53f52605aa09bb9f106252119e04bc20",
+        "size_in_bytes": 116,
+        "sha256_in_prefix": "5c685b35801a7c1bda963fc9d93d1afb53f52605aa09bb9f106252119e04bc20"
+      },
+      {
+        "_path": "site-packages/distributed/http/templates/main.html",
+        "path_type": "hardlink",
+        "sha256": "82c92666129fb72efce0d44dad39d2a868aa0e8c99c8eacf39539216bc0d5359",
+        "size_in_bytes": 522,
+        "sha256_in_prefix": "82c92666129fb72efce0d44dad39d2a868aa0e8c99c8eacf39539216bc0d5359"
+      },
+      {
+        "_path": "site-packages/distributed/http/templates/simple.html",
+        "path_type": "hardlink",
+        "sha256": "a4c5c33d78bd62b011e0a01e6dfb548ba6244a938753fbd23fd018ab733a5e52",
+        "size_in_bytes": 95,
+        "sha256_in_prefix": "a4c5c33d78bd62b011e0a01e6dfb548ba6244a938753fbd23fd018ab733a5e52"
+      },
+      {
+        "_path": "site-packages/distributed/http/templates/status.html",
+        "path_type": "hardlink",
+        "sha256": "68d8fd61e8c4d908a26345025ef6e24cc90be02e8cbf3d7e51e526ebebbba38b",
+        "size_in_bytes": 635,
+        "sha256_in_prefix": "68d8fd61e8c4d908a26345025ef6e24cc90be02e8cbf3d7e51e526ebebbba38b"
+      },
+      {
+        "_path": "site-packages/distributed/http/templates/task.html",
+        "path_type": "hardlink",
+        "sha256": "abaf99ebd4fc85d7fbc36ddf84da4830ffd3ea9d6ff886c57933d86b0a1fe525",
+        "size_in_bytes": 5726,
+        "sha256_in_prefix": "abaf99ebd4fc85d7fbc36ddf84da4830ffd3ea9d6ff886c57933d86b0a1fe525"
+      },
+      {
+        "_path": "site-packages/distributed/http/templates/worker-table.html",
+        "path_type": "hardlink",
+        "sha256": "17531b50c5db7285030b72594f587e0a0c69ac56ff9110c747173c0d9f7e4161",
+        "size_in_bytes": 2784,
+        "sha256_in_prefix": "17531b50c5db7285030b72594f587e0a0c69ac56ff9110c747173c0d9f7e4161"
+      },
+      {
+        "_path": "site-packages/distributed/http/templates/worker.html",
+        "path_type": "hardlink",
+        "sha256": "ec577877054acb51a1345ba215389f7a8901879629b5729b7707a1a927449407",
+        "size_in_bytes": 2034,
+        "sha256_in_prefix": "ec577877054acb51a1345ba215389f7a8901879629b5729b7707a1a927449407"
+      },
+      {
+        "_path": "site-packages/distributed/http/templates/workers.html",
+        "path_type": "hardlink",
+        "sha256": "3b853acc98b72595599f8f859b62003502f522a41666b4c19a44075abde3ae75",
+        "size_in_bytes": 457,
+        "sha256_in_prefix": "3b853acc98b72595599f8f859b62003502f522a41666b4c19a44075abde3ae75"
+      },
+      {
+        "_path": "site-packages/distributed/http/utils.py",
+        "path_type": "hardlink",
+        "sha256": "2bb03ffd58a482b89d5884278cd2d264d9f45b772a7ffd00f83ca015ee324ee1",
+        "size_in_bytes": 1184,
+        "sha256_in_prefix": "2bb03ffd58a482b89d5884278cd2d264d9f45b772a7ffd00f83ca015ee324ee1"
+      },
+      {
+        "_path": "site-packages/distributed/http/worker/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "site-packages/distributed/http/worker/prometheus/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "c8dd93e73585f35ee2fa6ffdaacd5e4d982bc6fba24ce53d5549876addb1c4ba",
+        "size_in_bytes": 288,
+        "sha256_in_prefix": "c8dd93e73585f35ee2fa6ffdaacd5e4d982bc6fba24ce53d5549876addb1c4ba"
+      },
+      {
+        "_path": "site-packages/distributed/http/worker/prometheus/core.py",
+        "path_type": "hardlink",
+        "sha256": "66173bed37b7e4951508d44bca6ea02b70df47cb25701449888c559159e2ea36",
+        "size_in_bytes": 10007,
+        "sha256_in_prefix": "66173bed37b7e4951508d44bca6ea02b70df47cb25701449888c559159e2ea36"
+      },
+      {
+        "_path": "site-packages/distributed/itertools.py",
+        "path_type": "hardlink",
+        "sha256": "43747134c733dad9a52d1ce6164d203100048c7fd6af8f4aab13dd0417b26869",
+        "size_in_bytes": 1167,
+        "sha256_in_prefix": "43747134c733dad9a52d1ce6164d203100048c7fd6af8f4aab13dd0417b26869"
+      },
+      {
+        "_path": "site-packages/distributed/lock.py",
+        "path_type": "hardlink",
+        "sha256": "da403566f927dc54f5142e030f14d23da1323efb702e8a5329207496ea5b5113",
+        "size_in_bytes": 3029,
+        "sha256_in_prefix": "da403566f927dc54f5142e030f14d23da1323efb702e8a5329207496ea5b5113"
+      },
+      {
+        "_path": "site-packages/distributed/metrics.py",
+        "path_type": "hardlink",
+        "sha256": "01790f02a184acefb5016fd5f20343807efa0af81a5964957bafc1248b1bd705",
+        "size_in_bytes": 14466,
+        "sha256_in_prefix": "01790f02a184acefb5016fd5f20343807efa0af81a5964957bafc1248b1bd705"
+      },
+      {
+        "_path": "site-packages/distributed/multi_lock.py",
+        "path_type": "hardlink",
+        "sha256": "6dedfe5c74273913c3a74b9c9b2aeaa42038cf39c953bf042a03b341b6838104",
+        "size_in_bytes": 8111,
+        "sha256_in_prefix": "6dedfe5c74273913c3a74b9c9b2aeaa42038cf39c953bf042a03b341b6838104"
+      },
+      {
+        "_path": "site-packages/distributed/nanny.py",
+        "path_type": "hardlink",
+        "sha256": "232bae386941a6f39994ebade07f02c5e4eaa3206669be8b389d10ca2641ef19",
+        "size_in_bytes": 37258,
+        "sha256_in_prefix": "232bae386941a6f39994ebade07f02c5e4eaa3206669be8b389d10ca2641ef19"
+      },
+      {
+        "_path": "site-packages/distributed/node.py",
+        "path_type": "hardlink",
+        "sha256": "7b56f636ca801db51ebc5c8beba83662645cae9506ee67eb3bb58be12804d67b",
+        "size_in_bytes": 7456,
+        "sha256_in_prefix": "7b56f636ca801db51ebc5c8beba83662645cae9506ee67eb3bb58be12804d67b"
+      },
+      {
+        "_path": "site-packages/distributed/objects.py",
+        "path_type": "hardlink",
+        "sha256": "4e4c2fd2276838b52cea05893a85b88351e83e6c4fb7ba72cdcb8769d434b5ac",
+        "size_in_bytes": 1450,
+        "sha256_in_prefix": "4e4c2fd2276838b52cea05893a85b88351e83e6c4fb7ba72cdcb8769d434b5ac"
+      },
+      {
+        "_path": "site-packages/distributed/preloading.py",
+        "path_type": "hardlink",
+        "sha256": "3b51b7a847c690093820d696d79fc5bb3de41dcbf722614f8e6b4b3fb526de10",
+        "size_in_bytes": 8683,
+        "sha256_in_prefix": "3b51b7a847c690093820d696d79fc5bb3de41dcbf722614f8e6b4b3fb526de10"
+      },
+      {
+        "_path": "site-packages/distributed/process.py",
+        "path_type": "hardlink",
+        "sha256": "2b67543a8ae1a63b353d594e346d5af623a296bde04359d4735b395fab8e4ad2",
+        "size_in_bytes": 12886,
+        "sha256_in_prefix": "2b67543a8ae1a63b353d594e346d5af623a296bde04359d4735b395fab8e4ad2"
+      },
+      {
+        "_path": "site-packages/distributed/proctitle.py",
+        "path_type": "hardlink",
+        "sha256": "d9edaf65cb8fb48008e1860de2a5419dffe91daae19fe41ff03694c05bf408ff",
+        "size_in_bytes": 943,
+        "sha256_in_prefix": "d9edaf65cb8fb48008e1860de2a5419dffe91daae19fe41ff03694c05bf408ff"
+      },
+      {
+        "_path": "site-packages/distributed/profile.py",
+        "path_type": "hardlink",
+        "sha256": "f14d544bb3c59c5d2fb59f12fd35ea079d2d8eb716b30d1cd1ffd7c706bde0d2",
+        "size_in_bytes": 17025,
+        "sha256_in_prefix": "f14d544bb3c59c5d2fb59f12fd35ea079d2d8eb716b30d1cd1ffd7c706bde0d2"
+      },
+      {
+        "_path": "site-packages/distributed/protocol/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "3816eddfe8e5f889229a793e1c56cf8c9141090ecbc022f76058402f9d395f93",
+        "size_in_bytes": 3366,
+        "sha256_in_prefix": "3816eddfe8e5f889229a793e1c56cf8c9141090ecbc022f76058402f9d395f93"
+      },
+      {
+        "_path": "site-packages/distributed/protocol/arrow.py",
+        "path_type": "hardlink",
+        "sha256": "9b0da0f092f709c9c5f816d0486275776755fec2c99244186c73d775bd606614",
+        "size_in_bytes": 1528,
+        "sha256_in_prefix": "9b0da0f092f709c9c5f816d0486275776755fec2c99244186c73d775bd606614"
+      },
+      {
+        "_path": "site-packages/distributed/protocol/compression.py",
+        "path_type": "hardlink",
+        "sha256": "760427852cfb54bb953479b02aab69cae281511beb732c50553059be0cb8b1f9",
+        "size_in_bytes": 6605,
+        "sha256_in_prefix": "760427852cfb54bb953479b02aab69cae281511beb732c50553059be0cb8b1f9"
+      },
+      {
+        "_path": "site-packages/distributed/protocol/core.py",
+        "path_type": "hardlink",
+        "sha256": "174ec25e00f6c8acd8037cd4313efb3dbea4e09720b99836c5d9a51e7148c7ff",
+        "size_in_bytes": 6831,
+        "sha256_in_prefix": "174ec25e00f6c8acd8037cd4313efb3dbea4e09720b99836c5d9a51e7148c7ff"
+      },
+      {
+        "_path": "site-packages/distributed/protocol/cuda.py",
+        "path_type": "hardlink",
+        "sha256": "518f36a306d66b3a7935252553faf575fad143d1000ed5000184a0bb709fcadc",
+        "size_in_bytes": 1181,
+        "sha256_in_prefix": "518f36a306d66b3a7935252553faf575fad143d1000ed5000184a0bb709fcadc"
+      },
+      {
+        "_path": "site-packages/distributed/protocol/cupy.py",
+        "path_type": "hardlink",
+        "sha256": "9626bd3613c49559d332fe0c73f699e1f7608c437fddc34811fa43a3a70ca988",
+        "size_in_bytes": 2932,
+        "sha256_in_prefix": "9626bd3613c49559d332fe0c73f699e1f7608c437fddc34811fa43a3a70ca988"
+      },
+      {
+        "_path": "site-packages/distributed/protocol/h5py.py",
+        "path_type": "hardlink",
+        "sha256": "226a956300330ce57ad6bbb50bf65923fb5e98324c759fc2665e8628374425c3",
+        "size_in_bytes": 836,
+        "sha256_in_prefix": "226a956300330ce57ad6bbb50bf65923fb5e98324c759fc2665e8628374425c3"
+      },
+      {
+        "_path": "site-packages/distributed/protocol/keras.py",
+        "path_type": "hardlink",
+        "sha256": "db3c4d3c7621035f7cd524426a514a0601dc48faf88bee4e3540fa06beb23985",
+        "size_in_bytes": 1109,
+        "sha256_in_prefix": "db3c4d3c7621035f7cd524426a514a0601dc48faf88bee4e3540fa06beb23985"
+      },
+      {
+        "_path": "site-packages/distributed/protocol/netcdf4.py",
+        "path_type": "hardlink",
+        "sha256": "342b4a801f11ff81c2fe61b9d3fd94536da8398e9e76c804757fbd24a5c35296",
+        "size_in_bytes": 1466,
+        "sha256_in_prefix": "342b4a801f11ff81c2fe61b9d3fd94536da8398e9e76c804757fbd24a5c35296"
+      },
+      {
+        "_path": "site-packages/distributed/protocol/numba.py",
+        "path_type": "hardlink",
+        "sha256": "3fa8aa6d63c78bac563536fae89e36818ece1bed93e3d36ef423b5401b52e192",
+        "size_in_bytes": 2139,
+        "sha256_in_prefix": "3fa8aa6d63c78bac563536fae89e36818ece1bed93e3d36ef423b5401b52e192"
+      },
+      {
+        "_path": "site-packages/distributed/protocol/numpy.py",
+        "path_type": "hardlink",
+        "sha256": "0a97f2de4c41200169c6a3ae48fdc29386ee51b549ca798978c70084d9b76a5f",
+        "size_in_bytes": 7026,
+        "sha256_in_prefix": "0a97f2de4c41200169c6a3ae48fdc29386ee51b549ca798978c70084d9b76a5f"
+      },
+      {
+        "_path": "site-packages/distributed/protocol/pickle.py",
+        "path_type": "hardlink",
+        "sha256": "469f95f813393eaf97d1eb3ed0af95b32ad4ded8381730ef0ff437d0a879df29",
+        "size_in_bytes": 2924,
+        "sha256_in_prefix": "469f95f813393eaf97d1eb3ed0af95b32ad4ded8381730ef0ff437d0a879df29"
+      },
+      {
+        "_path": "site-packages/distributed/protocol/rmm.py",
+        "path_type": "hardlink",
+        "sha256": "2da434178f2032a4ace9fdd52a5bb725c79f2de43d1eff738e2fe27f6139f284",
+        "size_in_bytes": 1450,
+        "sha256_in_prefix": "2da434178f2032a4ace9fdd52a5bb725c79f2de43d1eff738e2fe27f6139f284"
+      },
+      {
+        "_path": "site-packages/distributed/protocol/scipy.py",
+        "path_type": "hardlink",
+        "sha256": "7181f3c0c73ef321edf8a80a5b8c8ddfa1db670ba326edbc1ccf6e6e5e283daf",
+        "size_in_bytes": 793,
+        "sha256_in_prefix": "7181f3c0c73ef321edf8a80a5b8c8ddfa1db670ba326edbc1ccf6e6e5e283daf"
+      },
+      {
+        "_path": "site-packages/distributed/protocol/serialize.py",
+        "path_type": "hardlink",
+        "sha256": "d04373cbcdbd1b211ebc13652bdfd10638d6ed619e23f80c792bbe9feb6c9278",
+        "size_in_bytes": 29906,
+        "sha256_in_prefix": "d04373cbcdbd1b211ebc13652bdfd10638d6ed619e23f80c792bbe9feb6c9278"
+      },
+      {
+        "_path": "site-packages/distributed/protocol/sparse.py",
+        "path_type": "hardlink",
+        "sha256": "7b4a1cfea37103bae3cf33f3b8d0a389ecb56c41bd4cc5b6062c8626ab12f471",
+        "size_in_bytes": 955,
+        "sha256_in_prefix": "7b4a1cfea37103bae3cf33f3b8d0a389ecb56c41bd4cc5b6062c8626ab12f471"
+      },
+      {
+        "_path": "site-packages/distributed/protocol/torch.py",
+        "path_type": "hardlink",
+        "sha256": "fb0a47f6f07e479dba09dbd46a83da1d17db41f93dc74367943b818151e8881d",
+        "size_in_bytes": 1993,
+        "sha256_in_prefix": "fb0a47f6f07e479dba09dbd46a83da1d17db41f93dc74367943b818151e8881d"
+      },
+      {
+        "_path": "site-packages/distributed/protocol/utils.py",
+        "path_type": "hardlink",
+        "sha256": "da2bdd439e87f8895ec77abc549a3a48e65deab53b488f877ee056215bd1bf43",
+        "size_in_bytes": 8337,
+        "sha256_in_prefix": "da2bdd439e87f8895ec77abc549a3a48e65deab53b488f877ee056215bd1bf43"
+      },
+      {
+        "_path": "site-packages/distributed/protocol/utils_test.py",
+        "path_type": "hardlink",
+        "sha256": "8d822ed5ffe3fe738c8efd7ae940fed7eda03d6daf37bbe7f1a3d06ccd7c7cd1",
+        "size_in_bytes": 795,
+        "sha256_in_prefix": "8d822ed5ffe3fe738c8efd7ae940fed7eda03d6daf37bbe7f1a3d06ccd7c7cd1"
+      },
+      {
+        "_path": "site-packages/distributed/publish.py",
+        "path_type": "hardlink",
+        "sha256": "d917d751a4826b5c6ede780ee1a53877bcad1b9a95c7853c46ae3f84a9dc8e82",
+        "size_in_bytes": 6417,
+        "sha256_in_prefix": "d917d751a4826b5c6ede780ee1a53877bcad1b9a95c7853c46ae3f84a9dc8e82"
+      },
+      {
+        "_path": "site-packages/distributed/py.typed",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "site-packages/distributed/queues.py",
+        "path_type": "hardlink",
+        "sha256": "440d0832d9b000737742b8659f53799829e326352d54a676f0f6e58e9bef4b09",
+        "size_in_bytes": 10376,
+        "sha256_in_prefix": "440d0832d9b000737742b8659f53799829e326352d54a676f0f6e58e9bef4b09"
+      },
+      {
+        "_path": "site-packages/distributed/recreate_tasks.py",
+        "path_type": "hardlink",
+        "sha256": "9f41b719ec01f1d157026fd0de1462ca47d65aaa69d8f57c1f0dcd266af28043",
+        "size_in_bytes": 7061,
+        "sha256_in_prefix": "9f41b719ec01f1d157026fd0de1462ca47d65aaa69d8f57c1f0dcd266af28043"
+      },
+      {
+        "_path": "site-packages/distributed/scheduler.py",
+        "path_type": "hardlink",
+        "sha256": "2fbb6d9a649adc670fbdd38d92ac0ee150bc2626f004db8c3b5f4e40e69fe9a3",
+        "size_in_bytes": 339442,
+        "sha256_in_prefix": "2fbb6d9a649adc670fbdd38d92ac0ee150bc2626f004db8c3b5f4e40e69fe9a3"
+      },
+      {
+        "_path": "site-packages/distributed/security.py",
+        "path_type": "hardlink",
+        "sha256": "8217166590f18beead4cec7ce1f521fe10d5c6d7f3d64d25d4ae8aac2d50713e",
+        "size_in_bytes": 11838,
+        "sha256_in_prefix": "8217166590f18beead4cec7ce1f521fe10d5c6d7f3d64d25d4ae8aac2d50713e"
+      },
+      {
+        "_path": "site-packages/distributed/semaphore.py",
+        "path_type": "hardlink",
+        "sha256": "d903d1471b4dc5e015587d6e6f9c2721d35bab145703536a2511d9a6aaec0a6d",
+        "size_in_bytes": 20772,
+        "sha256_in_prefix": "d903d1471b4dc5e015587d6e6f9c2721d35bab145703536a2511d9a6aaec0a6d"
+      },
+      {
+        "_path": "site-packages/distributed/shuffle/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "c2ceb909d4d9465c36fe882a2d8981b9ce4d6d3f8207259144b8baf326b9c2c9",
+        "size_in_bytes": 320,
+        "sha256_in_prefix": "c2ceb909d4d9465c36fe882a2d8981b9ce4d6d3f8207259144b8baf326b9c2c9"
+      },
+      {
+        "_path": "site-packages/distributed/shuffle/_arrow.py",
+        "path_type": "hardlink",
+        "sha256": "5316c85b7dec5d7b17bf9a48a12d0c34703254fcc90ca853ad994034d09d217f",
+        "size_in_bytes": 5003,
+        "sha256_in_prefix": "5316c85b7dec5d7b17bf9a48a12d0c34703254fcc90ca853ad994034d09d217f"
+      },
+      {
+        "_path": "site-packages/distributed/shuffle/_buffer.py",
+        "path_type": "hardlink",
+        "sha256": "b6f3b785a97c2f16666b31cd14bb25f9272075558653a99dd85ecf8e744d83b3",
+        "size_in_bytes": 9412,
+        "sha256_in_prefix": "b6f3b785a97c2f16666b31cd14bb25f9272075558653a99dd85ecf8e744d83b3"
+      },
+      {
+        "_path": "site-packages/distributed/shuffle/_comms.py",
+        "path_type": "hardlink",
+        "sha256": "dd237afebdf12dfda811cd01af2da2159487e9b3ada775760f4d5cda349de4aa",
+        "size_in_bytes": 2712,
+        "sha256_in_prefix": "dd237afebdf12dfda811cd01af2da2159487e9b3ada775760f4d5cda349de4aa"
+      },
+      {
+        "_path": "site-packages/distributed/shuffle/_core.py",
+        "path_type": "hardlink",
+        "sha256": "832c4b782cb86010dd1262e6fde5d337a96247abddeb61e783459e1ac7050023",
+        "size_in_bytes": 19916,
+        "sha256_in_prefix": "832c4b782cb86010dd1262e6fde5d337a96247abddeb61e783459e1ac7050023"
+      },
+      {
+        "_path": "site-packages/distributed/shuffle/_disk.py",
+        "path_type": "hardlink",
+        "sha256": "ad1faaccbca2a46b776d95c968d1a5c570ca896559440b9aac851ca94d0146e1",
+        "size_in_bytes": 8248,
+        "sha256_in_prefix": "ad1faaccbca2a46b776d95c968d1a5c570ca896559440b9aac851ca94d0146e1"
+      },
+      {
+        "_path": "site-packages/distributed/shuffle/_exceptions.py",
+        "path_type": "hardlink",
+        "sha256": "563d117cf4769004a921ace4a6918996bbe319f8afd3f7983c07391d59643b4c",
+        "size_in_bytes": 637,
+        "sha256_in_prefix": "563d117cf4769004a921ace4a6918996bbe319f8afd3f7983c07391d59643b4c"
+      },
+      {
+        "_path": "site-packages/distributed/shuffle/_limiter.py",
+        "path_type": "hardlink",
+        "sha256": "06ea2bbb908d917d49ef29875db42631c50d7b1c4d35326f1309549f947b0e85",
+        "size_in_bytes": 2799,
+        "sha256_in_prefix": "06ea2bbb908d917d49ef29875db42631c50d7b1c4d35326f1309549f947b0e85"
+      },
+      {
+        "_path": "site-packages/distributed/shuffle/_memory.py",
+        "path_type": "hardlink",
+        "sha256": "4370c30dc10af07551a8f2a458cb24b90a84f4045a6ae5599811bb25c586915d",
+        "size_in_bytes": 1558,
+        "sha256_in_prefix": "4370c30dc10af07551a8f2a458cb24b90a84f4045a6ae5599811bb25c586915d"
+      },
+      {
+        "_path": "site-packages/distributed/shuffle/_merge.py",
+        "path_type": "hardlink",
+        "sha256": "3c5a59c23b173d0ddf7f58cf2df65c618774e493ef01acd96e661c9e906d2736",
+        "size_in_bytes": 1650,
+        "sha256_in_prefix": "3c5a59c23b173d0ddf7f58cf2df65c618774e493ef01acd96e661c9e906d2736"
+      },
+      {
+        "_path": "site-packages/distributed/shuffle/_pickle.py",
+        "path_type": "hardlink",
+        "sha256": "262a4e0943face522e5cc0c0ac232cb1ffe811ee62cffb2b99677846493a3631",
+        "size_in_bytes": 1186,
+        "sha256_in_prefix": "262a4e0943face522e5cc0c0ac232cb1ffe811ee62cffb2b99677846493a3631"
+      },
+      {
+        "_path": "site-packages/distributed/shuffle/_rechunk.py",
+        "path_type": "hardlink",
+        "sha256": "e17271acc74f21ffd3077e6393e6d2346a0bc6157f500e197b4485cdcc4b26db",
+        "size_in_bytes": 39331,
+        "sha256_in_prefix": "e17271acc74f21ffd3077e6393e6d2346a0bc6157f500e197b4485cdcc4b26db"
+      },
+      {
+        "_path": "site-packages/distributed/shuffle/_scheduler_plugin.py",
+        "path_type": "hardlink",
+        "sha256": "ed3eb7385994f9f2d46b4b6d8f505e3c0979c6115463b63d09932fc9a6b68370",
+        "size_in_bytes": 23114,
+        "sha256_in_prefix": "ed3eb7385994f9f2d46b4b6d8f505e3c0979c6115463b63d09932fc9a6b68370"
+      },
+      {
+        "_path": "site-packages/distributed/shuffle/_shuffle.py",
+        "path_type": "hardlink",
+        "sha256": "4fa5cc07b55156165e1f0facf0fffc3557abef0198e6d8747c3fa1dd14581de6",
+        "size_in_bytes": 11860,
+        "sha256_in_prefix": "4fa5cc07b55156165e1f0facf0fffc3557abef0198e6d8747c3fa1dd14581de6"
+      },
+      {
+        "_path": "site-packages/distributed/shuffle/_worker_plugin.py",
+        "path_type": "hardlink",
+        "sha256": "b1a909aa5b91cba7883cb4f3ba75272252f7ed48661b32eb08968f66a58d54ff",
+        "size_in_bytes": 14969,
+        "sha256_in_prefix": "b1a909aa5b91cba7883cb4f3ba75272252f7ed48661b32eb08968f66a58d54ff"
+      },
+      {
+        "_path": "site-packages/distributed/sizeof.py",
+        "path_type": "hardlink",
+        "sha256": "d97f1628f7194b1db89974c4b8f180fa03d13ef43c77a265f626842770e540ef",
+        "size_in_bytes": 734,
+        "sha256_in_prefix": "d97f1628f7194b1db89974c4b8f180fa03d13ef43c77a265f626842770e540ef"
+      },
+      {
+        "_path": "site-packages/distributed/spans.py",
+        "path_type": "hardlink",
+        "sha256": "b18d87bd585d7ba370db2a613a2231af436aeb07f24a1561573faa3fc638e31a",
+        "size_in_bytes": 23859,
+        "sha256_in_prefix": "b18d87bd585d7ba370db2a613a2231af436aeb07f24a1561573faa3fc638e31a"
+      },
+      {
+        "_path": "site-packages/distributed/spill.py",
+        "path_type": "hardlink",
+        "sha256": "916082c0be65599ed3ef8aeb7ff801c4f1dc99ee84b4f6cf7c5e9608ce9d31f1",
+        "size_in_bytes": 13799,
+        "sha256_in_prefix": "916082c0be65599ed3ef8aeb7ff801c4f1dc99ee84b4f6cf7c5e9608ce9d31f1"
+      },
+      {
+        "_path": "site-packages/distributed/stealing.py",
+        "path_type": "hardlink",
+        "sha256": "99143d44cb549fd8bc25f5bf9ad0cd8c3bb76f226fe11f70ff33d6df921898ca",
+        "size_in_bytes": 22164,
+        "sha256_in_prefix": "99143d44cb549fd8bc25f5bf9ad0cd8c3bb76f226fe11f70ff33d6df921898ca"
+      },
+      {
+        "_path": "site-packages/distributed/system.py",
+        "path_type": "hardlink",
+        "sha256": "57bd18840fa50eeea89d91fb6e33ad4ee39ef68e93b500f8fb88d2033868ff52",
+        "size_in_bytes": 1952,
+        "sha256_in_prefix": "57bd18840fa50eeea89d91fb6e33ad4ee39ef68e93b500f8fb88d2033868ff52"
+      },
+      {
+        "_path": "site-packages/distributed/system_monitor.py",
+        "path_type": "hardlink",
+        "sha256": "4120f4158f3591a3aeb566bbdcbf9a152c4b695b8e58de4acb60377194918a3a",
+        "size_in_bytes": 8975,
+        "sha256_in_prefix": "4120f4158f3591a3aeb566bbdcbf9a152c4b695b8e58de4acb60377194918a3a"
+      },
+      {
+        "_path": "site-packages/distributed/threadpoolexecutor.py",
+        "path_type": "hardlink",
+        "sha256": "9e66e093d4907ff8f3f16378cca447c84202634a74e9a89410aa155656c040bc",
+        "size_in_bytes": 7096,
+        "sha256_in_prefix": "9e66e093d4907ff8f3f16378cca447c84202634a74e9a89410aa155656c040bc"
+      },
+      {
+        "_path": "site-packages/distributed/utils.py",
+        "path_type": "hardlink",
+        "sha256": "60fa1e8ccbe0b2280a8d61760a05f186717844e3450529f0cc1d0214fac1fbb2",
+        "size_in_bytes": 56044,
+        "sha256_in_prefix": "60fa1e8ccbe0b2280a8d61760a05f186717844e3450529f0cc1d0214fac1fbb2"
+      },
+      {
+        "_path": "site-packages/distributed/utils_comm.py",
+        "path_type": "hardlink",
+        "sha256": "83329cc0ea504839313afde7d52cab4eda4b4e1f4c47c80b906996a4bfbc7626",
+        "size_in_bytes": 13029,
+        "sha256_in_prefix": "83329cc0ea504839313afde7d52cab4eda4b4e1f4c47c80b906996a4bfbc7626"
+      },
+      {
+        "_path": "site-packages/distributed/utils_test.py",
+        "path_type": "hardlink",
+        "sha256": "cad2c4e20b1654d8c430b3df1bc2181ada98fafbedb7bc44711a8f23ec42205f",
+        "size_in_bytes": 80672,
+        "sha256_in_prefix": "cad2c4e20b1654d8c430b3df1bc2181ada98fafbedb7bc44711a8f23ec42205f"
+      },
+      {
+        "_path": "site-packages/distributed/variable.py",
+        "path_type": "hardlink",
+        "sha256": "bc0629ebf3dd9639c6a676eb39f4d08d2c982d2024bf38ccc9a0374563dd76e0",
+        "size_in_bytes": 8948,
+        "sha256_in_prefix": "bc0629ebf3dd9639c6a676eb39f4d08d2c982d2024bf38ccc9a0374563dd76e0"
+      },
+      {
+        "_path": "site-packages/distributed/versions.py",
+        "path_type": "hardlink",
+        "sha256": "115b5e66b0c8043409adcf36720e978468809a09966d0b345562f588f195fcb6",
+        "size_in_bytes": 4527,
+        "sha256_in_prefix": "115b5e66b0c8043409adcf36720e978468809a09966d0b345562f588f195fcb6"
+      },
+      {
+        "_path": "site-packages/distributed/widgets/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "07276a55a3aacd164a120719ae3d9c56a5cac99e368bb4c215571619fcd54551",
+        "size_in_bytes": 267,
+        "sha256_in_prefix": "07276a55a3aacd164a120719ae3d9c56a5cac99e368bb4c215571619fcd54551"
+      },
+      {
+        "_path": "site-packages/distributed/widgets/templates/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "site-packages/distributed/widgets/templates/client.html.j2",
+        "path_type": "hardlink",
+        "sha256": "cd0b4e273af1d9fc56c8ddbc31010f873cd7578e02e74b9eb7162c425ad75038",
+        "size_in_bytes": 2265,
+        "sha256_in_prefix": "cd0b4e273af1d9fc56c8ddbc31010f873cd7578e02e74b9eb7162c425ad75038"
+      },
+      {
+        "_path": "site-packages/distributed/widgets/templates/cluster.html.j2",
+        "path_type": "hardlink",
+        "sha256": "7601453a2e1cd2231dc2bf12edd8a40a99ce3a1044d6b9afc5bd67df28ac2482",
+        "size_in_bytes": 1589,
+        "sha256_in_prefix": "7601453a2e1cd2231dc2bf12edd8a40a99ce3a1044d6b9afc5bd67df28ac2482"
+      },
+      {
+        "_path": "site-packages/distributed/widgets/templates/computation.html.j2",
+        "path_type": "hardlink",
+        "sha256": "68db08615ca033b4752dff6cab24b06cbd7a001bd1538c0a5e1c186b35795d0f",
+        "size_in_bytes": 1270,
+        "sha256_in_prefix": "68db08615ca033b4752dff6cab24b06cbd7a001bd1538c0a5e1c186b35795d0f"
+      },
+      {
+        "_path": "site-packages/distributed/widgets/templates/future.html.j2",
+        "path_type": "hardlink",
+        "sha256": "4a2441ca1fe8e1fdbff2cb736e05ef7513fc087e01627a94af885ccdb700ec93",
+        "size_in_bytes": 518,
+        "sha256_in_prefix": "4a2441ca1fe8e1fdbff2cb736e05ef7513fc087e01627a94af885ccdb700ec93"
+      },
+      {
+        "_path": "site-packages/distributed/widgets/templates/has_what.html.j2",
+        "path_type": "hardlink",
+        "sha256": "80bf667ee1b2282e1eaf649ddbff0d09040ea2f79c2775fbdaa4d1485cf73cb7",
+        "size_in_bytes": 544,
+        "sha256_in_prefix": "80bf667ee1b2282e1eaf649ddbff0d09040ea2f79c2775fbdaa4d1485cf73cb7"
+      },
+      {
+        "_path": "site-packages/distributed/widgets/templates/local_cluster.html.j2",
+        "path_type": "hardlink",
+        "sha256": "1e3cd5e967764d16cc22c7a2ae12078daf754f0fef374fd453c878f78012690a",
+        "size_in_bytes": 234,
+        "sha256_in_prefix": "1e3cd5e967764d16cc22c7a2ae12078daf754f0fef374fd453c878f78012690a"
+      },
+      {
+        "_path": "site-packages/distributed/widgets/templates/log.html.j2",
+        "path_type": "hardlink",
+        "sha256": "0e7e051a4e0d2c2ad22c36ffa78980588261dc719ab6a85939907c0909df916b",
+        "size_in_bytes": 636,
+        "sha256_in_prefix": "0e7e051a4e0d2c2ad22c36ffa78980588261dc719ab6a85939907c0909df916b"
+      },
+      {
+        "_path": "site-packages/distributed/widgets/templates/logs.html.j2",
+        "path_type": "hardlink",
+        "sha256": "ba6144ec564e15a6c0634e0fdf1923f03407f2ee623bc2cc23ecfe1aafacf0b0",
+        "size_in_bytes": 168,
+        "sha256_in_prefix": "ba6144ec564e15a6c0634e0fdf1923f03407f2ee623bc2cc23ecfe1aafacf0b0"
+      },
+      {
+        "_path": "site-packages/distributed/widgets/templates/process_interface.html.j2",
+        "path_type": "hardlink",
+        "sha256": "6b23be56e5437cf829e16464fa9ced7d94082cd34f78131d16b11a255acfc09a",
+        "size_in_bytes": 1290,
+        "sha256_in_prefix": "6b23be56e5437cf829e16464fa9ced7d94082cd34f78131d16b11a255acfc09a"
+      },
+      {
+        "_path": "site-packages/distributed/widgets/templates/scheduler.html.j2",
+        "path_type": "hardlink",
+        "sha256": "d5c40c9076cc6b945e9c931adc4f4c2587b95ee07b58a1db767793fdb94bba0c",
+        "size_in_bytes": 317,
+        "sha256_in_prefix": "d5c40c9076cc6b945e9c931adc4f4c2587b95ee07b58a1db767793fdb94bba0c"
+      },
+      {
+        "_path": "site-packages/distributed/widgets/templates/scheduler_info.html.j2",
+        "path_type": "hardlink",
+        "sha256": "3352af9f2bd70e7b2a1d2252cda36afbded43c7f40dc68b2e3804fbdd618bb8a",
+        "size_in_bytes": 6707,
+        "sha256_in_prefix": "3352af9f2bd70e7b2a1d2252cda36afbded43c7f40dc68b2e3804fbdd618bb8a"
+      },
+      {
+        "_path": "site-packages/distributed/widgets/templates/security.html.j2",
+        "path_type": "hardlink",
+        "sha256": "19b56939ecc992df0c1f2994869bca4afa1a5fd8ac1daea26eeec6806fcb7318",
+        "size_in_bytes": 407,
+        "sha256_in_prefix": "19b56939ecc992df0c1f2994869bca4afa1a5fd8ac1daea26eeec6806fcb7318"
+      },
+      {
+        "_path": "site-packages/distributed/widgets/templates/task_state.html.j2",
+        "path_type": "hardlink",
+        "sha256": "819f1bc15eb57c9fedd68d1dae093bc408514dd1ea8d3b135efcc018703ca3b3",
+        "size_in_bytes": 448,
+        "sha256_in_prefix": "819f1bc15eb57c9fedd68d1dae093bc408514dd1ea8d3b135efcc018703ca3b3"
+      },
+      {
+        "_path": "site-packages/distributed/widgets/templates/who_has.html.j2",
+        "path_type": "hardlink",
+        "sha256": "03ce861f289272964d94203f657fae3659b2fc66ac8929a74dabff2f154179a9",
+        "size_in_bytes": 295,
+        "sha256_in_prefix": "03ce861f289272964d94203f657fae3659b2fc66ac8929a74dabff2f154179a9"
+      },
+      {
+        "_path": "site-packages/distributed/widgets/templates/worker_state.html.j2",
+        "path_type": "hardlink",
+        "sha256": "2d87abd95af52df6b076504c6dd46cf953339714614f58f7bc91ed74f92fda0c",
+        "size_in_bytes": 407,
+        "sha256_in_prefix": "2d87abd95af52df6b076504c6dd46cf953339714614f58f7bc91ed74f92fda0c"
+      },
+      {
+        "_path": "site-packages/distributed/worker.py",
+        "path_type": "hardlink",
+        "sha256": "a24136b87aec99db1dea7250a6b36e48b0b7ced57a0a74f2c8f5b826465166d6",
+        "size_in_bytes": 117915,
+        "sha256_in_prefix": "a24136b87aec99db1dea7250a6b36e48b0b7ced57a0a74f2c8f5b826465166d6"
+      },
+      {
+        "_path": "site-packages/distributed/worker_client.py",
+        "path_type": "hardlink",
+        "sha256": "8b955d3e71102ce772b22dd61ff45ba70c621d735ea17a49cbc947513157f412",
+        "size_in_bytes": 2867,
+        "sha256_in_prefix": "8b955d3e71102ce772b22dd61ff45ba70c621d735ea17a49cbc947513157f412"
+      },
+      {
+        "_path": "site-packages/distributed/worker_memory.py",
+        "path_type": "hardlink",
+        "sha256": "5567f4a8084033fefbf8725bbba5f6d788267b3ac13f80d542da49f0b5431a19",
+        "size_in_bytes": 19337,
+        "sha256_in_prefix": "5567f4a8084033fefbf8725bbba5f6d788267b3ac13f80d542da49f0b5431a19"
+      },
+      {
+        "_path": "site-packages/distributed/worker_state_machine.py",
+        "path_type": "hardlink",
+        "sha256": "006e6ed141a5e5f95f84b4e44a5a84a5dae5c8f7869b50f856e23d46bed8b25a",
+        "size_in_bytes": 141164,
+        "sha256_in_prefix": "006e6ed141a5e5f95f84b4e44a5a84a5dae5c8f7869b50f856e23d46bed8b25a"
+      },
+      {
+        "_path": "site-packages/distributed-2026.11.0.dist-info/INSTALLER",
+        "path_type": "hardlink",
+        "sha256": "bc33022edcb7639ff53355b4e91dade50a0bbf0299efeb6171d1ec0ba5029cfc",
+        "size_in_bytes": 6,
+        "sha256_in_prefix": "bc33022edcb7639ff53355b4e91dade50a0bbf0299efeb6171d1ec0ba5029cfc"
+      },
+      {
+        "_path": "site-packages/distributed-2026.11.0.dist-info/METADATA",
+        "path_type": "hardlink",
+        "sha256": "afc2bc407575388823b6b59c9aa271b512657ee3bfff5569dc0d4f3fe4b05c3e",
+        "size_in_bytes": 3387,
+        "sha256_in_prefix": "afc2bc407575388823b6b59c9aa271b512657ee3bfff5569dc0d4f3fe4b05c3e"
+      },
+      {
+        "_path": "site-packages/distributed-2026.11.0.dist-info/RECORD",
+        "path_type": "hardlink",
+        "sha256": "d41b2541fb7781c1795d648a6c32459a349c73cef55dedf36a47afaee6dbac17",
+        "size_in_bytes": 31173,
+        "sha256_in_prefix": "d41b2541fb7781c1795d648a6c32459a349c73cef55dedf36a47afaee6dbac17"
+      },
+      {
+        "_path": "site-packages/distributed-2026.11.0.dist-info/REQUESTED",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "site-packages/distributed-2026.11.0.dist-info/WHEEL",
+        "path_type": "hardlink",
+        "sha256": "61532836a2b3111b7ec23519c09df7c41180c27165fb872a6d8913b566b88ad1",
+        "size_in_bytes": 91,
+        "sha256_in_prefix": "61532836a2b3111b7ec23519c09df7c41180c27165fb872a6d8913b566b88ad1"
+      },
+      {
+        "_path": "site-packages/distributed-2026.11.0.dist-info/direct_url.json",
+        "path_type": "hardlink",
+        "sha256": "e8bb4e45980c125b571aec91494cd8b9fbe68846ea5a63d190ddafd3a6e39cd1",
+        "size_in_bytes": 131,
+        "sha256_in_prefix": "e8bb4e45980c125b571aec91494cd8b9fbe68846ea5a63d190ddafd3a6e39cd1"
+      },
+      {
+        "_path": "site-packages/distributed-2026.11.0.dist-info/entry_points.txt",
+        "path_type": "hardlink",
+        "sha256": "de5155b54c5977e4474c59be8c480da5556d741aceefc8c1dc6a807b1996e421",
+        "size_in_bytes": 175,
+        "sha256_in_prefix": "de5155b54c5977e4474c59be8c480da5556d741aceefc8c1dc6a807b1996e421"
+      },
+      {
+        "_path": "site-packages/distributed-2026.11.0.dist-info/licenses/LICENSE.txt",
+        "path_type": "hardlink",
+        "sha256": "e21ada0b40ad5a41480ed1829a84bb030f2ce74381c2e45ddda1dff2c316fb27",
+        "size_in_bytes": 1533,
+        "sha256_in_prefix": "e21ada0b40ad5a41480ed1829a84bb030f2ce74381c2e45ddda1dff2c316fb27"
+      },
+      {
+        "_path": "site-packages/distributed-2026.11.0.dist-info/top_level.txt",
+        "path_type": "hardlink",
+        "sha256": "f7d4b13b975624952abc1910552b6859cecef8e8d7c343f5a3e2548852b3beb2",
+        "size_in_bytes": 12,
+        "sha256_in_prefix": "f7d4b13b975624952abc1910552b6859cecef8e8d7c343f5a3e2548852b3beb2"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/distributed/__pycache__/__init__.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 3331
+      },
+      {
+        "_path": "lib/python3.13/site-packages/distributed/__pycache__/_async_taskgroup.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 6651
+      },
+      {
+        "_path": "lib/python3.13/site-packages/distributed/__pycache__/_asyncio.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 3338
+      },
+      {
+        "_path": "lib/python3.13/site-packages/distributed/__pycache__/_concurrent_futures_thread.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 6791
+      },
+      {
+        "_path": "lib/python3.13/site-packages/distributed/__pycache__/_signals.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 1952
+      },
+      {
+        "_path": "lib/python3.13/site-packages/distributed/__pycache__/_stories.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 2349
+      },
+      {
+        "_path": "lib/python3.13/site-packages/distributed/__pycache__/_version.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 619
+      },
+      {
+        "_path": "lib/python3.13/site-packages/distributed/__pycache__/active_memory_manager.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 31072
+      },
+      {
+        "_path": "lib/python3.13/site-packages/distributed/__pycache__/actor.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 16889
+      },
+      {
+        "_path": "lib/python3.13/site-packages/distributed/__pycache__/batched.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 8235
+      },
+      {
+        "_path": "lib/python3.13/site-packages/distributed/__pycache__/bokeh.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 298
+      },
+      {
+        "_path": "lib/python3.13/site-packages/distributed/__pycache__/broker.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 6209
+      },
+      {
+        "_path": "lib/python3.13/site-packages/distributed/__pycache__/cfexecutor.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 7773
+      },
+      {
+        "_path": "lib/python3.13/site-packages/distributed/__pycache__/chaos.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 3185
+      },
+      {
+        "_path": "lib/python3.13/site-packages/distributed/cli/__pycache__/__init__.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 153
+      },
+      {
+        "_path": "lib/python3.13/site-packages/distributed/cli/__pycache__/dask_scheduler.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 9613
+      },
+      {
+        "_path": "lib/python3.13/site-packages/distributed/cli/__pycache__/dask_spec.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 4404
+      },
+      {
+        "_path": "lib/python3.13/site-packages/distributed/cli/__pycache__/dask_ssh.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 6054
+      },
+      {
+        "_path": "lib/python3.13/site-packages/distributed/cli/__pycache__/dask_worker.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 18985
+      },
+      {
+        "_path": "lib/python3.13/site-packages/distributed/cli/__pycache__/utils.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 1117
+      },
+      {
+        "_path": "lib/python3.13/site-packages/distributed/__pycache__/client.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 249906
+      },
+      {
+        "_path": "lib/python3.13/site-packages/distributed/__pycache__/cluster_dump.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 13206
+      },
+      {
+        "_path": "lib/python3.13/site-packages/distributed/__pycache__/collections.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 11350
+      },
+      {
+        "_path": "lib/python3.13/site-packages/distributed/comm/__pycache__/__init__.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 1413
+      },
+      {
+        "_path": "lib/python3.13/site-packages/distributed/comm/__pycache__/addressing.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 10151
+      },
+      {
+        "_path": "lib/python3.13/site-packages/distributed/comm/__pycache__/core.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 17016
+      },
+      {
+        "_path": "lib/python3.13/site-packages/distributed/comm/__pycache__/inproc.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 18423
+      },
+      {
+        "_path": "lib/python3.13/site-packages/distributed/comm/__pycache__/registry.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 3685
+      },
+      {
+        "_path": "lib/python3.13/site-packages/distributed/comm/__pycache__/tcp.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 32209
+      },
+      {
+        "_path": "lib/python3.13/site-packages/distributed/comm/__pycache__/ucx.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 4416
+      },
+      {
+        "_path": "lib/python3.13/site-packages/distributed/comm/__pycache__/utils.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 4810
+      },
+      {
+        "_path": "lib/python3.13/site-packages/distributed/comm/__pycache__/ws.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 25002
+      },
+      {
+        "_path": "lib/python3.13/site-packages/distributed/__pycache__/compatibility.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 5072
+      },
+      {
+        "_path": "lib/python3.13/site-packages/distributed/__pycache__/config.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 9090
+      },
+      {
+        "_path": "lib/python3.13/site-packages/distributed/__pycache__/core.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 77399
+      },
+      {
+        "_path": "lib/python3.13/site-packages/distributed/__pycache__/counter.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 4994
+      },
+      {
+        "_path": "lib/python3.13/site-packages/distributed/dashboard/__pycache__/__init__.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 159
+      },
+      {
+        "_path": "lib/python3.13/site-packages/distributed/dashboard/components/__pycache__/__init__.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 2669
+      },
+      {
+        "_path": "lib/python3.13/site-packages/distributed/dashboard/components/__pycache__/nvml.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 7619
+      },
+      {
+        "_path": "lib/python3.13/site-packages/distributed/dashboard/components/__pycache__/rmm.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 9068
+      },
+      {
+        "_path": "lib/python3.13/site-packages/distributed/dashboard/components/__pycache__/scheduler.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 195563
+      },
+      {
+        "_path": "lib/python3.13/site-packages/distributed/dashboard/components/__pycache__/shared.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 29282
+      },
+      {
+        "_path": "lib/python3.13/site-packages/distributed/dashboard/components/__pycache__/worker.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 22332
+      },
+      {
+        "_path": "lib/python3.13/site-packages/distributed/dashboard/__pycache__/core.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 3079
+      },
+      {
+        "_path": "lib/python3.13/site-packages/distributed/dashboard/__pycache__/export_tool.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 1748
+      },
+      {
+        "_path": "lib/python3.13/site-packages/distributed/dashboard/__pycache__/scheduler.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 6836
+      },
+      {
+        "_path": "lib/python3.13/site-packages/distributed/dashboard/templates/__pycache__/__init__.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 169
+      },
+      {
+        "_path": "lib/python3.13/site-packages/distributed/dashboard/__pycache__/utils.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 3162
+      },
+      {
+        "_path": "lib/python3.13/site-packages/distributed/dashboard/__pycache__/worker.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 1189
+      },
+      {
+        "_path": "lib/python3.13/site-packages/distributed/deploy/__pycache__/__init__.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 604
+      },
+      {
+        "_path": "lib/python3.13/site-packages/distributed/deploy/__pycache__/adaptive.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 12367
+      },
+      {
+        "_path": "lib/python3.13/site-packages/distributed/deploy/__pycache__/adaptive_core.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 8710
+      },
+      {
+        "_path": "lib/python3.13/site-packages/distributed/deploy/__pycache__/cluster.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 29783
+      },
+      {
+        "_path": "lib/python3.13/site-packages/distributed/deploy/__pycache__/local.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 9420
+      },
+      {
+        "_path": "lib/python3.13/site-packages/distributed/deploy/__pycache__/old_ssh.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 14066
+      },
+      {
+        "_path": "lib/python3.13/site-packages/distributed/deploy/__pycache__/spec.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 36396
+      },
+      {
+        "_path": "lib/python3.13/site-packages/distributed/deploy/__pycache__/ssh.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 16396
+      },
+      {
+        "_path": "lib/python3.13/site-packages/distributed/deploy/__pycache__/subprocess.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 12062
+      },
+      {
+        "_path": "lib/python3.13/site-packages/distributed/deploy/__pycache__/utils.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 1828
+      },
+      {
+        "_path": "lib/python3.13/site-packages/distributed/diagnostics/__pycache__/__init__.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 431
+      },
+      {
+        "_path": "lib/python3.13/site-packages/distributed/diagnostics/__pycache__/cluster_dump.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 2179
+      },
+      {
+        "_path": "lib/python3.13/site-packages/distributed/diagnostics/__pycache__/cudf.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 932
+      },
+      {
+        "_path": "lib/python3.13/site-packages/distributed/diagnostics/__pycache__/eventstream.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 3260
+      },
+      {
+        "_path": "lib/python3.13/site-packages/distributed/diagnostics/__pycache__/graph_layout.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 8529
+      },
+      {
+        "_path": "lib/python3.13/site-packages/distributed/diagnostics/__pycache__/memory_sampler.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 10052
+      },
+      {
+        "_path": "lib/python3.13/site-packages/distributed/diagnostics/__pycache__/memray.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 11472
+      },
+      {
+        "_path": "lib/python3.13/site-packages/distributed/diagnostics/__pycache__/nvml.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 15209
+      },
+      {
+        "_path": "lib/python3.13/site-packages/distributed/diagnostics/__pycache__/plugin.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 48433
+      },
+      {
+        "_path": "lib/python3.13/site-packages/distributed/diagnostics/__pycache__/progress.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 19902
+      },
+      {
+        "_path": "lib/python3.13/site-packages/distributed/diagnostics/__pycache__/progress_stream.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 8462
+      },
+      {
+        "_path": "lib/python3.13/site-packages/distributed/diagnostics/__pycache__/progressbar.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 21958
+      },
+      {
+        "_path": "lib/python3.13/site-packages/distributed/diagnostics/__pycache__/rmm.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 1672
+      },
+      {
+        "_path": "lib/python3.13/site-packages/distributed/diagnostics/__pycache__/task_stream.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 12367
+      },
+      {
+        "_path": "lib/python3.13/site-packages/distributed/diagnostics/__pycache__/websocket.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 3592
+      },
+      {
+        "_path": "lib/python3.13/site-packages/distributed/__pycache__/diskutils.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 12532
+      },
+      {
+        "_path": "lib/python3.13/site-packages/distributed/__pycache__/event.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 11111
+      },
+      {
+        "_path": "lib/python3.13/site-packages/distributed/__pycache__/exceptions.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 2170
+      },
+      {
+        "_path": "lib/python3.13/site-packages/distributed/__pycache__/gc.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 12353
+      },
+      {
+        "_path": "lib/python3.13/site-packages/distributed/http/__pycache__/__init__.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 263
+      },
+      {
+        "_path": "lib/python3.13/site-packages/distributed/http/__pycache__/health.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 888
+      },
+      {
+        "_path": "lib/python3.13/site-packages/distributed/http/__pycache__/prometheus.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 2764
+      },
+      {
+        "_path": "lib/python3.13/site-packages/distributed/http/__pycache__/proxy.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 6992
+      },
+      {
+        "_path": "lib/python3.13/site-packages/distributed/http/__pycache__/routing.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 4941
+      },
+      {
+        "_path": "lib/python3.13/site-packages/distributed/http/scheduler/__pycache__/__init__.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 164
+      },
+      {
+        "_path": "lib/python3.13/site-packages/distributed/http/scheduler/__pycache__/api.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 5691
+      },
+      {
+        "_path": "lib/python3.13/site-packages/distributed/http/scheduler/__pycache__/info.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 15193
+      },
+      {
+        "_path": "lib/python3.13/site-packages/distributed/http/scheduler/__pycache__/json.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 3841
+      },
+      {
+        "_path": "lib/python3.13/site-packages/distributed/http/scheduler/__pycache__/missing_bokeh.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 1218
+      },
+      {
+        "_path": "lib/python3.13/site-packages/distributed/http/scheduler/prometheus/__pycache__/__init__.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 496
+      },
+      {
+        "_path": "lib/python3.13/site-packages/distributed/http/scheduler/prometheus/__pycache__/core.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 11765
+      },
+      {
+        "_path": "lib/python3.13/site-packages/distributed/http/scheduler/prometheus/__pycache__/semaphore.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 3790
+      },
+      {
+        "_path": "lib/python3.13/site-packages/distributed/http/scheduler/prometheus/__pycache__/stealing.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 2386
+      },
+      {
+        "_path": "lib/python3.13/site-packages/distributed/http/static/__pycache__/__init__.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 161
+      },
+      {
+        "_path": "lib/python3.13/site-packages/distributed/http/static/css/__pycache__/__init__.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 165
+      },
+      {
+        "_path": "lib/python3.13/site-packages/distributed/http/static/images/__pycache__/__init__.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 168
+      },
+      {
+        "_path": "lib/python3.13/site-packages/distributed/http/static/js/__pycache__/__init__.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 164
+      },
+      {
+        "_path": "lib/python3.13/site-packages/distributed/http/__pycache__/statics.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 539
+      },
+      {
+        "_path": "lib/python3.13/site-packages/distributed/http/templates/__pycache__/__init__.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 164
+      },
+      {
+        "_path": "lib/python3.13/site-packages/distributed/http/__pycache__/utils.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 2687
+      },
+      {
+        "_path": "lib/python3.13/site-packages/distributed/http/worker/__pycache__/__init__.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 161
+      },
+      {
+        "_path": "lib/python3.13/site-packages/distributed/http/worker/prometheus/__pycache__/__init__.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 490
+      },
+      {
+        "_path": "lib/python3.13/site-packages/distributed/http/worker/prometheus/__pycache__/core.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 12073
+      },
+      {
+        "_path": "lib/python3.13/site-packages/distributed/__pycache__/itertools.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 1522
+      },
+      {
+        "_path": "lib/python3.13/site-packages/distributed/__pycache__/lock.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 4042
+      },
+      {
+        "_path": "lib/python3.13/site-packages/distributed/__pycache__/metrics.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 18783
+      },
+      {
+        "_path": "lib/python3.13/site-packages/distributed/__pycache__/multi_lock.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 11083
+      },
+      {
+        "_path": "lib/python3.13/site-packages/distributed/__pycache__/nanny.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 46826
+      },
+      {
+        "_path": "lib/python3.13/site-packages/distributed/__pycache__/node.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 9527
+      },
+      {
+        "_path": "lib/python3.13/site-packages/distributed/__pycache__/objects.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 2629
+      },
+      {
+        "_path": "lib/python3.13/site-packages/distributed/__pycache__/preloading.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 13102
+      },
+      {
+        "_path": "lib/python3.13/site-packages/distributed/__pycache__/process.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 15495
+      },
+      {
+        "_path": "lib/python3.13/site-packages/distributed/__pycache__/proctitle.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 1538
+      },
+      {
+        "_path": "lib/python3.13/site-packages/distributed/__pycache__/profile.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 20584
+      },
+      {
+        "_path": "lib/python3.13/site-packages/distributed/protocol/__pycache__/__init__.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 5996
+      },
+      {
+        "_path": "lib/python3.13/site-packages/distributed/protocol/__pycache__/arrow.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 3225
+      },
+      {
+        "_path": "lib/python3.13/site-packages/distributed/protocol/__pycache__/compression.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 8069
+      },
+      {
+        "_path": "lib/python3.13/site-packages/distributed/protocol/__pycache__/core.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 7192
+      },
+      {
+        "_path": "lib/python3.13/site-packages/distributed/protocol/__pycache__/cuda.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 1895
+      },
+      {
+        "_path": "lib/python3.13/site-packages/distributed/protocol/__pycache__/cupy.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 4358
+      },
+      {
+        "_path": "lib/python3.13/site-packages/distributed/protocol/__pycache__/h5py.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 1787
+      },
+      {
+        "_path": "lib/python3.13/site-packages/distributed/protocol/__pycache__/keras.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 1998
+      },
+      {
+        "_path": "lib/python3.13/site-packages/distributed/protocol/__pycache__/netcdf4.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 2691
+      },
+      {
+        "_path": "lib/python3.13/site-packages/distributed/protocol/__pycache__/numba.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 3967
+      },
+      {
+        "_path": "lib/python3.13/site-packages/distributed/protocol/__pycache__/numpy.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 9708
+      },
+      {
+        "_path": "lib/python3.13/site-packages/distributed/protocol/__pycache__/pickle.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 4487
+      },
+      {
+        "_path": "lib/python3.13/site-packages/distributed/protocol/__pycache__/rmm.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 2317
+      },
+      {
+        "_path": "lib/python3.13/site-packages/distributed/protocol/__pycache__/scipy.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 1363
+      },
+      {
+        "_path": "lib/python3.13/site-packages/distributed/protocol/__pycache__/serialize.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 39173
+      },
+      {
+        "_path": "lib/python3.13/site-packages/distributed/protocol/__pycache__/sparse.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 1537
+      },
+      {
+        "_path": "lib/python3.13/site-packages/distributed/protocol/__pycache__/torch.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 3228
+      },
+      {
+        "_path": "lib/python3.13/site-packages/distributed/protocol/__pycache__/utils.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 9769
+      },
+      {
+        "_path": "lib/python3.13/site-packages/distributed/protocol/__pycache__/utils_test.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 1191
+      },
+      {
+        "_path": "lib/python3.13/site-packages/distributed/__pycache__/publish.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 9225
+      },
+      {
+        "_path": "lib/python3.13/site-packages/distributed/__pycache__/queues.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 15720
+      },
+      {
+        "_path": "lib/python3.13/site-packages/distributed/__pycache__/recreate_tasks.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 9547
+      },
+      {
+        "_path": "lib/python3.13/site-packages/distributed/__pycache__/scheduler.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 387492
+      },
+      {
+        "_path": "lib/python3.13/site-packages/distributed/__pycache__/security.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 14434
+      },
+      {
+        "_path": "lib/python3.13/site-packages/distributed/__pycache__/semaphore.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 25766
+      },
+      {
+        "_path": "lib/python3.13/site-packages/distributed/shuffle/__pycache__/__init__.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 476
+      },
+      {
+        "_path": "lib/python3.13/site-packages/distributed/shuffle/__pycache__/_arrow.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 7552
+      },
+      {
+        "_path": "lib/python3.13/site-packages/distributed/shuffle/__pycache__/_buffer.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 15786
+      },
+      {
+        "_path": "lib/python3.13/site-packages/distributed/shuffle/__pycache__/_comms.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 3394
+      },
+      {
+        "_path": "lib/python3.13/site-packages/distributed/shuffle/__pycache__/_core.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 32332
+      },
+      {
+        "_path": "lib/python3.13/site-packages/distributed/shuffle/__pycache__/_disk.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 12225
+      },
+      {
+        "_path": "lib/python3.13/site-packages/distributed/shuffle/__pycache__/_exceptions.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 1634
+      },
+      {
+        "_path": "lib/python3.13/site-packages/distributed/shuffle/__pycache__/_limiter.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 5218
+      },
+      {
+        "_path": "lib/python3.13/site-packages/distributed/shuffle/__pycache__/_memory.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 2683
+      },
+      {
+        "_path": "lib/python3.13/site-packages/distributed/shuffle/__pycache__/_merge.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 1997
+      },
+      {
+        "_path": "lib/python3.13/site-packages/distributed/shuffle/__pycache__/_pickle.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 1873
+      },
+      {
+        "_path": "lib/python3.13/site-packages/distributed/shuffle/__pycache__/_rechunk.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 49759
+      },
+      {
+        "_path": "lib/python3.13/site-packages/distributed/shuffle/__pycache__/_scheduler_plugin.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 27158
+      },
+      {
+        "_path": "lib/python3.13/site-packages/distributed/shuffle/__pycache__/_shuffle.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 17965
+      },
+      {
+        "_path": "lib/python3.13/site-packages/distributed/shuffle/__pycache__/_worker_plugin.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 21301
+      },
+      {
+        "_path": "lib/python3.13/site-packages/distributed/__pycache__/sizeof.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 1217
+      },
+      {
+        "_path": "lib/python3.13/site-packages/distributed/__pycache__/spans.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 28952
+      },
+      {
+        "_path": "lib/python3.13/site-packages/distributed/__pycache__/spill.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 18060
+      },
+      {
+        "_path": "lib/python3.13/site-packages/distributed/__pycache__/stealing.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 26602
+      },
+      {
+        "_path": "lib/python3.13/site-packages/distributed/__pycache__/system.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 2220
+      },
+      {
+        "_path": "lib/python3.13/site-packages/distributed/__pycache__/system_monitor.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 11154
+      },
+      {
+        "_path": "lib/python3.13/site-packages/distributed/__pycache__/threadpoolexecutor.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 7437
+      },
+      {
+        "_path": "lib/python3.13/site-packages/distributed/__pycache__/utils.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 79375
+      },
+      {
+        "_path": "lib/python3.13/site-packages/distributed/__pycache__/utils_comm.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 17384
+      },
+      {
+        "_path": "lib/python3.13/site-packages/distributed/__pycache__/utils_test.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 124494
+      },
+      {
+        "_path": "lib/python3.13/site-packages/distributed/__pycache__/variable.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 14313
+      },
+      {
+        "_path": "lib/python3.13/site-packages/distributed/__pycache__/versions.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 6063
+      },
+      {
+        "_path": "lib/python3.13/site-packages/distributed/widgets/__pycache__/__init__.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 677
+      },
+      {
+        "_path": "lib/python3.13/site-packages/distributed/widgets/templates/__pycache__/__init__.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 167
+      },
+      {
+        "_path": "lib/python3.13/site-packages/distributed/__pycache__/worker.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 136737
+      },
+      {
+        "_path": "lib/python3.13/site-packages/distributed/__pycache__/worker_client.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 3462
+      },
+      {
+        "_path": "lib/python3.13/site-packages/distributed/__pycache__/worker_memory.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 19581
+      },
+      {
+        "_path": "lib/python3.13/site-packages/distributed/__pycache__/worker_state_machine.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 159987
+      },
+      {
+        "_path": "bin/dask-scheduler",
+        "path_type": "unix_python_entry_point",
+        "size_in_bytes": 272
+      },
+      {
+        "_path": "bin/dask-ssh",
+        "path_type": "unix_python_entry_point",
+        "size_in_bytes": 266
+      },
+      {
+        "_path": "bin/dask-worker",
+        "path_type": "unix_python_entry_point",
+        "size_in_bytes": 269
+      }
+    ]
+  },
+  "link": {
+    "source": "/Users/adi/miniconda3/pkgs/distributed-2026.11.0-pyhc364b38_0",
+    "type": 1
+  }
+}

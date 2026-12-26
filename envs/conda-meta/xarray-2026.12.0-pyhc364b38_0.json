@@ -1,0 +1,3178 @@
+{
+  "name": "xarray",
+  "version": "2026.12.0",
+  "build": "pyhc364b38_0",
+  "build_number": 0,
+  "channel": "https://conda.anaconda.org/conda-forge/osx-arm64",
+  "subdir": "noarch",
+  "fn": "xarray-2026.12.0-pyhc364b38_0.conda",
+  "md5": "ff984f5bf050543ba198ed7dcf4884c5",
+  "url": "https://conda.anaconda.org/conda-forge/noarch/xarray-2026.12.0-pyhc364b38_0.conda",
+  "sha256": "3f676e40633ea40b0f1466be49affb1e377f7b3ce67cfb74e59eceeb20b19afe",
+  "depends": [
+    "python >=3.12",
+    "numpy >=2.2",
+    "packaging >=25.0",
+    "pandas >=2.3",
+    "python"
+  ],
+  "constrains": [
+    "bottleneck >=1.6",
+    "cartopy >=0.25",
+    "cftime >=1.6",
+    "dask-core >=2025.9",
+    "distributed >=2025.9",
+    "flox >=0.10",
+    "h5netcdf >=1.8.0",
+    "h5py >=3.14",
+    "hdf5 >=1.14",
+    "iris >=3.13",
+    "matplotlib-base >=3.10",
+    "nc-time-axis >=1.4",
+    "netcdf4 >=1.7.0",
+    "numba >=0.62",
+    "numbagg >=0.9,!=0.9.5",
+    "pint >=0.25",
+    "pydap >=3.5.0",
+    "scipy >=1.16",
+    "seaborn-base >=0.13",
+    "sparse >=0.17",
+    "toolz >=1.0",
+    "zarr >=3.1"
+  ],
+  "noarch": "python",
+  "license": "Apache-2.0",
+  "package_type": "noarch_python",
+  "timestamp": 1796472693000,
+  "size": 1111693,
+  "requested_spec": "xarray",
+  "package_tarball_full_path": "/Users/adi/miniconda3/pkgs/xarray-2026.12.0-pyhc364b38_0.conda",
+  "extracted_package_dir": "/Users/adi/miniconda3/pkgs/xarray-2026.12.0-pyhc364b38_0",
+  "files": [
+    "lib/python3.13/site-packages/xarray/__init__.py",
+    "lib/python3.13/site-packages/xarray/accessors.py",
+    "lib/python3.13/site-packages/xarray/backends/__init__.py",
+    "lib/python3.13/site-packages/xarray/backends/api.py",
+    "lib/python3.13/site-packages/xarray/backends/chunks.py",
+    "lib/python3.13/site-packages/xarray/backends/common.py",
+    "lib/python3.13/site-packages/xarray/backends/file_manager.py",
+    "lib/python3.13/site-packages/xarray/backends/h5netcdf_.py",
+    "lib/python3.13/site-packages/xarray/backends/locks.py",
+    "lib/python3.13/site-packages/xarray/backends/lru_cache.py",
+    "lib/python3.13/site-packages/xarray/backends/memory.py",
+    "lib/python3.13/site-packages/xarray/backends/netCDF4_.py",
+    "lib/python3.13/site-packages/xarray/backends/netcdf3.py",
+    "lib/python3.13/site-packages/xarray/backends/plugins.py",
+    "lib/python3.13/site-packages/xarray/backends/pydap_.py",
+    "lib/python3.13/site-packages/xarray/backends/scipy_.py",
+    "lib/python3.13/site-packages/xarray/backends/store.py",
+    "lib/python3.13/site-packages/xarray/backends/writers.py",
+    "lib/python3.13/site-packages/xarray/backends/zarr.py",
+    "lib/python3.13/site-packages/xarray/coders.py",
+    "lib/python3.13/site-packages/xarray/coding/__init__.py",
+    "lib/python3.13/site-packages/xarray/coding/calendar_ops.py",
+    "lib/python3.13/site-packages/xarray/coding/cftime_offsets.py",
+    "lib/python3.13/site-packages/xarray/coding/cftimeindex.py",
+    "lib/python3.13/site-packages/xarray/coding/common.py",
+    "lib/python3.13/site-packages/xarray/coding/frequencies.py",
+    "lib/python3.13/site-packages/xarray/coding/strings.py",
+    "lib/python3.13/site-packages/xarray/coding/times.py",
+    "lib/python3.13/site-packages/xarray/coding/variables.py",
+    "lib/python3.13/site-packages/xarray/compat/__init__.py",
+    "lib/python3.13/site-packages/xarray/compat/array_api_compat.py",
+    "lib/python3.13/site-packages/xarray/compat/dask_array_compat.py",
+    "lib/python3.13/site-packages/xarray/compat/dask_array_ops.py",
+    "lib/python3.13/site-packages/xarray/compat/pdcompat.py",
+    "lib/python3.13/site-packages/xarray/compat/toolzcompat.py",
+    "lib/python3.13/site-packages/xarray/computation/__init__.py",
+    "lib/python3.13/site-packages/xarray/computation/apply_ufunc.py",
+    "lib/python3.13/site-packages/xarray/computation/arithmetic.py",
+    "lib/python3.13/site-packages/xarray/computation/computation.py",
+    "lib/python3.13/site-packages/xarray/computation/fit.py",
+    "lib/python3.13/site-packages/xarray/computation/nanops.py",
+    "lib/python3.13/site-packages/xarray/computation/ops.py",
+    "lib/python3.13/site-packages/xarray/computation/rolling.py",
+    "lib/python3.13/site-packages/xarray/computation/rolling_exp.py",
+    "lib/python3.13/site-packages/xarray/computation/weighted.py",
+    "lib/python3.13/site-packages/xarray/conventions.py",
+    "lib/python3.13/site-packages/xarray/convert.py",
+    "lib/python3.13/site-packages/xarray/core/__init__.py",
+    "lib/python3.13/site-packages/xarray/core/_aggregations.py",
+    "lib/python3.13/site-packages/xarray/core/_typed_ops.py",
+    "lib/python3.13/site-packages/xarray/core/accessor_dt.py",
+    "lib/python3.13/site-packages/xarray/core/accessor_str.py",
+    "lib/python3.13/site-packages/xarray/core/common.py",
+    "lib/python3.13/site-packages/xarray/core/coordinate_transform.py",
+    "lib/python3.13/site-packages/xarray/core/coordinates.py",
+    "lib/python3.13/site-packages/xarray/core/dask_array_expr.py",
+    "lib/python3.13/site-packages/xarray/core/dataarray.py",
+    "lib/python3.13/site-packages/xarray/core/dataset.py",
+    "lib/python3.13/site-packages/xarray/core/dataset_utils.py",
+    "lib/python3.13/site-packages/xarray/core/dataset_variables.py",
+    "lib/python3.13/site-packages/xarray/core/datatree.py",
+    "lib/python3.13/site-packages/xarray/core/datatree_mapping.py",
+    "lib/python3.13/site-packages/xarray/core/datatree_render.py",
+    "lib/python3.13/site-packages/xarray/core/dtypes.py",
+    "lib/python3.13/site-packages/xarray/core/duck_array_ops.py",
+    "lib/python3.13/site-packages/xarray/core/eval.py",
+    "lib/python3.13/site-packages/xarray/core/extension_array.py",
+    "lib/python3.13/site-packages/xarray/core/extensions.py",
+    "lib/python3.13/site-packages/xarray/core/formatting.py",
+    "lib/python3.13/site-packages/xarray/core/formatting_html.py",
+    "lib/python3.13/site-packages/xarray/core/groupby.py",
+    "lib/python3.13/site-packages/xarray/core/indexes.py",
+    "lib/python3.13/site-packages/xarray/core/indexing.py",
+    "lib/python3.13/site-packages/xarray/core/missing.py",
+    "lib/python3.13/site-packages/xarray/core/nputils.py",
+    "lib/python3.13/site-packages/xarray/core/options.py",
+    "lib/python3.13/site-packages/xarray/core/parallel.py",
+    "lib/python3.13/site-packages/xarray/core/resample.py",
+    "lib/python3.13/site-packages/xarray/core/resample_cftime.py",
+    "lib/python3.13/site-packages/xarray/core/treenode.py",
+    "lib/python3.13/site-packages/xarray/core/types.py",
+    "lib/python3.13/site-packages/xarray/core/utils.py",
+    "lib/python3.13/site-packages/xarray/core/variable.py",
+    "lib/python3.13/site-packages/xarray/groupers.py",
+    "lib/python3.13/site-packages/xarray/indexes/__init__.py",
+    "lib/python3.13/site-packages/xarray/indexes/nd_point_index.py",
+    "lib/python3.13/site-packages/xarray/indexes/range_index.py",
+    "lib/python3.13/site-packages/xarray/namedarray/__init__.py",
+    "lib/python3.13/site-packages/xarray/namedarray/_aggregations.py",
+    "lib/python3.13/site-packages/xarray/namedarray/_array_api.py",
+    "lib/python3.13/site-packages/xarray/namedarray/_typing.py",
+    "lib/python3.13/site-packages/xarray/namedarray/core.py",
+    "lib/python3.13/site-packages/xarray/namedarray/daskmanager.py",
+    "lib/python3.13/site-packages/xarray/namedarray/parallelcompat.py",
+    "lib/python3.13/site-packages/xarray/namedarray/pycompat.py",
+    "lib/python3.13/site-packages/xarray/namedarray/utils.py",
+    "lib/python3.13/site-packages/xarray/plot/__init__.py",
+    "lib/python3.13/site-packages/xarray/plot/accessor.py",
+    "lib/python3.13/site-packages/xarray/plot/dataarray_plot.py",
+    "lib/python3.13/site-packages/xarray/plot/dataset_plot.py",
+    "lib/python3.13/site-packages/xarray/plot/facetgrid.py",
+    "lib/python3.13/site-packages/xarray/plot/utils.py",
+    "lib/python3.13/site-packages/xarray/py.typed",
+    "lib/python3.13/site-packages/xarray/static/__init__.py",
+    "lib/python3.13/site-packages/xarray/static/css/__init__.py",
+    "lib/python3.13/site-packages/xarray/static/css/style.css",
+    "lib/python3.13/site-packages/xarray/static/html/__init__.py",
+    "lib/python3.13/site-packages/xarray/static/html/icons-svg-inline.html",
+    "lib/python3.13/site-packages/xarray/structure/__init__.py",
+    "lib/python3.13/site-packages/xarray/structure/alignment.py",
+    "lib/python3.13/site-packages/xarray/structure/chunks.py",
+    "lib/python3.13/site-packages/xarray/structure/combine.py",
+    "lib/python3.13/site-packages/xarray/structure/concat.py",
+    "lib/python3.13/site-packages/xarray/structure/merge.py",
+    "lib/python3.13/site-packages/xarray/testing/__init__.py",
+    "lib/python3.13/site-packages/xarray/testing/assertions.py",
+    "lib/python3.13/site-packages/xarray/testing/strategies.py",
+    "lib/python3.13/site-packages/xarray/tests/AGENTS.md",
+    "lib/python3.13/site-packages/xarray/tests/CLAUDE.md",
+    "lib/python3.13/site-packages/xarray/tests/__init__.py",
+    "lib/python3.13/site-packages/xarray/tests/arrays.py",
+    "lib/python3.13/site-packages/xarray/tests/backends/__init__.py",
+    "lib/python3.13/site-packages/xarray/tests/backends/base.py",
+    "lib/python3.13/site-packages/xarray/tests/backends/test_api.py",
+    "lib/python3.13/site-packages/xarray/tests/backends/test_chunks.py",
+    "lib/python3.13/site-packages/xarray/tests/backends/test_common.py",
+    "lib/python3.13/site-packages/xarray/tests/backends/test_datatree.py",
+    "lib/python3.13/site-packages/xarray/tests/backends/test_file_manager.py",
+    "lib/python3.13/site-packages/xarray/tests/backends/test_h5netcdf.py",
+    "lib/python3.13/site-packages/xarray/tests/backends/test_locks.py",
+    "lib/python3.13/site-packages/xarray/tests/backends/test_lru_cache.py",
+    "lib/python3.13/site-packages/xarray/tests/backends/test_netCDF4.py",
+    "lib/python3.13/site-packages/xarray/tests/backends/test_plugins.py",
+    "lib/python3.13/site-packages/xarray/tests/backends/test_pydap.py",
+    "lib/python3.13/site-packages/xarray/tests/backends/test_scipy.py",
+    "lib/python3.13/site-packages/xarray/tests/backends/test_zarr.py",
+    "lib/python3.13/site-packages/xarray/tests/conftest.py",
+    "lib/python3.13/site-packages/xarray/tests/data/bears.nc",
+    "lib/python3.13/site-packages/xarray/tests/data/example.grib",
+    "lib/python3.13/site-packages/xarray/tests/data/example.ict",
+    "lib/python3.13/site-packages/xarray/tests/data/example.uamiv",
+    "lib/python3.13/site-packages/xarray/tests/data/example_1.nc",
+    "lib/python3.13/site-packages/xarray/tests/data/example_1.nc.gz",
+    "lib/python3.13/site-packages/xarray/tests/indexes.py",
+    "lib/python3.13/site-packages/xarray/tests/namespace.py",
+    "lib/python3.13/site-packages/xarray/tests/test_accessor_dt.py",
+    "lib/python3.13/site-packages/xarray/tests/test_accessor_str.py",
+    "lib/python3.13/site-packages/xarray/tests/test_accessors.py",
+    "lib/python3.13/site-packages/xarray/tests/test_accessors_typing.yml",
+    "lib/python3.13/site-packages/xarray/tests/test_array_api.py",
+    "lib/python3.13/site-packages/xarray/tests/test_array_ufunc_typing.yml",
+    "lib/python3.13/site-packages/xarray/tests/test_assertions.py",
+    "lib/python3.13/site-packages/xarray/tests/test_backends_typing.yml",
+    "lib/python3.13/site-packages/xarray/tests/test_calendar_ops.py",
+    "lib/python3.13/site-packages/xarray/tests/test_cftime_offsets.py",
+    "lib/python3.13/site-packages/xarray/tests/test_cftimeindex.py",
+    "lib/python3.13/site-packages/xarray/tests/test_cftimeindex_resample.py",
+    "lib/python3.13/site-packages/xarray/tests/test_coarsen.py",
+    "lib/python3.13/site-packages/xarray/tests/test_coding.py",
+    "lib/python3.13/site-packages/xarray/tests/test_coding_strings.py",
+    "lib/python3.13/site-packages/xarray/tests/test_coding_times.py",
+    "lib/python3.13/site-packages/xarray/tests/test_combine.py",
+    "lib/python3.13/site-packages/xarray/tests/test_computation.py",
+    "lib/python3.13/site-packages/xarray/tests/test_concat.py",
+    "lib/python3.13/site-packages/xarray/tests/test_conventions.py",
+    "lib/python3.13/site-packages/xarray/tests/test_coordinate_transform.py",
+    "lib/python3.13/site-packages/xarray/tests/test_coordinates.py",
+    "lib/python3.13/site-packages/xarray/tests/test_cupy.py",
+    "lib/python3.13/site-packages/xarray/tests/test_dask.py",
+    "lib/python3.13/site-packages/xarray/tests/test_dask_expr_protocol.py",
+    "lib/python3.13/site-packages/xarray/tests/test_dataarray.py",
+    "lib/python3.13/site-packages/xarray/tests/test_dataarray_typing.yml",
+    "lib/python3.13/site-packages/xarray/tests/test_dataset.py",
+    "lib/python3.13/site-packages/xarray/tests/test_dataset_typing.yml",
+    "lib/python3.13/site-packages/xarray/tests/test_datatree.py",
+    "lib/python3.13/site-packages/xarray/tests/test_datatree_mapping.py",
+    "lib/python3.13/site-packages/xarray/tests/test_datatree_typing.yml",
+    "lib/python3.13/site-packages/xarray/tests/test_deprecation_helpers.py",
+    "lib/python3.13/site-packages/xarray/tests/test_distributed.py",
+    "lib/python3.13/site-packages/xarray/tests/test_dtypes.py",
+    "lib/python3.13/site-packages/xarray/tests/test_duck_array_ops.py",
+    "lib/python3.13/site-packages/xarray/tests/test_duck_array_wrapping.py",
+    "lib/python3.13/site-packages/xarray/tests/test_error_messages.py",
+    "lib/python3.13/site-packages/xarray/tests/test_eval.py",
+    "lib/python3.13/site-packages/xarray/tests/test_extensions.py",
+    "lib/python3.13/site-packages/xarray/tests/test_formatting.py",
+    "lib/python3.13/site-packages/xarray/tests/test_formatting_html.py",
+    "lib/python3.13/site-packages/xarray/tests/test_groupby.py",
+    "lib/python3.13/site-packages/xarray/tests/test_hashable.py",
+    "lib/python3.13/site-packages/xarray/tests/test_indexes.py",
+    "lib/python3.13/site-packages/xarray/tests/test_indexing.py",
+    "lib/python3.13/site-packages/xarray/tests/test_interp.py",
+    "lib/python3.13/site-packages/xarray/tests/test_merge.py",
+    "lib/python3.13/site-packages/xarray/tests/test_missing.py",
+    "lib/python3.13/site-packages/xarray/tests/test_namedarray.py",
+    "lib/python3.13/site-packages/xarray/tests/test_namedarray_typing.yml",
+    "lib/python3.13/site-packages/xarray/tests/test_nd_point_index.py",
+    "lib/python3.13/site-packages/xarray/tests/test_nputils.py",
+    "lib/python3.13/site-packages/xarray/tests/test_options.py",
+    "lib/python3.13/site-packages/xarray/tests/test_pandas_to_xarray.py",
+    "lib/python3.13/site-packages/xarray/tests/test_parallelcompat.py",
+    "lib/python3.13/site-packages/xarray/tests/test_plot.py",
+    "lib/python3.13/site-packages/xarray/tests/test_print_versions.py",
+    "lib/python3.13/site-packages/xarray/tests/test_range_index.py",
+    "lib/python3.13/site-packages/xarray/tests/test_rolling.py",
+    "lib/python3.13/site-packages/xarray/tests/test_sparse.py",
+    "lib/python3.13/site-packages/xarray/tests/test_strategies.py",
+    "lib/python3.13/site-packages/xarray/tests/test_treenode.py",
+    "lib/python3.13/site-packages/xarray/tests/test_tutorial.py",
+    "lib/python3.13/site-packages/xarray/tests/test_typed_ops.py",
+    "lib/python3.13/site-packages/xarray/tests/test_typed_ops_typing.yml",
+    "lib/python3.13/site-packages/xarray/tests/test_ufuncs.py",
+    "lib/python3.13/site-packages/xarray/tests/test_units.py",
+    "lib/python3.13/site-packages/xarray/tests/test_utils.py",
+    "lib/python3.13/site-packages/xarray/tests/test_variable.py",
+    "lib/python3.13/site-packages/xarray/tests/test_variable_typing.yml",
+    "lib/python3.13/site-packages/xarray/tests/test_weighted.py",
+    "lib/python3.13/site-packages/xarray/tutorial.py",
+    "lib/python3.13/site-packages/xarray/typing.py",
+    "lib/python3.13/site-packages/xarray/ufuncs.py",
+    "lib/python3.13/site-packages/xarray/util/__init__.py",
+    "lib/python3.13/site-packages/xarray/util/_report.py",
+    "lib/python3.13/site-packages/xarray/util/deprecation_helpers.py",
+    "lib/python3.13/site-packages/xarray/util/generate_aggregations.py",
+    "lib/python3.13/site-packages/xarray/util/generate_ops.py",
+    "lib/python3.13/site-packages/xarray/util/print_versions.py",
+    "lib/python3.13/site-packages/xarray-2026.12.0.dist-info/INSTALLER",
+    "lib/python3.13/site-packages/xarray-2026.12.0.dist-info/METADATA",
+    "lib/python3.13/site-packages/xarray-2026.12.0.dist-info/RECORD",
+    "lib/python3.13/site-packages/xarray-2026.12.0.dist-info/REQUESTED",
+    "lib/python3.13/site-packages/xarray-2026.12.0.dist-info/WHEEL",
+    "lib/python3.13/site-packages/xarray-2026.12.0.dist-info/direct_url.json",
+    "lib/python3.13/site-packages/xarray-2026.12.0.dist-info/entry_points.txt",
+    "lib/python3.13/site-packages/xarray-2026.12.0.dist-info/licenses/LICENSE",
+    "lib/python3.13/site-packages/xarray-2026.12.0.dist-info/top_level.txt",
+    "lib/python3.13/site-packages/xarray/__pycache__/__init__.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/__pycache__/accessors.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/backends/__pycache__/__init__.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/backends/__pycache__/api.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/backends/__pycache__/chunks.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/backends/__pycache__/common.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/backends/__pycache__/file_manager.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/backends/__pycache__/h5netcdf_.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/backends/__pycache__/locks.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/backends/__pycache__/lru_cache.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/backends/__pycache__/memory.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/backends/__pycache__/netCDF4_.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/backends/__pycache__/netcdf3.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/backends/__pycache__/plugins.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/backends/__pycache__/pydap_.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/backends/__pycache__/scipy_.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/backends/__pycache__/store.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/backends/__pycache__/writers.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/backends/__pycache__/zarr.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/__pycache__/coders.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/coding/__pycache__/__init__.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/coding/__pycache__/calendar_ops.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/coding/__pycache__/cftime_offsets.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/coding/__pycache__/cftimeindex.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/coding/__pycache__/common.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/coding/__pycache__/frequencies.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/coding/__pycache__/strings.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/coding/__pycache__/times.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/coding/__pycache__/variables.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/compat/__pycache__/__init__.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/compat/__pycache__/array_api_compat.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/compat/__pycache__/dask_array_compat.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/compat/__pycache__/dask_array_ops.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/compat/__pycache__/pdcompat.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/compat/__pycache__/toolzcompat.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/computation/__pycache__/__init__.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/computation/__pycache__/apply_ufunc.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/computation/__pycache__/arithmetic.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/computation/__pycache__/computation.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/computation/__pycache__/fit.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/computation/__pycache__/nanops.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/computation/__pycache__/ops.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/computation/__pycache__/rolling.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/computation/__pycache__/rolling_exp.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/computation/__pycache__/weighted.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/__pycache__/conventions.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/__pycache__/convert.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/core/__pycache__/__init__.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/core/__pycache__/_aggregations.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/core/__pycache__/_typed_ops.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/core/__pycache__/accessor_dt.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/core/__pycache__/accessor_str.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/core/__pycache__/common.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/core/__pycache__/coordinate_transform.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/core/__pycache__/coordinates.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/core/__pycache__/dask_array_expr.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/core/__pycache__/dataarray.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/core/__pycache__/dataset.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/core/__pycache__/dataset_utils.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/core/__pycache__/dataset_variables.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/core/__pycache__/datatree.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/core/__pycache__/datatree_mapping.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/core/__pycache__/datatree_render.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/core/__pycache__/dtypes.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/core/__pycache__/duck_array_ops.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/core/__pycache__/eval.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/core/__pycache__/extension_array.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/core/__pycache__/extensions.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/core/__pycache__/formatting.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/core/__pycache__/formatting_html.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/core/__pycache__/groupby.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/core/__pycache__/indexes.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/core/__pycache__/indexing.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/core/__pycache__/missing.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/core/__pycache__/nputils.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/core/__pycache__/options.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/core/__pycache__/parallel.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/core/__pycache__/resample.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/core/__pycache__/resample_cftime.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/core/__pycache__/treenode.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/core/__pycache__/types.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/core/__pycache__/utils.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/core/__pycache__/variable.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/__pycache__/groupers.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/indexes/__pycache__/__init__.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/indexes/__pycache__/nd_point_index.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/indexes/__pycache__/range_index.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/namedarray/__pycache__/__init__.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/namedarray/__pycache__/_aggregations.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/namedarray/__pycache__/_array_api.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/namedarray/__pycache__/_typing.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/namedarray/__pycache__/core.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/namedarray/__pycache__/daskmanager.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/namedarray/__pycache__/parallelcompat.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/namedarray/__pycache__/pycompat.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/namedarray/__pycache__/utils.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/plot/__pycache__/__init__.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/plot/__pycache__/accessor.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/plot/__pycache__/dataarray_plot.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/plot/__pycache__/dataset_plot.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/plot/__pycache__/facetgrid.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/plot/__pycache__/utils.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/static/__pycache__/__init__.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/static/css/__pycache__/__init__.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/static/html/__pycache__/__init__.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/structure/__pycache__/__init__.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/structure/__pycache__/alignment.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/structure/__pycache__/chunks.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/structure/__pycache__/combine.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/structure/__pycache__/concat.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/structure/__pycache__/merge.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/testing/__pycache__/__init__.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/testing/__pycache__/assertions.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/testing/__pycache__/strategies.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/tests/__pycache__/__init__.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/tests/__pycache__/arrays.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/tests/backends/__pycache__/__init__.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/tests/backends/__pycache__/base.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/tests/backends/__pycache__/test_api.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/tests/backends/__pycache__/test_chunks.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/tests/backends/__pycache__/test_common.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/tests/backends/__pycache__/test_datatree.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/tests/backends/__pycache__/test_file_manager.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/tests/backends/__pycache__/test_h5netcdf.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/tests/backends/__pycache__/test_locks.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/tests/backends/__pycache__/test_lru_cache.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/tests/backends/__pycache__/test_netCDF4.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/tests/backends/__pycache__/test_plugins.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/tests/backends/__pycache__/test_pydap.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/tests/backends/__pycache__/test_scipy.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/tests/backends/__pycache__/test_zarr.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/tests/__pycache__/conftest.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/tests/__pycache__/indexes.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/tests/__pycache__/namespace.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/tests/__pycache__/test_accessor_dt.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/tests/__pycache__/test_accessor_str.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/tests/__pycache__/test_accessors.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/tests/__pycache__/test_array_api.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/tests/__pycache__/test_assertions.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/tests/__pycache__/test_calendar_ops.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/tests/__pycache__/test_cftime_offsets.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/tests/__pycache__/test_cftimeindex.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/tests/__pycache__/test_cftimeindex_resample.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/tests/__pycache__/test_coarsen.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/tests/__pycache__/test_coding.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/tests/__pycache__/test_coding_strings.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/tests/__pycache__/test_coding_times.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/tests/__pycache__/test_combine.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/tests/__pycache__/test_computation.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/tests/__pycache__/test_concat.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/tests/__pycache__/test_conventions.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/tests/__pycache__/test_coordinate_transform.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/tests/__pycache__/test_coordinates.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/tests/__pycache__/test_cupy.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/tests/__pycache__/test_dask.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/tests/__pycache__/test_dask_expr_protocol.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/tests/__pycache__/test_dataarray.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/tests/__pycache__/test_dataset.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/tests/__pycache__/test_datatree.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/tests/__pycache__/test_datatree_mapping.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/tests/__pycache__/test_deprecation_helpers.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/tests/__pycache__/test_distributed.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/tests/__pycache__/test_dtypes.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/tests/__pycache__/test_duck_array_ops.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/tests/__pycache__/test_duck_array_wrapping.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/tests/__pycache__/test_error_messages.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/tests/__pycache__/test_eval.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/tests/__pycache__/test_extensions.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/tests/__pycache__/test_formatting.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/tests/__pycache__/test_formatting_html.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/tests/__pycache__/test_groupby.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/tests/__pycache__/test_hashable.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/tests/__pycache__/test_indexes.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/tests/__pycache__/test_indexing.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/tests/__pycache__/test_interp.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/tests/__pycache__/test_merge.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/tests/__pycache__/test_missing.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/tests/__pycache__/test_namedarray.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/tests/__pycache__/test_nd_point_index.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/tests/__pycache__/test_nputils.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/tests/__pycache__/test_options.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/tests/__pycache__/test_pandas_to_xarray.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/tests/__pycache__/test_parallelcompat.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/tests/__pycache__/test_plot.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/tests/__pycache__/test_print_versions.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/tests/__pycache__/test_range_index.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/tests/__pycache__/test_rolling.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/tests/__pycache__/test_sparse.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/tests/__pycache__/test_strategies.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/tests/__pycache__/test_treenode.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/tests/__pycache__/test_tutorial.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/tests/__pycache__/test_typed_ops.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/tests/__pycache__/test_ufuncs.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/tests/__pycache__/test_units.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/tests/__pycache__/test_utils.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/tests/__pycache__/test_variable.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/tests/__pycache__/test_weighted.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/__pycache__/tutorial.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/__pycache__/typing.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/__pycache__/ufuncs.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/util/__pycache__/__init__.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/util/__pycache__/_report.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/util/__pycache__/deprecation_helpers.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/util/__pycache__/generate_aggregations.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/util/__pycache__/generate_ops.cpython-313.pyc",
+    "lib/python3.13/site-packages/xarray/util/__pycache__/print_versions.cpython-313.pyc"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "site-packages/xarray/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "d5b579cd4f4e20f4668f792947522c88c98fb059890c2c520da319e1c2707c09",
+        "size_in_bytes": 3895,
+        "sha256_in_prefix": "d5b579cd4f4e20f4668f792947522c88c98fb059890c2c520da319e1c2707c09"
+      },
+      {
+        "_path": "site-packages/xarray/accessors.py",
+        "path_type": "hardlink",
+        "sha256": "5f9f76f5e01c37a42ea7d999927cb584d5c60a50c115fa78c161696a957323b4",
+        "size_in_bytes": 3310,
+        "sha256_in_prefix": "5f9f76f5e01c37a42ea7d999927cb584d5c60a50c115fa78c161696a957323b4"
+      },
+      {
+        "_path": "site-packages/xarray/backends/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "5e0764d5377f1e61df1741486d806a64e139f60c3def583feec6d9f281f50d1e",
+        "size_in_bytes": 1468,
+        "sha256_in_prefix": "5e0764d5377f1e61df1741486d806a64e139f60c3def583feec6d9f281f50d1e"
+      },
+      {
+        "_path": "site-packages/xarray/backends/api.py",
+        "path_type": "hardlink",
+        "sha256": "b8a959a6cdf8114b3aa64646d041604ded8557cb558f02f73520837d70cb9525",
+        "size_in_bytes": 82186,
+        "sha256_in_prefix": "b8a959a6cdf8114b3aa64646d041604ded8557cb558f02f73520837d70cb9525"
+      },
+      {
+        "_path": "site-packages/xarray/backends/chunks.py",
+        "path_type": "hardlink",
+        "sha256": "8194057767173632a6917a60ecebc2a951f53f460441dfafc0aae102a9527e7f",
+        "size_in_bytes": 11411,
+        "sha256_in_prefix": "8194057767173632a6917a60ecebc2a951f53f460441dfafc0aae102a9527e7f"
+      },
+      {
+        "_path": "site-packages/xarray/backends/common.py",
+        "path_type": "hardlink",
+        "sha256": "7eb14eada5b462d1fdae713e7694aeca7a1f6cc91e2dba81d3cf5943c5b778fb",
+        "size_in_bytes": 29085,
+        "sha256_in_prefix": "7eb14eada5b462d1fdae713e7694aeca7a1f6cc91e2dba81d3cf5943c5b778fb"
+      },
+      {
+        "_path": "site-packages/xarray/backends/file_manager.py",
+        "path_type": "hardlink",
+        "sha256": "0784f3da5116e62787c0a60c20624cfee76f27da9171acd236a97ea6e99a3fc9",
+        "size_in_bytes": 23750,
+        "sha256_in_prefix": "0784f3da5116e62787c0a60c20624cfee76f27da9171acd236a97ea6e99a3fc9"
+      },
+      {
+        "_path": "site-packages/xarray/backends/h5netcdf_.py",
+        "path_type": "hardlink",
+        "sha256": "5fe319d2a83db4a4b22b540408e118580448686c55678ea245d430b72218468f",
+        "size_in_bytes": 25099,
+        "sha256_in_prefix": "5fe319d2a83db4a4b22b540408e118580448686c55678ea245d430b72218468f"
+      },
+      {
+        "_path": "site-packages/xarray/backends/locks.py",
+        "path_type": "hardlink",
+        "sha256": "80d95418c0d5b8edf21addbf5a8b77fd9c906ca3daebe45259e42c2034ff924f",
+        "size_in_bytes": 15760,
+        "sha256_in_prefix": "80d95418c0d5b8edf21addbf5a8b77fd9c906ca3daebe45259e42c2034ff924f"
+      },
+      {
+        "_path": "site-packages/xarray/backends/lru_cache.py",
+        "path_type": "hardlink",
+        "sha256": "c8e53420d6260cf010bf0644b01cdc980c76af3ada6e6af1950363c2e3899b77",
+        "size_in_bytes": 3683,
+        "sha256_in_prefix": "c8e53420d6260cf010bf0644b01cdc980c76af3ada6e6af1950363c2e3899b77"
+      },
+      {
+        "_path": "site-packages/xarray/backends/memory.py",
+        "path_type": "hardlink",
+        "sha256": "79630104a6e5c4433eb67de48e6b6f80a275c734f943b63c2b175dc19fe34ece",
+        "size_in_bytes": 1635,
+        "sha256_in_prefix": "79630104a6e5c4433eb67de48e6b6f80a275c734f943b63c2b175dc19fe34ece"
+      },
+      {
+        "_path": "site-packages/xarray/backends/netCDF4_.py",
+        "path_type": "hardlink",
+        "sha256": "6d9dcfc865bcfc9a773c8d64d1f55cce7c8adeca418f74d4c19608b05fcc13cf",
+        "size_in_bytes": 36549,
+        "sha256_in_prefix": "6d9dcfc865bcfc9a773c8d64d1f55cce7c8adeca418f74d4c19608b05fcc13cf"
+      },
+      {
+        "_path": "site-packages/xarray/backends/netcdf3.py",
+        "path_type": "hardlink",
+        "sha256": "cb8bfc439c5acfbfd4572c91cc34cd44b297d70a0f1ed449a67e53887f334172",
+        "size_in_bytes": 5780,
+        "sha256_in_prefix": "cb8bfc439c5acfbfd4572c91cc34cd44b297d70a0f1ed449a67e53887f334172"
+      },
+      {
+        "_path": "site-packages/xarray/backends/plugins.py",
+        "path_type": "hardlink",
+        "sha256": "fc07f8f865d81bee6fe11948d27f05541b04d4f133fd2bb025b6b6009200c548",
+        "size_in_bytes": 12902,
+        "sha256_in_prefix": "fc07f8f865d81bee6fe11948d27f05541b04d4f133fd2bb025b6b6009200c548"
+      },
+      {
+        "_path": "site-packages/xarray/backends/pydap_.py",
+        "path_type": "hardlink",
+        "sha256": "b4f6163fda152d706e2cf7bd5470742780bc9b4b9356756caabccdbcfbf65dfb",
+        "size_in_bytes": 14384,
+        "sha256_in_prefix": "b4f6163fda152d706e2cf7bd5470742780bc9b4b9356756caabccdbcfbf65dfb"
+      },
+      {
+        "_path": "site-packages/xarray/backends/scipy_.py",
+        "path_type": "hardlink",
+        "sha256": "dc7d2be638bc13d57bf643f6190266a8e09c012f82e418cbb3ac455bd32acf20",
+        "size_in_bytes": 18352,
+        "sha256_in_prefix": "dc7d2be638bc13d57bf643f6190266a8e09c012f82e418cbb3ac455bd32acf20"
+      },
+      {
+        "_path": "site-packages/xarray/backends/store.py",
+        "path_type": "hardlink",
+        "sha256": "07ddbdbbfa3e8a6324efbae778da26a1ebb92740634f6b2bc7e1e8650a52a92f",
+        "size_in_bytes": 2342,
+        "sha256_in_prefix": "07ddbdbbfa3e8a6324efbae778da26a1ebb92740634f6b2bc7e1e8650a52a92f"
+      },
+      {
+        "_path": "site-packages/xarray/backends/writers.py",
+        "path_type": "hardlink",
+        "sha256": "7fa810fc11c9541e57af0ea0a600423c76f002e0ea2ad415769f6244575794f5",
+        "size_in_bytes": 33848,
+        "sha256_in_prefix": "7fa810fc11c9541e57af0ea0a600423c76f002e0ea2ad415769f6244575794f5"
+      },
+      {
+        "_path": "site-packages/xarray/backends/zarr.py",
+        "path_type": "hardlink",
+        "sha256": "42c0b0decec5a1338913759e338727e74cdef9e4d1193fe8d1ad6a2203e98d05",
+        "size_in_bytes": 78967,
+        "sha256_in_prefix": "42c0b0decec5a1338913759e338727e74cdef9e4d1193fe8d1ad6a2203e98d05"
+      },
+      {
+        "_path": "site-packages/xarray/coders.py",
+        "path_type": "hardlink",
+        "sha256": "ab9767acd1e20479a4d63da9b4c860d6969fce8f5c042098f3a47bad89016b77",
+        "size_in_bytes": 188,
+        "sha256_in_prefix": "ab9767acd1e20479a4d63da9b4c860d6969fce8f5c042098f3a47bad89016b77"
+      },
+      {
+        "_path": "site-packages/xarray/coding/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "site-packages/xarray/coding/calendar_ops.py",
+        "path_type": "hardlink",
+        "sha256": "c08536d7977b4fb4f0f8e7b7d867036963af92a01923ad59a2283cb20a229b9c",
+        "size_in_bytes": 16341,
+        "sha256_in_prefix": "c08536d7977b4fb4f0f8e7b7d867036963af92a01923ad59a2283cb20a229b9c"
+      },
+      {
+        "_path": "site-packages/xarray/coding/cftime_offsets.py",
+        "path_type": "hardlink",
+        "sha256": "30597286cae5926a4e99d93b8995e7ed1204215d1066c8a1a84ca696deec36f5",
+        "size_in_bytes": 60482,
+        "sha256_in_prefix": "30597286cae5926a4e99d93b8995e7ed1204215d1066c8a1a84ca696deec36f5"
+      },
+      {
+        "_path": "site-packages/xarray/coding/cftimeindex.py",
+        "path_type": "hardlink",
+        "sha256": "c20aacd095361e0648db77dbff7303f3073cc65a1da7a548c793e1035c5f0d68",
+        "size_in_bytes": 32118,
+        "sha256_in_prefix": "c20aacd095361e0648db77dbff7303f3073cc65a1da7a548c793e1035c5f0d68"
+      },
+      {
+        "_path": "site-packages/xarray/coding/common.py",
+        "path_type": "hardlink",
+        "sha256": "ac2f62b67b17a5367094c043cf70f3dd5e9a390eac5967597bf511a85c3f4b09",
+        "size_in_bytes": 5167,
+        "sha256_in_prefix": "ac2f62b67b17a5367094c043cf70f3dd5e9a390eac5967597bf511a85c3f4b09"
+      },
+      {
+        "_path": "site-packages/xarray/coding/frequencies.py",
+        "path_type": "hardlink",
+        "sha256": "459d4426171c1ddab3f2321d07f64604107ded9ba5fc7d2a7c06c0f1ffac95ae",
+        "size_in_bytes": 10337,
+        "sha256_in_prefix": "459d4426171c1ddab3f2321d07f64604107ded9ba5fc7d2a7c06c0f1ffac95ae"
+      },
+      {
+        "_path": "site-packages/xarray/coding/strings.py",
+        "path_type": "hardlink",
+        "sha256": "ad85e5a2cb8273b48b12a021e66b57a48dbe8c1fa5b34b5cd5e8f4a87b3dab32",
+        "size_in_bytes": 10899,
+        "sha256_in_prefix": "ad85e5a2cb8273b48b12a021e66b57a48dbe8c1fa5b34b5cd5e8f4a87b3dab32"
+      },
+      {
+        "_path": "site-packages/xarray/coding/times.py",
+        "path_type": "hardlink",
+        "sha256": "49e53c27d65bf2aeab2334671943ace327273e2b1a9f75612a34c60b73944031",
+        "size_in_bytes": 66408,
+        "sha256_in_prefix": "49e53c27d65bf2aeab2334671943ace327273e2b1a9f75612a34c60b73944031"
+      },
+      {
+        "_path": "site-packages/xarray/coding/variables.py",
+        "path_type": "hardlink",
+        "sha256": "678e38bdb6273b7d690a70285400c759ef0ab0b0ddd23ef261f248c974ee4a42",
+        "size_in_bytes": 27969,
+        "sha256_in_prefix": "678e38bdb6273b7d690a70285400c759ef0ab0b0ddd23ef261f248c974ee4a42"
+      },
+      {
+        "_path": "site-packages/xarray/compat/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "site-packages/xarray/compat/array_api_compat.py",
+        "path_type": "hardlink",
+        "sha256": "a98d3984a75a035c7d7235a2011faac0033aab4239956d6768a74d32aa883902",
+        "size_in_bytes": 2551,
+        "sha256_in_prefix": "a98d3984a75a035c7d7235a2011faac0033aab4239956d6768a74d32aa883902"
+      },
+      {
+        "_path": "site-packages/xarray/compat/dask_array_compat.py",
+        "path_type": "hardlink",
+        "sha256": "16e39a14d9e196461a33ef69f16ddb13666d9b1890d14ef0b6f2027ac4214496",
+        "size_in_bytes": 1647,
+        "sha256_in_prefix": "16e39a14d9e196461a33ef69f16ddb13666d9b1890d14ef0b6f2027ac4214496"
+      },
+      {
+        "_path": "site-packages/xarray/compat/dask_array_ops.py",
+        "path_type": "hardlink",
+        "sha256": "7897261e6b18eb5102c83f78c90fd1cd6bc5f96e2b1e94627bfdc076be47457a",
+        "size_in_bytes": 5673,
+        "sha256_in_prefix": "7897261e6b18eb5102c83f78c90fd1cd6bc5f96e2b1e94627bfdc076be47457a"
+      },
+      {
+        "_path": "site-packages/xarray/compat/pdcompat.py",
+        "path_type": "hardlink",
+        "sha256": "dafdc57386fd0283ba1c91c182cbda4e8d8594b78f93f292ba4429efcafcf800",
+        "size_in_bytes": 3505,
+        "sha256_in_prefix": "dafdc57386fd0283ba1c91c182cbda4e8d8594b78f93f292ba4429efcafcf800"
+      },
+      {
+        "_path": "site-packages/xarray/compat/toolzcompat.py",
+        "path_type": "hardlink",
+        "sha256": "92b126fc4c9a6035b58ca5c2ab50be7b0883010af024627a7d0b8544e00ebee2",
+        "size_in_bytes": 2326,
+        "sha256_in_prefix": "92b126fc4c9a6035b58ca5c2ab50be7b0883010af024627a7d0b8544e00ebee2"
+      },
+      {
+        "_path": "site-packages/xarray/computation/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "site-packages/xarray/computation/apply_ufunc.py",
+        "path_type": "hardlink",
+        "sha256": "0cc2de806f2d2f2b8754b85a33f13334e30eab1a99de5f49e310938a210e80bf",
+        "size_in_bytes": 57278,
+        "sha256_in_prefix": "0cc2de806f2d2f2b8754b85a33f13334e30eab1a99de5f49e310938a210e80bf"
+      },
+      {
+        "_path": "site-packages/xarray/computation/arithmetic.py",
+        "path_type": "hardlink",
+        "sha256": "a620fd8123710d7e8291a05091d57a53c174a78e2951c88132d01afecc4b4617",
+        "size_in_bytes": 9375,
+        "sha256_in_prefix": "a620fd8123710d7e8291a05091d57a53c174a78e2951c88132d01afecc4b4617"
+      },
+      {
+        "_path": "site-packages/xarray/computation/computation.py",
+        "path_type": "hardlink",
+        "sha256": "94253a8e527a64810294e6c08822ba57005811814944d0b04ac31dc7420aa81d",
+        "size_in_bytes": 35987,
+        "sha256_in_prefix": "94253a8e527a64810294e6c08822ba57005811814944d0b04ac31dc7420aa81d"
+      },
+      {
+        "_path": "site-packages/xarray/computation/fit.py",
+        "path_type": "hardlink",
+        "sha256": "1e5da770374c527e8236ffd0e16e66f2b4e729dce35472f17ec23f7d2f2c4861",
+        "size_in_bytes": 19750,
+        "sha256_in_prefix": "1e5da770374c527e8236ffd0e16e66f2b4e729dce35472f17ec23f7d2f2c4861"
+      },
+      {
+        "_path": "site-packages/xarray/computation/nanops.py",
+        "path_type": "hardlink",
+        "sha256": "fe4ccf07f00f3e7af76a47c9abe10aa9ad9e49b253d5f4e5e44930d2dab5e756",
+        "size_in_bytes": 6024,
+        "sha256_in_prefix": "fe4ccf07f00f3e7af76a47c9abe10aa9ad9e49b253d5f4e5e44930d2dab5e756"
+      },
+      {
+        "_path": "site-packages/xarray/computation/ops.py",
+        "path_type": "hardlink",
+        "sha256": "6066cabf7f52d908377cb8de927cbdd27ba8a5f22993e2ec869464c21b891be9",
+        "size_in_bytes": 6337,
+        "sha256_in_prefix": "6066cabf7f52d908377cb8de927cbdd27ba8a5f22993e2ec869464c21b891be9"
+      },
+      {
+        "_path": "site-packages/xarray/computation/rolling.py",
+        "path_type": "hardlink",
+        "sha256": "55cfadb5827ff6cf229fd0f9255e7e339355e657edcdd78afe4c852869db6a5f",
+        "size_in_bytes": 55581,
+        "sha256_in_prefix": "55cfadb5827ff6cf229fd0f9255e7e339355e657edcdd78afe4c852869db6a5f"
+      },
+      {
+        "_path": "site-packages/xarray/computation/rolling_exp.py",
+        "path_type": "hardlink",
+        "sha256": "e53df37960102987320b118e3693702be292fab4ea29c036ced6d5dede9359ea",
+        "size_in_bytes": 9448,
+        "sha256_in_prefix": "e53df37960102987320b118e3693702be292fab4ea29c036ced6d5dede9359ea"
+      },
+      {
+        "_path": "site-packages/xarray/computation/weighted.py",
+        "path_type": "hardlink",
+        "sha256": "48032fd985f720bb32b886161e8bdd7c73a4f92c988b4c78c345c04a23861618",
+        "size_in_bytes": 22243,
+        "sha256_in_prefix": "48032fd985f720bb32b886161e8bdd7c73a4f92c988b4c78c345c04a23861618"
+      },
+      {
+        "_path": "site-packages/xarray/conventions.py",
+        "path_type": "hardlink",
+        "sha256": "2267522a4c5d37ce204989f4d4ac1c19887f283610678d6818e504d1b54fc962",
+        "size_in_bytes": 32926,
+        "sha256_in_prefix": "2267522a4c5d37ce204989f4d4ac1c19887f283610678d6818e504d1b54fc962"
+      },
+      {
+        "_path": "site-packages/xarray/convert.py",
+        "path_type": "hardlink",
+        "sha256": "ab1bf74955c307c2fac57f0a707d36083c1cc34f95d8b7b6453e15fe71734c94",
+        "size_in_bytes": 6649,
+        "sha256_in_prefix": "ab1bf74955c307c2fac57f0a707d36083c1cc34f95d8b7b6453e15fe71734c94"
+      },
+      {
+        "_path": "site-packages/xarray/core/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "site-packages/xarray/core/_aggregations.py",
+        "path_type": "hardlink",
+        "sha256": "9f917151d207a92fa13227c239428c61b4b40b7aff99953b72dd61aa01229cba",
+        "size_in_bytes": 352604,
+        "sha256_in_prefix": "9f917151d207a92fa13227c239428c61b4b40b7aff99953b72dd61aa01229cba"
+      },
+      {
+        "_path": "site-packages/xarray/core/_typed_ops.py",
+        "path_type": "hardlink",
+        "sha256": "6321b6e78072e72f05d5772a51b3e63573162b369acf1752200bfe9f53158a39",
+        "size_in_bytes": 57443,
+        "sha256_in_prefix": "6321b6e78072e72f05d5772a51b3e63573162b369acf1752200bfe9f53158a39"
+      },
+      {
+        "_path": "site-packages/xarray/core/accessor_dt.py",
+        "path_type": "hardlink",
+        "sha256": "5409561a55144abe6cae500dbc1a2034ab829b46588ca30abe3008da02f0b202",
+        "size_in_bytes": 24231,
+        "sha256_in_prefix": "5409561a55144abe6cae500dbc1a2034ab829b46588ca30abe3008da02f0b202"
+      },
+      {
+        "_path": "site-packages/xarray/core/accessor_str.py",
+        "path_type": "hardlink",
+        "sha256": "23e333251ccce2acc3b631807baa2bc7ecb7b30b255c353f6aa12a3862149a12",
+        "size_in_bytes": 103763,
+        "sha256_in_prefix": "23e333251ccce2acc3b631807baa2bc7ecb7b30b255c353f6aa12a3862149a12"
+      },
+      {
+        "_path": "site-packages/xarray/core/common.py",
+        "path_type": "hardlink",
+        "sha256": "166db81679d639c5cf640a2c95e2a0c0a395b913467983c989e7cee080bc5e5a",
+        "size_in_bytes": 74773,
+        "sha256_in_prefix": "166db81679d639c5cf640a2c95e2a0c0a395b913467983c989e7cee080bc5e5a"
+      },
+      {
+        "_path": "site-packages/xarray/core/coordinate_transform.py",
+        "path_type": "hardlink",
+        "sha256": "7d62554e0212a3023835cafd367c120ded4fd713a623a6e54da4545473480c8d",
+        "size_in_bytes": 3454,
+        "sha256_in_prefix": "7d62554e0212a3023835cafd367c120ded4fd713a623a6e54da4545473480c8d"
+      },
+      {
+        "_path": "site-packages/xarray/core/coordinates.py",
+        "path_type": "hardlink",
+        "sha256": "f41d1769378679d2da8bf14a4afd9d486b6b76b0bf48dcb6e04440c98c3464f8",
+        "size_in_bytes": 49169,
+        "sha256_in_prefix": "f41d1769378679d2da8bf14a4afd9d486b6b76b0bf48dcb6e04440c98c3464f8"
+      },
+      {
+        "_path": "site-packages/xarray/core/dask_array_expr.py",
+        "path_type": "hardlink",
+        "sha256": "08d7a74b06e7d9211abfbac7cc7956f0de54893090099858aca5edc33a02aeb8",
+        "size_in_bytes": 11008,
+        "sha256_in_prefix": "08d7a74b06e7d9211abfbac7cc7956f0de54893090099858aca5edc33a02aeb8"
+      },
+      {
+        "_path": "site-packages/xarray/core/dataarray.py",
+        "path_type": "hardlink",
+        "sha256": "8e7be68dfdcd04277df6ee48f99da9f89db86c88f84ed99813a1214bde60ee2b",
+        "size_in_bytes": 309684,
+        "sha256_in_prefix": "8e7be68dfdcd04277df6ee48f99da9f89db86c88f84ed99813a1214bde60ee2b"
+      },
+      {
+        "_path": "site-packages/xarray/core/dataset.py",
+        "path_type": "hardlink",
+        "sha256": "9aab128f5ca8abe1fa7aa3c681e096ac4b6d2b90e89ac510298aca6c965ae9fc",
+        "size_in_bytes": 434506,
+        "sha256_in_prefix": "9aab128f5ca8abe1fa7aa3c681e096ac4b6d2b90e89ac510298aca6c965ae9fc"
+      },
+      {
+        "_path": "site-packages/xarray/core/dataset_utils.py",
+        "path_type": "hardlink",
+        "sha256": "0d7e1fe6d14b213a10d1612ce9202fabb7bd2bcaedb69a8860e05d13881f6446",
+        "size_in_bytes": 2700,
+        "sha256_in_prefix": "0d7e1fe6d14b213a10d1612ce9202fabb7bd2bcaedb69a8860e05d13881f6446"
+      },
+      {
+        "_path": "site-packages/xarray/core/dataset_variables.py",
+        "path_type": "hardlink",
+        "sha256": "7fded45c75a16c425388f85eaef64b5df2bd28ed507d0645619d18dc2b81a5f9",
+        "size_in_bytes": 2036,
+        "sha256_in_prefix": "7fded45c75a16c425388f85eaef64b5df2bd28ed507d0645619d18dc2b81a5f9"
+      },
+      {
+        "_path": "site-packages/xarray/core/datatree.py",
+        "path_type": "hardlink",
+        "sha256": "f1f9f594bd0ab59fa4505b9fd4cf9e191fadc2b448f91cfe5d90bfc0ba13ba4a",
+        "size_in_bytes": 103774,
+        "sha256_in_prefix": "f1f9f594bd0ab59fa4505b9fd4cf9e191fadc2b448f91cfe5d90bfc0ba13ba4a"
+      },
+      {
+        "_path": "site-packages/xarray/core/datatree_mapping.py",
+        "path_type": "hardlink",
+        "sha256": "ccbc041ab3a248abc32ac2ced5aa21b98316968cb54b5cdeda3f6fcf35401c80",
+        "size_in_bytes": 7606,
+        "sha256_in_prefix": "ccbc041ab3a248abc32ac2ced5aa21b98316968cb54b5cdeda3f6fcf35401c80"
+      },
+      {
+        "_path": "site-packages/xarray/core/datatree_render.py",
+        "path_type": "hardlink",
+        "sha256": "e071c7032c4c56d9f5d38b077cda38dab3c6b74a3e5d4d135e6f9755df453713",
+        "size_in_bytes": 9435,
+        "sha256_in_prefix": "e071c7032c4c56d9f5d38b077cda38dab3c6b74a3e5d4d135e6f9755df453713"
+      },
+      {
+        "_path": "site-packages/xarray/core/dtypes.py",
+        "path_type": "hardlink",
+        "sha256": "37c8cb5529c77ef0441b41e21feeb0012fbc5415e0bf875da7a49bb2d056b4a7",
+        "size_in_bytes": 10800,
+        "sha256_in_prefix": "37c8cb5529c77ef0441b41e21feeb0012fbc5415e0bf875da7a49bb2d056b4a7"
+      },
+      {
+        "_path": "site-packages/xarray/core/duck_array_ops.py",
+        "path_type": "hardlink",
+        "sha256": "83a9594cf7962039745cf91c62f79ef3527dcb793c036dc0854d1e10e02b09c2",
+        "size_in_bytes": 31958,
+        "sha256_in_prefix": "83a9594cf7962039745cf91c62f79ef3527dcb793c036dc0854d1e10e02b09c2"
+      },
+      {
+        "_path": "site-packages/xarray/core/eval.py",
+        "path_type": "hardlink",
+        "sha256": "da5494295f6ec4b0b375d9d8ec8d5b34a8509ace4009c702a268a33a1dfeef15",
+        "size_in_bytes": 4789,
+        "sha256_in_prefix": "da5494295f6ec4b0b375d9d8ec8d5b34a8509ace4009c702a268a33a1dfeef15"
+      },
+      {
+        "_path": "site-packages/xarray/core/extension_array.py",
+        "path_type": "hardlink",
+        "sha256": "185c3d7267f1f683a600b1400dfc6b4c0bf64f8af972f14455a9f2d33c6afc42",
+        "size_in_bytes": 12376,
+        "sha256_in_prefix": "185c3d7267f1f683a600b1400dfc6b4c0bf64f8af972f14455a9f2d33c6afc42"
+      },
+      {
+        "_path": "site-packages/xarray/core/extensions.py",
+        "path_type": "hardlink",
+        "sha256": "7b7436906fb72f49343b772813e27eb419d0e1e5f6386dd701a3c3292fced8af",
+        "size_in_bytes": 4363,
+        "sha256_in_prefix": "7b7436906fb72f49343b772813e27eb419d0e1e5f6386dd701a3c3292fced8af"
+      },
+      {
+        "_path": "site-packages/xarray/core/formatting.py",
+        "path_type": "hardlink",
+        "sha256": "b26525a45ab7b495bcf1ff8d046290ae63cab303b0f3cf81b6db1172f5ac6aab",
+        "size_in_bytes": 44066,
+        "sha256_in_prefix": "b26525a45ab7b495bcf1ff8d046290ae63cab303b0f3cf81b6db1172f5ac6aab"
+      },
+      {
+        "_path": "site-packages/xarray/core/formatting_html.py",
+        "path_type": "hardlink",
+        "sha256": "d095256eda0a344a206361127e2c6d93a50ba4d6b5201b9ce09165af63cde7f8",
+        "size_in_bytes": 22172,
+        "sha256_in_prefix": "d095256eda0a344a206361127e2c6d93a50ba4d6b5201b9ce09165af63cde7f8"
+      },
+      {
+        "_path": "site-packages/xarray/core/groupby.py",
+        "path_type": "hardlink",
+        "sha256": "7881292ca484fd33c06e652d55076f900b105b9781c40826b1df114bdd852edb",
+        "size_in_bytes": 75199,
+        "sha256_in_prefix": "7881292ca484fd33c06e652d55076f900b105b9781c40826b1df114bdd852edb"
+      },
+      {
+        "_path": "site-packages/xarray/core/indexes.py",
+        "path_type": "hardlink",
+        "sha256": "85bfd3e75eed770644b90b5e047c66583b970ef0c6802f9991e967768b3a6edc",
+        "size_in_bytes": 88117,
+        "sha256_in_prefix": "85bfd3e75eed770644b90b5e047c66583b970ef0c6802f9991e967768b3a6edc"
+      },
+      {
+        "_path": "site-packages/xarray/core/indexing.py",
+        "path_type": "hardlink",
+        "sha256": "86ef2a582c008cc56ec63e3b5d2540b7c8ab68fb46d91786e08cc39f024d46a7",
+        "size_in_bytes": 83117,
+        "sha256_in_prefix": "86ef2a582c008cc56ec63e3b5d2540b7c8ab68fb46d91786e08cc39f024d46a7"
+      },
+      {
+        "_path": "site-packages/xarray/core/missing.py",
+        "path_type": "hardlink",
+        "sha256": "9fb64ae54cf332114206dd859a89916731102aa5a2fbc6596e361edde5983c0c",
+        "size_in_bytes": 30407,
+        "sha256_in_prefix": "9fb64ae54cf332114206dd859a89916731102aa5a2fbc6596e361edde5983c0c"
+      },
+      {
+        "_path": "site-packages/xarray/core/nputils.py",
+        "path_type": "hardlink",
+        "sha256": "614c048936909748eea090625209a494a855cc93496149a6bcf1faa1cb2271ec",
+        "size_in_bytes": 10033,
+        "sha256_in_prefix": "614c048936909748eea090625209a494a855cc93496149a6bcf1faa1cb2271ec"
+      },
+      {
+        "_path": "site-packages/xarray/core/options.py",
+        "path_type": "hardlink",
+        "sha256": "5640b0dad5c785a736a639b536df3128e317701c6927db2364330ac871b384dc",
+        "size_in_bytes": 17839,
+        "sha256_in_prefix": "5640b0dad5c785a736a639b536df3128e317701c6927db2364330ac871b384dc"
+      },
+      {
+        "_path": "site-packages/xarray/core/parallel.py",
+        "path_type": "hardlink",
+        "sha256": "2cef0c830f95bef9cf7e1b3e68ffde60db4efe3d92dd0e8866fe1432f2768b46",
+        "size_in_bytes": 26766,
+        "sha256_in_prefix": "2cef0c830f95bef9cf7e1b3e68ffde60db4efe3d92dd0e8866fe1432f2768b46"
+      },
+      {
+        "_path": "site-packages/xarray/core/resample.py",
+        "path_type": "hardlink",
+        "sha256": "38cec4794e8c0595285fdf694b7df30751459852d078901e0be687ac16ad9f5f",
+        "size_in_bytes": 18421,
+        "sha256_in_prefix": "38cec4794e8c0595285fdf694b7df30751459852d078901e0be687ac16ad9f5f"
+      },
+      {
+        "_path": "site-packages/xarray/core/resample_cftime.py",
+        "path_type": "hardlink",
+        "sha256": "7b4c004e1f2ea8c77c287d396af50cbbbe85c63b021e9884a70d81efbac377d0",
+        "size_in_bytes": 19716,
+        "sha256_in_prefix": "7b4c004e1f2ea8c77c287d396af50cbbbe85c63b021e9884a70d81efbac377d0"
+      },
+      {
+        "_path": "site-packages/xarray/core/treenode.py",
+        "path_type": "hardlink",
+        "sha256": "93b9ee9fa455b80d6c7c9e661eec48627bf0677bff326476c21a8afa0cb442fc",
+        "size_in_bytes": 29919,
+        "sha256_in_prefix": "93b9ee9fa455b80d6c7c9e661eec48627bf0677bff326476c21a8afa0cb442fc"
+      },
+      {
+        "_path": "site-packages/xarray/core/types.py",
+        "path_type": "hardlink",
+        "sha256": "0c507835e30e5f953414ef99db6da8d37486e38b47562c33897286bc523f29f2",
+        "size_in_bytes": 12540,
+        "sha256_in_prefix": "0c507835e30e5f953414ef99db6da8d37486e38b47562c33897286bc523f29f2"
+      },
+      {
+        "_path": "site-packages/xarray/core/utils.py",
+        "path_type": "hardlink",
+        "sha256": "a1702c669106f8064358bd0775669c2cd05fcbc32f6fb1d2e1d1071e4c34fd08",
+        "size_in_bytes": 43014,
+        "sha256_in_prefix": "a1702c669106f8064358bd0775669c2cd05fcbc32f6fb1d2e1d1071e4c34fd08"
+      },
+      {
+        "_path": "site-packages/xarray/core/variable.py",
+        "path_type": "hardlink",
+        "sha256": "e76c0f215c121bf4e3ac19f316bf76f1538384c5d20f57f9a58d019a19e92082",
+        "size_in_bytes": 132264,
+        "sha256_in_prefix": "e76c0f215c121bf4e3ac19f316bf76f1538384c5d20f57f9a58d019a19e92082"
+      },
+      {
+        "_path": "site-packages/xarray/groupers.py",
+        "path_type": "hardlink",
+        "sha256": "8b4bd92b96a6312ab99333afa7f9a784463dc3e915596a951e49329b572e4d63",
+        "size_in_bytes": 41257,
+        "sha256_in_prefix": "8b4bd92b96a6312ab99333afa7f9a784463dc3e915596a951e49329b572e4d63"
+      },
+      {
+        "_path": "site-packages/xarray/indexes/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "4f475c9402bbe5624b8019395189f92b13e1be355946b7af4841a453f893810f",
+        "size_in_bytes": 613,
+        "sha256_in_prefix": "4f475c9402bbe5624b8019395189f92b13e1be355946b7af4841a453f893810f"
+      },
+      {
+        "_path": "site-packages/xarray/indexes/nd_point_index.py",
+        "path_type": "hardlink",
+        "sha256": "f1f1a515ae30c823c17c0521191fdfb5adc39d5bd922167dfb738d4ab7749c30",
+        "size_in_bytes": 13632,
+        "sha256_in_prefix": "f1f1a515ae30c823c17c0521191fdfb5adc39d5bd922167dfb738d4ab7749c30"
+      },
+      {
+        "_path": "site-packages/xarray/indexes/range_index.py",
+        "path_type": "hardlink",
+        "sha256": "f241834052cd0671f858c3d98f81343419881049d3147e6bbc187ccd6f2dd00b",
+        "size_in_bytes": 16601,
+        "sha256_in_prefix": "f241834052cd0671f858c3d98f81343419881049d3147e6bbc187ccd6f2dd00b"
+      },
+      {
+        "_path": "site-packages/xarray/namedarray/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "site-packages/xarray/namedarray/_aggregations.py",
+        "path_type": "hardlink",
+        "sha256": "2bb44f2236e219394a076376430bf27713afd732323d64dc2ebf364256dfc0c6",
+        "size_in_bytes": 31528,
+        "sha256_in_prefix": "2bb44f2236e219394a076376430bf27713afd732323d64dc2ebf364256dfc0c6"
+      },
+      {
+        "_path": "site-packages/xarray/namedarray/_array_api.py",
+        "path_type": "hardlink",
+        "sha256": "a8e644bed46992860ebd9336362db8f994864a94b3d641c85e0e54e22ec9d48d",
+        "size_in_bytes": 6899,
+        "sha256_in_prefix": "a8e644bed46992860ebd9336362db8f994864a94b3d641c85e0e54e22ec9d48d"
+      },
+      {
+        "_path": "site-packages/xarray/namedarray/_typing.py",
+        "path_type": "hardlink",
+        "sha256": "20230fbc132416f9a3d1dd4c7b0be1e61e24d72cd2dea3bb0a55b1df1be7b9dc",
+        "size_in_bytes": 8771,
+        "sha256_in_prefix": "20230fbc132416f9a3d1dd4c7b0be1e61e24d72cd2dea3bb0a55b1df1be7b9dc"
+      },
+      {
+        "_path": "site-packages/xarray/namedarray/core.py",
+        "path_type": "hardlink",
+        "sha256": "5e689b14969953d635dccbb98da64f597c28b2b4c9463969dcbace5268940fe6",
+        "size_in_bytes": 45006,
+        "sha256_in_prefix": "5e689b14969953d635dccbb98da64f597c28b2b4c9463969dcbace5268940fe6"
+      },
+      {
+        "_path": "site-packages/xarray/namedarray/daskmanager.py",
+        "path_type": "hardlink",
+        "sha256": "58b4677b8703e02fa5332a5c6ed66320bf2fe02786c42d3f967960a1f8cac828",
+        "size_in_bytes": 9384,
+        "sha256_in_prefix": "58b4677b8703e02fa5332a5c6ed66320bf2fe02786c42d3f967960a1f8cac828"
+      },
+      {
+        "_path": "site-packages/xarray/namedarray/parallelcompat.py",
+        "path_type": "hardlink",
+        "sha256": "8d9af8b0e205ac8f32e7d8f11a59130c000ce7fac576dd8020389cacd8d0990f",
+        "size_in_bytes": 28713,
+        "sha256_in_prefix": "8d9af8b0e205ac8f32e7d8f11a59130c000ce7fac576dd8020389cacd8d0990f"
+      },
+      {
+        "_path": "site-packages/xarray/namedarray/pycompat.py",
+        "path_type": "hardlink",
+        "sha256": "cd3f19375c87292fe3c956781e69274a3f3da46306f4eab865d50388bd4547b1",
+        "size_in_bytes": 5658,
+        "sha256_in_prefix": "cd3f19375c87292fe3c956781e69274a3f3da46306f4eab865d50388bd4547b1"
+      },
+      {
+        "_path": "site-packages/xarray/namedarray/utils.py",
+        "path_type": "hardlink",
+        "sha256": "15c8346e03dc3b9ede72f3352c588f00c0237c5a98e5ab7a2f80f9cf2862c57f",
+        "size_in_bytes": 11170,
+        "sha256_in_prefix": "15c8346e03dc3b9ede72f3352c588f00c0237c5a98e5ab7a2f80f9cf2862c57f"
+      },
+      {
+        "_path": "site-packages/xarray/plot/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "51663eac5a97d27238632106b10dbc4d804cf82cff5a0ecbbdd4253743c04e59",
+        "size_in_bytes": 637,
+        "sha256_in_prefix": "51663eac5a97d27238632106b10dbc4d804cf82cff5a0ecbbdd4253743c04e59"
+      },
+      {
+        "_path": "site-packages/xarray/plot/accessor.py",
+        "path_type": "hardlink",
+        "sha256": "a593d7cec07d89c5d84503527ba76357d6e4574eaeee5c581359172724d68705",
+        "size_in_bytes": 51855,
+        "sha256_in_prefix": "a593d7cec07d89c5d84503527ba76357d6e4574eaeee5c581359172724d68705"
+      },
+      {
+        "_path": "site-packages/xarray/plot/dataarray_plot.py",
+        "path_type": "hardlink",
+        "sha256": "4ec515674e8f22c69eb8e1ab2726b88fc0e0c5668f404432da5823de71b47ff0",
+        "size_in_bytes": 93617,
+        "sha256_in_prefix": "4ec515674e8f22c69eb8e1ab2726b88fc0e0c5668f404432da5823de71b47ff0"
+      },
+      {
+        "_path": "site-packages/xarray/plot/dataset_plot.py",
+        "path_type": "hardlink",
+        "sha256": "6a760365bb19c5d5af706857a9044b0720d46d53bf6a2c8455efff65ad45a9fd",
+        "size_in_bytes": 36651,
+        "sha256_in_prefix": "6a760365bb19c5d5af706857a9044b0720d46d53bf6a2c8455efff65ad45a9fd"
+      },
+      {
+        "_path": "site-packages/xarray/plot/facetgrid.py",
+        "path_type": "hardlink",
+        "sha256": "697980cdfa6889f293866865928e1424578a5d9f86027012397ddcd737bf87fa",
+        "size_in_bytes": 39956,
+        "sha256_in_prefix": "697980cdfa6889f293866865928e1424578a5d9f86027012397ddcd737bf87fa"
+      },
+      {
+        "_path": "site-packages/xarray/plot/utils.py",
+        "path_type": "hardlink",
+        "sha256": "bfe5a2445aeb55439ce65c0480ce6cf216ec60dd714bd60e74d5ad73bbf32117",
+        "size_in_bytes": 71417,
+        "sha256_in_prefix": "bfe5a2445aeb55439ce65c0480ce6cf216ec60dd714bd60e74d5ad73bbf32117"
+      },
+      {
+        "_path": "site-packages/xarray/py.typed",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "site-packages/xarray/static/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "site-packages/xarray/static/css/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "site-packages/xarray/static/css/style.css",
+        "path_type": "hardlink",
+        "sha256": "574a67134eac5173a941ea71ef05257bb0d43774f635791b9275fe7bf6cbb1b8",
+        "size_in_bytes": 14178,
+        "sha256_in_prefix": "574a67134eac5173a941ea71ef05257bb0d43774f635791b9275fe7bf6cbb1b8"
+      },
+      {
+        "_path": "site-packages/xarray/static/html/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "site-packages/xarray/static/html/icons-svg-inline.html",
+        "path_type": "hardlink",
+        "sha256": "b7e0a16ed4b51aff2e671737d430894bc4ae5c3b0b1941e82a0c2ff33bba8f63",
+        "size_in_bytes": 1343,
+        "sha256_in_prefix": "b7e0a16ed4b51aff2e671737d430894bc4ae5c3b0b1941e82a0c2ff33bba8f63"
+      },
+      {
+        "_path": "site-packages/xarray/structure/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "site-packages/xarray/structure/alignment.py",
+        "path_type": "hardlink",
+        "sha256": "3ac11cf0ead995f6fb62f83ab13f190e60280aece3d57cd54550cccb1c87adda",
+        "size_in_bytes": 47376,
+        "sha256_in_prefix": "3ac11cf0ead995f6fb62f83ab13f190e60280aece3d57cd54550cccb1c87adda"
+      },
+      {
+        "_path": "site-packages/xarray/structure/chunks.py",
+        "path_type": "hardlink",
+        "sha256": "0b4996324aeee88674539f545ffcede8ca504bde9f9c1f3cdc850b233997cea2",
+        "size_in_bytes": 7030,
+        "sha256_in_prefix": "0b4996324aeee88674539f545ffcede8ca504bde9f9c1f3cdc850b233997cea2"
+      },
+      {
+        "_path": "site-packages/xarray/structure/combine.py",
+        "path_type": "hardlink",
+        "sha256": "8858387abe74f2f811b2efa98e11c1600607605a55215d2d162963806f0b0125",
+        "size_in_bytes": 44397,
+        "sha256_in_prefix": "8858387abe74f2f811b2efa98e11c1600607605a55215d2d162963806f0b0125"
+      },
+      {
+        "_path": "site-packages/xarray/structure/concat.py",
+        "path_type": "hardlink",
+        "sha256": "c7043c244056fda6e352dcfc549b68b88cc0fee25bd8095ab0792f9fd9600be4",
+        "size_in_bytes": 39694,
+        "sha256_in_prefix": "c7043c244056fda6e352dcfc549b68b88cc0fee25bd8095ab0792f9fd9600be4"
+      },
+      {
+        "_path": "site-packages/xarray/structure/merge.py",
+        "path_type": "hardlink",
+        "sha256": "7b5f0ecb26a32e44d040a7ef982d33a81e57b541f1bce3024bca9ce1f7f32977",
+        "size_in_bytes": 46293,
+        "sha256_in_prefix": "7b5f0ecb26a32e44d040a7ef982d33a81e57b541f1bce3024bca9ce1f7f32977"
+      },
+      {
+        "_path": "site-packages/xarray/testing/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "1b716dac9f16030f5ab5e9054bdf6f891d3eb0ea5e43c51d77f289a05133610a",
+        "size_in_bytes": 621,
+        "sha256_in_prefix": "1b716dac9f16030f5ab5e9054bdf6f891d3eb0ea5e43c51d77f289a05133610a"
+      },
+      {
+        "_path": "site-packages/xarray/testing/assertions.py",
+        "path_type": "hardlink",
+        "sha256": "1c3e43bd948a9421a8348edc51cf9335d8f2e7736060474fe315dd9b41cd891f",
+        "size_in_bytes": 18874,
+        "sha256_in_prefix": "1c3e43bd948a9421a8348edc51cf9335d8f2e7736060474fe315dd9b41cd891f"
+      },
+      {
+        "_path": "site-packages/xarray/testing/strategies.py",
+        "path_type": "hardlink",
+        "sha256": "cec29d3f106822ccfff35dbca260f180ab4b2c8c0d3e18a0c2fb092e6b48892c",
+        "size_in_bytes": 24405,
+        "sha256_in_prefix": "cec29d3f106822ccfff35dbca260f180ab4b2c8c0d3e18a0c2fb092e6b48892c"
+      },
+      {
+        "_path": "site-packages/xarray/tests/AGENTS.md",
+        "path_type": "hardlink",
+        "sha256": "468ece0a3b84ba810edebdd1d338edacedc47c00593763425c0f96235755f810",
+        "size_in_bytes": 3208,
+        "sha256_in_prefix": "468ece0a3b84ba810edebdd1d338edacedc47c00593763425c0f96235755f810"
+      },
+      {
+        "_path": "site-packages/xarray/tests/CLAUDE.md",
+        "path_type": "hardlink",
+        "sha256": "336cc4fbf19beaada7ccf9986414fa91851a8d7a07dfb3ccbe800a69eed0ab49",
+        "size_in_bytes": 11,
+        "sha256_in_prefix": "336cc4fbf19beaada7ccf9986414fa91851a8d7a07dfb3ccbe800a69eed0ab49"
+      },
+      {
+        "_path": "site-packages/xarray/tests/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "fec51697cc1c90416bd00445eaebcc25a37f3704bb21bd1e9f18588c903dce70",
+        "size_in_bytes": 15417,
+        "sha256_in_prefix": "fec51697cc1c90416bd00445eaebcc25a37f3704bb21bd1e9f18588c903dce70"
+      },
+      {
+        "_path": "site-packages/xarray/tests/arrays.py",
+        "path_type": "hardlink",
+        "sha256": "b38257cfdb1b2cf3249589d2464594b553dc634476c5caf836b349d364e6c21d",
+        "size_in_bytes": 7861,
+        "sha256_in_prefix": "b38257cfdb1b2cf3249589d2464594b553dc634476c5caf836b349d364e6c21d"
+      },
+      {
+        "_path": "site-packages/xarray/tests/backends/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "site-packages/xarray/tests/backends/base.py",
+        "path_type": "hardlink",
+        "sha256": "40bfdd1da12ef6dea9256d34281b0afa4810cea167e61b889a0468fabc6558b7",
+        "size_in_bytes": 90571,
+        "sha256_in_prefix": "40bfdd1da12ef6dea9256d34281b0afa4810cea167e61b889a0468fabc6558b7"
+      },
+      {
+        "_path": "site-packages/xarray/tests/backends/test_api.py",
+        "path_type": "hardlink",
+        "sha256": "55c40686e89234b0c04da347409364f874477f879ae5f600b68471e3da29e589",
+        "size_in_bytes": 85036,
+        "sha256_in_prefix": "55c40686e89234b0c04da347409364f874477f879ae5f600b68471e3da29e589"
+      },
+      {
+        "_path": "site-packages/xarray/tests/backends/test_chunks.py",
+        "path_type": "hardlink",
+        "sha256": "51f65f0baabf3c36272e43c00c7078f1c0b2f9f762076bed48cca2dddea8a3ce",
+        "size_in_bytes": 3185,
+        "sha256_in_prefix": "51f65f0baabf3c36272e43c00c7078f1c0b2f9f762076bed48cca2dddea8a3ce"
+      },
+      {
+        "_path": "site-packages/xarray/tests/backends/test_common.py",
+        "path_type": "hardlink",
+        "sha256": "0e26d59bd21e5287cb4eddef91a0527e05555ae870b55f5bf826448439c17d53",
+        "size_in_bytes": 3706,
+        "sha256_in_prefix": "0e26d59bd21e5287cb4eddef91a0527e05555ae870b55f5bf826448439c17d53"
+      },
+      {
+        "_path": "site-packages/xarray/tests/backends/test_datatree.py",
+        "path_type": "hardlink",
+        "sha256": "07f1ade9807939a3db4cc3c924b013e94c4fcb03e4452794e8b8b67582df851b",
+        "size_in_bytes": 48801,
+        "sha256_in_prefix": "07f1ade9807939a3db4cc3c924b013e94c4fcb03e4452794e8b8b67582df851b"
+      },
+      {
+        "_path": "site-packages/xarray/tests/backends/test_file_manager.py",
+        "path_type": "hardlink",
+        "sha256": "79171984f84db4aad0dc7a57c370432fffc181a37bf0044c7acaa35a9fae6a3a",
+        "size_in_bytes": 21430,
+        "sha256_in_prefix": "79171984f84db4aad0dc7a57c370432fffc181a37bf0044c7acaa35a9fae6a3a"
+      },
+      {
+        "_path": "site-packages/xarray/tests/backends/test_h5netcdf.py",
+        "path_type": "hardlink",
+        "sha256": "a5bcc55b280b64cc32bc405c7f639be63343ff61f1ed9322b07262196cd750aa",
+        "size_in_bytes": 23768,
+        "sha256_in_prefix": "a5bcc55b280b64cc32bc405c7f639be63343ff61f1ed9322b07262196cd750aa"
+      },
+      {
+        "_path": "site-packages/xarray/tests/backends/test_locks.py",
+        "path_type": "hardlink",
+        "sha256": "db4f78af7bcb02345ded72b90341453f528bb98f0d7c865d91f7fb4c9727b1f5",
+        "size_in_bytes": 9360,
+        "sha256_in_prefix": "db4f78af7bcb02345ded72b90341453f528bb98f0d7c865d91f7fb4c9727b1f5"
+      },
+      {
+        "_path": "site-packages/xarray/tests/backends/test_lru_cache.py",
+        "path_type": "hardlink",
+        "sha256": "3760e888347c9c5c2f981d957836f355e4b9e5706f3d83aa59f52444d5a79cdd",
+        "size_in_bytes": 2310,
+        "sha256_in_prefix": "3760e888347c9c5c2f981d957836f355e4b9e5706f3d83aa59f52444d5a79cdd"
+      },
+      {
+        "_path": "site-packages/xarray/tests/backends/test_netCDF4.py",
+        "path_type": "hardlink",
+        "sha256": "d10ebddd0d49d9077207dcbed7bacca98f66ce5d69fcf9d925bec2250e1a0d36",
+        "size_in_bytes": 23297,
+        "sha256_in_prefix": "d10ebddd0d49d9077207dcbed7bacca98f66ce5d69fcf9d925bec2250e1a0d36"
+      },
+      {
+        "_path": "site-packages/xarray/tests/backends/test_plugins.py",
+        "path_type": "hardlink",
+        "sha256": "5b16087a5d9f80ccba223dd694d4dd34e9a64ac3e01906e30a1774d6c7277aef",
+        "size_in_bytes": 18671,
+        "sha256_in_prefix": "5b16087a5d9f80ccba223dd694d4dd34e9a64ac3e01906e30a1774d6c7277aef"
+      },
+      {
+        "_path": "site-packages/xarray/tests/backends/test_pydap.py",
+        "path_type": "hardlink",
+        "sha256": "1a4d6cfbf37a7fbdad5c0ec1edf1143c3995220c3bedec342285bc5fc6c63381",
+        "size_in_bytes": 7233,
+        "sha256_in_prefix": "1a4d6cfbf37a7fbdad5c0ec1edf1143c3995220c3bedec342285bc5fc6c63381"
+      },
+      {
+        "_path": "site-packages/xarray/tests/backends/test_scipy.py",
+        "path_type": "hardlink",
+        "sha256": "e7e7b083df56e6075abf2b8c2f19e39155bcfcb586d69afe314fe8dae3c7260d",
+        "size_in_bytes": 10256,
+        "sha256_in_prefix": "e7e7b083df56e6075abf2b8c2f19e39155bcfcb586d69afe314fe8dae3c7260d"
+      },
+      {
+        "_path": "site-packages/xarray/tests/backends/test_zarr.py",
+        "path_type": "hardlink",
+        "sha256": "0dbebbdb37d473c7f9549859cd4798ea634ef16c0f6462f6e7d29ace8976237d",
+        "size_in_bytes": 128307,
+        "sha256_in_prefix": "0dbebbdb37d473c7f9549859cd4798ea634ef16c0f6462f6e7d29ace8976237d"
+      },
+      {
+        "_path": "site-packages/xarray/tests/conftest.py",
+        "path_type": "hardlink",
+        "sha256": "63fcd285eaf017e4050156f76bfa932d0360b57727338bde29559237a6e3ed7d",
+        "size_in_bytes": 7999,
+        "sha256_in_prefix": "63fcd285eaf017e4050156f76bfa932d0360b57727338bde29559237a6e3ed7d"
+      },
+      {
+        "_path": "site-packages/xarray/tests/data/bears.nc",
+        "path_type": "hardlink",
+        "sha256": "f75dad4397c7212f950d305edd4a65422dab75172b78c490d2d21d08e83d1512",
+        "size_in_bytes": 1184,
+        "sha256_in_prefix": "f75dad4397c7212f950d305edd4a65422dab75172b78c490d2d21d08e83d1512"
+      },
+      {
+        "_path": "site-packages/xarray/tests/data/example.grib",
+        "path_type": "hardlink",
+        "sha256": "902bf30a5065f3faff1b9361ce9778667fa1681feb74d343d4f17aae498ab26d",
+        "size_in_bytes": 5232,
+        "sha256_in_prefix": "902bf30a5065f3faff1b9361ce9778667fa1681feb74d343d4f17aae498ab26d"
+      },
+      {
+        "_path": "site-packages/xarray/tests/data/example.ict",
+        "path_type": "hardlink",
+        "sha256": "879de0bc56074326fef4d380ba522c55850ec0acb9c5967184d1d7020ecbf261",
+        "size_in_bytes": 783,
+        "sha256_in_prefix": "879de0bc56074326fef4d380ba522c55850ec0acb9c5967184d1d7020ecbf261"
+      },
+      {
+        "_path": "site-packages/xarray/tests/data/example.uamiv",
+        "path_type": "hardlink",
+        "sha256": "6b7f8e94fc56698ea268e90b3f34d5ad8c04de664317bcef87ee822bc779ab7a",
+        "size_in_bytes": 608,
+        "sha256_in_prefix": "6b7f8e94fc56698ea268e90b3f34d5ad8c04de664317bcef87ee822bc779ab7a"
+      },
+      {
+        "_path": "site-packages/xarray/tests/data/example_1.nc",
+        "path_type": "hardlink",
+        "sha256": "1247c2e7b7565de963817cb9b2276b247246d760f5826414c8f0cad7c5b3953e",
+        "size_in_bytes": 1736,
+        "sha256_in_prefix": "1247c2e7b7565de963817cb9b2276b247246d760f5826414c8f0cad7c5b3953e"
+      },
+      {
+        "_path": "site-packages/xarray/tests/data/example_1.nc.gz",
+        "path_type": "hardlink",
+        "sha256": "d88def15dddb52a79c63a1b412922b30c9112eba30d374944176110ba523261e",
+        "size_in_bytes": 470,
+        "sha256_in_prefix": "d88def15dddb52a79c63a1b412922b30c9112eba30d374944176110ba523261e"
+      },
+      {
+        "_path": "site-packages/xarray/tests/indexes.py",
+        "path_type": "hardlink",
+        "sha256": "02df54962827f982a0b93059dae2102cab03530e96e0fbcf497bf89e3636cc04",
+        "size_in_bytes": 2380,
+        "sha256_in_prefix": "02df54962827f982a0b93059dae2102cab03530e96e0fbcf497bf89e3636cc04"
+      },
+      {
+        "_path": "site-packages/xarray/tests/namespace.py",
+        "path_type": "hardlink",
+        "sha256": "61505af499e6423c7af3239e35ae3bf50de39f50f185e42b2ddfeea45ea3a7cc",
+        "size_in_bytes": 161,
+        "sha256_in_prefix": "61505af499e6423c7af3239e35ae3bf50de39f50f185e42b2ddfeea45ea3a7cc"
+      },
+      {
+        "_path": "site-packages/xarray/tests/test_accessor_dt.py",
+        "path_type": "hardlink",
+        "sha256": "8f8f72a473580332ec75fcb1c3fa564d1df50bef489a39ec8a162e7b95c564b3",
+        "size_in_bytes": 21862,
+        "sha256_in_prefix": "8f8f72a473580332ec75fcb1c3fa564d1df50bef489a39ec8a162e7b95c564b3"
+      },
+      {
+        "_path": "site-packages/xarray/tests/test_accessor_str.py",
+        "path_type": "hardlink",
+        "sha256": "16e3d6f718bdb3da4a2498f7bba1ebb3b1f6f761bde2fdfa3fffdb010ea3b262",
+        "size_in_bytes": 127869,
+        "sha256_in_prefix": "16e3d6f718bdb3da4a2498f7bba1ebb3b1f6f761bde2fdfa3fffdb010ea3b262"
+      },
+      {
+        "_path": "site-packages/xarray/tests/test_accessors.py",
+        "path_type": "hardlink",
+        "sha256": "42d7fa1deceff4d73b4f1a357d426068964c0c362cd3d07a2e67e7acdb5d4e50",
+        "size_in_bytes": 1724,
+        "sha256_in_prefix": "42d7fa1deceff4d73b4f1a357d426068964c0c362cd3d07a2e67e7acdb5d4e50"
+      },
+      {
+        "_path": "site-packages/xarray/tests/test_accessors_typing.yml",
+        "path_type": "hardlink",
+        "sha256": "0eb0330a2bae27a8b9ee31b5ae75c057b4daa59ddd3d6f90ff5ab99458a357a8",
+        "size_in_bytes": 882,
+        "sha256_in_prefix": "0eb0330a2bae27a8b9ee31b5ae75c057b4daa59ddd3d6f90ff5ab99458a357a8"
+      },
+      {
+        "_path": "site-packages/xarray/tests/test_array_api.py",
+        "path_type": "hardlink",
+        "sha256": "08bccfd2d2da061dfdc30dbac7a8c2a1898b3aae17ea59b0aa05c6602260b3f6",
+        "size_in_bytes": 5339,
+        "sha256_in_prefix": "08bccfd2d2da061dfdc30dbac7a8c2a1898b3aae17ea59b0aa05c6602260b3f6"
+      },
+      {
+        "_path": "site-packages/xarray/tests/test_array_ufunc_typing.yml",
+        "path_type": "hardlink",
+        "sha256": "d7f216230feefe2d2edb125a0b29e9d0a47f994de276895c58c2b27b31c6c9b8",
+        "size_in_bytes": 6191,
+        "sha256_in_prefix": "d7f216230feefe2d2edb125a0b29e9d0a47f994de276895c58c2b27b31c6c9b8"
+      },
+      {
+        "_path": "site-packages/xarray/tests/test_assertions.py",
+        "path_type": "hardlink",
+        "sha256": "94c75521475e8d209e1454a8a1fc7f8f184bfe170fa8dfec070a96437ce8f0ad",
+        "size_in_bytes": 20445,
+        "sha256_in_prefix": "94c75521475e8d209e1454a8a1fc7f8f184bfe170fa8dfec070a96437ce8f0ad"
+      },
+      {
+        "_path": "site-packages/xarray/tests/test_backends_typing.yml",
+        "path_type": "hardlink",
+        "sha256": "12474fd8af6545b4acb331de2d3ad36b858813fd1ee45476d0cfc974149b1033",
+        "size_in_bytes": 1191,
+        "sha256_in_prefix": "12474fd8af6545b4acb331de2d3ad36b858813fd1ee45476d0cfc974149b1033"
+      },
+      {
+        "_path": "site-packages/xarray/tests/test_calendar_ops.py",
+        "path_type": "hardlink",
+        "sha256": "0723f58d646e81808446ab7319f88273711f0f0b86412108e9ca3487ae2e830a",
+        "size_in_bytes": 10654,
+        "sha256_in_prefix": "0723f58d646e81808446ab7319f88273711f0f0b86412108e9ca3487ae2e830a"
+      },
+      {
+        "_path": "site-packages/xarray/tests/test_cftime_offsets.py",
+        "path_type": "hardlink",
+        "sha256": "660b089708edcec3c59b346d69ad496e42672c1cf3553141974189bfe96e38e8",
+        "size_in_bytes": 52070,
+        "sha256_in_prefix": "660b089708edcec3c59b346d69ad496e42672c1cf3553141974189bfe96e38e8"
+      },
+      {
+        "_path": "site-packages/xarray/tests/test_cftimeindex.py",
+        "path_type": "hardlink",
+        "sha256": "9addf9c33015895211cf9522e581c27701825c67534fa7b0234b6bcf280fc619",
+        "size_in_bytes": 46015,
+        "sha256_in_prefix": "9addf9c33015895211cf9522e581c27701825c67534fa7b0234b6bcf280fc619"
+      },
+      {
+        "_path": "site-packages/xarray/tests/test_cftimeindex_resample.py",
+        "path_type": "hardlink",
+        "sha256": "bef97df735619b4c3d529caddaecf65b2130bc4d1ab34e942ea1fcf1501ad027",
+        "size_in_bytes": 9430,
+        "sha256_in_prefix": "bef97df735619b4c3d529caddaecf65b2130bc4d1ab34e942ea1fcf1501ad027"
+      },
+      {
+        "_path": "site-packages/xarray/tests/test_coarsen.py",
+        "path_type": "hardlink",
+        "sha256": "2d58094f94e356dae9aafec449ae4d311ac3c7c763c351bb5b5119bcac2764ed",
+        "size_in_bytes": 12551,
+        "sha256_in_prefix": "2d58094f94e356dae9aafec449ae4d311ac3c7c763c351bb5b5119bcac2764ed"
+      },
+      {
+        "_path": "site-packages/xarray/tests/test_coding.py",
+        "path_type": "hardlink",
+        "sha256": "29f4f47045c94a8b66297205ad99026a52a54afbd32f6cf95705dd7595a95c68",
+        "size_in_bytes": 8845,
+        "sha256_in_prefix": "29f4f47045c94a8b66297205ad99026a52a54afbd32f6cf95705dd7595a95c68"
+      },
+      {
+        "_path": "site-packages/xarray/tests/test_coding_strings.py",
+        "path_type": "hardlink",
+        "sha256": "915d69d9cb85c283017ff5de5fced03909bc4a10254271875a3baa813547bfe9",
+        "size_in_bytes": 10904,
+        "sha256_in_prefix": "915d69d9cb85c283017ff5de5fced03909bc4a10254271875a3baa813547bfe9"
+      },
+      {
+        "_path": "site-packages/xarray/tests/test_coding_times.py",
+        "path_type": "hardlink",
+        "sha256": "38d0a00e9ec89da32ae71d562a9f6cca3032cb1536d2c959a35f1f9903be78c3",
+        "size_in_bytes": 90707,
+        "sha256_in_prefix": "38d0a00e9ec89da32ae71d562a9f6cca3032cb1536d2c959a35f1f9903be78c3"
+      },
+      {
+        "_path": "site-packages/xarray/tests/test_combine.py",
+        "path_type": "hardlink",
+        "sha256": "eae00f977d81f1c6ab15eaa5aebcd3e7d4268501e95f5183cb480014f7997afc",
+        "size_in_bytes": 55151,
+        "sha256_in_prefix": "eae00f977d81f1c6ab15eaa5aebcd3e7d4268501e95f5183cb480014f7997afc"
+      },
+      {
+        "_path": "site-packages/xarray/tests/test_computation.py",
+        "path_type": "hardlink",
+        "sha256": "60f1966ec67740f2119bd7a51c1c673519ca6aee98f38f5d0d6fddb744c494cb",
+        "size_in_bytes": 96903,
+        "sha256_in_prefix": "60f1966ec67740f2119bd7a51c1c673519ca6aee98f38f5d0d6fddb744c494cb"
+      },
+      {
+        "_path": "site-packages/xarray/tests/test_concat.py",
+        "path_type": "hardlink",
+        "sha256": "ec427b115e3114031bd401cb899485643d35063545c50dedd69fb57a9cf643e5",
+        "size_in_bytes": 70503,
+        "sha256_in_prefix": "ec427b115e3114031bd401cb899485643d35063545c50dedd69fb57a9cf643e5"
+      },
+      {
+        "_path": "site-packages/xarray/tests/test_conventions.py",
+        "path_type": "hardlink",
+        "sha256": "5569a010615a0be355dc1909123dea47d2c0a619a74900e2dfb4d9893a4e14c4",
+        "size_in_bytes": 29924,
+        "sha256_in_prefix": "5569a010615a0be355dc1909123dea47d2c0a619a74900e2dfb4d9893a4e14c4"
+      },
+      {
+        "_path": "site-packages/xarray/tests/test_coordinate_transform.py",
+        "path_type": "hardlink",
+        "sha256": "5931d7d18902c153cac53463eb61785f5f3dd9b5bf8f0d017b40ceb64f4c05d4",
+        "size_in_bytes": 11515,
+        "sha256_in_prefix": "5931d7d18902c153cac53463eb61785f5f3dd9b5bf8f0d017b40ceb64f4c05d4"
+      },
+      {
+        "_path": "site-packages/xarray/tests/test_coordinates.py",
+        "path_type": "hardlink",
+        "sha256": "10950f8cc30f9d065007efff7108fec82039a9122a1ce9e990b830e198f479d7",
+        "size_in_bytes": 12032,
+        "sha256_in_prefix": "10950f8cc30f9d065007efff7108fec82039a9122a1ce9e990b830e198f479d7"
+      },
+      {
+        "_path": "site-packages/xarray/tests/test_cupy.py",
+        "path_type": "hardlink",
+        "sha256": "696a94ea98c227ab42e03aa233855e59feb56e24a1e2acce6840fbe897fe4c62",
+        "size_in_bytes": 5559,
+        "sha256_in_prefix": "696a94ea98c227ab42e03aa233855e59feb56e24a1e2acce6840fbe897fe4c62"
+      },
+      {
+        "_path": "site-packages/xarray/tests/test_dask.py",
+        "path_type": "hardlink",
+        "sha256": "03712e8dfd78988ca1289338a947b06cdc4e10cd99dcbd1308937cd636363f1f",
+        "size_in_bytes": 69852,
+        "sha256_in_prefix": "03712e8dfd78988ca1289338a947b06cdc4e10cd99dcbd1308937cd636363f1f"
+      },
+      {
+        "_path": "site-packages/xarray/tests/test_dask_expr_protocol.py",
+        "path_type": "hardlink",
+        "sha256": "b29ee5d60aa7c9143a5f5a39542d595e590eab26fd7c070b6b36382d4f3f84cc",
+        "size_in_bytes": 13283,
+        "sha256_in_prefix": "b29ee5d60aa7c9143a5f5a39542d595e590eab26fd7c070b6b36382d4f3f84cc"
+      },
+      {
+        "_path": "site-packages/xarray/tests/test_dataarray.py",
+        "path_type": "hardlink",
+        "sha256": "5b0cf0fb7226ed7483da73bc8c33ab947bc2f8899a2e1479c0d835778ddcf6e5",
+        "size_in_bytes": 307576,
+        "sha256_in_prefix": "5b0cf0fb7226ed7483da73bc8c33ab947bc2f8899a2e1479c0d835778ddcf6e5"
+      },
+      {
+        "_path": "site-packages/xarray/tests/test_dataarray_typing.yml",
+        "path_type": "hardlink",
+        "sha256": "97ef171282d3b9aa51766d0857c419957dab19e83e461ef3e6f844fe697ca6a6",
+        "size_in_bytes": 8612,
+        "sha256_in_prefix": "97ef171282d3b9aa51766d0857c419957dab19e83e461ef3e6f844fe697ca6a6"
+      },
+      {
+        "_path": "site-packages/xarray/tests/test_dataset.py",
+        "path_type": "hardlink",
+        "sha256": "27fe59c85d21350023c41062c5bf48e67ab0a072083e76a2972f8e669df09226",
+        "size_in_bytes": 337533,
+        "sha256_in_prefix": "27fe59c85d21350023c41062c5bf48e67ab0a072083e76a2972f8e669df09226"
+      },
+      {
+        "_path": "site-packages/xarray/tests/test_dataset_typing.yml",
+        "path_type": "hardlink",
+        "sha256": "d45fd577e633162e1206d190db751029205039d103658eda6feabfc7f1dfaddb",
+        "size_in_bytes": 8308,
+        "sha256_in_prefix": "d45fd577e633162e1206d190db751029205039d103658eda6feabfc7f1dfaddb"
+      },
+      {
+        "_path": "site-packages/xarray/tests/test_datatree.py",
+        "path_type": "hardlink",
+        "sha256": "66a22ed702b4f416734549b58858943be788a006579e0d79e5d9ef4db47d6b32",
+        "size_in_bytes": 109662,
+        "sha256_in_prefix": "66a22ed702b4f416734549b58858943be788a006579e0d79e5d9ef4db47d6b32"
+      },
+      {
+        "_path": "site-packages/xarray/tests/test_datatree_mapping.py",
+        "path_type": "hardlink",
+        "sha256": "da9120b8dd65cf1cb45b7ad8ac2713f859e155d4141aa6feb618ddc50563566a",
+        "size_in_bytes": 9628,
+        "sha256_in_prefix": "da9120b8dd65cf1cb45b7ad8ac2713f859e155d4141aa6feb618ddc50563566a"
+      },
+      {
+        "_path": "site-packages/xarray/tests/test_datatree_typing.yml",
+        "path_type": "hardlink",
+        "sha256": "d0c8ca3f2a08ffd2426df8779456d34350eedb309604d7c6945569490190fb20",
+        "size_in_bytes": 8478,
+        "sha256_in_prefix": "d0c8ca3f2a08ffd2426df8779456d34350eedb309604d7c6945569490190fb20"
+      },
+      {
+        "_path": "site-packages/xarray/tests/test_deprecation_helpers.py",
+        "path_type": "hardlink",
+        "sha256": "f8a27b5bfef586e69fad973981892dc6247d1592c9c74e3bfc4c9e6f2a22c245",
+        "size_in_bytes": 5822,
+        "sha256_in_prefix": "f8a27b5bfef586e69fad973981892dc6247d1592c9c74e3bfc4c9e6f2a22c245"
+      },
+      {
+        "_path": "site-packages/xarray/tests/test_distributed.py",
+        "path_type": "hardlink",
+        "sha256": "44d3a997fe95217ebd0800c66e4365723ecd61e4497e513157c900721c7bed6f",
+        "size_in_bytes": 11492,
+        "sha256_in_prefix": "44d3a997fe95217ebd0800c66e4365723ecd61e4497e513157c900721c7bed6f"
+      },
+      {
+        "_path": "site-packages/xarray/tests/test_dtypes.py",
+        "path_type": "hardlink",
+        "sha256": "82b2433a0cc30301066020f8b3160f78f20f67709b31ce586da0d424c29b4283",
+        "size_in_bytes": 5973,
+        "sha256_in_prefix": "82b2433a0cc30301066020f8b3160f78f20f67709b31ce586da0d424c29b4283"
+      },
+      {
+        "_path": "site-packages/xarray/tests/test_duck_array_ops.py",
+        "path_type": "hardlink",
+        "sha256": "a3a1dffcdc4886d6a0ebcf2a4f8c9fabbd0802fa57583cd5914efdf0c01d4840",
+        "size_in_bytes": 40654,
+        "sha256_in_prefix": "a3a1dffcdc4886d6a0ebcf2a4f8c9fabbd0802fa57583cd5914efdf0c01d4840"
+      },
+      {
+        "_path": "site-packages/xarray/tests/test_duck_array_wrapping.py",
+        "path_type": "hardlink",
+        "sha256": "5bd6513bb9136865a8103b89a49923bdc5a9682bb62ea1fda398ba27f6241a8a",
+        "size_in_bytes": 19138,
+        "sha256_in_prefix": "5bd6513bb9136865a8103b89a49923bdc5a9682bb62ea1fda398ba27f6241a8a"
+      },
+      {
+        "_path": "site-packages/xarray/tests/test_error_messages.py",
+        "path_type": "hardlink",
+        "sha256": "f0ab71511b5884c5b30d40196925bdd0cc5e42142d62bb5c2ff28c06d80f68d9",
+        "size_in_bytes": 490,
+        "sha256_in_prefix": "f0ab71511b5884c5b30d40196925bdd0cc5e42142d62bb5c2ff28c06d80f68d9"
+      },
+      {
+        "_path": "site-packages/xarray/tests/test_eval.py",
+        "path_type": "hardlink",
+        "sha256": "daa284bd044c2a4189c2c9cc79f2215b0381f0890af2ae4c361b6dbd5cfdea96",
+        "size_in_bytes": 18606,
+        "sha256_in_prefix": "daa284bd044c2a4189c2c9cc79f2215b0381f0890af2ae4c361b6dbd5cfdea96"
+      },
+      {
+        "_path": "site-packages/xarray/tests/test_extensions.py",
+        "path_type": "hardlink",
+        "sha256": "6867626c10898dfdb508c9b76b267f5e66bf2a2e5d8cefd16ebbd5bfe9514334",
+        "size_in_bytes": 3014,
+        "sha256_in_prefix": "6867626c10898dfdb508c9b76b267f5e66bf2a2e5d8cefd16ebbd5bfe9514334"
+      },
+      {
+        "_path": "site-packages/xarray/tests/test_formatting.py",
+        "path_type": "hardlink",
+        "sha256": "43b877cae39e437d44bcd25493fda36afe9f4136eedaa886d8bb8826302474c5",
+        "size_in_bytes": 41596,
+        "sha256_in_prefix": "43b877cae39e437d44bcd25493fda36afe9f4136eedaa886d8bb8826302474c5"
+      },
+      {
+        "_path": "site-packages/xarray/tests/test_formatting_html.py",
+        "path_type": "hardlink",
+        "sha256": "c981e137690f3d23e045a72b4932b1ace985be40e0333c3127ae5b80f6e38e66",
+        "size_in_bytes": 17093,
+        "sha256_in_prefix": "c981e137690f3d23e045a72b4932b1ace985be40e0333c3127ae5b80f6e38e66"
+      },
+      {
+        "_path": "site-packages/xarray/tests/test_groupby.py",
+        "path_type": "hardlink",
+        "sha256": "aa0464ccddc955518b6dd20b20643140d5465a6793f636cedd16f01c89f0cf4c",
+        "size_in_bytes": 149696,
+        "sha256_in_prefix": "aa0464ccddc955518b6dd20b20643140d5465a6793f636cedd16f01c89f0cf4c"
+      },
+      {
+        "_path": "site-packages/xarray/tests/test_hashable.py",
+        "path_type": "hardlink",
+        "sha256": "6c6433c81e44ee7771f3e5547a20441ae4e71b52fc2bf37d55bc9ea3bbbec12e",
+        "size_in_bytes": 4524,
+        "sha256_in_prefix": "6c6433c81e44ee7771f3e5547a20441ae4e71b52fc2bf37d55bc9ea3bbbec12e"
+      },
+      {
+        "_path": "site-packages/xarray/tests/test_indexes.py",
+        "path_type": "hardlink",
+        "sha256": "a3e6d6ea183f8066b798d9a03196ae5a8f326056aca086d3e9dd82fb701b5c57",
+        "size_in_bytes": 32452,
+        "sha256_in_prefix": "a3e6d6ea183f8066b798d9a03196ae5a8f326056aca086d3e9dd82fb701b5c57"
+      },
+      {
+        "_path": "site-packages/xarray/tests/test_indexing.py",
+        "path_type": "hardlink",
+        "sha256": "c8f53286a3ea06d05b20d8a0ac9e320447e4cc14f0279d296e4c96ca01ba561b",
+        "size_in_bytes": 45730,
+        "sha256_in_prefix": "c8f53286a3ea06d05b20d8a0ac9e320447e4cc14f0279d296e4c96ca01ba561b"
+      },
+      {
+        "_path": "site-packages/xarray/tests/test_interp.py",
+        "path_type": "hardlink",
+        "sha256": "96ef163754cdeb4545ecb53e91c0a748e10ac6bbf41a1a558fe498b42ba74a5e",
+        "size_in_bytes": 45465,
+        "sha256_in_prefix": "96ef163754cdeb4545ecb53e91c0a748e10ac6bbf41a1a558fe498b42ba74a5e"
+      },
+      {
+        "_path": "site-packages/xarray/tests/test_merge.py",
+        "path_type": "hardlink",
+        "sha256": "305fb1447d596203edbb8abf14cc29a4799e10939c8645dad2355a2d431f696b",
+        "size_in_bytes": 39180,
+        "sha256_in_prefix": "305fb1447d596203edbb8abf14cc29a4799e10939c8645dad2355a2d431f696b"
+      },
+      {
+        "_path": "site-packages/xarray/tests/test_missing.py",
+        "path_type": "hardlink",
+        "sha256": "7b883177f9fe81640c14d7ca91f93cbe8257ac822b6032a2183a1749de7ccf58",
+        "size_in_bytes": 26070,
+        "sha256_in_prefix": "7b883177f9fe81640c14d7ca91f93cbe8257ac822b6032a2183a1749de7ccf58"
+      },
+      {
+        "_path": "site-packages/xarray/tests/test_namedarray.py",
+        "path_type": "hardlink",
+        "sha256": "47edd7fa1042ec8618fcaa77116c0524bfbe6cf0d662508503c458fcc240fec2",
+        "size_in_bytes": 27665,
+        "sha256_in_prefix": "47edd7fa1042ec8618fcaa77116c0524bfbe6cf0d662508503c458fcc240fec2"
+      },
+      {
+        "_path": "site-packages/xarray/tests/test_namedarray_typing.yml",
+        "path_type": "hardlink",
+        "sha256": "fe59fb76ac4ba08e7629799afa9920fcf95f308d527a6dd6eb843d1d69bfda67",
+        "size_in_bytes": 9456,
+        "sha256_in_prefix": "fe59fb76ac4ba08e7629799afa9920fcf95f308d527a6dd6eb843d1d69bfda67"
+      },
+      {
+        "_path": "site-packages/xarray/tests/test_nd_point_index.py",
+        "path_type": "hardlink",
+        "sha256": "6d9f8b3a7353c095da97aa05138c56334280913eaa677baf72a51f3f67e674c8",
+        "size_in_bytes": 7907,
+        "sha256_in_prefix": "6d9f8b3a7353c095da97aa05138c56334280913eaa677baf72a51f3f67e674c8"
+      },
+      {
+        "_path": "site-packages/xarray/tests/test_nputils.py",
+        "path_type": "hardlink",
+        "sha256": "49ad4e9874d48b0eb3d4b650b01931d4ef310b925e5ecb128d8fcbceab3e8abe",
+        "size_in_bytes": 989,
+        "sha256_in_prefix": "49ad4e9874d48b0eb3d4b650b01931d4ef310b925e5ecb128d8fcbceab3e8abe"
+      },
+      {
+        "_path": "site-packages/xarray/tests/test_options.py",
+        "path_type": "hardlink",
+        "sha256": "74e9833d2f6339bb0bc8eb28117b1f61f2b35b5d7e2cc6f6a0d9e7e9fa637233",
+        "size_in_bytes": 9138,
+        "sha256_in_prefix": "74e9833d2f6339bb0bc8eb28117b1f61f2b35b5d7e2cc6f6a0d9e7e9fa637233"
+      },
+      {
+        "_path": "site-packages/xarray/tests/test_pandas_to_xarray.py",
+        "path_type": "hardlink",
+        "sha256": "df0608e306a4afd79ed16c88734c7904b82b243eff0516ba92129a502312567a",
+        "size_in_bytes": 8518,
+        "sha256_in_prefix": "df0608e306a4afd79ed16c88734c7904b82b243eff0516ba92129a502312567a"
+      },
+      {
+        "_path": "site-packages/xarray/tests/test_parallelcompat.py",
+        "path_type": "hardlink",
+        "sha256": "389d301723e0339a940ee983c3f08c8bb6e3e91c9778f79ba92137b0310c2f6b",
+        "size_in_bytes": 9875,
+        "sha256_in_prefix": "389d301723e0339a940ee983c3f08c8bb6e3e91c9778f79ba92137b0310c2f6b"
+      },
+      {
+        "_path": "site-packages/xarray/tests/test_plot.py",
+        "path_type": "hardlink",
+        "sha256": "eff70fef9cb1d202bf64fe2af5e5566fd79fa90629fb61d51a1c055ef863bb4e",
+        "size_in_bytes": 145920,
+        "sha256_in_prefix": "eff70fef9cb1d202bf64fe2af5e5566fd79fa90629fb61d51a1c055ef863bb4e"
+      },
+      {
+        "_path": "site-packages/xarray/tests/test_print_versions.py",
+        "path_type": "hardlink",
+        "sha256": "eb0ce762c6e9dd27cb93334c3a3558c49f5f1ff0216ae03ce43c850f3bcf28b9",
+        "size_in_bytes": 3651,
+        "sha256_in_prefix": "eb0ce762c6e9dd27cb93334c3a3558c49f5f1ff0216ae03ce43c850f3bcf28b9"
+      },
+      {
+        "_path": "site-packages/xarray/tests/test_range_index.py",
+        "path_type": "hardlink",
+        "sha256": "795a76e1e3558da51fc814393791134f11fba817b4cb3c4b580e0a9865c0ab51",
+        "size_in_bytes": 15965,
+        "sha256_in_prefix": "795a76e1e3558da51fc814393791134f11fba817b4cb3c4b580e0a9865c0ab51"
+      },
+      {
+        "_path": "site-packages/xarray/tests/test_rolling.py",
+        "path_type": "hardlink",
+        "sha256": "09e4cecf91ccc108c14fa7712997dfa3e3ef302bbfcf92561cd98456f19eb79c",
+        "size_in_bytes": 42965,
+        "sha256_in_prefix": "09e4cecf91ccc108c14fa7712997dfa3e3ef302bbfcf92561cd98456f19eb79c"
+      },
+      {
+        "_path": "site-packages/xarray/tests/test_sparse.py",
+        "path_type": "hardlink",
+        "sha256": "44addb4e91b76a7fdc9d03393c232525b02fd5bbbbdf3f3450d62b04f0a838e9",
+        "size_in_bytes": 31045,
+        "sha256_in_prefix": "44addb4e91b76a7fdc9d03393c232525b02fd5bbbbdf3f3450d62b04f0a838e9"
+      },
+      {
+        "_path": "site-packages/xarray/tests/test_strategies.py",
+        "path_type": "hardlink",
+        "sha256": "973c88645676fe35c2a94634c1f789df2d207ecefc9120dd43368302399def61",
+        "size_in_bytes": 13660,
+        "sha256_in_prefix": "973c88645676fe35c2a94634c1f789df2d207ecefc9120dd43368302399def61"
+      },
+      {
+        "_path": "site-packages/xarray/tests/test_treenode.py",
+        "path_type": "hardlink",
+        "sha256": "4908d5206bfd052f3d5e999fea8de0f78890b42bb6edfb4ddb703b8e1ce89103",
+        "size_in_bytes": 15739,
+        "sha256_in_prefix": "4908d5206bfd052f3d5e999fea8de0f78890b42bb6edfb4ddb703b8e1ce89103"
+      },
+      {
+        "_path": "site-packages/xarray/tests/test_tutorial.py",
+        "path_type": "hardlink",
+        "sha256": "2721c151f6dff9269a69aff5c3993fed868560e1c49e7ccd736f636bb3aef5e9",
+        "size_in_bytes": 6528,
+        "sha256_in_prefix": "2721c151f6dff9269a69aff5c3993fed868560e1c49e7ccd736f636bb3aef5e9"
+      },
+      {
+        "_path": "site-packages/xarray/tests/test_typed_ops.py",
+        "path_type": "hardlink",
+        "sha256": "5bc061e50d83093745c04142ae41b47aff55e00c6cc9f6f789d67f84a35cf916",
+        "size_in_bytes": 6334,
+        "sha256_in_prefix": "5bc061e50d83093745c04142ae41b47aff55e00c6cc9f6f789d67f84a35cf916"
+      },
+      {
+        "_path": "site-packages/xarray/tests/test_typed_ops_typing.yml",
+        "path_type": "hardlink",
+        "sha256": "62514d4e5d2a6620467ce9010a16dd3eae207a9ebffcfe28a4631600218863e4",
+        "size_in_bytes": 16243,
+        "sha256_in_prefix": "62514d4e5d2a6620467ce9010a16dd3eae207a9ebffcfe28a4631600218863e4"
+      },
+      {
+        "_path": "site-packages/xarray/tests/test_ufuncs.py",
+        "path_type": "hardlink",
+        "sha256": "b1246198af84b10001ffc4b11a437aea4c78956a1b48e8667a52730b0e037a20",
+        "size_in_bytes": 9888,
+        "sha256_in_prefix": "b1246198af84b10001ffc4b11a437aea4c78956a1b48e8667a52730b0e037a20"
+      },
+      {
+        "_path": "site-packages/xarray/tests/test_units.py",
+        "path_type": "hardlink",
+        "sha256": "0544e17b3fdb84847ae4150f382805f9172a894bd3665d41958253381c44d05f",
+        "size_in_bytes": 191119,
+        "sha256_in_prefix": "0544e17b3fdb84847ae4150f382805f9172a894bd3665d41958253381c44d05f"
+      },
+      {
+        "_path": "site-packages/xarray/tests/test_utils.py",
+        "path_type": "hardlink",
+        "sha256": "828d03fc9af9d1f7acc8cb8cc40a3d02ea2f5dc8da3c23860d1d0f1ceb380ddf",
+        "size_in_bytes": 15850,
+        "sha256_in_prefix": "828d03fc9af9d1f7acc8cb8cc40a3d02ea2f5dc8da3c23860d1d0f1ceb380ddf"
+      },
+      {
+        "_path": "site-packages/xarray/tests/test_variable.py",
+        "path_type": "hardlink",
+        "sha256": "1f32a4fd4501e6f46eceafe32eda8f4dfad645ec1c93dcd7bd9f1207cff9b1b9",
+        "size_in_bytes": 127523,
+        "sha256_in_prefix": "1f32a4fd4501e6f46eceafe32eda8f4dfad645ec1c93dcd7bd9f1207cff9b1b9"
+      },
+      {
+        "_path": "site-packages/xarray/tests/test_variable_typing.yml",
+        "path_type": "hardlink",
+        "sha256": "ad42b52fd2d326b3a9330c02194d421aa156bac28fd6d3a39672b5417bda673d",
+        "size_in_bytes": 14942,
+        "sha256_in_prefix": "ad42b52fd2d326b3a9330c02194d421aa156bac28fd6d3a39672b5417bda673d"
+      },
+      {
+        "_path": "site-packages/xarray/tests/test_weighted.py",
+        "path_type": "hardlink",
+        "sha256": "f0cd85842bb7e0a023de511e92d0b3ad3cd30ee25928554a841621db6de06f4d",
+        "size_in_bytes": 30740,
+        "sha256_in_prefix": "f0cd85842bb7e0a023de511e92d0b3ad3cd30ee25928554a841621db6de06f4d"
+      },
+      {
+        "_path": "site-packages/xarray/tutorial.py",
+        "path_type": "hardlink",
+        "sha256": "9e5b74a9ab5bda7e082e85859d1520313fa19e88e6a737479a9856927e5f7edc",
+        "size_in_bytes": 13190,
+        "sha256_in_prefix": "9e5b74a9ab5bda7e082e85859d1520313fa19e88e6a737479a9856927e5f7edc"
+      },
+      {
+        "_path": "site-packages/xarray/typing.py",
+        "path_type": "hardlink",
+        "sha256": "cca9e1314e43a2a3916a445a17512ebc423114902d8b224c8542afea140f1ba5",
+        "size_in_bytes": 552,
+        "sha256_in_prefix": "cca9e1314e43a2a3916a445a17512ebc423114902d8b224c8542afea140f1ba5"
+      },
+      {
+        "_path": "site-packages/xarray/ufuncs.py",
+        "path_type": "hardlink",
+        "sha256": "2802366186c2771af4c41830f71af91a2ebf6d99f56583512b204cba0f67af91",
+        "size_in_bytes": 8873,
+        "sha256_in_prefix": "2802366186c2771af4c41830f71af91a2ebf6d99f56583512b204cba0f67af91"
+      },
+      {
+        "_path": "site-packages/xarray/util/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "site-packages/xarray/util/_report.py",
+        "path_type": "hardlink",
+        "sha256": "52b0a5bd7529af1ddae8e7fbd6b78295c0287808d1fcaed7f69b45495d9f8300",
+        "size_in_bytes": 4315,
+        "sha256_in_prefix": "52b0a5bd7529af1ddae8e7fbd6b78295c0287808d1fcaed7f69b45495d9f8300"
+      },
+      {
+        "_path": "site-packages/xarray/util/deprecation_helpers.py",
+        "path_type": "hardlink",
+        "sha256": "e65a54e36790e3f01a5b4dc5776c4058903231da0351fcc8029a497f8b94e657",
+        "size_in_bytes": 7867,
+        "sha256_in_prefix": "e65a54e36790e3f01a5b4dc5776c4058903231da0351fcc8029a497f8b94e657"
+      },
+      {
+        "_path": "site-packages/xarray/util/generate_aggregations.py",
+        "path_type": "hardlink",
+        "sha256": "9978e93d6b4dbf13db0a6bf2b9f69ceb172994c3f4cd2d83cde663d2ce49bcdd",
+        "size_in_bytes": 25261,
+        "sha256_in_prefix": "9978e93d6b4dbf13db0a6bf2b9f69ceb172994c3f4cd2d83cde663d2ce49bcdd"
+      },
+      {
+        "_path": "site-packages/xarray/util/generate_ops.py",
+        "path_type": "hardlink",
+        "sha256": "9c5285bd806d99c2f083fe9a04afebeec6c2f449027fc35d8dd7a55720ed40e3",
+        "size_in_bytes": 13587,
+        "sha256_in_prefix": "9c5285bd806d99c2f083fe9a04afebeec6c2f449027fc35d8dd7a55720ed40e3"
+      },
+      {
+        "_path": "site-packages/xarray/util/print_versions.py",
+        "path_type": "hardlink",
+        "sha256": "a015bec8fc220ec3e203730b6ad97efd6e8cbea821e457136c373a0a5313a81b",
+        "size_in_bytes": 4618,
+        "sha256_in_prefix": "a015bec8fc220ec3e203730b6ad97efd6e8cbea821e457136c373a0a5313a81b"
+      },
+      {
+        "_path": "site-packages/xarray-2026.12.0.dist-info/INSTALLER",
+        "path_type": "hardlink",
+        "sha256": "bc33022edcb7639ff53355b4e91dade50a0bbf0299efeb6171d1ec0ba5029cfc",
+        "size_in_bytes": 6,
+        "sha256_in_prefix": "bc33022edcb7639ff53355b4e91dade50a0bbf0299efeb6171d1ec0ba5029cfc"
+      },
+      {
+        "_path": "site-packages/xarray-2026.12.0.dist-info/METADATA",
+        "path_type": "hardlink",
+        "sha256": "bcb6a90333a69bd8d4cc7e72774d63aabbfdb561d682803bb67e901d870c70ce",
+        "size_in_bytes": 12810,
+        "sha256_in_prefix": "bcb6a90333a69bd8d4cc7e72774d63aabbfdb561d682803bb67e901d870c70ce"
+      },
+      {
+        "_path": "site-packages/xarray-2026.12.0.dist-info/RECORD",
+        "path_type": "hardlink",
+        "sha256": "2ebe44f95b12e00a67adfefe23498d0edf44a2848559b25ffecd2960ca9ef00b",
+        "size_in_bytes": 32248,
+        "sha256_in_prefix": "2ebe44f95b12e00a67adfefe23498d0edf44a2848559b25ffecd2960ca9ef00b"
+      },
+      {
+        "_path": "site-packages/xarray-2026.12.0.dist-info/REQUESTED",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "site-packages/xarray-2026.12.0.dist-info/WHEEL",
+        "path_type": "hardlink",
+        "sha256": "98e75747d0b7c0c568bfb71263c3d8f970b3a374a6996087bc642be5cb09a1aa",
+        "size_in_bytes": 91,
+        "sha256_in_prefix": "98e75747d0b7c0c568bfb71263c3d8f970b3a374a6996087bc642be5cb09a1aa"
+      },
+      {
+        "_path": "site-packages/xarray-2026.12.0.dist-info/direct_url.json",
+        "path_type": "hardlink",
+        "sha256": "3dac6f931d8b8c44ac56675b33ae88f72e7ef633686535d59307b37b6bfad93e",
+        "size_in_bytes": 126,
+        "sha256_in_prefix": "3dac6f931d8b8c44ac56675b33ae88f72e7ef633686535d59307b37b6bfad93e"
+      },
+      {
+        "_path": "site-packages/xarray-2026.12.0.dist-info/entry_points.txt",
+        "path_type": "hardlink",
+        "sha256": "7721328398a2ac85b327822408caa41cd08883354a25b67989cb255663776d16",
+        "size_in_bytes": 72,
+        "sha256_in_prefix": "7721328398a2ac85b327822408caa41cd08883354a25b67989cb255663776d16"
+      },
+      {
+        "_path": "site-packages/xarray-2026.12.0.dist-info/licenses/LICENSE",
+        "path_type": "hardlink",
+        "sha256": "533d735a2bbc40eccebe20014c38a2bf6fb1afd488398d2c508006496099af17",
+        "size_in_bytes": 10268,
+        "sha256_in_prefix": "533d735a2bbc40eccebe20014c38a2bf6fb1afd488398d2c508006496099af17"
+      },
+      {
+        "_path": "site-packages/xarray-2026.12.0.dist-info/top_level.txt",
+        "path_type": "hardlink",
+        "sha256": "38657c02a4e062db9ac3a615ead7af59711d0c8e6f1c9880450089811c93edca",
+        "size_in_bytes": 7,
+        "sha256_in_prefix": "38657c02a4e062db9ac3a615ead7af59711d0c8e6f1c9880450089811c93edca"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/__pycache__/__init__.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 3453
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/__pycache__/accessors.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 4177
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/backends/__pycache__/__init__.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 1458
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/backends/__pycache__/api.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 76400
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/backends/__pycache__/chunks.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 7535
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/backends/__pycache__/common.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 37729
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/backends/__pycache__/file_manager.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 30803
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/backends/__pycache__/h5netcdf_.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 26596
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/backends/__pycache__/locks.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 20177
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/backends/__pycache__/lru_cache.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 5403
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/backends/__pycache__/memory.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 3286
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/backends/__pycache__/netCDF4_.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 40412
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/backends/__pycache__/netcdf3.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 7274
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/backends/__pycache__/plugins.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 15924
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/backends/__pycache__/pydap_.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 15955
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/backends/__pycache__/scipy_.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 23162
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/backends/__pycache__/store.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 2754
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/backends/__pycache__/writers.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 33690
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/backends/__pycache__/zarr.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 74837
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/__pycache__/coders.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 350
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/coding/__pycache__/__init__.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 151
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/coding/__pycache__/calendar_ops.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 17594
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/coding/__pycache__/cftime_offsets.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 65852
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/coding/__pycache__/cftimeindex.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 35312
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/coding/__pycache__/common.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 8587
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/coding/__pycache__/frequencies.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 11387
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/coding/__pycache__/strings.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 15508
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/coding/__pycache__/times.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 67037
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/coding/__pycache__/variables.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 29688
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/compat/__pycache__/__init__.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 151
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/compat/__pycache__/array_api_compat.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 3709
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/compat/__pycache__/dask_array_compat.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 1778
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/compat/__pycache__/dask_array_ops.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 5868
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/compat/__pycache__/pdcompat.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 2516
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/compat/__pycache__/toolzcompat.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 1177
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/computation/__pycache__/__init__.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 156
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/computation/__pycache__/apply_ufunc.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 64470
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/computation/__pycache__/arithmetic.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 8782
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/computation/__pycache__/computation.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 37712
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/computation/__pycache__/fit.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 22349
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/computation/__pycache__/nanops.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 8291
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/computation/__pycache__/ops.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 7342
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/computation/__pycache__/rolling.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 60879
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/computation/__pycache__/rolling_exp.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 10356
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/computation/__pycache__/weighted.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 25455
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/__pycache__/conventions.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 32103
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/__pycache__/convert.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 10071
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/core/__pycache__/__init__.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 149
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/core/__pycache__/_aggregations.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 287766
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/core/__pycache__/_typed_ops.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 103617
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/core/__pycache__/accessor_dt.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 30969
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/core/__pycache__/accessor_str.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 107790
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/core/__pycache__/common.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 79493
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/core/__pycache__/coordinate_transform.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 4528
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/core/__pycache__/coordinates.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 57258
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/core/__pycache__/dask_array_expr.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 12407
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/core/__pycache__/dataarray.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 297027
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/core/__pycache__/dataset.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 418770
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/core/__pycache__/dataset_utils.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 4390
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/core/__pycache__/dataset_variables.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 4223
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/core/__pycache__/datatree.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 110905
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/core/__pycache__/datatree_mapping.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 8254
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/core/__pycache__/datatree_render.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 11800
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/core/__pycache__/dtypes.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 13603
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/core/__pycache__/duck_array_ops.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 39258
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/core/__pycache__/eval.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 5749
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/core/__pycache__/extension_array.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 17352
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/core/__pycache__/extensions.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 5547
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/core/__pycache__/formatting.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 53491
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/core/__pycache__/formatting_html.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 30278
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/core/__pycache__/groupby.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 88297
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/core/__pycache__/indexes.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 105091
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/core/__pycache__/indexing.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 113446
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/core/__pycache__/missing.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 34758
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/core/__pycache__/nputils.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 13456
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/core/__pycache__/options.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 18519
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/core/__pycache__/parallel.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 29579
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/core/__pycache__/resample.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 19651
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/core/__pycache__/resample_cftime.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 18279
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/core/__pycache__/treenode.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 39080
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/core/__pycache__/types.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 14484
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/core/__pycache__/utils.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 57815
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/core/__pycache__/variable.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 147169
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/__pycache__/groupers.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 48708
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/indexes/__pycache__/__init__.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 734
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/indexes/__pycache__/nd_point_index.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 17784
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/indexes/__pycache__/range_index.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 20144
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/namedarray/__pycache__/__init__.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 155
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/namedarray/__pycache__/_aggregations.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 28005
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/namedarray/__pycache__/_array_api.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 10997
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/namedarray/__pycache__/_typing.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 18907
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/namedarray/__pycache__/core.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 57971
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/namedarray/__pycache__/daskmanager.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 13896
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/namedarray/__pycache__/parallelcompat.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 32481
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/namedarray/__pycache__/pycompat.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 7141
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/namedarray/__pycache__/utils.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 13933
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/plot/__pycache__/__init__.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 786
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/plot/__pycache__/accessor.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 45173
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/plot/__pycache__/dataarray_plot.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 90986
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/plot/__pycache__/dataset_plot.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 38704
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/plot/__pycache__/facetgrid.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 42743
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/plot/__pycache__/utils.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 79567
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/static/__pycache__/__init__.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 151
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/static/css/__pycache__/__init__.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 155
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/static/html/__pycache__/__init__.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 156
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/structure/__pycache__/__init__.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 154
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/structure/__pycache__/alignment.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 53496
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/structure/__pycache__/chunks.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 9232
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/structure/__pycache__/combine.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 43953
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/structure/__pycache__/concat.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 35884
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/structure/__pycache__/merge.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 45395
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/testing/__pycache__/__init__.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 705
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/testing/__pycache__/assertions.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 29003
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/testing/__pycache__/strategies.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 26292
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/tests/__pycache__/__init__.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 20800
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/tests/__pycache__/arrays.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 14577
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/tests/backends/__pycache__/__init__.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 159
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/tests/backends/__pycache__/base.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 131854
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/tests/backends/__pycache__/test_api.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 126835
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/tests/backends/__pycache__/test_chunks.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 4129
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/tests/backends/__pycache__/test_common.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 7250
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/tests/backends/__pycache__/test_datatree.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 61142
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/tests/backends/__pycache__/test_file_manager.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 36664
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/tests/backends/__pycache__/test_h5netcdf.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 34249
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/tests/backends/__pycache__/test_locks.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 15873
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/tests/backends/__pycache__/test_lru_cache.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 4351
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/tests/backends/__pycache__/test_netCDF4.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 33018
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/tests/backends/__pycache__/test_plugins.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 23050
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/tests/backends/__pycache__/test_pydap.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 10509
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/tests/backends/__pycache__/test_scipy.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 17020
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/tests/backends/__pycache__/test_zarr.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 176137
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/tests/__pycache__/conftest.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 11760
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/tests/__pycache__/indexes.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 5148
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/tests/__pycache__/namespace.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 487
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/tests/__pycache__/test_accessor_dt.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 32588
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/tests/__pycache__/test_accessor_str.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 183895
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/tests/__pycache__/test_accessors.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 3626
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/tests/__pycache__/test_array_api.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 9485
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/tests/__pycache__/test_assertions.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 29082
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/tests/__pycache__/test_calendar_ops.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 13352
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/tests/__pycache__/test_cftime_offsets.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 55018
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/tests/__pycache__/test_cftimeindex.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 68790
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/tests/__pycache__/test_cftimeindex_resample.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 11633
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/tests/__pycache__/test_coarsen.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 19297
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/tests/__pycache__/test_coding.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 15421
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/tests/__pycache__/test_coding_strings.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 17974
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/tests/__pycache__/test_coding_times.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 119851
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/tests/__pycache__/test_combine.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 70713
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/tests/__pycache__/test_computation.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 139758
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/tests/__pycache__/test_concat.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 94888
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/tests/__pycache__/test_conventions.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 42973
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/tests/__pycache__/test_coordinate_transform.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 19334
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/tests/__pycache__/test_coordinates.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 19442
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/tests/__pycache__/test_cupy.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 11926
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/tests/__pycache__/test_dask.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 129293
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/tests/__pycache__/test_dask_expr_protocol.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 24997
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/tests/__pycache__/test_dataarray.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 440782
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/tests/__pycache__/test_dataset.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 484922
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/tests/__pycache__/test_datatree.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 174127
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/tests/__pycache__/test_datatree_mapping.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 18013
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/tests/__pycache__/test_deprecation_helpers.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 11296
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/tests/__pycache__/test_distributed.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 17297
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/tests/__pycache__/test_dtypes.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 8743
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/tests/__pycache__/test_duck_array_ops.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 62591
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/tests/__pycache__/test_duck_array_wrapping.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 39950
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/tests/__pycache__/test_error_messages.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 843
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/tests/__pycache__/test_eval.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 26791
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/tests/__pycache__/test_extensions.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 6114
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/tests/__pycache__/test_formatting.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 62637
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/tests/__pycache__/test_formatting_html.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 23653
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/tests/__pycache__/test_groupby.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 232873
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/tests/__pycache__/test_hashable.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 9734
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/tests/__pycache__/test_indexes.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 54976
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/tests/__pycache__/test_indexing.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 77049
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/tests/__pycache__/test_interp.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 69396
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/tests/__pycache__/test_merge.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 58034
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/tests/__pycache__/test_missing.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 43410
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/tests/__pycache__/test_namedarray.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 42414
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/tests/__pycache__/test_nd_point_index.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 12233
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/tests/__pycache__/test_nputils.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 1932
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/tests/__pycache__/test_options.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 15929
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/tests/__pycache__/test_pandas_to_xarray.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 11405
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/tests/__pycache__/test_parallelcompat.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 15618
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/tests/__pycache__/test_plot.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 254141
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/tests/__pycache__/test_print_versions.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 6387
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/tests/__pycache__/test_range_index.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 22298
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/tests/__pycache__/test_rolling.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 62090
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/tests/__pycache__/test_sparse.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 51828
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/tests/__pycache__/test_strategies.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 24845
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/tests/__pycache__/test_treenode.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 24017
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/tests/__pycache__/test_tutorial.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 11683
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/tests/__pycache__/test_typed_ops.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 7315
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/tests/__pycache__/test_ufuncs.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 20418
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/tests/__pycache__/test_units.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 259040
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/tests/__pycache__/test_utils.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 30304
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/tests/__pycache__/test_variable.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 212713
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/tests/__pycache__/test_weighted.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 45905
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/__pycache__/tutorial.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 14684
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/__pycache__/typing.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 654
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/__pycache__/ufuncs.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 10542
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/util/__pycache__/__init__.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 149
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/util/__pycache__/_report.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 7734
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/util/__pycache__/deprecation_helpers.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 8917
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/util/__pycache__/generate_aggregations.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 25807
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/util/__pycache__/generate_ops.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 11735
+      },
+      {
+        "_path": "lib/python3.13/site-packages/xarray/util/__pycache__/print_versions.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 6554
+      }
+    ]
+  },
+  "link": {
+    "source": "/Users/adi/miniconda3/pkgs/xarray-2026.12.0-pyhc364b38_0",
+    "type": 1
+  }
+}

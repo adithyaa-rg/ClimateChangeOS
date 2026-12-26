@@ -1,0 +1,16 @@
+#libevent pkg-config source file
+
+prefix=/Users/adi/Documents/ClimateChangeOS/envs
+exec_prefix=/Users/adi/Documents/ClimateChangeOS/envs
+libdir=/Users/adi/Documents/ClimateChangeOS/envs/lib
+includedir=/Users/adi/Documents/ClimateChangeOS/envs/include
+
+Name: libevent_openssl
+Description: libevent_openssl adds openssl-based TLS support to libevent
+Version: 2.1.13
+Requires: libevent
+Conflicts:
+Libs: -L${libdir} -levent_openssl
+Libs.private:   -L/Users/adi/Documents/ClimateChangeOS/envs/lib/libssl.dylib -L/Users/adi/Documents/ClimateChangeOS/envs/lib/libcrypto.dylib
+Cflags: -I${includedir} 
+

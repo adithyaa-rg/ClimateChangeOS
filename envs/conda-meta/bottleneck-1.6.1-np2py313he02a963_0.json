@@ -1,0 +1,629 @@
+{
+  "name": "bottleneck",
+  "version": "1.6.1",
+  "build": "np2py313he02a963_0",
+  "build_number": 0,
+  "channel": "https://conda.anaconda.org/conda-forge/osx-arm64",
+  "subdir": "osx-arm64",
+  "fn": "bottleneck-1.6.1-np2py313he02a963_0.conda",
+  "md5": "bf2c32941bf896be92624ced184e8b19",
+  "url": "https://conda.anaconda.org/conda-forge/osx-arm64/bottleneck-1.6.1-np2py313he02a963_0.conda",
+  "sha256": "236b7f2e830547cfaeac9bae18625f829740d4116c88cdad92cd17860c257649",
+  "depends": [
+    "numpy >=2.0.0",
+    "python",
+    "__osx >=11.0",
+    "numpy >=1.25,<3",
+    "python_abi 3.13.* *_cp313"
+  ],
+  "constrains": [],
+  "license": "BSD-2-Clause",
+  "timestamp": 1794565997000,
+  "size": 142309,
+  "requested_spec": "bottleneck",
+  "package_tarball_full_path": "/Users/adi/miniconda3/pkgs/bottleneck-1.6.1-np2py313he02a963_0.conda",
+  "extracted_package_dir": "/Users/adi/miniconda3/pkgs/bottleneck-1.6.1-np2py313he02a963_0",
+  "files": [
+    "lib/python3.13/site-packages/bottleneck/__init__.py",
+    "lib/python3.13/site-packages/bottleneck/__pycache__/__init__.cpython-313.pyc",
+    "lib/python3.13/site-packages/bottleneck/__pycache__/_pytesttester.cpython-313.pyc",
+    "lib/python3.13/site-packages/bottleneck/__pycache__/_version.cpython-313.pyc",
+    "lib/python3.13/site-packages/bottleneck/__pycache__/conftest.cpython-313.pyc",
+    "lib/python3.13/site-packages/bottleneck/_pytesttester.py",
+    "lib/python3.13/site-packages/bottleneck/_version.py",
+    "lib/python3.13/site-packages/bottleneck/benchmark/__init__.py",
+    "lib/python3.13/site-packages/bottleneck/benchmark/__pycache__/__init__.cpython-313.pyc",
+    "lib/python3.13/site-packages/bottleneck/benchmark/__pycache__/autotimeit.cpython-313.pyc",
+    "lib/python3.13/site-packages/bottleneck/benchmark/__pycache__/bench.cpython-313.pyc",
+    "lib/python3.13/site-packages/bottleneck/benchmark/__pycache__/bench_detailed.cpython-313.pyc",
+    "lib/python3.13/site-packages/bottleneck/benchmark/autotimeit.py",
+    "lib/python3.13/site-packages/bottleneck/benchmark/bench.py",
+    "lib/python3.13/site-packages/bottleneck/benchmark/bench_detailed.py",
+    "lib/python3.13/site-packages/bottleneck/conftest.py",
+    "lib/python3.13/site-packages/bottleneck/move.cpython-313-darwin.so",
+    "lib/python3.13/site-packages/bottleneck/nonreduce.cpython-313-darwin.so",
+    "lib/python3.13/site-packages/bottleneck/nonreduce_axis.cpython-313-darwin.so",
+    "lib/python3.13/site-packages/bottleneck/reduce.cpython-313-darwin.so",
+    "lib/python3.13/site-packages/bottleneck/slow/__init__.py",
+    "lib/python3.13/site-packages/bottleneck/slow/__pycache__/__init__.cpython-313.pyc",
+    "lib/python3.13/site-packages/bottleneck/slow/__pycache__/move.cpython-313.pyc",
+    "lib/python3.13/site-packages/bottleneck/slow/__pycache__/nonreduce.cpython-313.pyc",
+    "lib/python3.13/site-packages/bottleneck/slow/__pycache__/nonreduce_axis.cpython-313.pyc",
+    "lib/python3.13/site-packages/bottleneck/slow/__pycache__/reduce.cpython-313.pyc",
+    "lib/python3.13/site-packages/bottleneck/slow/move.py",
+    "lib/python3.13/site-packages/bottleneck/slow/nonreduce.py",
+    "lib/python3.13/site-packages/bottleneck/slow/nonreduce_axis.py",
+    "lib/python3.13/site-packages/bottleneck/slow/reduce.py",
+    "lib/python3.13/site-packages/bottleneck/src/__init__.py",
+    "lib/python3.13/site-packages/bottleneck/src/__pycache__/__init__.cpython-313.pyc",
+    "lib/python3.13/site-packages/bottleneck/src/__pycache__/bn_config.cpython-313.pyc",
+    "lib/python3.13/site-packages/bottleneck/src/__pycache__/bn_template.cpython-313.pyc",
+    "lib/python3.13/site-packages/bottleneck/src/bn_config.py",
+    "lib/python3.13/site-packages/bottleneck/src/bn_template.py",
+    "lib/python3.13/site-packages/bottleneck/tests/__init__.py",
+    "lib/python3.13/site-packages/bottleneck/tests/__pycache__/__init__.cpython-313.pyc",
+    "lib/python3.13/site-packages/bottleneck/tests/__pycache__/common.cpython-313.pyc",
+    "lib/python3.13/site-packages/bottleneck/tests/__pycache__/input_modification_test.cpython-313.pyc",
+    "lib/python3.13/site-packages/bottleneck/tests/__pycache__/list_input_test.cpython-313.pyc",
+    "lib/python3.13/site-packages/bottleneck/tests/__pycache__/memory_test.cpython-313.pyc",
+    "lib/python3.13/site-packages/bottleneck/tests/__pycache__/move_test.cpython-313.pyc",
+    "lib/python3.13/site-packages/bottleneck/tests/__pycache__/nonreduce_axis_test.cpython-313.pyc",
+    "lib/python3.13/site-packages/bottleneck/tests/__pycache__/nonreduce_test.cpython-313.pyc",
+    "lib/python3.13/site-packages/bottleneck/tests/__pycache__/reduce_test.cpython-313.pyc",
+    "lib/python3.13/site-packages/bottleneck/tests/__pycache__/scalar_input_test.cpython-313.pyc",
+    "lib/python3.13/site-packages/bottleneck/tests/__pycache__/test_template.cpython-313.pyc",
+    "lib/python3.13/site-packages/bottleneck/tests/__pycache__/util.cpython-313.pyc",
+    "lib/python3.13/site-packages/bottleneck/tests/common.py",
+    "lib/python3.13/site-packages/bottleneck/tests/data/template_test/test_template.c",
+    "lib/python3.13/site-packages/bottleneck/tests/data/template_test/truth.c",
+    "lib/python3.13/site-packages/bottleneck/tests/input_modification_test.py",
+    "lib/python3.13/site-packages/bottleneck/tests/list_input_test.py",
+    "lib/python3.13/site-packages/bottleneck/tests/memory_test.py",
+    "lib/python3.13/site-packages/bottleneck/tests/move_test.py",
+    "lib/python3.13/site-packages/bottleneck/tests/nonreduce_axis_test.py",
+    "lib/python3.13/site-packages/bottleneck/tests/nonreduce_test.py",
+    "lib/python3.13/site-packages/bottleneck/tests/reduce_test.py",
+    "lib/python3.13/site-packages/bottleneck/tests/scalar_input_test.py",
+    "lib/python3.13/site-packages/bottleneck/tests/test_template.py",
+    "lib/python3.13/site-packages/bottleneck/tests/util.py",
+    "lib/python3.13/site-packages/bottleneck-1.6.1.dist-info/INSTALLER",
+    "lib/python3.13/site-packages/bottleneck-1.6.1.dist-info/METADATA",
+    "lib/python3.13/site-packages/bottleneck-1.6.1.dist-info/RECORD",
+    "lib/python3.13/site-packages/bottleneck-1.6.1.dist-info/REQUESTED",
+    "lib/python3.13/site-packages/bottleneck-1.6.1.dist-info/WHEEL",
+    "lib/python3.13/site-packages/bottleneck-1.6.1.dist-info/direct_url.json",
+    "lib/python3.13/site-packages/bottleneck-1.6.1.dist-info/licenses/LICENSE",
+    "lib/python3.13/site-packages/bottleneck-1.6.1.dist-info/licenses/LICENSES/NUMPY_LICENSE",
+    "lib/python3.13/site-packages/bottleneck-1.6.1.dist-info/licenses/LICENSES/PANDAS_LICENSE",
+    "lib/python3.13/site-packages/bottleneck-1.6.1.dist-info/licenses/LICENSES/SCIPY_LICENSE",
+    "lib/python3.13/site-packages/bottleneck-1.6.1.dist-info/licenses/LICENSES/SETUPTOOLS_LICENSE",
+    "lib/python3.13/site-packages/bottleneck-1.6.1.dist-info/top_level.txt"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "lib/python3.13/site-packages/bottleneck/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "6ac15cc7e7081abda1b3969c7d98a1bcc538aa6f2e6316a59829df7978390658",
+        "size_in_bytes": 931,
+        "sha256_in_prefix": "6ac15cc7e7081abda1b3969c7d98a1bcc538aa6f2e6316a59829df7978390658"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/bottleneck/__pycache__/__init__.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "62a243e72caeb7fd469ea057e94be8ee12a044ceff512f4316ca5d0c0265b043",
+        "size_in_bytes": 1594,
+        "sha256_in_prefix": "62a243e72caeb7fd469ea057e94be8ee12a044ceff512f4316ca5d0c0265b043"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/bottleneck/__pycache__/_pytesttester.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "42b8c957ad06af168fc3fbd4b523b4a9452b3fd2041277956fbd942f86393c55",
+        "size_in_bytes": 3028,
+        "sha256_in_prefix": "42b8c957ad06af168fc3fbd4b523b4a9452b3fd2041277956fbd942f86393c55"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/bottleneck/__pycache__/_version.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "f87926a0d44420a0fef29eda7c26b9db7a68dfcf6881d57171aacf0fd793d7c8",
+        "size_in_bytes": 797,
+        "sha256_in_prefix": "f87926a0d44420a0fef29eda7c26b9db7a68dfcf6881d57171aacf0fd793d7c8"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/bottleneck/__pycache__/conftest.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "3b5c34b95480396013f3f9db6078d5ea7acb5c79178ddd5e8c406caaf50fcdb1",
+        "size_in_bytes": 1320,
+        "sha256_in_prefix": "3b5c34b95480396013f3f9db6078d5ea7acb5c79178ddd5e8c406caaf50fcdb1"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/bottleneck/_pytesttester.py",
+        "path_type": "hardlink",
+        "sha256": "162fb2ac0c26df8bb40ab4bcd01343f2cf87c71940d939df3495e3cd01be6472",
+        "size_in_bytes": 2029,
+        "sha256_in_prefix": "162fb2ac0c26df8bb40ab4bcd01343f2cf87c71940d939df3495e3cd01be6472"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/bottleneck/_version.py",
+        "path_type": "hardlink",
+        "sha256": "8fd56a29fe964862f124b8f3411d960fdecf5877c1925b777c5accba96884f97",
+        "size_in_bytes": 497,
+        "sha256_in_prefix": "8fd56a29fe964862f124b8f3411d960fdecf5877c1925b777c5accba96884f97"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/bottleneck/benchmark/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/bottleneck/benchmark/__pycache__/__init__.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "abf636b217aaf87785385e7e765d11d9e3179806ecfe7df12e1db3b6a35e0fd6",
+        "size_in_bytes": 417,
+        "sha256_in_prefix": "abf636b217aaf87785385e7e765d11d9e3179806ecfe7df12e1db3b6a35e0fd6"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/bottleneck/benchmark/__pycache__/autotimeit.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "2ed67445adfc7821c1c0f1b41261e0bd685af54e3976eb4ece19eada76e90773",
+        "size_in_bytes": 1270,
+        "sha256_in_prefix": "2ed67445adfc7821c1c0f1b41261e0bd685af54e3976eb4ece19eada76e90773"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/bottleneck/benchmark/__pycache__/bench.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "9016e907c3834e31ce370724d4d5d544fd497c66d0ac17fc5a644b9430d5b138",
+        "size_in_bytes": 8956,
+        "sha256_in_prefix": "9016e907c3834e31ce370724d4d5d544fd497c66d0ac17fc5a644b9430d5b138"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/bottleneck/benchmark/__pycache__/bench_detailed.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "fcadcb1f28a77530242a0398e353a7f2713066b02a99f6831c8d3511e43281d7",
+        "size_in_bytes": 5926,
+        "sha256_in_prefix": "fcadcb1f28a77530242a0398e353a7f2713066b02a99f6831c8d3511e43281d7"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/bottleneck/benchmark/autotimeit.py",
+        "path_type": "hardlink",
+        "sha256": "efe95b2346d86d1ef9dd0d936be20c7bc0e4cf9ac293613c8a4c0a2e3ff4dc46",
+        "size_in_bytes": 504,
+        "sha256_in_prefix": "efe95b2346d86d1ef9dd0d936be20c7bc0e4cf9ac293613c8a4c0a2e3ff4dc46"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/bottleneck/benchmark/bench.py",
+        "path_type": "hardlink",
+        "sha256": "653204b92e2265134ce12df112bd62f5aebc6341a278990b9872c84ff5f3b5f3",
+        "size_in_bytes": 6828,
+        "sha256_in_prefix": "653204b92e2265134ce12df112bd62f5aebc6341a278990b9872c84ff5f3b5f3"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/bottleneck/benchmark/bench_detailed.py",
+        "path_type": "hardlink",
+        "sha256": "5a22a39f4f45d4f79a9aae72b328f4dba1d9483433ca3e5da91301e69cbebb82",
+        "size_in_bytes": 5919,
+        "sha256_in_prefix": "5a22a39f4f45d4f79a9aae72b328f4dba1d9483433ca3e5da91301e69cbebb82"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/bottleneck/conftest.py",
+        "path_type": "hardlink",
+        "sha256": "6673b9c7f9c8a6f0998871a110b9413898d4192707dae3e7207ddf1fdaa4d92f",
+        "size_in_bytes": 719,
+        "sha256_in_prefix": "6673b9c7f9c8a6f0998871a110b9413898d4192707dae3e7207ddf1fdaa4d92f"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/bottleneck/move.cpython-313-darwin.so",
+        "path_type": "hardlink",
+        "sha256": "9fd7e60c9216dbcdf49e3b36eaeae18083a3c44c2e0da7b3e5d73ca76c0f872d",
+        "size_in_bytes": 122528,
+        "sha256_in_prefix": "9fd7e60c9216dbcdf49e3b36eaeae18083a3c44c2e0da7b3e5d73ca76c0f872d"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/bottleneck/nonreduce.cpython-313-darwin.so",
+        "path_type": "hardlink",
+        "sha256": "ba147138af732073e881cec7a5a9d3455343c5245b48fb97b21c89ac86df7e16",
+        "size_in_bytes": 70400,
+        "sha256_in_prefix": "ba147138af732073e881cec7a5a9d3455343c5245b48fb97b21c89ac86df7e16"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/bottleneck/nonreduce_axis.cpython-313-darwin.so",
+        "path_type": "hardlink",
+        "sha256": "e4805dda9e5d7a0f4a078b2a988b17ba4a037dbb5b14a9a9f108e67df1a28465",
+        "size_in_bytes": 87840,
+        "sha256_in_prefix": "e4805dda9e5d7a0f4a078b2a988b17ba4a037dbb5b14a9a9f108e67df1a28465"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/bottleneck/reduce.cpython-313-darwin.so",
+        "path_type": "hardlink",
+        "sha256": "45ef6a55d9189d8077f92b98692accfec2e1b0628603a309557e373e266a9cbf",
+        "size_in_bytes": 141264,
+        "sha256_in_prefix": "45ef6a55d9189d8077f92b98692accfec2e1b0628603a309557e373e266a9cbf"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/bottleneck/slow/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "1771eacbd7721a929e639d2e864aeec9ef1aa6deb94f8f07484db44e663fdb74",
+        "size_in_bytes": 173,
+        "sha256_in_prefix": "1771eacbd7721a929e639d2e864aeec9ef1aa6deb94f8f07484db44e663fdb74"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/bottleneck/slow/__pycache__/__init__.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "213bfc89d6b3b5daee9b0ee42064cb3838ecf9895fe1aae7d3a2e996fba7ea18",
+        "size_in_bytes": 578,
+        "sha256_in_prefix": "213bfc89d6b3b5daee9b0ee42064cb3838ecf9895fe1aae7d3a2e996fba7ea18"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/bottleneck/slow/__pycache__/move.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "76dbac7b27bc9a7fee0b72b6a0e46672c4827f77328aa2a095366ccec7907148",
+        "size_in_bytes": 11287,
+        "sha256_in_prefix": "76dbac7b27bc9a7fee0b72b6a0e46672c4827f77328aa2a095366ccec7907148"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/bottleneck/slow/__pycache__/nonreduce.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "73b956409482fadfdba9d143e1b415d017c3b28c0e8d57a0af3b9ddeae14e915",
+        "size_in_bytes": 1375,
+        "sha256_in_prefix": "73b956409482fadfdba9d143e1b415d017c3b28c0e8d57a0af3b9ddeae14e915"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/bottleneck/slow/__pycache__/nonreduce_axis.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "633b495d002bf405e8bc4166e082d20564bd31f4f21d1f8d4bc071807563a431",
+        "size_in_bytes": 7031,
+        "sha256_in_prefix": "633b495d002bf405e8bc4166e082d20564bd31f4f21d1f8d4bc071807563a431"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/bottleneck/slow/__pycache__/reduce.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "0f31847a0b7a2d858e8b81dcd8fc4a467c1f35b6e58303877b76da76b9188e7c",
+        "size_in_bytes": 4636,
+        "sha256_in_prefix": "0f31847a0b7a2d858e8b81dcd8fc4a467c1f35b6e58303877b76da76b9188e7c"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/bottleneck/slow/move.py",
+        "path_type": "hardlink",
+        "sha256": "7eb508df5c066a17be401fe8cdefbecee58ad030b1893fee1c6a0e41b4f8ad25",
+        "size_in_bytes": 7759,
+        "sha256_in_prefix": "7eb508df5c066a17be401fe8cdefbecee58ad030b1893fee1c6a0e41b4f8ad25"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/bottleneck/slow/nonreduce.py",
+        "path_type": "hardlink",
+        "sha256": "b88418e722713476ee9158af5337c963f330dcccabcab8ba839cbdfed8f17eae",
+        "size_in_bytes": 648,
+        "sha256_in_prefix": "b88418e722713476ee9158af5337c963f330dcccabcab8ba839cbdfed8f17eae"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/bottleneck/slow/nonreduce_axis.py",
+        "path_type": "hardlink",
+        "sha256": "c5dc979007ec7403b298a52305414e1a7ff02be98c70dd3d44b5ee5bdeb2d08b",
+        "size_in_bytes": 5006,
+        "sha256_in_prefix": "c5dc979007ec7403b298a52305414e1a7ff02be98c70dd3d44b5ee5bdeb2d08b"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/bottleneck/slow/reduce.py",
+        "path_type": "hardlink",
+        "sha256": "13245ae78f9637e03ab5293b18c15cfe96295619b64f483ea0d50c5b986cdc53",
+        "size_in_bytes": 2338,
+        "sha256_in_prefix": "13245ae78f9637e03ab5293b18c15cfe96295619b64f483ea0d50c5b986cdc53"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/bottleneck/src/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/bottleneck/src/__pycache__/__init__.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "def61a989f7a22fd763a8270b6e01050b9c1826f640c241f4417a02f50bf4487",
+        "size_in_bytes": 411,
+        "sha256_in_prefix": "def61a989f7a22fd763a8270b6e01050b9c1826f640c241f4417a02f50bf4487"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/bottleneck/src/__pycache__/bn_config.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "4a1a672bcc6a145385fed66d7303bda7a4e3935558a85bd6fe6fdf2e52b3a30a",
+        "size_in_bytes": 5279,
+        "sha256_in_prefix": "4a1a672bcc6a145385fed66d7303bda7a4e3935558a85bd6fe6fdf2e52b3a30a"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/bottleneck/src/__pycache__/bn_template.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "a4b2f500f5f389841767f28a1d39777587b1b796ef02d8271a303584da0fdbc4",
+        "size_in_bytes": 10223,
+        "sha256_in_prefix": "a4b2f500f5f389841767f28a1d39777587b1b796ef02d8271a303584da0fdbc4"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/bottleneck/src/bn_config.py",
+        "path_type": "hardlink",
+        "sha256": "cc238ede52907ad14a56deba46d8bda9cae8124db282ad9dfed35bead6dda317",
+        "size_in_bytes": 3158,
+        "sha256_in_prefix": "cc238ede52907ad14a56deba46d8bda9cae8124db282ad9dfed35bead6dda317"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/bottleneck/src/bn_template.py",
+        "path_type": "hardlink",
+        "sha256": "561b28d5b2d60a925f2a868bc71c6dea7e0e41a22642852d02ee29bf390fdf99",
+        "size_in_bytes": 6679,
+        "sha256_in_prefix": "561b28d5b2d60a925f2a868bc71c6dea7e0e41a22642852d02ee29bf390fdf99"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/bottleneck/tests/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/bottleneck/tests/__pycache__/__init__.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "df310418a2a6bd46bad08e7035edce4d7ce76effc94970f718c2fc05ddb44923",
+        "size_in_bytes": 413,
+        "sha256_in_prefix": "df310418a2a6bd46bad08e7035edce4d7ce76effc94970f718c2fc05ddb44923"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/bottleneck/tests/__pycache__/common.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "54c7a31d01ab6a375f9d1bd88c5b1858aa64b095a8576b440de5fcd2c8258c90",
+        "size_in_bytes": 837,
+        "sha256_in_prefix": "54c7a31d01ab6a375f9d1bd88c5b1858aa64b095a8576b440de5fcd2c8258c90"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/bottleneck/tests/__pycache__/input_modification_test.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "1e0898b09d52aee415766f7d6c1e487322074cf03d5af1e612fe759cab092301",
+        "size_in_bytes": 4733,
+        "sha256_in_prefix": "1e0898b09d52aee415766f7d6c1e487322074cf03d5af1e612fe759cab092301"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/bottleneck/tests/__pycache__/list_input_test.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "46e086927e256b3ea8140980b0022a6b89623f3aa76b12882f5836f7ad60dab5",
+        "size_in_bytes": 3169,
+        "sha256_in_prefix": "46e086927e256b3ea8140980b0022a6b89623f3aa76b12882f5836f7ad60dab5"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/bottleneck/tests/__pycache__/memory_test.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "b7846eed5de6484df50c982efd5a72ce3764d013aa4a15526292c3c37bdca744",
+        "size_in_bytes": 6942,
+        "sha256_in_prefix": "b7846eed5de6484df50c982efd5a72ce3764d013aa4a15526292c3c37bdca744"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/bottleneck/tests/__pycache__/move_test.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "f86d3de7d7bdbc36d6eb3aff716eebb64939477362597b2914f9530cf396c94d",
+        "size_in_bytes": 10199,
+        "sha256_in_prefix": "f86d3de7d7bdbc36d6eb3aff716eebb64939477362597b2914f9530cf396c94d"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/bottleneck/tests/__pycache__/nonreduce_axis_test.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "439ff4ab81a21dc4082a6e1c1b5692b5d6be4f477e4727ecdf08b4386607123b",
+        "size_in_bytes": 11383,
+        "sha256_in_prefix": "439ff4ab81a21dc4082a6e1c1b5692b5d6be4f477e4727ecdf08b4386607123b"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/bottleneck/tests/__pycache__/nonreduce_test.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "7cd4ba8f8110138e73033607199acbd86546357c7f05ea6d4e3ac0fcd267fdfd",
+        "size_in_bytes": 10167,
+        "sha256_in_prefix": "7cd4ba8f8110138e73033607199acbd86546357c7f05ea6d4e3ac0fcd267fdfd"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/bottleneck/tests/__pycache__/reduce_test.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "879bb3c8305b2a98a22832219910e4e1fef164bce1f018acc05a7b0299dfc37b",
+        "size_in_bytes": 12300,
+        "sha256_in_prefix": "879bb3c8305b2a98a22832219910e4e1fef164bce1f018acc05a7b0299dfc37b"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/bottleneck/tests/__pycache__/scalar_input_test.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "288a677337b32b37e6ecd2e17fa123872286b297932cfeacf9178a0810d776bf",
+        "size_in_bytes": 1668,
+        "sha256_in_prefix": "288a677337b32b37e6ecd2e17fa123872286b297932cfeacf9178a0810d776bf"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/bottleneck/tests/__pycache__/test_template.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "526305c2c382261986019ef41c6447fb55bc943fda2a65d4f6707a5b058dd881",
+        "size_in_bytes": 2035,
+        "sha256_in_prefix": "526305c2c382261986019ef41c6447fb55bc943fda2a65d4f6707a5b058dd881"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/bottleneck/tests/__pycache__/util.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "2702b48b07d9aaa592cc6c2ed28ee76ab839cd0f057ec3d87037eeacf0581f56",
+        "size_in_bytes": 9189,
+        "sha256_in_prefix": "2702b48b07d9aaa592cc6c2ed28ee76ab839cd0f057ec3d87037eeacf0581f56"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/bottleneck/tests/common.py",
+        "path_type": "hardlink",
+        "sha256": "f767c4950a33dae6c555147d531ed55ba82e9eb0c9f27d703ebc5a960abb6514",
+        "size_in_bytes": 416,
+        "sha256_in_prefix": "f767c4950a33dae6c555147d531ed55ba82e9eb0c9f27d703ebc5a960abb6514"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/bottleneck/tests/data/template_test/test_template.c",
+        "path_type": "hardlink",
+        "sha256": "dc70ccef604937248b111b061e8e3c9521f436b02622e901739d2db73b21d651",
+        "size_in_bytes": 868,
+        "sha256_in_prefix": "dc70ccef604937248b111b061e8e3c9521f436b02622e901739d2db73b21d651"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/bottleneck/tests/data/template_test/truth.c",
+        "path_type": "hardlink",
+        "sha256": "b3e13c732798779dc04f8bd89d1a3242ed568b93b3fe393366b0c85de8aea17e",
+        "size_in_bytes": 1467,
+        "sha256_in_prefix": "b3e13c732798779dc04f8bd89d1a3242ed568b93b3fe393366b0c85de8aea17e"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/bottleneck/tests/input_modification_test.py",
+        "path_type": "hardlink",
+        "sha256": "7f0ce5bd7ef7109efff024cee2ac20ae18f0fa0d2e1d03b48ea0eb5bb50ec14c",
+        "size_in_bytes": 2447,
+        "sha256_in_prefix": "7f0ce5bd7ef7109efff024cee2ac20ae18f0fa0d2e1d03b48ea0eb5bb50ec14c"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/bottleneck/tests/list_input_test.py",
+        "path_type": "hardlink",
+        "sha256": "4c18da74de0bbfb447e584ff8a6bf4338321600ed8f2448d2399e08d9669f540",
+        "size_in_bytes": 1630,
+        "sha256_in_prefix": "4c18da74de0bbfb447e584ff8a6bf4338321600ed8f2448d2399e08d9669f540"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/bottleneck/tests/memory_test.py",
+        "path_type": "hardlink",
+        "sha256": "2de8f47cdded7b3d6789dbc417f31857c90b4fd94a81154c0419291949a48084",
+        "size_in_bytes": 4568,
+        "sha256_in_prefix": "2de8f47cdded7b3d6789dbc417f31857c90b4fd94a81154c0419291949a48084"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/bottleneck/tests/move_test.py",
+        "path_type": "hardlink",
+        "sha256": "7faca6e12508ed53695ef6c770c3d81ec1c4163036effb0c46ff29d4c65ba3f6",
+        "size_in_bytes": 8638,
+        "sha256_in_prefix": "7faca6e12508ed53695ef6c770c3d81ec1c4163036effb0c46ff29d4c65ba3f6"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/bottleneck/tests/nonreduce_axis_test.py",
+        "path_type": "hardlink",
+        "sha256": "bdd76c961cc8b6a851a697d80e1d487e766ef653210624f10f9201496b529e79",
+        "size_in_bytes": 7618,
+        "sha256_in_prefix": "bdd76c961cc8b6a851a697d80e1d487e766ef653210624f10f9201496b529e79"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/bottleneck/tests/nonreduce_test.py",
+        "path_type": "hardlink",
+        "sha256": "f96840b2c35070be4df786bc2e356c51f346729060272ea1114704b3d1dc1d1a",
+        "size_in_bytes": 5824,
+        "sha256_in_prefix": "f96840b2c35070be4df786bc2e356c51f346729060272ea1114704b3d1dc1d1a"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/bottleneck/tests/reduce_test.py",
+        "path_type": "hardlink",
+        "sha256": "1995e47a827bbc58d627cdc21949e44090d00afd34580fefd55617f2a0e3e915",
+        "size_in_bytes": 8760,
+        "sha256_in_prefix": "1995e47a827bbc58d627cdc21949e44090d00afd34580fefd55617f2a0e3e915"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/bottleneck/tests/scalar_input_test.py",
+        "path_type": "hardlink",
+        "sha256": "fb321e9f613a0b88a5702d9f452bdde24994a06608c99cc85a43ffed32127a64",
+        "size_in_bytes": 764,
+        "sha256_in_prefix": "fb321e9f613a0b88a5702d9f452bdde24994a06608c99cc85a43ffed32127a64"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/bottleneck/tests/test_template.py",
+        "path_type": "hardlink",
+        "sha256": "43448d2b33b8299ef8163e1b2cd5211ea703a28ea4d5eee0ffd24733503a54da",
+        "size_in_bytes": 693,
+        "sha256_in_prefix": "43448d2b33b8299ef8163e1b2cd5211ea703a28ea4d5eee0ffd24733503a54da"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/bottleneck/tests/util.py",
+        "path_type": "hardlink",
+        "sha256": "fac4f49c3cd739ed89a4e02968dfcae2636f8e5187ab2e2972ff0a6f4f4ca9f9",
+        "size_in_bytes": 6206,
+        "sha256_in_prefix": "fac4f49c3cd739ed89a4e02968dfcae2636f8e5187ab2e2972ff0a6f4f4ca9f9"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/bottleneck-1.6.1.dist-info/INSTALLER",
+        "path_type": "hardlink",
+        "sha256": "bc33022edcb7639ff53355b4e91dade50a0bbf0299efeb6171d1ec0ba5029cfc",
+        "size_in_bytes": 6,
+        "sha256_in_prefix": "bc33022edcb7639ff53355b4e91dade50a0bbf0299efeb6171d1ec0ba5029cfc"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/bottleneck-1.6.1.dist-info/METADATA",
+        "path_type": "hardlink",
+        "sha256": "6b168924224e5b23d66f5c806dc2a854bb1424ac724b29f91c0729f12a983b41",
+        "size_in_bytes": 8156,
+        "sha256_in_prefix": "6b168924224e5b23d66f5c806dc2a854bb1424ac724b29f91c0729f12a983b41"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/bottleneck-1.6.1.dist-info/RECORD",
+        "path_type": "hardlink",
+        "sha256": "03762bbce2aa648b77731396cbe465cca6248790bc01d5dc73575b54304963fc",
+        "size_in_bytes": 5865,
+        "sha256_in_prefix": "03762bbce2aa648b77731396cbe465cca6248790bc01d5dc73575b54304963fc"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/bottleneck-1.6.1.dist-info/REQUESTED",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/bottleneck-1.6.1.dist-info/WHEEL",
+        "path_type": "hardlink",
+        "sha256": "8f08733d862afde94eae59464bfbbeb309ce1bca0e5cac989702d1da32d5d951",
+        "size_in_bytes": 109,
+        "sha256_in_prefix": "8f08733d862afde94eae59464bfbbeb309ce1bca0e5cac989702d1da32d5d951"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/bottleneck-1.6.1.dist-info/direct_url.json",
+        "path_type": "hardlink",
+        "sha256": "ef5dd6a767f3240b1eb746b084a9bde8a1291371edabb705964aa66fcce4d0e7",
+        "size_in_bytes": 122,
+        "sha256_in_prefix": "ef5dd6a767f3240b1eb746b084a9bde8a1291371edabb705964aa66fcce4d0e7"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/bottleneck-1.6.1.dist-info/licenses/LICENSE",
+        "path_type": "hardlink",
+        "sha256": "f196618c1d51dfe6f7813e5ac6e2092b7b08266f45c6f033c7cad2a65cc80004",
+        "size_in_bytes": 1361,
+        "sha256_in_prefix": "f196618c1d51dfe6f7813e5ac6e2092b7b08266f45c6f033c7cad2a65cc80004"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/bottleneck-1.6.1.dist-info/licenses/LICENSES/NUMPY_LICENSE",
+        "path_type": "hardlink",
+        "sha256": "a2755eb34bddfc97dc39cbeebe352744d989c1e0f7fab7baacb9fc9a9ee3e1b4",
+        "size_in_bytes": 1543,
+        "sha256_in_prefix": "a2755eb34bddfc97dc39cbeebe352744d989c1e0f7fab7baacb9fc9a9ee3e1b4"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/bottleneck-1.6.1.dist-info/licenses/LICENSES/PANDAS_LICENSE",
+        "path_type": "hardlink",
+        "sha256": "79e4e818a662c6c02b052499bd6ededa18e780d3c026339834cc09455fea6ced",
+        "size_in_bytes": 1582,
+        "sha256_in_prefix": "79e4e818a662c6c02b052499bd6ededa18e780d3c026339834cc09455fea6ced"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/bottleneck-1.6.1.dist-info/licenses/LICENSES/SCIPY_LICENSE",
+        "path_type": "hardlink",
+        "sha256": "0615c3b553439d39155885fedd7078a923974e84330f8d5d7660074e7c8826a3",
+        "size_in_bytes": 1537,
+        "sha256_in_prefix": "0615c3b553439d39155885fedd7078a923974e84330f8d5d7660074e7c8826a3"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/bottleneck-1.6.1.dist-info/licenses/LICENSES/SETUPTOOLS_LICENSE",
+        "path_type": "hardlink",
+        "sha256": "c32a3ac395af6321efd28be73d06a00f0db6ab887d1c21d4fec46128d2056d5a",
+        "size_in_bytes": 1078,
+        "sha256_in_prefix": "c32a3ac395af6321efd28be73d06a00f0db6ab887d1c21d4fec46128d2056d5a"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/bottleneck-1.6.1.dist-info/top_level.txt",
+        "path_type": "hardlink",
+        "sha256": "7ffeb02c33b1608b1deab651242c6991bbc88a0b9a3b1cce096e7dec49b06630",
+        "size_in_bytes": 11,
+        "sha256_in_prefix": "7ffeb02c33b1608b1deab651242c6991bbc88a0b9a3b1cce096e7dec49b06630"
+      }
+    ]
+  },
+  "link": {
+    "source": "/Users/adi/miniconda3/pkgs/bottleneck-1.6.1-np2py313he02a963_0",
+    "type": 1
+  }
+}

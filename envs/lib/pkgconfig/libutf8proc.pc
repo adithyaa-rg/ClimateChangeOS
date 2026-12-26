@@ -1,0 +1,10 @@
+prefix=/Users/adi/Documents/ClimateChangeOS/envs
+exec_prefix=/Users/adi/Documents/ClimateChangeOS/envs/bin
+libdir=/Users/adi/Documents/ClimateChangeOS/envs/lib
+includedir=/Users/adi/Documents/ClimateChangeOS/envs/include
+
+Name: libutf8proc
+Description: UTF8 processing
+Version: 2.11.3
+Libs: -L${libdir} -lutf8proc
+Cflags: -I${includedir} -DUTF8PROC_EXPORTS

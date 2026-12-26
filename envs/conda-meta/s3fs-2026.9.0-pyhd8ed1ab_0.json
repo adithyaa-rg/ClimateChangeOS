@@ -1,0 +1,186 @@
+{
+  "name": "s3fs",
+  "version": "2026.9.0",
+  "build": "pyhd8ed1ab_0",
+  "build_number": 0,
+  "channel": "https://conda.anaconda.org/conda-forge/noarch",
+  "subdir": "noarch",
+  "fn": "s3fs-2026.9.0-pyhd8ed1ab_0.conda",
+  "md5": "f84e2302a6e766822ad9b7c9d838e94e",
+  "url": "https://conda.anaconda.org/conda-forge/noarch/s3fs-2026.9.0-pyhd8ed1ab_0.conda",
+  "sha256": "5309805159356f54f94fc7993a516340a0e212415a63da8286e0af20d96bfec9",
+  "depends": [
+    "aiohttp",
+    "python >=3.11",
+    "aiobotocore >=2.19.0,<4.0.0",
+    "fsspec >=2026.9.0,<2026.9.1"
+  ],
+  "constrains": [],
+  "noarch": "python",
+  "license": "BSD-3-Clause",
+  "package_type": "noarch_python",
+  "timestamp": 1790260858000,
+  "size": 36751,
+  "requested_spec": "None",
+  "package_tarball_full_path": "/Users/adi/miniconda3/pkgs/s3fs-2026.9.0-pyhd8ed1ab_0.conda",
+  "extracted_package_dir": "/Users/adi/miniconda3/pkgs/s3fs-2026.9.0-pyhd8ed1ab_0",
+  "files": [
+    "lib/python3.13/site-packages/s3fs-2026.9.0.dist-info/INSTALLER",
+    "lib/python3.13/site-packages/s3fs-2026.9.0.dist-info/METADATA",
+    "lib/python3.13/site-packages/s3fs-2026.9.0.dist-info/RECORD",
+    "lib/python3.13/site-packages/s3fs-2026.9.0.dist-info/REQUESTED",
+    "lib/python3.13/site-packages/s3fs-2026.9.0.dist-info/WHEEL",
+    "lib/python3.13/site-packages/s3fs-2026.9.0.dist-info/direct_url.json",
+    "lib/python3.13/site-packages/s3fs-2026.9.0.dist-info/licenses/LICENSE.txt",
+    "lib/python3.13/site-packages/s3fs-2026.9.0.dist-info/top_level.txt",
+    "lib/python3.13/site-packages/s3fs/__init__.py",
+    "lib/python3.13/site-packages/s3fs/_version.py",
+    "lib/python3.13/site-packages/s3fs/core.py",
+    "lib/python3.13/site-packages/s3fs/errors.py",
+    "lib/python3.13/site-packages/s3fs/mapping.py",
+    "lib/python3.13/site-packages/s3fs/utils.py",
+    "lib/python3.13/site-packages/s3fs/__pycache__/__init__.cpython-313.pyc",
+    "lib/python3.13/site-packages/s3fs/__pycache__/_version.cpython-313.pyc",
+    "lib/python3.13/site-packages/s3fs/__pycache__/core.cpython-313.pyc",
+    "lib/python3.13/site-packages/s3fs/__pycache__/errors.cpython-313.pyc",
+    "lib/python3.13/site-packages/s3fs/__pycache__/mapping.cpython-313.pyc",
+    "lib/python3.13/site-packages/s3fs/__pycache__/utils.cpython-313.pyc"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "site-packages/s3fs-2026.9.0.dist-info/INSTALLER",
+        "path_type": "hardlink",
+        "sha256": "d0edee15f91b406f3f99726e44eb990be6e34fd0345b52b910c568e0eef6a2a8",
+        "size_in_bytes": 5,
+        "sha256_in_prefix": "d0edee15f91b406f3f99726e44eb990be6e34fd0345b52b910c568e0eef6a2a8"
+      },
+      {
+        "_path": "site-packages/s3fs-2026.9.0.dist-info/METADATA",
+        "path_type": "hardlink",
+        "sha256": "406b4b627d8ada5d1b783057b6c912fd74fd5bcdbbd3a2a01405e771c60967fc",
+        "size_in_bytes": 1176,
+        "sha256_in_prefix": "406b4b627d8ada5d1b783057b6c912fd74fd5bcdbbd3a2a01405e771c60967fc"
+      },
+      {
+        "_path": "site-packages/s3fs-2026.9.0.dist-info/RECORD",
+        "path_type": "hardlink",
+        "sha256": "13814b929fcc90546fd976acce9a2e42a73d424f765096d6255ea0a542aad1e4",
+        "size_in_bytes": 1368,
+        "sha256_in_prefix": "13814b929fcc90546fd976acce9a2e42a73d424f765096d6255ea0a542aad1e4"
+      },
+      {
+        "_path": "site-packages/s3fs-2026.9.0.dist-info/REQUESTED",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "site-packages/s3fs-2026.9.0.dist-info/WHEEL",
+        "path_type": "hardlink",
+        "sha256": "61532836a2b3111b7ec23519c09df7c41180c27165fb872a6d8913b566b88ad1",
+        "size_in_bytes": 91,
+        "sha256_in_prefix": "61532836a2b3111b7ec23519c09df7c41180c27165fb872a6d8913b566b88ad1"
+      },
+      {
+        "_path": "site-packages/s3fs-2026.9.0.dist-info/direct_url.json",
+        "path_type": "hardlink",
+        "sha256": "23f2d3aea6309f38339f035c5e84ce5da5ffcc42026627ef1670243f22eb02ee",
+        "size_in_bytes": 100,
+        "sha256_in_prefix": "23f2d3aea6309f38339f035c5e84ce5da5ffcc42026627ef1670243f22eb02ee"
+      },
+      {
+        "_path": "site-packages/s3fs-2026.9.0.dist-info/licenses/LICENSE.txt",
+        "path_type": "hardlink",
+        "sha256": "dc3599fa66bc1bcffa236838be2fb4e15f84ce4801244eec93d90e515cfc58d1",
+        "size_in_bytes": 1505,
+        "sha256_in_prefix": "dc3599fa66bc1bcffa236838be2fb4e15f84ce4801244eec93d90e515cfc58d1"
+      },
+      {
+        "_path": "site-packages/s3fs-2026.9.0.dist-info/top_level.txt",
+        "path_type": "hardlink",
+        "sha256": "2dfe842374dd8e53eeed337ef7620863a73e19dac79e4aca19bd67d22c0aa282",
+        "size_in_bytes": 5,
+        "sha256_in_prefix": "2dfe842374dd8e53eeed337ef7620863a73e19dac79e4aca19bd67d22c0aa282"
+      },
+      {
+        "_path": "site-packages/s3fs/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "73f784e7ec73272bd3063cdf5d6be4c0876aea5aadba5c275706b907e4547124",
+        "size_in_bytes": 207,
+        "sha256_in_prefix": "73f784e7ec73272bd3063cdf5d6be4c0876aea5aadba5c275706b907e4547124"
+      },
+      {
+        "_path": "site-packages/s3fs/_version.py",
+        "path_type": "hardlink",
+        "sha256": "d0ee554f0747771a83754d6f744243bcd1a4c771e5bf69c127eb4dd27269fcc1",
+        "size_in_bytes": 500,
+        "sha256_in_prefix": "d0ee554f0747771a83754d6f744243bcd1a4c771e5bf69c127eb4dd27269fcc1"
+      },
+      {
+        "_path": "site-packages/s3fs/core.py",
+        "path_type": "hardlink",
+        "sha256": "9b6e457a8a3e9b122bdc24eafe0abb9d030b1adc2dd939f6488974f0bbef21cb",
+        "size_in_bytes": 104699,
+        "sha256_in_prefix": "9b6e457a8a3e9b122bdc24eafe0abb9d030b1adc2dd939f6488974f0bbef21cb"
+      },
+      {
+        "_path": "site-packages/s3fs/errors.py",
+        "path_type": "hardlink",
+        "sha256": "76174dd674c8efceaae86cb586aa9d7e275c150e6a798698c184948f161c0f18",
+        "size_in_bytes": 7961,
+        "sha256_in_prefix": "76174dd674c8efceaae86cb586aa9d7e275c150e6a798698c184948f161c0f18"
+      },
+      {
+        "_path": "site-packages/s3fs/mapping.py",
+        "path_type": "hardlink",
+        "sha256": "168a8474c9deecb5d42f81e03cde23e96b0cb2bc31a5be771b29c3857b3d5512",
+        "size_in_bytes": 237,
+        "sha256_in_prefix": "168a8474c9deecb5d42f81e03cde23e96b0cb2bc31a5be771b29c3857b3d5512"
+      },
+      {
+        "_path": "site-packages/s3fs/utils.py",
+        "path_type": "hardlink",
+        "sha256": "56f1927739a002ca9920e2d4ecc2adbf4a040a59b761943bf1fe0f3210405fd1",
+        "size_in_bytes": 5209,
+        "sha256_in_prefix": "56f1927739a002ca9920e2d4ecc2adbf4a040a59b761943bf1fe0f3210405fd1"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/s3fs/__pycache__/__init__.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 414
+      },
+      {
+        "_path": "lib/python3.13/site-packages/s3fs/__pycache__/_version.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 535
+      },
+      {
+        "_path": "lib/python3.13/site-packages/s3fs/__pycache__/core.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 116841
+      },
+      {
+        "_path": "lib/python3.13/site-packages/s3fs/__pycache__/errors.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 10701
+      },
+      {
+        "_path": "lib/python3.13/site-packages/s3fs/__pycache__/mapping.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 528
+      },
+      {
+        "_path": "lib/python3.13/site-packages/s3fs/__pycache__/utils.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 9004
+      }
+    ]
+  },
+  "link": {
+    "source": "/Users/adi/miniconda3/pkgs/s3fs-2026.9.0-pyhd8ed1ab_0",
+    "type": 1
+  }
+}

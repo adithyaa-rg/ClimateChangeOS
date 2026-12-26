@@ -1,0 +1,12 @@
+prefix=/Users/adi/Documents/ClimateChangeOS/envs
+exec_prefix=${prefix}
+libdir=/Users/adi/Documents/ClimateChangeOS/envs/lib
+includedir=/Users/adi/Documents/ClimateChangeOS/envs/include
+
+Name: absl_bad_optional_access
+Description: Abseil bad_optional_access library
+URL: https://abseil.io/
+Version: 20260817
+Requires:
+Libs: -L${libdir}  
+Cflags: -I${includedir}

@@ -1,0 +1,148 @@
+{
+  "name": "frozenlist",
+  "version": "1.8.0",
+  "build": "py313hd6dc324_1",
+  "build_number": 1,
+  "channel": "https://conda.anaconda.org/conda-forge/noarch",
+  "subdir": "osx-arm64",
+  "fn": "frozenlist-1.8.0-py313hd6dc324_1.conda",
+  "md5": "1f5b07ff0b0bbc8f104f5b7283694f51",
+  "url": "https://conda.anaconda.org/conda-forge/osx-arm64/frozenlist-1.8.0-py313hd6dc324_1.conda",
+  "sha256": "7a2a3152d02a40318181c1f7b09b9d536aa7155560c750b3ae47fb851c728cfd",
+  "depends": [
+    "__osx >=11.0",
+    "python_abi 3.13.* *_cp313",
+    "libcxx >=21",
+    "python >=3.13,<3.14.0a0"
+  ],
+  "constrains": [],
+  "license": "Apache-2.0",
+  "timestamp": 1792669238000,
+  "size": 55597,
+  "requested_spec": "None",
+  "package_tarball_full_path": "/Users/adi/miniconda3/pkgs/frozenlist-1.8.0-py313hd6dc324_1.conda",
+  "extracted_package_dir": "/Users/adi/miniconda3/pkgs/frozenlist-1.8.0-py313hd6dc324_1",
+  "files": [
+    "lib/python3.13/site-packages/frozenlist-1.8.0.dist-info/INSTALLER",
+    "lib/python3.13/site-packages/frozenlist-1.8.0.dist-info/METADATA",
+    "lib/python3.13/site-packages/frozenlist-1.8.0.dist-info/RECORD",
+    "lib/python3.13/site-packages/frozenlist-1.8.0.dist-info/REQUESTED",
+    "lib/python3.13/site-packages/frozenlist-1.8.0.dist-info/WHEEL",
+    "lib/python3.13/site-packages/frozenlist-1.8.0.dist-info/direct_url.json",
+    "lib/python3.13/site-packages/frozenlist-1.8.0.dist-info/licenses/LICENSE",
+    "lib/python3.13/site-packages/frozenlist-1.8.0.dist-info/top_level.txt",
+    "lib/python3.13/site-packages/frozenlist/__init__.py",
+    "lib/python3.13/site-packages/frozenlist/__init__.pyi",
+    "lib/python3.13/site-packages/frozenlist/__pycache__/__init__.cpython-313.pyc",
+    "lib/python3.13/site-packages/frozenlist/_frozenlist.cpython-313-darwin.so",
+    "lib/python3.13/site-packages/frozenlist/_frozenlist.pyx",
+    "lib/python3.13/site-packages/frozenlist/py.typed"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "lib/python3.13/site-packages/frozenlist-1.8.0.dist-info/INSTALLER",
+        "path_type": "hardlink",
+        "sha256": "d0edee15f91b406f3f99726e44eb990be6e34fd0345b52b910c568e0eef6a2a8",
+        "size_in_bytes": 5,
+        "sha256_in_prefix": "d0edee15f91b406f3f99726e44eb990be6e34fd0345b52b910c568e0eef6a2a8"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/frozenlist-1.8.0.dist-info/METADATA",
+        "path_type": "hardlink",
+        "sha256": "946c22dc9f7e2c76f2d698f00a4306dbe49a820e2b3f1a0e22fe5286cbec35f1",
+        "size_in_bytes": 20333,
+        "sha256_in_prefix": "946c22dc9f7e2c76f2d698f00a4306dbe49a820e2b3f1a0e22fe5286cbec35f1"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/frozenlist-1.8.0.dist-info/RECORD",
+        "path_type": "hardlink",
+        "sha256": "422f4b0194a7c5f904c238be2867c1fafb09e4b80db1e05e07817aa0be9d2912",
+        "size_in_bytes": 1172,
+        "sha256_in_prefix": "422f4b0194a7c5f904c238be2867c1fafb09e4b80db1e05e07817aa0be9d2912"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/frozenlist-1.8.0.dist-info/REQUESTED",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/frozenlist-1.8.0.dist-info/WHEEL",
+        "path_type": "hardlink",
+        "sha256": "8f08733d862afde94eae59464bfbbeb309ce1bca0e5cac989702d1da32d5d951",
+        "size_in_bytes": 109,
+        "sha256_in_prefix": "8f08733d862afde94eae59464bfbbeb309ce1bca0e5cac989702d1da32d5d951"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/frozenlist-1.8.0.dist-info/direct_url.json",
+        "path_type": "hardlink",
+        "sha256": "31b01aff38a12b876f810a38b48237adb93c1b2618157be4db24ac2b7c1d350f",
+        "size_in_bytes": 98,
+        "sha256_in_prefix": "31b01aff38a12b876f810a38b48237adb93c1b2618157be4db24ac2b7c1d350f"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/frozenlist-1.8.0.dist-info/licenses/LICENSE",
+        "path_type": "hardlink",
+        "sha256": "6fd5243e92dd7f98ec69c7ac377728e74905709ff527a5bf98d6d0263c04f5b6",
+        "size_in_bytes": 11332,
+        "sha256_in_prefix": "6fd5243e92dd7f98ec69c7ac377728e74905709ff527a5bf98d6d0263c04f5b6"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/frozenlist-1.8.0.dist-info/top_level.txt",
+        "path_type": "hardlink",
+        "sha256": "8e2bedc6c3d70379cadd60565b62d6e4cb6efc61edf14640d7735e0acd9c2ae0",
+        "size_in_bytes": 11,
+        "sha256_in_prefix": "8e2bedc6c3d70379cadd60565b62d6e4cb6efc61edf14640d7735e0acd9c2ae0"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/frozenlist/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "c40204daef677006e30131883df9e8fce25f7bc010fb587bcffb9cef7758b040",
+        "size_in_bytes": 2108,
+        "sha256_in_prefix": "c40204daef677006e30131883df9e8fce25f7bc010fb587bcffb9cef7758b040"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/frozenlist/__init__.pyi",
+        "path_type": "hardlink",
+        "sha256": "bcc128112d7119e80fb555e80a2f57c9d11e1eccae22af8a75e5f03f93ddb1a0",
+        "size_in_bytes": 1470,
+        "sha256_in_prefix": "bcc128112d7119e80fb555e80a2f57c9d11e1eccae22af8a75e5f03f93ddb1a0"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/frozenlist/__pycache__/__init__.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "7d4ab19111e351457754dbb8fa4f05d80e081d0d523fdc3a89cb45c7846b5780",
+        "size_in_bytes": 4099,
+        "sha256_in_prefix": "7d4ab19111e351457754dbb8fa4f05d80e081d0d523fdc3a89cb45c7846b5780"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/frozenlist/_frozenlist.cpython-313-darwin.so",
+        "path_type": "hardlink",
+        "sha256": "ebdac023cdc4d22a3ecce7176e502529eea0d97ff97c7b761c5e2bfb102f6a25",
+        "size_in_bytes": 123920,
+        "sha256_in_prefix": "ebdac023cdc4d22a3ecce7176e502529eea0d97ff97c7b761c5e2bfb102f6a25"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/frozenlist/_frozenlist.pyx",
+        "path_type": "hardlink",
+        "sha256": "b7e6868ee12256dfcc64f049d119eb69abd598f04ae9aaf3de2e3c66f5ee62c5",
+        "size_in_bytes": 3708,
+        "sha256_in_prefix": "b7e6868ee12256dfcc64f049d119eb69abd598f04ae9aaf3de2e3c66f5ee62c5"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/frozenlist/py.typed",
+        "path_type": "hardlink",
+        "sha256": "b28c3db284f03fd4ff80401049587b19bf3ce79874e0dc2686cd967be2518193",
+        "size_in_bytes": 7,
+        "sha256_in_prefix": "b28c3db284f03fd4ff80401049587b19bf3ce79874e0dc2686cd967be2518193"
+      }
+    ]
+  },
+  "link": {
+    "source": "/Users/adi/miniconda3/pkgs/frozenlist-1.8.0-py313hd6dc324_1",
+    "type": 1
+  }
+}

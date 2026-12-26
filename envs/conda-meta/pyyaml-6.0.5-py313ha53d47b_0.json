@@ -1,0 +1,397 @@
+{
+  "name": "pyyaml",
+  "version": "6.0.5",
+  "build": "py313ha53d47b_0",
+  "build_number": 0,
+  "channel": "https://conda.anaconda.org/conda-forge/osx-arm64",
+  "subdir": "osx-arm64",
+  "fn": "pyyaml-6.0.5-py313ha53d47b_0.conda",
+  "md5": "fcb64eefca56cc0cbb2891016b50a36c",
+  "url": "https://conda.anaconda.org/conda-forge/osx-arm64/pyyaml-6.0.5-py313ha53d47b_0.conda",
+  "sha256": "028cf341a606be572f3cbdb2110aeb7fc4e42bb54bfaf953e133120c0c331238",
+  "depends": [
+    "python",
+    "yaml",
+    "__osx >=11.0",
+    "python_abi 3.13.* *_cp313",
+    "yaml >=0.2.7,<0.3.0a0"
+  ],
+  "constrains": [],
+  "license": "MIT",
+  "timestamp": 1797340419000,
+  "size": 206905,
+  "requested_spec": "None",
+  "package_tarball_full_path": "/Users/adi/miniconda3/pkgs/pyyaml-6.0.5-py313ha53d47b_0.conda",
+  "extracted_package_dir": "/Users/adi/miniconda3/pkgs/pyyaml-6.0.5-py313ha53d47b_0",
+  "files": [
+    "lib/python3.13/site-packages/_yaml/__init__.py",
+    "lib/python3.13/site-packages/_yaml/__pycache__/__init__.cpython-313.pyc",
+    "lib/python3.13/site-packages/pyyaml-6.0.5.dist-info/INSTALLER",
+    "lib/python3.13/site-packages/pyyaml-6.0.5.dist-info/METADATA",
+    "lib/python3.13/site-packages/pyyaml-6.0.5.dist-info/RECORD",
+    "lib/python3.13/site-packages/pyyaml-6.0.5.dist-info/REQUESTED",
+    "lib/python3.13/site-packages/pyyaml-6.0.5.dist-info/WHEEL",
+    "lib/python3.13/site-packages/pyyaml-6.0.5.dist-info/direct_url.json",
+    "lib/python3.13/site-packages/pyyaml-6.0.5.dist-info/licenses/LICENSE",
+    "lib/python3.13/site-packages/pyyaml-6.0.5.dist-info/top_level.txt",
+    "lib/python3.13/site-packages/yaml/__init__.py",
+    "lib/python3.13/site-packages/yaml/__pycache__/__init__.cpython-313.pyc",
+    "lib/python3.13/site-packages/yaml/__pycache__/composer.cpython-313.pyc",
+    "lib/python3.13/site-packages/yaml/__pycache__/constructor.cpython-313.pyc",
+    "lib/python3.13/site-packages/yaml/__pycache__/cyaml.cpython-313.pyc",
+    "lib/python3.13/site-packages/yaml/__pycache__/dumper.cpython-313.pyc",
+    "lib/python3.13/site-packages/yaml/__pycache__/emitter.cpython-313.pyc",
+    "lib/python3.13/site-packages/yaml/__pycache__/error.cpython-313.pyc",
+    "lib/python3.13/site-packages/yaml/__pycache__/events.cpython-313.pyc",
+    "lib/python3.13/site-packages/yaml/__pycache__/loader.cpython-313.pyc",
+    "lib/python3.13/site-packages/yaml/__pycache__/nodes.cpython-313.pyc",
+    "lib/python3.13/site-packages/yaml/__pycache__/parser.cpython-313.pyc",
+    "lib/python3.13/site-packages/yaml/__pycache__/reader.cpython-313.pyc",
+    "lib/python3.13/site-packages/yaml/__pycache__/representer.cpython-313.pyc",
+    "lib/python3.13/site-packages/yaml/__pycache__/resolver.cpython-313.pyc",
+    "lib/python3.13/site-packages/yaml/__pycache__/scanner.cpython-313.pyc",
+    "lib/python3.13/site-packages/yaml/__pycache__/serializer.cpython-313.pyc",
+    "lib/python3.13/site-packages/yaml/__pycache__/tokens.cpython-313.pyc",
+    "lib/python3.13/site-packages/yaml/_yaml.cpython-313-darwin.so",
+    "lib/python3.13/site-packages/yaml/composer.py",
+    "lib/python3.13/site-packages/yaml/constructor.py",
+    "lib/python3.13/site-packages/yaml/cyaml.py",
+    "lib/python3.13/site-packages/yaml/dumper.py",
+    "lib/python3.13/site-packages/yaml/emitter.py",
+    "lib/python3.13/site-packages/yaml/error.py",
+    "lib/python3.13/site-packages/yaml/events.py",
+    "lib/python3.13/site-packages/yaml/loader.py",
+    "lib/python3.13/site-packages/yaml/nodes.py",
+    "lib/python3.13/site-packages/yaml/parser.py",
+    "lib/python3.13/site-packages/yaml/reader.py",
+    "lib/python3.13/site-packages/yaml/representer.py",
+    "lib/python3.13/site-packages/yaml/resolver.py",
+    "lib/python3.13/site-packages/yaml/scanner.py",
+    "lib/python3.13/site-packages/yaml/serializer.py",
+    "lib/python3.13/site-packages/yaml/tokens.py"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "lib/python3.13/site-packages/_yaml/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "d3801eff9a2cc5a8692476b75c165401fe308ba5d7df6811f03e97ea9eb81840",
+        "size_in_bytes": 1402,
+        "sha256_in_prefix": "d3801eff9a2cc5a8692476b75c165401fe308ba5d7df6811f03e97ea9eb81840"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/_yaml/__pycache__/__init__.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "748747a24fc84e4899e414c0b7e62524fe6d1e6b74fc8ff85f011179eea5d556",
+        "size_in_bytes": 1097,
+        "sha256_in_prefix": "748747a24fc84e4899e414c0b7e62524fe6d1e6b74fc8ff85f011179eea5d556"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/pyyaml-6.0.5.dist-info/INSTALLER",
+        "path_type": "hardlink",
+        "sha256": "bc33022edcb7639ff53355b4e91dade50a0bbf0299efeb6171d1ec0ba5029cfc",
+        "size_in_bytes": 6,
+        "sha256_in_prefix": "bc33022edcb7639ff53355b4e91dade50a0bbf0299efeb6171d1ec0ba5029cfc"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/pyyaml-6.0.5.dist-info/METADATA",
+        "path_type": "hardlink",
+        "sha256": "a1784fe204710a47f24ede2e0416a0a809f65d254aa8ed3b21cd125cbab5164a",
+        "size_in_bytes": 2303,
+        "sha256_in_prefix": "a1784fe204710a47f24ede2e0416a0a809f65d254aa8ed3b21cd125cbab5164a"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/pyyaml-6.0.5.dist-info/RECORD",
+        "path_type": "hardlink",
+        "sha256": "1fd981efc6f78cad1eb74677963ca8d54be1b74c496568c1ecdc250b1fdbbf86",
+        "size_in_bytes": 2877,
+        "sha256_in_prefix": "1fd981efc6f78cad1eb74677963ca8d54be1b74c496568c1ecdc250b1fdbbf86"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/pyyaml-6.0.5.dist-info/REQUESTED",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/pyyaml-6.0.5.dist-info/WHEEL",
+        "path_type": "hardlink",
+        "sha256": "8f08733d862afde94eae59464bfbbeb309ce1bca0e5cac989702d1da32d5d951",
+        "size_in_bytes": 109,
+        "sha256_in_prefix": "8f08733d862afde94eae59464bfbbeb309ce1bca0e5cac989702d1da32d5d951"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/pyyaml-6.0.5.dist-info/direct_url.json",
+        "path_type": "hardlink",
+        "sha256": "8f946f539faef31dd5fb0316df974ed0f6c56f2086629fef1abe7e5602303109",
+        "size_in_bytes": 118,
+        "sha256_in_prefix": "8f946f539faef31dd5fb0316df974ed0f6c56f2086629fef1abe7e5602303109"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/pyyaml-6.0.5.dist-info/licenses/LICENSE",
+        "path_type": "hardlink",
+        "sha256": "8d3928f9dc4490fd635707cb88eb26bd764102a7282954307d3e5167a577e8a4",
+        "size_in_bytes": 1101,
+        "sha256_in_prefix": "8d3928f9dc4490fd635707cb88eb26bd764102a7282954307d3e5167a577e8a4"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/pyyaml-6.0.5.dist-info/top_level.txt",
+        "path_type": "hardlink",
+        "sha256": "ae98f42153138ac02387fd6f1b709c7fdbf98e9090c00cfa703d48554e597614",
+        "size_in_bytes": 11,
+        "sha256_in_prefix": "ae98f42153138ac02387fd6f1b709c7fdbf98e9090c00cfa703d48554e597614"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/yaml/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "e10e69ae910866e2fc82d2a2ee1f421a8ac41a570f69a1f3bee6a63f0538ca06",
+        "size_in_bytes": 12311,
+        "sha256_in_prefix": "e10e69ae910866e2fc82d2a2ee1f421a8ac41a570f69a1f3bee6a63f0538ca06"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/yaml/__pycache__/__init__.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "e738b038dc4f43d0a00ed0377e7a75f383e4aabbff94f5505d41dcb853c99fd6",
+        "size_in_bytes": 15495,
+        "sha256_in_prefix": "e738b038dc4f43d0a00ed0377e7a75f383e4aabbff94f5505d41dcb853c99fd6"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/yaml/__pycache__/composer.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "9c0e7ac1749cc0663c0232ab542a9ba117dedbac54ef4ace5d95a6e1d9ac814f",
+        "size_in_bytes": 6971,
+        "sha256_in_prefix": "9c0e7ac1749cc0663c0232ab542a9ba117dedbac54ef4ace5d95a6e1d9ac814f"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/yaml/__pycache__/constructor.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "1e80324a14120ab1e41aecd6801c088b05a8d41f870e25fad016ee9b9cd879b6",
+        "size_in_bytes": 37472,
+        "sha256_in_prefix": "1e80324a14120ab1e41aecd6801c088b05a8d41f870e25fad016ee9b9cd879b6"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/yaml/__pycache__/cyaml.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "dc35e63759803a91d7aaa4065071cda1f4b1db35c96680af3fd5599d07eee791",
+        "size_in_bytes": 4930,
+        "sha256_in_prefix": "dc35e63759803a91d7aaa4065071cda1f4b1db35c96680af3fd5599d07eee791"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/yaml/__pycache__/dumper.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "2fa76dfc1c3efe3baf3f45ffa3a1f7dd67e5c693792c41bf24bc943482a7750f",
+        "size_in_bytes": 2650,
+        "sha256_in_prefix": "2fa76dfc1c3efe3baf3f45ffa3a1f7dd67e5c693792c41bf24bc943482a7750f"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/yaml/__pycache__/emitter.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "c6a7b44fc78b11543933d7aff1b429794950c65414247e6bc8709f2600e9c1a9",
+        "size_in_bytes": 52787,
+        "sha256_in_prefix": "c6a7b44fc78b11543933d7aff1b429794950c65414247e6bc8709f2600e9c1a9"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/yaml/__pycache__/error.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "85e2f675aeb7427bde1f4f7df577a3c110c70b6c61997a809e8966fc1236798b",
+        "size_in_bytes": 4657,
+        "sha256_in_prefix": "85e2f675aeb7427bde1f4f7df577a3c110c70b6c61997a809e8966fc1236798b"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/yaml/__pycache__/events.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "94b7534283c672d0df5f1e39ae13dabbf85413f9b672da4cecf0c25150d89735",
+        "size_in_bytes": 5303,
+        "sha256_in_prefix": "94b7534283c672d0df5f1e39ae13dabbf85413f9b672da4cecf0c25150d89735"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/yaml/__pycache__/loader.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "5d22144abf586e8d074e0efcbf8f449675e247f75b8c2a9d5222cf61ed4ba394",
+        "size_in_bytes": 3860,
+        "sha256_in_prefix": "5d22144abf586e8d074e0efcbf8f449675e247f75b8c2a9d5222cf61ed4ba394"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/yaml/__pycache__/nodes.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "4e8ca116a0e07b743d689ff3daa99fb6ecee42aa6b3e097b3a4ef4a0cb9d2488",
+        "size_in_bytes": 2705,
+        "sha256_in_prefix": "4e8ca116a0e07b743d689ff3daa99fb6ecee42aa6b3e097b3a4ef4a0cb9d2488"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/yaml/__pycache__/parser.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "567324cf531208064139e06142554ec8ac9213f511155ca1306f83c4ff6e5ac3",
+        "size_in_bytes": 25634,
+        "sha256_in_prefix": "567324cf531208064139e06142554ec8ac9213f511155ca1306f83c4ff6e5ac3"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/yaml/__pycache__/reader.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "442a7a0fbc3c335a93a28b8deb631682e6760a0e584a5d9d31297bdc1ddae2cb",
+        "size_in_bytes": 9407,
+        "sha256_in_prefix": "442a7a0fbc3c335a93a28b8deb631682e6760a0e584a5d9d31297bdc1ddae2cb"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/yaml/__pycache__/representer.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "28f906df2e7a72859b8ee4dc968e59fb4d6e8d1b619cf93f800d44a9b22149b5",
+        "size_in_bytes": 17601,
+        "sha256_in_prefix": "28f906df2e7a72859b8ee4dc968e59fb4d6e8d1b619cf93f800d44a9b22149b5"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/yaml/__pycache__/resolver.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "dc5325e0e9c0b7af5faa7c8f4ad08c0a4fcfce7f74faebcf8889a0cbdd2ca7bf",
+        "size_in_bytes": 9569,
+        "sha256_in_prefix": "dc5325e0e9c0b7af5faa7c8f4ad08c0a4fcfce7f74faebcf8889a0cbdd2ca7bf"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/yaml/__pycache__/scanner.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "550abaa77bd7bf706d399cf8300331cda9288e9e9f56a89f68700357df000f78",
+        "size_in_bytes": 51526,
+        "sha256_in_prefix": "550abaa77bd7bf706d399cf8300331cda9288e9e9f56a89f68700357df000f78"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/yaml/__pycache__/serializer.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "eea7f82746259533e1ccdb782497ac72d9e5b61c7f9e3f457c1714a890cd6814",
+        "size_in_bytes": 6554,
+        "sha256_in_prefix": "eea7f82746259533e1ccdb782497ac72d9e5b61c7f9e3f457c1714a890cd6814"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/yaml/__pycache__/tokens.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "b7fe7c463ad59c2478f651af5362e1a4ac9a57bc6e2adc26ba09b9de35b161f7",
+        "size_in_bytes": 6472,
+        "sha256_in_prefix": "b7fe7c463ad59c2478f651af5362e1a4ac9a57bc6e2adc26ba09b9de35b161f7"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/yaml/_yaml.cpython-313-darwin.so",
+        "path_type": "hardlink",
+        "sha256": "dff7a8b82cc7720c064d7ae5f702876bb42998920a5b730179f36e083b64bf46",
+        "size_in_bytes": 262720,
+        "sha256_in_prefix": "dff7a8b82cc7720c064d7ae5f702876bb42998920a5b730179f36e083b64bf46"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/yaml/composer.py",
+        "path_type": "hardlink",
+        "sha256": "fcaa37d16afa783594794a5ab94193dcb720f503c19ce3d59539c8311189f453",
+        "size_in_bytes": 4883,
+        "sha256_in_prefix": "fcaa37d16afa783594794a5ab94193dcb720f503c19ce3d59539c8311189f453"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/yaml/constructor.py",
+        "path_type": "hardlink",
+        "sha256": "20cf75ab5706fb4e4b81b0a06c3ba919ef9a8ecc5dfc1adc64bf562d127e2786",
+        "size_in_bytes": 29939,
+        "sha256_in_prefix": "20cf75ab5706fb4e4b81b0a06c3ba919ef9a8ecc5dfc1adc64bf562d127e2786"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/yaml/cyaml.py",
+        "path_type": "hardlink",
+        "sha256": "e99ac01bd7c062f7557b614aff0d21997a06ed962ca185306a91bc0a20bbd87d",
+        "size_in_bytes": 3851,
+        "sha256_in_prefix": "e99ac01bd7c062f7557b614aff0d21997a06ed962ca185306a91bc0a20bbd87d"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/yaml/dumper.py",
+        "path_type": "hardlink",
+        "sha256": "3cb72d66563064ba7b5e679477046ebf89d8399d940670c8532f3e94a7cb17ea",
+        "size_in_bytes": 2837,
+        "sha256_in_prefix": "3cb72d66563064ba7b5e679477046ebf89d8399d940670c8532f3e94a7cb17ea"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/yaml/emitter.py",
+        "path_type": "hardlink",
+        "sha256": "8e086d694ede170837d5b1b407b45979aff6f40762f422a65eafd08e04290a44",
+        "size_in_bytes": 43006,
+        "sha256_in_prefix": "8e086d694ede170837d5b1b407b45979aff6f40762f422a65eafd08e04290a44"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/yaml/error.py",
+        "path_type": "hardlink",
+        "sha256": "021f73fada072546c4f63f8cf18a7181244ce4280b09cc15cc980b2d1176171a",
+        "size_in_bytes": 2533,
+        "sha256_in_prefix": "021f73fada072546c4f63f8cf18a7181244ce4280b09cc15cc980b2d1176171a"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/yaml/events.py",
+        "path_type": "hardlink",
+        "sha256": "e74fd392c810884e2ea7e94aa3f57e9c1cbeb402319083d0c58e6a0e1282787c",
+        "size_in_bytes": 2445,
+        "sha256_in_prefix": "e74fd392c810884e2ea7e94aa3f57e9c1cbeb402319083d0c58e6a0e1282787c"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/yaml/loader.py",
+        "path_type": "hardlink",
+        "sha256": "5156becc8aa6905482218abf3e04869b835226db4763645fff3438fdbd5f1cdd",
+        "size_in_bytes": 2061,
+        "sha256_in_prefix": "5156becc8aa6905482218abf3e04869b835226db4763645fff3438fdbd5f1cdd"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/yaml/nodes.py",
+        "path_type": "hardlink",
+        "sha256": "fa376a112df9aa885aaae228fd47ca5c0aac5075e7bfb61b1ee7300e53fe2df7",
+        "size_in_bytes": 1541,
+        "sha256_in_prefix": "fa376a112df9aa885aaae228fd47ca5c0aac5075e7bfb61b1ee7300e53fe2df7"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/yaml/parser.py",
+        "path_type": "hardlink",
+        "sha256": "8a55a9e6fbe0a07146cef3990c8b45a068c3e83e369e1959ad9ca30306b4a09a",
+        "size_in_bytes": 25495,
+        "sha256_in_prefix": "8a55a9e6fbe0a07146cef3990c8b45a068c3e83e369e1959ad9ca30306b4a09a"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/yaml/reader.py",
+        "path_type": "hardlink",
+        "sha256": "d1d9b38ab3a20c6e17a38d519ee412ecaf6b918df18c78956ac7c330d4ea08dc",
+        "size_in_bytes": 6794,
+        "sha256_in_prefix": "d1d9b38ab3a20c6e17a38d519ee412ecaf6b918df18c78956ac7c330d4ea08dc"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/yaml/representer.py",
+        "path_type": "hardlink",
+        "sha256": "22e58ff9c016f6c1ca1274b4802a926bcf78935060e1c813c5a0f021c6d143e6",
+        "size_in_bytes": 14190,
+        "sha256_in_prefix": "22e58ff9c016f6c1ca1274b4802a926bcf78935060e1c813c5a0f021c6d143e6"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/yaml/resolver.py",
+        "path_type": "hardlink",
+        "sha256": "f4bf9561f9b89961f1503d558385fbae30d12bfed565de9bf76c33abb63620a6",
+        "size_in_bytes": 9004,
+        "sha256_in_prefix": "f4bf9561f9b89961f1503d558385fbae30d12bfed565de9bf76c33abb63620a6"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/yaml/scanner.py",
+        "path_type": "hardlink",
+        "sha256": "60433788b652690c17710460da5d91e0c753d3318fd85f5e1e42862a71f25906",
+        "size_in_bytes": 51279,
+        "sha256_in_prefix": "60433788b652690c17710460da5d91e0c753d3318fd85f5e1e42862a71f25906"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/yaml/serializer.py",
+        "path_type": "hardlink",
+        "sha256": "0a1b85826854d35863e31808f0668abfabdf33606e8f06bd8bb7761401e3edc0",
+        "size_in_bytes": 4165,
+        "sha256_in_prefix": "0a1b85826854d35863e31808f0668abfabdf33606e8f06bd8bb7761401e3edc0"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/yaml/tokens.py",
+        "path_type": "hardlink",
+        "sha256": "953408cd2570f0c83dc2fe39f7e4e388e41eeb05738aa69196a5f6ffcf6ba79e",
+        "size_in_bytes": 2573,
+        "sha256_in_prefix": "953408cd2570f0c83dc2fe39f7e4e388e41eeb05738aa69196a5f6ffcf6ba79e"
+      }
+    ]
+  },
+  "link": {
+    "source": "/Users/adi/miniconda3/pkgs/pyyaml-6.0.5-py313ha53d47b_0",
+    "type": 1
+  }
+}

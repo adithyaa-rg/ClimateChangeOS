@@ -1,0 +1,55 @@
+{
+  "name": "libgoogle-cloud-storage",
+  "version": "3.12.0",
+  "build": "h31a50c6_2",
+  "build_number": 2,
+  "channel": "https://conda.anaconda.org/conda-forge/osx-arm64",
+  "subdir": "osx-arm64",
+  "fn": "libgoogle-cloud-storage-3.12.0-h31a50c6_2.conda",
+  "md5": "ed87fbfab9af17fd6f9a381c0670db34",
+  "url": "https://conda.anaconda.org/conda-forge/osx-arm64/libgoogle-cloud-storage-3.12.0-h31a50c6_2.conda",
+  "sha256": "404f61345b3c991f8d28489a120c781d29bc90aa654a526e78d9cf562d20d13b",
+  "depends": [
+    "__osx >=12.0",
+    "libabseil",
+    "libcrc32c >=1.1.2,<1.2.0a0",
+    "libcurl",
+    "libcxx >=21",
+    "libgoogle-cloud 3.12.0 hc3e21d7_2",
+    "libzlib >=1.3.2,<2.0a0",
+    "openssl"
+  ],
+  "constrains": [],
+  "license": "Apache-2.0",
+  "timestamp": 1793390108000,
+  "size": 564344,
+  "requested_spec": "None",
+  "package_tarball_full_path": "/Users/adi/miniconda3/pkgs/libgoogle-cloud-storage-3.12.0-h31a50c6_2.conda",
+  "extracted_package_dir": "/Users/adi/miniconda3/pkgs/libgoogle-cloud-storage-3.12.0-h31a50c6_2",
+  "files": [
+    "lib/libgoogle_cloud_cpp_storage.3.12.0.dylib",
+    "lib/libgoogle_cloud_cpp_storage.3.dylib"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "lib/libgoogle_cloud_cpp_storage.3.12.0.dylib",
+        "path_type": "hardlink",
+        "sha256": "cef18f050386113b2ffb346b5a5430143e9d232516b3ec47038a50ac5130d9dc",
+        "size_in_bytes": 3165248,
+        "sha256_in_prefix": "cef18f050386113b2ffb346b5a5430143e9d232516b3ec47038a50ac5130d9dc"
+      },
+      {
+        "_path": "lib/libgoogle_cloud_cpp_storage.3.dylib",
+        "path_type": "softlink",
+        "sha256": "cef18f050386113b2ffb346b5a5430143e9d232516b3ec47038a50ac5130d9dc",
+        "size_in_bytes": 3165248
+      }
+    ]
+  },
+  "link": {
+    "source": "/Users/adi/miniconda3/pkgs/libgoogle-cloud-storage-3.12.0-h31a50c6_2",
+    "type": 1
+  }
+}

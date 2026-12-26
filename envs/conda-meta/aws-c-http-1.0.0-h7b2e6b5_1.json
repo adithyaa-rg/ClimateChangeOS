@@ -1,0 +1,189 @@
+{
+  "name": "aws-c-http",
+  "version": "1.0.0",
+  "build": "h7b2e6b5_1",
+  "build_number": 1,
+  "channel": "https://conda.anaconda.org/conda-forge/osx-arm64",
+  "subdir": "osx-arm64",
+  "fn": "aws-c-http-1.0.0-h7b2e6b5_1.conda",
+  "md5": "a299d766c37faddc4a0b02760069331a",
+  "url": "https://conda.anaconda.org/conda-forge/osx-arm64/aws-c-http-1.0.0-h7b2e6b5_1.conda",
+  "sha256": "53b3af80cb7dff673cca2c4c6faba8fccd9c092c12ebb59d5006fb103658e79c",
+  "depends": [
+    "__osx >=11.0",
+    "aws-c-compression >=1.0.0,<1.1.0a0",
+    "aws-c-io >=1.0.0,<1.1.0a0",
+    "aws-c-cal >=1.0.0,<1.0.1.0a0",
+    "aws-c-common >=1.0.2,<1.1.0a0"
+  ],
+  "constrains": [],
+  "license": "Apache-2.0",
+  "timestamp": 1790884087000,
+  "size": 190041,
+  "requested_spec": "None",
+  "package_tarball_full_path": "/Users/adi/miniconda3/pkgs/aws-c-http-1.0.0-h7b2e6b5_1.conda",
+  "extracted_package_dir": "/Users/adi/miniconda3/pkgs/aws-c-http-1.0.0-h7b2e6b5_1",
+  "files": [
+    "bin/elasticurl",
+    "bin/h2benchmark",
+    "include/aws/http/connection.h",
+    "include/aws/http/connection_manager.h",
+    "include/aws/http/exports.h",
+    "include/aws/http/http.h",
+    "include/aws/http/http2_stream_manager.h",
+    "include/aws/http/proxy.h",
+    "include/aws/http/request_response.h",
+    "include/aws/http/server.h",
+    "include/aws/http/statistics.h",
+    "include/aws/http/status_code.h",
+    "include/aws/http/websocket.h",
+    "lib/cmake/aws-c-http/aws-c-http-config.cmake",
+    "lib/cmake/aws-c-http/shared/aws-c-http-targets-release.cmake",
+    "lib/cmake/aws-c-http/shared/aws-c-http-targets.cmake",
+    "lib/libaws-c-http.1.0.0.dylib",
+    "lib/libaws-c-http.1.0.dylib",
+    "lib/libaws-c-http.dylib"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "bin/elasticurl",
+        "path_type": "hardlink",
+        "sha256": "2307dfe3e76454cd2b9212981f7ce5fdf56b220d7ba3d6e9c05252c9f1c817b9",
+        "size_in_bytes": 92480,
+        "sha256_in_prefix": "2307dfe3e76454cd2b9212981f7ce5fdf56b220d7ba3d6e9c05252c9f1c817b9"
+      },
+      {
+        "_path": "bin/h2benchmark",
+        "path_type": "hardlink",
+        "sha256": "3146383aa820e69e69b2d560ca2dacda5c584fa85b226ed5b902cbc55a683b3b",
+        "size_in_bytes": 73120,
+        "sha256_in_prefix": "3146383aa820e69e69b2d560ca2dacda5c584fa85b226ed5b902cbc55a683b3b"
+      },
+      {
+        "_path": "include/aws/http/connection.h",
+        "path_type": "hardlink",
+        "sha256": "7e0245be2a2ca986fe86353e6c7e37574c6aef768ef27dd6f8bd992e3b8f0b0c",
+        "size_in_bytes": 28610,
+        "sha256_in_prefix": "7e0245be2a2ca986fe86353e6c7e37574c6aef768ef27dd6f8bd992e3b8f0b0c"
+      },
+      {
+        "_path": "include/aws/http/connection_manager.h",
+        "path_type": "hardlink",
+        "sha256": "3d5e35012e7224c7f889e57754322e50a48c13826d97193b0027b0e25e768497",
+        "size_in_bytes": 9058,
+        "sha256_in_prefix": "3d5e35012e7224c7f889e57754322e50a48c13826d97193b0027b0e25e768497"
+      },
+      {
+        "_path": "include/aws/http/exports.h",
+        "path_type": "hardlink",
+        "sha256": "4a8601e7d846e9bd83edd6b558390bbb4975b86529c3b6ba7b3f3eb19265ff52",
+        "size_in_bytes": 853,
+        "sha256_in_prefix": "4a8601e7d846e9bd83edd6b558390bbb4975b86529c3b6ba7b3f3eb19265ff52"
+      },
+      {
+        "_path": "include/aws/http/http.h",
+        "path_type": "hardlink",
+        "sha256": "0fd97b629f3fda9da50011c3fd3baf5bf9ddbcd0dc4045478d68fd8fc22549d2",
+        "size_in_bytes": 6073,
+        "sha256_in_prefix": "0fd97b629f3fda9da50011c3fd3baf5bf9ddbcd0dc4045478d68fd8fc22549d2"
+      },
+      {
+        "_path": "include/aws/http/http2_stream_manager.h",
+        "path_type": "hardlink",
+        "sha256": "83e6701b1fd3731e96d6220e60df0156bd47865a0579b6fbec473575a8bf5d68",
+        "size_in_bytes": 9107,
+        "sha256_in_prefix": "83e6701b1fd3731e96d6220e60df0156bd47865a0579b6fbec473575a8bf5d68"
+      },
+      {
+        "_path": "include/aws/http/proxy.h",
+        "path_type": "hardlink",
+        "sha256": "d883cb996d866be6338812a0db85df9b4f3f9e787c995d4355188cfe25395d0c",
+        "size_in_bytes": 20604,
+        "sha256_in_prefix": "d883cb996d866be6338812a0db85df9b4f3f9e787c995d4355188cfe25395d0c"
+      },
+      {
+        "_path": "include/aws/http/request_response.h",
+        "path_type": "hardlink",
+        "sha256": "fb86345afd8044ae904c9366fd4d0dbd73351e64215664d2545239761ff8ff20",
+        "size_in_bytes": 51865,
+        "sha256_in_prefix": "fb86345afd8044ae904c9366fd4d0dbd73351e64215664d2545239761ff8ff20"
+      },
+      {
+        "_path": "include/aws/http/server.h",
+        "path_type": "hardlink",
+        "sha256": "fae58757d6dfef33376b9485a427099c8dee63e6f6ced2d816ec5260c84b5290",
+        "size_in_bytes": 6595,
+        "sha256_in_prefix": "fae58757d6dfef33376b9485a427099c8dee63e6f6ced2d816ec5260c84b5290"
+      },
+      {
+        "_path": "include/aws/http/statistics.h",
+        "path_type": "hardlink",
+        "sha256": "f2fb2d095a89be3c602d4138d2e2e77da9f6b305d267e59a85e41f0622ff4fcc",
+        "size_in_bytes": 2138,
+        "sha256_in_prefix": "f2fb2d095a89be3c602d4138d2e2e77da9f6b305d267e59a85e41f0622ff4fcc"
+      },
+      {
+        "_path": "include/aws/http/status_code.h",
+        "path_type": "hardlink",
+        "sha256": "efb121a296d11372c850f61c6c21255d0bf54e525276faf96400caaa4f6bf518",
+        "size_in_bytes": 3869,
+        "sha256_in_prefix": "efb121a296d11372c850f61c6c21255d0bf54e525276faf96400caaa4f6bf518"
+      },
+      {
+        "_path": "include/aws/http/websocket.h",
+        "path_type": "hardlink",
+        "sha256": "101ab7204138ddc4cac8726a0d3dad82d747c89a516547d0c0adc0019959b254",
+        "size_in_bytes": 18354,
+        "sha256_in_prefix": "101ab7204138ddc4cac8726a0d3dad82d747c89a516547d0c0adc0019959b254"
+      },
+      {
+        "_path": "lib/cmake/aws-c-http/aws-c-http-config.cmake",
+        "path_type": "hardlink",
+        "sha256": "a2cdcaca62d1ec898e2eb13e83aafbcc585f32d722eba5974072f7363c3637a2",
+        "size_in_bytes": 600,
+        "sha256_in_prefix": "a2cdcaca62d1ec898e2eb13e83aafbcc585f32d722eba5974072f7363c3637a2"
+      },
+      {
+        "_path": "lib/cmake/aws-c-http/shared/aws-c-http-targets-release.cmake",
+        "path_type": "hardlink",
+        "sha256": "47a45256dcf379b8035e03f5c7c38599528053e87d4fbf2a1ebc2846102d2ed8",
+        "size_in_bytes": 885,
+        "sha256_in_prefix": "47a45256dcf379b8035e03f5c7c38599528053e87d4fbf2a1ebc2846102d2ed8"
+      },
+      {
+        "_path": "lib/cmake/aws-c-http/shared/aws-c-http-targets.cmake",
+        "path_type": "hardlink",
+        "sha256": "dd49408b2a9160d1d0a0583bbc0aa46a062bd081fb3373af6cc6d3c29c2cbd3e",
+        "size_in_bytes": 4319,
+        "sha256_in_prefix": "dd49408b2a9160d1d0a0583bbc0aa46a062bd081fb3373af6cc6d3c29c2cbd3e"
+      },
+      {
+        "_path": "lib/libaws-c-http.1.0.0.dylib",
+        "prefix_placeholder": "/Users/runner/miniforge3/conda-bld/bld/rattler-build_aws-c-http_1790884087/host_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_p",
+        "file_mode": "binary",
+        "path_type": "hardlink",
+        "sha256": "2ff35fe327725c5255a7fcf9adc817f9bc27774bc353d8c96d240ff0e1a8773b",
+        "size_in_bytes": 412304,
+        "sha256_in_prefix": "78d6836f6b8e6e146898f5452fa0f77febcd9e56163011460a886aef63216b19"
+      },
+      {
+        "_path": "lib/libaws-c-http.1.0.dylib",
+        "path_type": "softlink",
+        "sha256": "2ff35fe327725c5255a7fcf9adc817f9bc27774bc353d8c96d240ff0e1a8773b",
+        "size_in_bytes": 25
+      },
+      {
+        "_path": "lib/libaws-c-http.dylib",
+        "path_type": "softlink",
+        "sha256": "2ff35fe327725c5255a7fcf9adc817f9bc27774bc353d8c96d240ff0e1a8773b",
+        "size_in_bytes": 23
+      }
+    ]
+  },
+  "link": {
+    "source": "/Users/adi/miniconda3/pkgs/aws-c-http-1.0.0-h7b2e6b5_1",
+    "type": 1
+  }
+}

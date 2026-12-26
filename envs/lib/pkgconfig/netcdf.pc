@@ -1,0 +1,13 @@
+prefix=/Users/adi/Documents/ClimateChangeOS/envs
+exec_prefix=/Users/adi/Documents/ClimateChangeOS/envs
+libdir=/Users/adi/Documents/ClimateChangeOS/envs/lib
+includedir=/Users/adi/Documents/ClimateChangeOS/envs/include
+ccompiler=arm64-apple-darwin20.0.0-clang
+
+Name: netCDF
+Description: NetCDF Client Library for C
+URL: https://www.unidata.ucar.edu/netcdf
+Version: 4.10.1
+Libs: -L${libdir} -lnetcdf
+Libs.private:  -lmfhdf -ldf -lhdf5 -lhdf5_hl -lm -lz -lzip -lblosc -lzstd -lbz2 -lsz -lcurl -lxml2
+Cflags: -I${includedir}

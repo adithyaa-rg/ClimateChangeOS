@@ -1,0 +1,34 @@
+{
+  "name": "python-gil",
+  "version": "3.13.18",
+  "build": "h4df99d1_101",
+  "build_number": 101,
+  "channel": "https://conda.anaconda.org/conda-forge/osx-arm64",
+  "subdir": "noarch",
+  "fn": "python-gil-3.13.18-h4df99d1_101.conda",
+  "md5": "fd61987d81c7e886c0974391b4fb8ada",
+  "url": "https://conda.anaconda.org/conda-forge/noarch/python-gil-3.13.18-h4df99d1_101.conda",
+  "sha256": "ccc2df348afe4c8019e53c171933b34b225784d1c3cfcd0643bc300225040c55",
+  "depends": [
+    "cpython 3.13.18.*",
+    "python_abi * *_cp313"
+  ],
+  "constrains": [],
+  "noarch": "generic",
+  "license": "Python-2.0",
+  "package_type": "noarch_generic",
+  "timestamp": 1795752150000,
+  "size": 49826,
+  "requested_spec": "None",
+  "package_tarball_full_path": "/Users/adi/miniconda3/pkgs/python-gil-3.13.18-h4df99d1_101.conda",
+  "extracted_package_dir": "/Users/adi/miniconda3/pkgs/python-gil-3.13.18-h4df99d1_101",
+  "files": [],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": []
+  },
+  "link": {
+    "source": "/Users/adi/miniconda3/pkgs/python-gil-3.13.18-h4df99d1_101",
+    "type": 1
+  }
+}

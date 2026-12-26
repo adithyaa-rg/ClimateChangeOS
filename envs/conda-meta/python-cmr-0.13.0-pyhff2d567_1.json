@@ -1,0 +1,130 @@
+{
+  "name": "python-cmr",
+  "version": "0.13.0",
+  "build": "pyhff2d567_1",
+  "build_number": 1,
+  "channel": "https://conda.anaconda.org/conda-forge/noarch",
+  "subdir": "noarch",
+  "fn": "python-cmr-0.13.0-pyhff2d567_1.conda",
+  "md5": "d65753d9414dac85cd972b46f3376877",
+  "url": "https://conda.anaconda.org/conda-forge/noarch/python-cmr-0.13.0-pyhff2d567_1.conda",
+  "sha256": "f21023a80efe0cef77f77c7d57df4b04f9f4a0ddb50db019c51a72326e6ee7eb",
+  "depends": [
+    "python >=3.9,<4.0",
+    "python-dateutil >=2.8.2,<3.0.0",
+    "requests >=2.26.0,<3.0.0",
+    "typing-extensions >=4.11.0,<5.0.0"
+  ],
+  "constrains": [],
+  "noarch": "python",
+  "license": "MIT",
+  "package_type": "noarch_python",
+  "timestamp": 1734820807000,
+  "size": 20931,
+  "requested_spec": "None",
+  "package_tarball_full_path": "/Users/adi/miniconda3/pkgs/python-cmr-0.13.0-pyhff2d567_1.conda",
+  "extracted_package_dir": "/Users/adi/miniconda3/pkgs/python-cmr-0.13.0-pyhff2d567_1",
+  "files": [
+    "lib/python3.13/site-packages/cmr/__init__.py",
+    "lib/python3.13/site-packages/cmr/py.typed",
+    "lib/python3.13/site-packages/cmr/queries.py",
+    "lib/python3.13/site-packages/python_cmr-0.13.0.dist-info/INSTALLER",
+    "lib/python3.13/site-packages/python_cmr-0.13.0.dist-info/LICENSE",
+    "lib/python3.13/site-packages/python_cmr-0.13.0.dist-info/METADATA",
+    "lib/python3.13/site-packages/python_cmr-0.13.0.dist-info/RECORD",
+    "lib/python3.13/site-packages/python_cmr-0.13.0.dist-info/REQUESTED",
+    "lib/python3.13/site-packages/python_cmr-0.13.0.dist-info/WHEEL",
+    "lib/python3.13/site-packages/python_cmr-0.13.0.dist-info/direct_url.json",
+    "lib/python3.13/site-packages/cmr/__pycache__/__init__.cpython-313.pyc",
+    "lib/python3.13/site-packages/cmr/__pycache__/queries.cpython-313.pyc"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "site-packages/cmr/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "a118c77ef8ea75e576a4e5532495ac36ab9b9b53b04d3b93903827105a302408",
+        "size_in_bytes": 378,
+        "sha256_in_prefix": "a118c77ef8ea75e576a4e5532495ac36ab9b9b53b04d3b93903827105a302408"
+      },
+      {
+        "_path": "site-packages/cmr/py.typed",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "site-packages/cmr/queries.py",
+        "path_type": "hardlink",
+        "sha256": "a941dee2a4bea3d2cd98979004ef15f0cbdc9a757960d226d6690b09da9893bf",
+        "size_in_bytes": 39173,
+        "sha256_in_prefix": "a941dee2a4bea3d2cd98979004ef15f0cbdc9a757960d226d6690b09da9893bf"
+      },
+      {
+        "_path": "site-packages/python_cmr-0.13.0.dist-info/INSTALLER",
+        "path_type": "hardlink",
+        "sha256": "d0edee15f91b406f3f99726e44eb990be6e34fd0345b52b910c568e0eef6a2a8",
+        "size_in_bytes": 5,
+        "sha256_in_prefix": "d0edee15f91b406f3f99726e44eb990be6e34fd0345b52b910c568e0eef6a2a8"
+      },
+      {
+        "_path": "site-packages/python_cmr-0.13.0.dist-info/LICENSE",
+        "path_type": "hardlink",
+        "sha256": "ce35cf17474ff875e27a03265b17f5f1a210bc26c93ca0df4ca11ae5cce18a14",
+        "size_in_bytes": 1063,
+        "sha256_in_prefix": "ce35cf17474ff875e27a03265b17f5f1a210bc26c93ca0df4ca11ae5cce18a14"
+      },
+      {
+        "_path": "site-packages/python_cmr-0.13.0.dist-info/METADATA",
+        "path_type": "hardlink",
+        "sha256": "87d238b6ae578c7cd88ead50d2233b32d0cedda270cc9e69bc510154cb5ca457",
+        "size_in_bytes": 10444,
+        "sha256_in_prefix": "87d238b6ae578c7cd88ead50d2233b32d0cedda270cc9e69bc510154cb5ca457"
+      },
+      {
+        "_path": "site-packages/python_cmr-0.13.0.dist-info/RECORD",
+        "path_type": "hardlink",
+        "sha256": "3e82a485f42d0ab293b0c0adbca07a846601b233fb45b4dfe905a7d8ef53e629",
+        "size_in_bytes": 896,
+        "sha256_in_prefix": "3e82a485f42d0ab293b0c0adbca07a846601b233fb45b4dfe905a7d8ef53e629"
+      },
+      {
+        "_path": "site-packages/python_cmr-0.13.0.dist-info/REQUESTED",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "site-packages/python_cmr-0.13.0.dist-info/WHEEL",
+        "path_type": "hardlink",
+        "sha256": "36af367bdad4027123b7df09e8c95598c0996feb7d71813622bd64a419a759fb",
+        "size_in_bytes": 88,
+        "sha256_in_prefix": "36af367bdad4027123b7df09e8c95598c0996feb7d71813622bd64a419a759fb"
+      },
+      {
+        "_path": "site-packages/python_cmr-0.13.0.dist-info/direct_url.json",
+        "path_type": "hardlink",
+        "sha256": "d17d95b9216047e80271eae910010a5ae4c9c69c756033b132b99e422b20e889",
+        "size_in_bytes": 106,
+        "sha256_in_prefix": "d17d95b9216047e80271eae910010a5ae4c9c69c756033b132b99e422b20e889"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/cmr/__pycache__/__init__.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 410
+      },
+      {
+        "_path": "lib/python3.13/site-packages/cmr/__pycache__/queries.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 43273
+      }
+    ]
+  },
+  "link": {
+    "source": "/Users/adi/miniconda3/pkgs/python-cmr-0.13.0-pyhff2d567_1",
+    "type": 1
+  }
+}

@@ -1,0 +1,190 @@
+{
+  "name": "lz4",
+  "version": "4.4.5",
+  "build": "py313h0371536_2",
+  "build_number": 2,
+  "channel": "https://conda.anaconda.org/conda-forge/osx-arm64",
+  "subdir": "osx-arm64",
+  "fn": "lz4-4.4.5-py313h0371536_2.conda",
+  "md5": "ec405a0bf3cbdae1fae99f0a4b54f3ab",
+  "url": "https://conda.anaconda.org/conda-forge/osx-arm64/lz4-4.4.5-py313h0371536_2.conda",
+  "sha256": "abcf278db90e35166bd0af4d118464e9a48087f5e43c882b338054e252c57cff",
+  "depends": [
+    "python",
+    "lz4-c",
+    "python 3.13.* *_cp313",
+    "__osx >=11.0",
+    "python_abi 3.13.* *_cp313",
+    "lz4-c >=1.10.0,<1.11.0a0"
+  ],
+  "constrains": [],
+  "license": "BSD-3-Clause",
+  "timestamp": 1789242376000,
+  "size": 128370,
+  "requested_spec": "None",
+  "package_tarball_full_path": "/Users/adi/miniconda3/pkgs/lz4-4.4.5-py313h0371536_2.conda",
+  "extracted_package_dir": "/Users/adi/miniconda3/pkgs/lz4-4.4.5-py313h0371536_2",
+  "files": [
+    "lib/python3.13/site-packages/lz4/__init__.py",
+    "lib/python3.13/site-packages/lz4/__pycache__/__init__.cpython-313.pyc",
+    "lib/python3.13/site-packages/lz4/__pycache__/version.cpython-313.pyc",
+    "lib/python3.13/site-packages/lz4/_version.cpython-313-darwin.so",
+    "lib/python3.13/site-packages/lz4/block/__init__.py",
+    "lib/python3.13/site-packages/lz4/block/__pycache__/__init__.cpython-313.pyc",
+    "lib/python3.13/site-packages/lz4/block/_block.cpython-313-darwin.so",
+    "lib/python3.13/site-packages/lz4/frame/__init__.py",
+    "lib/python3.13/site-packages/lz4/frame/__pycache__/__init__.cpython-313.pyc",
+    "lib/python3.13/site-packages/lz4/frame/_frame.cpython-313-darwin.so",
+    "lib/python3.13/site-packages/lz4/version.py",
+    "lib/python3.13/site-packages/lz4-4.4.5.dist-info/INSTALLER",
+    "lib/python3.13/site-packages/lz4-4.4.5.dist-info/METADATA",
+    "lib/python3.13/site-packages/lz4-4.4.5.dist-info/RECORD",
+    "lib/python3.13/site-packages/lz4-4.4.5.dist-info/REQUESTED",
+    "lib/python3.13/site-packages/lz4-4.4.5.dist-info/WHEEL",
+    "lib/python3.13/site-packages/lz4-4.4.5.dist-info/direct_url.json",
+    "lib/python3.13/site-packages/lz4-4.4.5.dist-info/licenses/LICENSE",
+    "lib/python3.13/site-packages/lz4-4.4.5.dist-info/top_level.txt"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "lib/python3.13/site-packages/lz4/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "7adb15f971bdbe00a7f842ab169cd626c188a7e554b47fada4dad098c9831025",
+        "size_in_bytes": 627,
+        "sha256_in_prefix": "7adb15f971bdbe00a7f842ab169cd626c188a7e554b47fada4dad098c9831025"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/lz4/__pycache__/__init__.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "a5ea80bc7f97b35738aba5a118c4715c8bc44b92d5e3d530ed2fb05ee8406f39",
+        "size_in_bytes": 559,
+        "sha256_in_prefix": "a5ea80bc7f97b35738aba5a118c4715c8bc44b92d5e3d530ed2fb05ee8406f39"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/lz4/__pycache__/version.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "aef86f32da28c2c60ebbb77a043eac121613db2cfac594fe512ac8a34223e907",
+        "size_in_bytes": 853,
+        "sha256_in_prefix": "aef86f32da28c2c60ebbb77a043eac121613db2cfac594fe512ac8a34223e907"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/lz4/_version.cpython-313-darwin.so",
+        "path_type": "hardlink",
+        "sha256": "e846f217c7d3c2e2070b186dea904d5b862f399bd4497289eeecac2ad679ecdb",
+        "size_in_bytes": 138000,
+        "sha256_in_prefix": "e846f217c7d3c2e2070b186dea904d5b862f399bd4497289eeecac2ad679ecdb"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/lz4/block/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "2ac4901a068fa49b553c9e507cc69d54615db8ccb48527ad2475863663afa6ca",
+        "size_in_bytes": 70,
+        "sha256_in_prefix": "2ac4901a068fa49b553c9e507cc69d54615db8ccb48527ad2475863663afa6ca"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/lz4/block/__pycache__/__init__.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "18a34e4108be097b8b3bcf57810b9e5a22ebbb1281fda1fb035c68dcd82d8c38",
+        "size_in_bytes": 496,
+        "sha256_in_prefix": "18a34e4108be097b8b3bcf57810b9e5a22ebbb1281fda1fb035c68dcd82d8c38"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/lz4/block/_block.cpython-313-darwin.so",
+        "path_type": "hardlink",
+        "sha256": "a1d3da6c3490dfc53b6859f2c8f7335c727e95ed83ad19f7df43f8248f86bcca",
+        "size_in_bytes": 191040,
+        "sha256_in_prefix": "a1d3da6c3490dfc53b6859f2c8f7335c727e95ed83ad19f7df43f8248f86bcca"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/lz4/frame/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "4654df641363be2f43d55280d2eb940ad0019b2dd580e451c6a4da2a5a307024",
+        "size_in_bytes": 31165,
+        "sha256_in_prefix": "4654df641363be2f43d55280d2eb940ad0019b2dd580e451c6a4da2a5a307024"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/lz4/frame/__pycache__/__init__.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "5d30ecfe8c5b3440eca844e31a870e237776c374ca880f28b60dec62401c0ebc",
+        "size_in_bytes": 31571,
+        "sha256_in_prefix": "5d30ecfe8c5b3440eca844e31a870e237776c374ca880f28b60dec62401c0ebc"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/lz4/frame/_frame.cpython-313-darwin.so",
+        "path_type": "hardlink",
+        "sha256": "2d5c0007a1cd763bf48c16a9b65b153ae666db6fd5ba5d7d4383141627189138",
+        "size_in_bytes": 228896,
+        "sha256_in_prefix": "2d5c0007a1cd763bf48c16a9b65b153ae666db6fd5ba5d7d4383141627189138"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/lz4/version.py",
+        "path_type": "hardlink",
+        "sha256": "e1668e9cb6a51c10d5eaa8f18ca65bb99206a098f64fe719fec4d93761a687e3",
+        "size_in_bytes": 520,
+        "sha256_in_prefix": "e1668e9cb6a51c10d5eaa8f18ca65bb99206a098f64fe719fec4d93761a687e3"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/lz4-4.4.5.dist-info/INSTALLER",
+        "path_type": "hardlink",
+        "sha256": "bc33022edcb7639ff53355b4e91dade50a0bbf0299efeb6171d1ec0ba5029cfc",
+        "size_in_bytes": 6,
+        "sha256_in_prefix": "bc33022edcb7639ff53355b4e91dade50a0bbf0299efeb6171d1ec0ba5029cfc"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/lz4-4.4.5.dist-info/METADATA",
+        "path_type": "hardlink",
+        "sha256": "08668dfdf13285efdb2a2b83c1ce06cee18bb1c542662c351f3da56e3ac60b9a",
+        "size_in_bytes": 3838,
+        "sha256_in_prefix": "08668dfdf13285efdb2a2b83c1ce06cee18bb1c542662c351f3da56e3ac60b9a"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/lz4-4.4.5.dist-info/RECORD",
+        "path_type": "hardlink",
+        "sha256": "4441a48348359ad831c208402859dc260b79f401036c8fbbbc527ffd320ca144",
+        "size_in_bytes": 1417,
+        "sha256_in_prefix": "4441a48348359ad831c208402859dc260b79f401036c8fbbbc527ffd320ca144"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/lz4-4.4.5.dist-info/REQUESTED",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/lz4-4.4.5.dist-info/WHEEL",
+        "path_type": "hardlink",
+        "sha256": "fa7cea6b74bfe5195d0a29419948e2bdf8d6261cd1d3348703911ff8da443eb0",
+        "size_in_bytes": 109,
+        "sha256_in_prefix": "fa7cea6b74bfe5195d0a29419948e2bdf8d6261cd1d3348703911ff8da443eb0"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/lz4-4.4.5.dist-info/direct_url.json",
+        "path_type": "hardlink",
+        "sha256": "7dcc1c6bdf5f09f2161713525f505203c69c8a86fd2d24b0e4f8747906baecd3",
+        "size_in_bytes": 106,
+        "sha256_in_prefix": "7dcc1c6bdf5f09f2161713525f505203c69c8a86fd2d24b0e4f8747906baecd3"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/lz4-4.4.5.dist-info/licenses/LICENSE",
+        "path_type": "hardlink",
+        "sha256": "e2ac43d6eb80eb4e52141817c812437e0b981b1d7b2dc7cc86c7ef5524044c6f",
+        "size_in_bytes": 1495,
+        "sha256_in_prefix": "e2ac43d6eb80eb4e52141817c812437e0b981b1d7b2dc7cc86c7ef5524044c6f"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/lz4-4.4.5.dist-info/top_level.txt",
+        "path_type": "hardlink",
+        "sha256": "717ebf83115474d4a8e344dfc6b1a94c282eedea469b7c96de6da4ee2ad30f32",
+        "size_in_bytes": 4,
+        "sha256_in_prefix": "717ebf83115474d4a8e344dfc6b1a94c282eedea469b7c96de6da4ee2ad30f32"
+      }
+    ]
+  },
+  "link": {
+    "source": "/Users/adi/miniconda3/pkgs/lz4-4.4.5-py313h0371536_2",
+    "type": 1
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "name": "dask",
+  "version": "2026.11.0",
+  "build": "pyhc364b38_0",
+  "build_number": 0,
+  "channel": "https://conda.anaconda.org/conda-forge/osx-arm64",
+  "subdir": "noarch",
+  "fn": "dask-2026.11.0-pyhc364b38_0.conda",
+  "md5": "cce0626046550ad94f365e8840ede8bc",
+  "url": "https://conda.anaconda.org/conda-forge/noarch/dask-2026.11.0-pyhc364b38_0.conda",
+  "sha256": "bf04961d60a8a78598e28ab43c9a93d3e30a587d0672cb4d1247a7f2e41c0b07",
+  "depends": [
+    "python >=3.10",
+    "dask-core >=2026.11.0,<2026.11.1.0a0",
+    "distributed >=2026.11.0,<2026.11.1.0a0",
+    "cytoolz >=0.11.2",
+    "lz4 >=4.3.2",
+    "numpy >=1.26",
+    "pandas >=2.0",
+    "bokeh >=3.1.0",
+    "jinja2 >=2.10.3",
+    "pyarrow >=16.0",
+    "python"
+  ],
+  "constrains": [
+    "openssl !=1.1.1e"
+  ],
+  "noarch": "python",
+  "license": "BSD-3-Clause",
+  "package_type": "noarch_python",
+  "timestamp": 1795486376000,
+  "size": 10311,
+  "requested_spec": "dask",
+  "package_tarball_full_path": "/Users/adi/miniconda3/pkgs/dask-2026.11.0-pyhc364b38_0.conda",
+  "extracted_package_dir": "/Users/adi/miniconda3/pkgs/dask-2026.11.0-pyhc364b38_0",
+  "files": [],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": []
+  },
+  "link": {
+    "source": "/Users/adi/miniconda3/pkgs/dask-2026.11.0-pyhc364b38_0",
+    "type": 1
+  }
+}

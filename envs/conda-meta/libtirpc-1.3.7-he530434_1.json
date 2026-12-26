@@ -1,0 +1,490 @@
+{
+  "name": "libtirpc",
+  "version": "1.3.7",
+  "build": "he530434_1",
+  "build_number": 1,
+  "channel": "https://conda.anaconda.org/conda-forge/osx-arm64",
+  "subdir": "osx-arm64",
+  "fn": "libtirpc-1.3.7-he530434_1.conda",
+  "md5": "79eef94fd66fd80f8e499f2a53b10bf9",
+  "url": "https://conda.anaconda.org/conda-forge/osx-arm64/libtirpc-1.3.7-he530434_1.conda",
+  "sha256": "566ae7d38eda0e21cfa753790a71332f6cd41addda13bf6387e6600bcab87eab",
+  "depends": [
+    "__osx >=11.0"
+  ],
+  "constrains": [],
+  "license": "BSD-3-Clause",
+  "timestamp": 1758723317000,
+  "size": 134212,
+  "requested_spec": "None",
+  "package_tarball_full_path": "/Users/adi/miniconda3/pkgs/libtirpc-1.3.7-he530434_1.conda",
+  "extracted_package_dir": "/Users/adi/miniconda3/pkgs/libtirpc-1.3.7-he530434_1",
+  "files": [
+    "etc/bindresvport.blacklist",
+    "etc/conda/test-files/libtirpc/0/test.c",
+    "etc/netconfig",
+    "include/tirpc/netconfig.h",
+    "include/tirpc/rpc/auth.h",
+    "include/tirpc/rpc/auth_des.h",
+    "include/tirpc/rpc/auth_unix.h",
+    "include/tirpc/rpc/clnt.h",
+    "include/tirpc/rpc/clnt_soc.h",
+    "include/tirpc/rpc/clnt_stat.h",
+    "include/tirpc/rpc/des.h",
+    "include/tirpc/rpc/des_crypt.h",
+    "include/tirpc/rpc/key_prot.h",
+    "include/tirpc/rpc/nettype.h",
+    "include/tirpc/rpc/pmap_clnt.h",
+    "include/tirpc/rpc/pmap_prot.h",
+    "include/tirpc/rpc/pmap_rmt.h",
+    "include/tirpc/rpc/raw.h",
+    "include/tirpc/rpc/rpc.h",
+    "include/tirpc/rpc/rpc_com.h",
+    "include/tirpc/rpc/rpc_msg.h",
+    "include/tirpc/rpc/rpcb_clnt.h",
+    "include/tirpc/rpc/rpcb_prot.h",
+    "include/tirpc/rpc/rpcb_prot.x",
+    "include/tirpc/rpc/rpcent.h",
+    "include/tirpc/rpc/svc.h",
+    "include/tirpc/rpc/svc_auth.h",
+    "include/tirpc/rpc/svc_dg.h",
+    "include/tirpc/rpc/svc_mt.h",
+    "include/tirpc/rpc/svc_soc.h",
+    "include/tirpc/rpc/types.h",
+    "include/tirpc/rpc/xdr.h",
+    "include/tirpc/rpcsvc/crypt.h",
+    "include/tirpc/rpcsvc/crypt.x",
+    "lib/libtirpc.3.dylib",
+    "lib/libtirpc.dylib",
+    "lib/pkgconfig/libtirpc.pc",
+    "share/man/man3/bindresvport.3t",
+    "share/man/man3/des_crypt.3t",
+    "share/man/man3/getnetconfig.3t",
+    "share/man/man3/getnetpath.3t",
+    "share/man/man3/getrpcent.3t",
+    "share/man/man3/getrpcport.3t",
+    "share/man/man3/rpc.3t",
+    "share/man/man3/rpc_clnt_auth.3t",
+    "share/man/man3/rpc_clnt_calls.3t",
+    "share/man/man3/rpc_clnt_create.3t",
+    "share/man/man3/rpc_secure.3t",
+    "share/man/man3/rpc_soc.3t",
+    "share/man/man3/rpc_svc_calls.3t",
+    "share/man/man3/rpc_svc_create.3t",
+    "share/man/man3/rpc_svc_err.3t",
+    "share/man/man3/rpc_svc_reg.3t",
+    "share/man/man3/rpc_xdr.3t",
+    "share/man/man3/rpcbind.3t",
+    "share/man/man3/rtime.3t",
+    "share/man/man5/netconfig.5"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "etc/bindresvport.blacklist",
+        "path_type": "hardlink",
+        "sha256": "2c057192613771163f64d66deac0d98e97140cdf9a31fd018ee5e325a94d2bbc",
+        "size_in_bytes": 535,
+        "sha256_in_prefix": "2c057192613771163f64d66deac0d98e97140cdf9a31fd018ee5e325a94d2bbc"
+      },
+      {
+        "_path": "etc/conda/test-files/libtirpc/0/test.c",
+        "path_type": "hardlink",
+        "sha256": "94157d498561da7289e339a79fc758dce57de238727055853e1cb3c3b76ea246",
+        "size_in_bytes": 460,
+        "sha256_in_prefix": "94157d498561da7289e339a79fc758dce57de238727055853e1cb3c3b76ea246"
+      },
+      {
+        "_path": "etc/netconfig",
+        "path_type": "hardlink",
+        "sha256": "86ee43cde79ed4afdbcc697d74fe80cb3d9b261feab550f45beeedfba7ff9fbd",
+        "size_in_bytes": 767,
+        "sha256_in_prefix": "86ee43cde79ed4afdbcc697d74fe80cb3d9b261feab550f45beeedfba7ff9fbd"
+      },
+      {
+        "_path": "include/tirpc/netconfig.h",
+        "path_type": "hardlink",
+        "sha256": "0d4acb6bf4f5ba3eb5432e099d9e48dd4ee6ad1d18cd5f282cb082603a6ec794",
+        "size_in_bytes": 2195,
+        "sha256_in_prefix": "0d4acb6bf4f5ba3eb5432e099d9e48dd4ee6ad1d18cd5f282cb082603a6ec794"
+      },
+      {
+        "_path": "include/tirpc/rpc/auth.h",
+        "path_type": "hardlink",
+        "sha256": "9d03bbd02293d95c7b52ddbf206078b37dca60e459cd22dd31492dad3cf68766",
+        "size_in_bytes": 11085,
+        "sha256_in_prefix": "9d03bbd02293d95c7b52ddbf206078b37dca60e459cd22dd31492dad3cf68766"
+      },
+      {
+        "_path": "include/tirpc/rpc/auth_des.h",
+        "path_type": "hardlink",
+        "sha256": "9c8b94265773100bcf451ace338c2b7b2804738c41f3e77afbc11446362452fa",
+        "size_in_bytes": 3739,
+        "sha256_in_prefix": "9c8b94265773100bcf451ace338c2b7b2804738c41f3e77afbc11446362452fa"
+      },
+      {
+        "_path": "include/tirpc/rpc/auth_unix.h",
+        "path_type": "hardlink",
+        "sha256": "2525ee43d352e23aa755f7a4ab2bb92a895fb281dcdecc618a7f7b4e631c375d",
+        "size_in_bytes": 3009,
+        "sha256_in_prefix": "2525ee43d352e23aa755f7a4ab2bb92a895fb281dcdecc618a7f7b4e631c375d"
+      },
+      {
+        "_path": "include/tirpc/rpc/clnt.h",
+        "path_type": "hardlink",
+        "sha256": "ee2ffe1dd52191c62b62d0e23ffc091a57e9d349a6cee727a0549fbeb288ec52",
+        "size_in_bytes": 17067,
+        "sha256_in_prefix": "ee2ffe1dd52191c62b62d0e23ffc091a57e9d349a6cee727a0549fbeb288ec52"
+      },
+      {
+        "_path": "include/tirpc/rpc/clnt_soc.h",
+        "path_type": "hardlink",
+        "sha256": "40363fd7796f3cf66c9fbbbbd09371660954c0f6d6a1cd5ef54078571c98b638",
+        "size_in_bytes": 3904,
+        "sha256_in_prefix": "40363fd7796f3cf66c9fbbbbd09371660954c0f6d6a1cd5ef54078571c98b638"
+      },
+      {
+        "_path": "include/tirpc/rpc/clnt_stat.h",
+        "path_type": "hardlink",
+        "sha256": "a3334e901d119c5d0aa6baf1fe0f85cd33193df717c96674bdb7f4f52ef855e1",
+        "size_in_bytes": 2202,
+        "sha256_in_prefix": "a3334e901d119c5d0aa6baf1fe0f85cd33193df717c96674bdb7f4f52ef855e1"
+      },
+      {
+        "_path": "include/tirpc/rpc/des.h",
+        "path_type": "hardlink",
+        "sha256": "969017886450896f94eda7883ada86014aa961c984c3816dfa66129cc92512fd",
+        "size_in_bytes": 3045,
+        "sha256_in_prefix": "969017886450896f94eda7883ada86014aa961c984c3816dfa66129cc92512fd"
+      },
+      {
+        "_path": "include/tirpc/rpc/des_crypt.h",
+        "path_type": "hardlink",
+        "sha256": "9fb9973b4c59548fc8c727985ccda671246cb496f0526716c54db8ab1d2c0cce",
+        "size_in_bytes": 3706,
+        "sha256_in_prefix": "9fb9973b4c59548fc8c727985ccda671246cb496f0526716c54db8ab1d2c0cce"
+      },
+      {
+        "_path": "include/tirpc/rpc/key_prot.h",
+        "path_type": "hardlink",
+        "sha256": "c4ad2ff60c87edfe00b3f0aaf3b44cdd3e5783c8dec27d1398d42db9dc935ec6",
+        "size_in_bytes": 8385,
+        "sha256_in_prefix": "c4ad2ff60c87edfe00b3f0aaf3b44cdd3e5783c8dec27d1398d42db9dc935ec6"
+      },
+      {
+        "_path": "include/tirpc/rpc/nettype.h",
+        "path_type": "hardlink",
+        "sha256": "3cf334018dfb19a7861fdbef4341615e8cafc8a15abf4065d240e70def63c72f",
+        "size_in_bytes": 2431,
+        "sha256_in_prefix": "3cf334018dfb19a7861fdbef4341615e8cafc8a15abf4065d240e70def63c72f"
+      },
+      {
+        "_path": "include/tirpc/rpc/pmap_clnt.h",
+        "path_type": "hardlink",
+        "sha256": "2f5e6163c3cb3d0184391314dc624c5a4558d56477b8f7bf1b692c8dc115687b",
+        "size_in_bytes": 3582,
+        "sha256_in_prefix": "2f5e6163c3cb3d0184391314dc624c5a4558d56477b8f7bf1b692c8dc115687b"
+      },
+      {
+        "_path": "include/tirpc/rpc/pmap_prot.h",
+        "path_type": "hardlink",
+        "sha256": "466b36cadf08a30d097a47a2c5495869392a4e1592005b686c9e4c427a5ef1b5",
+        "size_in_bytes": 4097,
+        "sha256_in_prefix": "466b36cadf08a30d097a47a2c5495869392a4e1592005b686c9e4c427a5ef1b5"
+      },
+      {
+        "_path": "include/tirpc/rpc/pmap_rmt.h",
+        "path_type": "hardlink",
+        "sha256": "89193014f05f95ce90d1a40834389ea7dbfeab07ee668bdc3f7817c94fe9038e",
+        "size_in_bytes": 2450,
+        "sha256_in_prefix": "89193014f05f95ce90d1a40834389ea7dbfeab07ee668bdc3f7817c94fe9038e"
+      },
+      {
+        "_path": "include/tirpc/rpc/raw.h",
+        "path_type": "hardlink",
+        "sha256": "9688f209a2d96be18fe0ba5da432760b8095529b4b5a11a5b151cfbb371172df",
+        "size_in_bytes": 2117,
+        "sha256_in_prefix": "9688f209a2d96be18fe0ba5da432760b8095529b4b5a11a5b151cfbb371172df"
+      },
+      {
+        "_path": "include/tirpc/rpc/rpc.h",
+        "path_type": "hardlink",
+        "sha256": "be0dbdaa0e433b40f748731107306ddf7587152e7ae835839b3544ed78385caa",
+        "size_in_bytes": 4130,
+        "sha256_in_prefix": "be0dbdaa0e433b40f748731107306ddf7587152e7ae835839b3544ed78385caa"
+      },
+      {
+        "_path": "include/tirpc/rpc/rpc_com.h",
+        "path_type": "hardlink",
+        "sha256": "e59cd4008e4adaeeab0e2f9477ab0fce4da9b22a1fad705e8526671efd332f2e",
+        "size_in_bytes": 3102,
+        "sha256_in_prefix": "e59cd4008e4adaeeab0e2f9477ab0fce4da9b22a1fad705e8526671efd332f2e"
+      },
+      {
+        "_path": "include/tirpc/rpc/rpc_msg.h",
+        "path_type": "hardlink",
+        "sha256": "589af4b9d3c2236fb7b5ecdc81b8be100bef16353c1de0190e84d5a0124e6c9a",
+        "size_in_bytes": 5340,
+        "sha256_in_prefix": "589af4b9d3c2236fb7b5ecdc81b8be100bef16353c1de0190e84d5a0124e6c9a"
+      },
+      {
+        "_path": "include/tirpc/rpc/rpcb_clnt.h",
+        "path_type": "hardlink",
+        "sha256": "caa9969ba9af86b633ef28bdffa52888bff85ff47ea9887584b3b29035d09bce",
+        "size_in_bytes": 3496,
+        "sha256_in_prefix": "caa9969ba9af86b633ef28bdffa52888bff85ff47ea9887584b3b29035d09bce"
+      },
+      {
+        "_path": "include/tirpc/rpc/rpcb_prot.h",
+        "path_type": "hardlink",
+        "sha256": "f84e0d3acf74c1d44dd6cef8ba8c861b462e4783d8b6a76b0f80661092febf49",
+        "size_in_bytes": 25830,
+        "sha256_in_prefix": "f84e0d3acf74c1d44dd6cef8ba8c861b462e4783d8b6a76b0f80661092febf49"
+      },
+      {
+        "_path": "include/tirpc/rpc/rpcb_prot.x",
+        "path_type": "hardlink",
+        "sha256": "2aba6b8c21a9e60c58091b4701e3de9c195b51bc46baddcf0fc9e5b7ed7a3316",
+        "size_in_bytes": 14728,
+        "sha256_in_prefix": "2aba6b8c21a9e60c58091b4701e3de9c195b51bc46baddcf0fc9e5b7ed7a3316"
+      },
+      {
+        "_path": "include/tirpc/rpc/rpcent.h",
+        "path_type": "hardlink",
+        "sha256": "37c0e05ecf16a24f1ba67dd59f872b3a6ad50db0853ef9df4b272ebd6e55883c",
+        "size_in_bytes": 2745,
+        "sha256_in_prefix": "37c0e05ecf16a24f1ba67dd59f872b3a6ad50db0853ef9df4b272ebd6e55883c"
+      },
+      {
+        "_path": "include/tirpc/rpc/svc.h",
+        "path_type": "hardlink",
+        "sha256": "f8d6e4086043363750b94d02fc26c07e37a4b8e14143604f83caa8e0910a75a9",
+        "size_in_bytes": 14589,
+        "sha256_in_prefix": "f8d6e4086043363750b94d02fc26c07e37a4b8e14143604f83caa8e0910a75a9"
+      },
+      {
+        "_path": "include/tirpc/rpc/svc_auth.h",
+        "path_type": "hardlink",
+        "sha256": "6d00b315491a94b223d661923607dddda718d0627f804209c6a9f8cbc724679c",
+        "size_in_bytes": 3041,
+        "sha256_in_prefix": "6d00b315491a94b223d661923607dddda718d0627f804209c6a9f8cbc724679c"
+      },
+      {
+        "_path": "include/tirpc/rpc/svc_dg.h",
+        "path_type": "hardlink",
+        "sha256": "dfaabff2866f7c84d6a3396d5d4218905b6da5ccbfb60e4f119563f1c777df23",
+        "size_in_bytes": 2462,
+        "sha256_in_prefix": "dfaabff2866f7c84d6a3396d5d4218905b6da5ccbfb60e4f119563f1c777df23"
+      },
+      {
+        "_path": "include/tirpc/rpc/svc_mt.h",
+        "path_type": "hardlink",
+        "sha256": "0e4676550786234922f6401aae8dde1bb7986c0e0753f05d302b4dcc7720dfc4",
+        "size_in_bytes": 1912,
+        "sha256_in_prefix": "0e4676550786234922f6401aae8dde1bb7986c0e0753f05d302b4dcc7720dfc4"
+      },
+      {
+        "_path": "include/tirpc/rpc/svc_soc.h",
+        "path_type": "hardlink",
+        "sha256": "2feca2d3709e2b9e7b43202a22c43bf187a547dc646c5b21b6c70e89cbaa623e",
+        "size_in_bytes": 3749,
+        "sha256_in_prefix": "2feca2d3709e2b9e7b43202a22c43bf187a547dc646c5b21b6c70e89cbaa623e"
+      },
+      {
+        "_path": "include/tirpc/rpc/types.h",
+        "path_type": "hardlink",
+        "sha256": "2d4687cf177197f252b631deb4cb57ea5b5b31a5c9e0f91c1b6276399ad41b28",
+        "size_in_bytes": 3838,
+        "sha256_in_prefix": "2d4687cf177197f252b631deb4cb57ea5b5b31a5c9e0f91c1b6276399ad41b28"
+      },
+      {
+        "_path": "include/tirpc/rpc/xdr.h",
+        "path_type": "hardlink",
+        "sha256": "01222a95488595e35cb5906c2de57c94a6259b35cd5d89b6ecdeca293e3eed43",
+        "size_in_bytes": 13372,
+        "sha256_in_prefix": "01222a95488595e35cb5906c2de57c94a6259b35cd5d89b6ecdeca293e3eed43"
+      },
+      {
+        "_path": "include/tirpc/rpcsvc/crypt.h",
+        "path_type": "hardlink",
+        "sha256": "1eaa692e226a586a901e39a85ab8f211806a127ed055f3b72df161446d517b37",
+        "size_in_bytes": 2414,
+        "sha256_in_prefix": "1eaa692e226a586a901e39a85ab8f211806a127ed055f3b72df161446d517b37"
+      },
+      {
+        "_path": "include/tirpc/rpcsvc/crypt.x",
+        "path_type": "hardlink",
+        "sha256": "8509fd2159e9de3b87494adf8d2fad6540220ba8fa5c739c0f52268723535c27",
+        "size_in_bytes": 3929,
+        "sha256_in_prefix": "8509fd2159e9de3b87494adf8d2fad6540220ba8fa5c739c0f52268723535c27"
+      },
+      {
+        "_path": "lib/libtirpc.3.dylib",
+        "path_type": "hardlink",
+        "sha256": "2092ef90c0b1cfb8dc4b2c42ca64d837597ffe8f29c847081f8d037cc74cebca",
+        "size_in_bytes": 179104,
+        "sha256_in_prefix": "2092ef90c0b1cfb8dc4b2c42ca64d837597ffe8f29c847081f8d037cc74cebca"
+      },
+      {
+        "_path": "lib/libtirpc.dylib",
+        "path_type": "softlink",
+        "sha256": "2092ef90c0b1cfb8dc4b2c42ca64d837597ffe8f29c847081f8d037cc74cebca",
+        "size_in_bytes": 16
+      },
+      {
+        "_path": "lib/pkgconfig/libtirpc.pc",
+        "prefix_placeholder": "/Users/runner/miniforge3/conda-bld/bld/rattler-build_libtirpc_1758723317/host_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_pla",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "49e8c0c451ff89799dd53102c5f060f25e4b2c95b0b5eb70afb0049dd0fe19fe",
+        "size_in_bytes": 508,
+        "sha256_in_prefix": "79bd83447148effc5dc5177eb4b39abb1fc11dc8022c2a32026a541b4f29a5aa"
+      },
+      {
+        "_path": "share/man/man3/bindresvport.3t",
+        "path_type": "hardlink",
+        "sha256": "f217b8ddc345144bffb751ce30af62e89bd2aedaf9be337e43bc8710e876963a",
+        "size_in_bytes": 2007,
+        "sha256_in_prefix": "f217b8ddc345144bffb751ce30af62e89bd2aedaf9be337e43bc8710e876963a"
+      },
+      {
+        "_path": "share/man/man3/des_crypt.3t",
+        "path_type": "hardlink",
+        "sha256": "45782da40a737324042b48b40e28a5c96e0f1e8187cd415a070eb3118da8bff7",
+        "size_in_bytes": 2773,
+        "sha256_in_prefix": "45782da40a737324042b48b40e28a5c96e0f1e8187cd415a070eb3118da8bff7"
+      },
+      {
+        "_path": "share/man/man3/getnetconfig.3t",
+        "path_type": "hardlink",
+        "sha256": "5242ce054f763e97ecd5f06948ff68c65ca8f83034e2cef48c8951bd49bee2ac",
+        "size_in_bytes": 4203,
+        "sha256_in_prefix": "5242ce054f763e97ecd5f06948ff68c65ca8f83034e2cef48c8951bd49bee2ac"
+      },
+      {
+        "_path": "share/man/man3/getnetpath.3t",
+        "path_type": "hardlink",
+        "sha256": "df6533603c616489bf35ba94d8130cd6ed45f5282529bff26ae062cdabe271f7",
+        "size_in_bytes": 3070,
+        "sha256_in_prefix": "df6533603c616489bf35ba94d8130cd6ed45f5282529bff26ae062cdabe271f7"
+      },
+      {
+        "_path": "share/man/man3/getrpcent.3t",
+        "path_type": "hardlink",
+        "sha256": "562319bce7fd6879b3e037ac7b748fba5e2c782402f95f6d1eef3ae93966e0dd",
+        "size_in_bytes": 2078,
+        "sha256_in_prefix": "562319bce7fd6879b3e037ac7b748fba5e2c782402f95f6d1eef3ae93966e0dd"
+      },
+      {
+        "_path": "share/man/man3/getrpcport.3t",
+        "path_type": "hardlink",
+        "sha256": "3fe16785fd9113dd8ac2abe38117af1bf1d9c95ab799de8bc4324f1ea6e070c7",
+        "size_in_bytes": 837,
+        "sha256_in_prefix": "3fe16785fd9113dd8ac2abe38117af1bf1d9c95ab799de8bc4324f1ea6e070c7"
+      },
+      {
+        "_path": "share/man/man3/rpc.3t",
+        "path_type": "hardlink",
+        "sha256": "9321bd7ad824ce587d6a785da4ebce5d965d6329bc4345619a207a6cda10f725",
+        "size_in_bytes": 13075,
+        "sha256_in_prefix": "9321bd7ad824ce587d6a785da4ebce5d965d6329bc4345619a207a6cda10f725"
+      },
+      {
+        "_path": "share/man/man3/rpc_clnt_auth.3t",
+        "path_type": "hardlink",
+        "sha256": "e15a842aebc4b5a6b87705458f907c1e924a3d4f07eed0272e59a8c754e4ca5e",
+        "size_in_bytes": 2485,
+        "sha256_in_prefix": "e15a842aebc4b5a6b87705458f907c1e924a3d4f07eed0272e59a8c754e4ca5e"
+      },
+      {
+        "_path": "share/man/man3/rpc_clnt_calls.3t",
+        "path_type": "hardlink",
+        "sha256": "6a6af7d53a32acbdc93f6d2be259c2755f49f3a5d6d3faee5062fd369c2cb31b",
+        "size_in_bytes": 8418,
+        "sha256_in_prefix": "6a6af7d53a32acbdc93f6d2be259c2755f49f3a5d6d3faee5062fd369c2cb31b"
+      },
+      {
+        "_path": "share/man/man3/rpc_clnt_create.3t",
+        "path_type": "hardlink",
+        "sha256": "2062c6a7a6f7b604f214177fe6ea0386e22e188bb37bf8930413232ad2c85057",
+        "size_in_bytes": 13740,
+        "sha256_in_prefix": "2062c6a7a6f7b604f214177fe6ea0386e22e188bb37bf8930413232ad2c85057"
+      },
+      {
+        "_path": "share/man/man3/rpc_secure.3t",
+        "path_type": "hardlink",
+        "sha256": "0a3c9f5ea19b01e4df4ed1edc0fcc43e4c7d09d040f1bab5d816389bc865b6bc",
+        "size_in_bytes": 6490,
+        "sha256_in_prefix": "0a3c9f5ea19b01e4df4ed1edc0fcc43e4c7d09d040f1bab5d816389bc865b6bc"
+      },
+      {
+        "_path": "share/man/man3/rpc_soc.3t",
+        "path_type": "hardlink",
+        "sha256": "7feb96a52b588f10dc48b545be6bbb83c38288b405216d68b167da789ad3a66a",
+        "size_in_bytes": 32639,
+        "sha256_in_prefix": "7feb96a52b588f10dc48b545be6bbb83c38288b405216d68b167da789ad3a66a"
+      },
+      {
+        "_path": "share/man/man3/rpc_svc_calls.3t",
+        "path_type": "hardlink",
+        "sha256": "8faed5f871159c996156e176abff6ecb45b9fce0e0757bd60b69cf8ae150e54a",
+        "size_in_bytes": 6844,
+        "sha256_in_prefix": "8faed5f871159c996156e176abff6ecb45b9fce0e0757bd60b69cf8ae150e54a"
+      },
+      {
+        "_path": "share/man/man3/rpc_svc_create.3t",
+        "path_type": "hardlink",
+        "sha256": "54e1d2f6028ff784ac5aebbbe1fba39fcf12a9755b98f2c1c67588638b133fce",
+        "size_in_bytes": 8333,
+        "sha256_in_prefix": "54e1d2f6028ff784ac5aebbbe1fba39fcf12a9755b98f2c1c67588638b133fce"
+      },
+      {
+        "_path": "share/man/man3/rpc_svc_err.3t",
+        "path_type": "hardlink",
+        "sha256": "3f563586dcb3c8f3aef44bfb677d71628f5ed9980c2ba55e64445c6de848d669",
+        "size_in_bytes": 2810,
+        "sha256_in_prefix": "3f563586dcb3c8f3aef44bfb677d71628f5ed9980c2ba55e64445c6de848d669"
+      },
+      {
+        "_path": "share/man/man3/rpc_svc_reg.3t",
+        "path_type": "hardlink",
+        "sha256": "fdd5f5810578269760ce3704f19bd291bbe4102d7e81bfd4439674224ff710e4",
+        "size_in_bytes": 4708,
+        "sha256_in_prefix": "fdd5f5810578269760ce3704f19bd291bbe4102d7e81bfd4439674224ff710e4"
+      },
+      {
+        "_path": "share/man/man3/rpc_xdr.3t",
+        "path_type": "hardlink",
+        "sha256": "db2b36f20ed6f8b3d985e435eccc2a5957cfd09987b41c635aa96090350cbb64",
+        "size_in_bytes": 2871,
+        "sha256_in_prefix": "db2b36f20ed6f8b3d985e435eccc2a5957cfd09987b41c635aa96090350cbb64"
+      },
+      {
+        "_path": "share/man/man3/rpcbind.3t",
+        "path_type": "hardlink",
+        "sha256": "6a6fbc65169dd0ae21585b170342d43225399e2c2955d8573fa0e971502c3314",
+        "size_in_bytes": 5037,
+        "sha256_in_prefix": "6a6fbc65169dd0ae21585b170342d43225399e2c2955d8573fa0e971502c3314"
+      },
+      {
+        "_path": "share/man/man3/rtime.3t",
+        "path_type": "hardlink",
+        "sha256": "31039053a420abde0e26a7760801be6a58fecd60de4a54e0584151ced7942621",
+        "size_in_bytes": 1009,
+        "sha256_in_prefix": "31039053a420abde0e26a7760801be6a58fecd60de4a54e0584151ced7942621"
+      },
+      {
+        "_path": "share/man/man5/netconfig.5",
+        "path_type": "hardlink",
+        "sha256": "1bb9f6971bec2b1f20f06624ffdd1583ad61a27f0e6fa9b8a2d821349cf6c63d",
+        "size_in_bytes": 3075,
+        "sha256_in_prefix": "1bb9f6971bec2b1f20f06624ffdd1583ad61a27f0e6fa9b8a2d821349cf6c63d"
+      }
+    ]
+  },
+  "link": {
+    "source": "/Users/adi/miniconda3/pkgs/libtirpc-1.3.7-he530434_1",
+    "type": 1
+  }
+}

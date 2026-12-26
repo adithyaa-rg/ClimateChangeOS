@@ -1,0 +1,58 @@
+{
+  "name": "libgfortran5",
+  "version": "16.2.0",
+  "build": "hdb7a957_10",
+  "build_number": 10,
+  "channel": "https://conda.anaconda.org/conda-forge/osx-arm64",
+  "subdir": "osx-arm64",
+  "fn": "libgfortran5-16.2.0-hdb7a957_10.conda",
+  "md5": "51d0560b5db4ffc6f6a8e5c762f4336a",
+  "url": "https://conda.anaconda.org/conda-forge/osx-arm64/libgfortran5-16.2.0-hdb7a957_10.conda",
+  "sha256": "c9f13acc5ba61fc16c54def3c44357e8d9cca356a8dbcf1fdeb721ae49c4c452",
+  "depends": [
+    "libgcc >=16.2.0"
+  ],
+  "constrains": [
+    "libgfortran 16.2.0"
+  ],
+  "license": "GPL-3.0-only WITH GCC-exception-3.1",
+  "timestamp": 1797948577000,
+  "size": 558385,
+  "requested_spec": "None",
+  "package_tarball_full_path": "/Users/adi/miniconda3/pkgs/libgfortran5-16.2.0-hdb7a957_10.conda",
+  "extracted_package_dir": "/Users/adi/miniconda3/pkgs/libgfortran5-16.2.0-hdb7a957_10",
+  "files": [
+    "lib/libgfortran.5.dylib",
+    "lib/libgfortran.dylib",
+    "share/licenses/libgfortran/RUNTIME.LIBRARY.EXCEPTION"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "lib/libgfortran.5.dylib",
+        "path_type": "hardlink",
+        "sha256": "dc44951d53b13ae4cb24c32384ff5980b0c3c43b9e6cea6640fb19e0815b1d56",
+        "size_in_bytes": 2168880,
+        "sha256_in_prefix": "dc44951d53b13ae4cb24c32384ff5980b0c3c43b9e6cea6640fb19e0815b1d56"
+      },
+      {
+        "_path": "lib/libgfortran.dylib",
+        "path_type": "softlink",
+        "sha256": "dc44951d53b13ae4cb24c32384ff5980b0c3c43b9e6cea6640fb19e0815b1d56",
+        "size_in_bytes": 2168880
+      },
+      {
+        "_path": "share/licenses/libgfortran/RUNTIME.LIBRARY.EXCEPTION",
+        "path_type": "hardlink",
+        "sha256": "9d6b43ce4d8de0c878bf16b54d8e7a10d9bd42b75178153e3af6a815bdc90f74",
+        "size_in_bytes": 3324,
+        "sha256_in_prefix": "9d6b43ce4d8de0c878bf16b54d8e7a10d9bd42b75178153e3af6a815bdc90f74"
+      }
+    ]
+  },
+  "link": {
+    "source": "/Users/adi/miniconda3/pkgs/libgfortran5-16.2.0-hdb7a957_10",
+    "type": 1
+  }
+}

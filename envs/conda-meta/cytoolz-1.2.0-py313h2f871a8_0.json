@@ -1,0 +1,692 @@
+{
+  "name": "cytoolz",
+  "version": "1.2.0",
+  "build": "py313h2f871a8_0",
+  "build_number": 0,
+  "channel": "https://conda.anaconda.org/conda-forge/osx-arm64",
+  "subdir": "osx-arm64",
+  "fn": "cytoolz-1.2.0-py313h2f871a8_0.conda",
+  "md5": "1649add7c1aef9289b72adfb45d54057",
+  "url": "https://conda.anaconda.org/conda-forge/osx-arm64/cytoolz-1.2.0-py313h2f871a8_0.conda",
+  "sha256": "99f06c073365053d5ed215de13fb9a2f2a8c2806e056769c2449785d0d790a88",
+  "depends": [
+    "python",
+    "toolz >=0.10.0",
+    "__osx >=11.0",
+    "python_abi 3.13.* *_cp313"
+  ],
+  "constrains": [],
+  "license": "BSD-3-Clause",
+  "timestamp": 1791511328000,
+  "size": 693577,
+  "requested_spec": "None",
+  "package_tarball_full_path": "/Users/adi/miniconda3/pkgs/cytoolz-1.2.0-py313h2f871a8_0.conda",
+  "extracted_package_dir": "/Users/adi/miniconda3/pkgs/cytoolz-1.2.0-py313h2f871a8_0",
+  "files": [
+    "lib/python3.13/site-packages/cytoolz/__init__.pxd",
+    "lib/python3.13/site-packages/cytoolz/__init__.py",
+    "lib/python3.13/site-packages/cytoolz/__pycache__/__init__.cpython-313.pyc",
+    "lib/python3.13/site-packages/cytoolz/__pycache__/_signatures.cpython-313.pyc",
+    "lib/python3.13/site-packages/cytoolz/__pycache__/compatibility.cpython-313.pyc",
+    "lib/python3.13/site-packages/cytoolz/_signatures.py",
+    "lib/python3.13/site-packages/cytoolz/compatibility.py",
+    "lib/python3.13/site-packages/cytoolz/cpython.pxd",
+    "lib/python3.13/site-packages/cytoolz/curried/__init__.py",
+    "lib/python3.13/site-packages/cytoolz/curried/__pycache__/__init__.cpython-313.pyc",
+    "lib/python3.13/site-packages/cytoolz/curried/__pycache__/exceptions.cpython-313.pyc",
+    "lib/python3.13/site-packages/cytoolz/curried/__pycache__/operator.cpython-313.pyc",
+    "lib/python3.13/site-packages/cytoolz/curried/exceptions.py",
+    "lib/python3.13/site-packages/cytoolz/curried/operator.py",
+    "lib/python3.13/site-packages/cytoolz/dicttoolz.c",
+    "lib/python3.13/site-packages/cytoolz/dicttoolz.cpython-313-darwin.so",
+    "lib/python3.13/site-packages/cytoolz/dicttoolz.pxd",
+    "lib/python3.13/site-packages/cytoolz/dicttoolz.pyx",
+    "lib/python3.13/site-packages/cytoolz/functoolz.c",
+    "lib/python3.13/site-packages/cytoolz/functoolz.cpython-313-darwin.so",
+    "lib/python3.13/site-packages/cytoolz/functoolz.pxd",
+    "lib/python3.13/site-packages/cytoolz/functoolz.pyx",
+    "lib/python3.13/site-packages/cytoolz/itertoolz.c",
+    "lib/python3.13/site-packages/cytoolz/itertoolz.cpython-313-darwin.so",
+    "lib/python3.13/site-packages/cytoolz/itertoolz.pxd",
+    "lib/python3.13/site-packages/cytoolz/itertoolz.pyx",
+    "lib/python3.13/site-packages/cytoolz/recipes.c",
+    "lib/python3.13/site-packages/cytoolz/recipes.cpython-313-darwin.so",
+    "lib/python3.13/site-packages/cytoolz/recipes.pxd",
+    "lib/python3.13/site-packages/cytoolz/recipes.pyx",
+    "lib/python3.13/site-packages/cytoolz/tests/__init__.py",
+    "lib/python3.13/site-packages/cytoolz/tests/__pycache__/__init__.cpython-313.pyc",
+    "lib/python3.13/site-packages/cytoolz/tests/__pycache__/dev_skip_test.cpython-313.pyc",
+    "lib/python3.13/site-packages/cytoolz/tests/__pycache__/test_compatibility.cpython-313.pyc",
+    "lib/python3.13/site-packages/cytoolz/tests/__pycache__/test_curried.cpython-313.pyc",
+    "lib/python3.13/site-packages/cytoolz/tests/__pycache__/test_curried_toolzlike.cpython-313.pyc",
+    "lib/python3.13/site-packages/cytoolz/tests/__pycache__/test_dev_skip_test.cpython-313.pyc",
+    "lib/python3.13/site-packages/cytoolz/tests/__pycache__/test_dicttoolz.cpython-313.pyc",
+    "lib/python3.13/site-packages/cytoolz/tests/__pycache__/test_docstrings.cpython-313.pyc",
+    "lib/python3.13/site-packages/cytoolz/tests/__pycache__/test_doctests.cpython-313.pyc",
+    "lib/python3.13/site-packages/cytoolz/tests/__pycache__/test_embedded_sigs.cpython-313.pyc",
+    "lib/python3.13/site-packages/cytoolz/tests/__pycache__/test_functoolz.cpython-313.pyc",
+    "lib/python3.13/site-packages/cytoolz/tests/__pycache__/test_inspect_args.cpython-313.pyc",
+    "lib/python3.13/site-packages/cytoolz/tests/__pycache__/test_itertoolz.cpython-313.pyc",
+    "lib/python3.13/site-packages/cytoolz/tests/__pycache__/test_none_safe.cpython-313.pyc",
+    "lib/python3.13/site-packages/cytoolz/tests/__pycache__/test_package.cpython-313.pyc",
+    "lib/python3.13/site-packages/cytoolz/tests/__pycache__/test_recipes.cpython-313.pyc",
+    "lib/python3.13/site-packages/cytoolz/tests/__pycache__/test_serialization.cpython-313.pyc",
+    "lib/python3.13/site-packages/cytoolz/tests/__pycache__/test_signatures.cpython-313.pyc",
+    "lib/python3.13/site-packages/cytoolz/tests/__pycache__/test_tlz.cpython-313.pyc",
+    "lib/python3.13/site-packages/cytoolz/tests/__pycache__/test_utils.cpython-313.pyc",
+    "lib/python3.13/site-packages/cytoolz/tests/dev_skip_test.py",
+    "lib/python3.13/site-packages/cytoolz/tests/test_compatibility.py",
+    "lib/python3.13/site-packages/cytoolz/tests/test_curried.py",
+    "lib/python3.13/site-packages/cytoolz/tests/test_curried_toolzlike.py",
+    "lib/python3.13/site-packages/cytoolz/tests/test_dev_skip_test.py",
+    "lib/python3.13/site-packages/cytoolz/tests/test_dicttoolz.py",
+    "lib/python3.13/site-packages/cytoolz/tests/test_docstrings.py",
+    "lib/python3.13/site-packages/cytoolz/tests/test_doctests.py",
+    "lib/python3.13/site-packages/cytoolz/tests/test_embedded_sigs.py",
+    "lib/python3.13/site-packages/cytoolz/tests/test_functoolz.py",
+    "lib/python3.13/site-packages/cytoolz/tests/test_inspect_args.py",
+    "lib/python3.13/site-packages/cytoolz/tests/test_itertoolz.py",
+    "lib/python3.13/site-packages/cytoolz/tests/test_none_safe.py",
+    "lib/python3.13/site-packages/cytoolz/tests/test_package.py",
+    "lib/python3.13/site-packages/cytoolz/tests/test_recipes.py",
+    "lib/python3.13/site-packages/cytoolz/tests/test_serialization.py",
+    "lib/python3.13/site-packages/cytoolz/tests/test_signatures.py",
+    "lib/python3.13/site-packages/cytoolz/tests/test_tlz.py",
+    "lib/python3.13/site-packages/cytoolz/tests/test_utils.py",
+    "lib/python3.13/site-packages/cytoolz/utils.c",
+    "lib/python3.13/site-packages/cytoolz/utils.cpython-313-darwin.so",
+    "lib/python3.13/site-packages/cytoolz/utils.pxd",
+    "lib/python3.13/site-packages/cytoolz/utils.pyx",
+    "lib/python3.13/site-packages/cytoolz-1.2.0.dist-info/INSTALLER",
+    "lib/python3.13/site-packages/cytoolz-1.2.0.dist-info/METADATA",
+    "lib/python3.13/site-packages/cytoolz-1.2.0.dist-info/RECORD",
+    "lib/python3.13/site-packages/cytoolz-1.2.0.dist-info/REQUESTED",
+    "lib/python3.13/site-packages/cytoolz-1.2.0.dist-info/WHEEL",
+    "lib/python3.13/site-packages/cytoolz-1.2.0.dist-info/direct_url.json",
+    "lib/python3.13/site-packages/cytoolz-1.2.0.dist-info/licenses/LICENSE.txt",
+    "lib/python3.13/site-packages/cytoolz-1.2.0.dist-info/top_level.txt"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "lib/python3.13/site-packages/cytoolz/__init__.pxd",
+        "path_type": "hardlink",
+        "sha256": "68d2f1427ee1843bb64f55539ad230115683cfac385b9f3934c44b2e5d627041",
+        "size_in_bytes": 742,
+        "sha256_in_prefix": "68d2f1427ee1843bb64f55539ad230115683cfac385b9f3934c44b2e5d627041"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/cytoolz/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "dce40fdaa0f6fea1b2546266b3c4ee1e66f26870ac384fc2feed3c0063945131",
+        "size_in_bytes": 751,
+        "sha256_in_prefix": "dce40fdaa0f6fea1b2546266b3c4ee1e66f26870ac384fc2feed3c0063945131"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/cytoolz/__pycache__/__init__.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "8513c2dc03a196475621ec9dd42822836885b3d04fd19b70697d9c1c7501859d",
+        "size_in_bytes": 1404,
+        "sha256_in_prefix": "8513c2dc03a196475621ec9dd42822836885b3d04fd19b70697d9c1c7501859d"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/cytoolz/__pycache__/_signatures.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "a5054a0abc069097cb27c761ed293808b2cd2db24ab72f597c9f11ef183c8bee",
+        "size_in_bytes": 10527,
+        "sha256_in_prefix": "a5054a0abc069097cb27c761ed293808b2cd2db24ab72f597c9f11ef183c8bee"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/cytoolz/__pycache__/compatibility.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "9d7024f12ff8f0e8c0b20dab53103e812ec79cbb6e95246915e38fe09cc8c101",
+        "size_in_bytes": 1649,
+        "sha256_in_prefix": "9d7024f12ff8f0e8c0b20dab53103e812ec79cbb6e95246915e38fe09cc8c101"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/cytoolz/_signatures.py",
+        "path_type": "hardlink",
+        "sha256": "c6b1fe933a100fe12e232e0f17dd39cc5073284a2aefefbda66ed47be76bf962",
+        "size_in_bytes": 4355,
+        "sha256_in_prefix": "c6b1fe933a100fe12e232e0f17dd39cc5073284a2aefefbda66ed47be76bf962"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/cytoolz/compatibility.py",
+        "path_type": "hardlink",
+        "sha256": "822398730bf54da3960df07e0b624fda91482796195fd68fd6ce143f30909f0e",
+        "size_in_bytes": 997,
+        "sha256_in_prefix": "822398730bf54da3960df07e0b624fda91482796195fd68fd6ce143f30909f0e"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/cytoolz/cpython.pxd",
+        "path_type": "hardlink",
+        "sha256": "38c30ff687a7f573232530d82d3196a84731e55cd1986cdae24bba8e8350825b",
+        "size_in_bytes": 496,
+        "sha256_in_prefix": "38c30ff687a7f573232530d82d3196a84731e55cd1986cdae24bba8e8350825b"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/cytoolz/curried/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "a3ecec5e1284b2281ecda4ea3386be21cdd90ac433c6a7d49d3cce8bd82f9a15",
+        "size_in_bytes": 2884,
+        "sha256_in_prefix": "a3ecec5e1284b2281ecda4ea3386be21cdd90ac433c6a7d49d3cce8bd82f9a15"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/cytoolz/curried/__pycache__/__init__.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "ea57e182c94be27f49c35cfe288863249dc3d88010d6538c8e5fee3cd53652e6",
+        "size_in_bytes": 5334,
+        "sha256_in_prefix": "ea57e182c94be27f49c35cfe288863249dc3d88010d6538c8e5fee3cd53652e6"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/cytoolz/curried/__pycache__/exceptions.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "6a909c3f5c3e294a0d9f72616d81b1fe1796f38e2eccf369624123e9310d299c",
+        "size_in_bytes": 1141,
+        "sha256_in_prefix": "6a909c3f5c3e294a0d9f72616d81b1fe1796f38e2eccf369624123e9310d299c"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/cytoolz/curried/__pycache__/operator.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "ee57247ffccac398ea40790314683e8602c7d38e86e3c7f76429db5382117e8c",
+        "size_in_bytes": 1034,
+        "sha256_in_prefix": "ee57247ffccac398ea40790314683e8602c7d38e86e3c7f76429db5382117e8c"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/cytoolz/curried/exceptions.py",
+        "path_type": "hardlink",
+        "sha256": "c35bfd4c6122e8cd98c9942a046ba8fd9c3696472af332229298124753bb448f",
+        "size_in_bytes": 350,
+        "sha256_in_prefix": "c35bfd4c6122e8cd98c9942a046ba8fd9c3696472af332229298124753bb448f"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/cytoolz/curried/operator.py",
+        "path_type": "hardlink",
+        "sha256": "21f60d99003cc93e0b3e996ad61764135c80aad2c5b6835df3ace62a0735a9eb",
+        "size_in_bytes": 507,
+        "sha256_in_prefix": "21f60d99003cc93e0b3e996ad61764135c80aad2c5b6835df3ace62a0735a9eb"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/cytoolz/dicttoolz.c",
+        "path_type": "hardlink",
+        "sha256": "46dd147ceeea7e2d8d532d22ab0af0a0ac6840d58e8b77b46ed6edec43840d6a",
+        "size_in_bytes": 746658,
+        "sha256_in_prefix": "46dd147ceeea7e2d8d532d22ab0af0a0ac6840d58e8b77b46ed6edec43840d6a"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/cytoolz/dicttoolz.cpython-313-darwin.so",
+        "path_type": "hardlink",
+        "sha256": "9e6690970f2b9f4ec53a86c51386210d07eb710074ef09903f0859b635d2c53e",
+        "size_in_bytes": 170688,
+        "sha256_in_prefix": "9e6690970f2b9f4ec53a86c51386210d07eb710074ef09903f0859b635d2c53e"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/cytoolz/dicttoolz.pxd",
+        "path_type": "hardlink",
+        "sha256": "b12546579c3a60e27fee62a633150076d077b7a8de8efaa5a89c7a4953ee0fb3",
+        "size_in_bytes": 1368,
+        "sha256_in_prefix": "b12546579c3a60e27fee62a633150076d077b7a8de8efaa5a89c7a4953ee0fb3"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/cytoolz/dicttoolz.pyx",
+        "path_type": "hardlink",
+        "sha256": "4f63312b47166e9175aa9d3db0b635dec54853084953cb91c319dfaa36299d6d",
+        "size_in_bytes": 15490,
+        "sha256_in_prefix": "4f63312b47166e9175aa9d3db0b635dec54853084953cb91c319dfaa36299d6d"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/cytoolz/functoolz.c",
+        "path_type": "hardlink",
+        "sha256": "85266931bcb0816edc0bf918548787989dfe0fe76680a3d9615b964e5e4dd3f3",
+        "size_in_bytes": 1487844,
+        "sha256_in_prefix": "85266931bcb0816edc0bf918548787989dfe0fe76680a3d9615b964e5e4dd3f3"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/cytoolz/functoolz.cpython-313-darwin.so",
+        "path_type": "hardlink",
+        "sha256": "ad4d31dbb216542ccd79be746c7b7607cf40d54535944331295ddd3198e3e2a4",
+        "size_in_bytes": 290544,
+        "sha256_in_prefix": "ad4d31dbb216542ccd79be746c7b7607cf40d54535944331295ddd3198e3e2a4"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/cytoolz/functoolz.pxd",
+        "path_type": "hardlink",
+        "sha256": "df659240a88b3242128338af214f2a05fb4b3aa23937633e9f2025ce31373151",
+        "size_in_bytes": 1189,
+        "sha256_in_prefix": "df659240a88b3242128338af214f2a05fb4b3aa23937633e9f2025ce31373151"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/cytoolz/functoolz.pyx",
+        "path_type": "hardlink",
+        "sha256": "2b127bff2378630c7e1df8d832eadb526df29c919dcb335a11745f052c4a27ac",
+        "size_in_bytes": 29840,
+        "sha256_in_prefix": "2b127bff2378630c7e1df8d832eadb526df29c919dcb335a11745f052c4a27ac"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/cytoolz/itertoolz.c",
+        "path_type": "hardlink",
+        "sha256": "068bc7d253ea44a933312dc0a379fd30d1820c00053ff80a9641f0e328a3b9fc",
+        "size_in_bytes": 2604757,
+        "sha256_in_prefix": "068bc7d253ea44a933312dc0a379fd30d1820c00053ff80a9641f0e328a3b9fc"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/cytoolz/itertoolz.cpython-313-darwin.so",
+        "path_type": "hardlink",
+        "sha256": "e4188a7e22f0ec2468cd06779353f39ddbc2c55d82d7039f52431850b16f42ad",
+        "size_in_bytes": 459104,
+        "sha256_in_prefix": "e4188a7e22f0ec2468cd06779353f39ddbc2c55d82d7039f52431850b16f42ad"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/cytoolz/itertoolz.pxd",
+        "path_type": "hardlink",
+        "sha256": "3e5a824a9fcb764dbf674c2b270ed4791d5e3281dce188d8a78d1bbb995447da",
+        "size_in_bytes": 4715,
+        "sha256_in_prefix": "3e5a824a9fcb764dbf674c2b270ed4791d5e3281dce188d8a78d1bbb995447da"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/cytoolz/itertoolz.pyx",
+        "path_type": "hardlink",
+        "sha256": "2a156c14ac711377c4829a13dc685774920105aefd25beb4d9bcc040b88fe02e",
+        "size_in_bytes": 52294,
+        "sha256_in_prefix": "2a156c14ac711377c4829a13dc685774920105aefd25beb4d9bcc040b88fe02e"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/cytoolz/recipes.c",
+        "path_type": "hardlink",
+        "sha256": "c5586b28f33663cc88f8e75a3617fede2eb811e3e06c0dd7ec4afa2a4059faad",
+        "size_in_bytes": 493556,
+        "sha256_in_prefix": "c5586b28f33663cc88f8e75a3617fede2eb811e3e06c0dd7ec4afa2a4059faad"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/cytoolz/recipes.cpython-313-darwin.so",
+        "path_type": "hardlink",
+        "sha256": "08f6af1358f42ce22c4d0f8e307a91a4f03b8eadc163dc8265701cf967e21c4f",
+        "size_in_bytes": 117440,
+        "sha256_in_prefix": "08f6af1358f42ce22c4d0f8e307a91a4f03b8eadc163dc8265701cf967e21c4f"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/cytoolz/recipes.pxd",
+        "path_type": "hardlink",
+        "sha256": "856d137b38c43113595b58734d002174a42eb68220934b70709e1f28449763a8",
+        "size_in_bytes": 100,
+        "sha256_in_prefix": "856d137b38c43113595b58734d002174a42eb68220934b70709e1f28449763a8"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/cytoolz/recipes.pyx",
+        "path_type": "hardlink",
+        "sha256": "f091aef920951230cb4b5244ab8e72f730d875a588acf134aec55a4872ab06e9",
+        "size_in_bytes": 1683,
+        "sha256_in_prefix": "f091aef920951230cb4b5244ab8e72f730d875a588acf134aec55a4872ab06e9"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/cytoolz/tests/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/cytoolz/tests/__pycache__/__init__.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "92b616197beab2430f76da07a5149639cef17065de199ee426931d11237b32e0",
+        "size_in_bytes": 410,
+        "sha256_in_prefix": "92b616197beab2430f76da07a5149639cef17065de199ee426931d11237b32e0"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/cytoolz/tests/__pycache__/dev_skip_test.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "87dc3f277f7c7d53163c81fec936d318575baf7a399aa5d76f8f3318950ec882",
+        "size_in_bytes": 1730,
+        "sha256_in_prefix": "87dc3f277f7c7d53163c81fec936d318575baf7a399aa5d76f8f3318950ec882"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/cytoolz/tests/__pycache__/test_compatibility.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "db9393193d82a3a5d0badc886b639a0a753b68423ec9d41e3f5318cc0936f98a",
+        "size_in_bytes": 898,
+        "sha256_in_prefix": "db9393193d82a3a5d0badc886b639a0a753b68423ec9d41e3f5318cc0936f98a"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/cytoolz/tests/__pycache__/test_curried.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "6e8e20cfcf84001d65d1fcfe2f99b13fc2b2437cbdebda22f727692e248fb254",
+        "size_in_bytes": 7320,
+        "sha256_in_prefix": "6e8e20cfcf84001d65d1fcfe2f99b13fc2b2437cbdebda22f727692e248fb254"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/cytoolz/tests/__pycache__/test_curried_toolzlike.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "e767ce7c7e72fa5cf2d57cf043fd711efe34c4c44153c4d3f2acc92f7d912a16",
+        "size_in_bytes": 2630,
+        "sha256_in_prefix": "e767ce7c7e72fa5cf2d57cf043fd711efe34c4c44153c4d3f2acc92f7d912a16"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/cytoolz/tests/__pycache__/test_dev_skip_test.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "7db4c08b1dfd97d0aa0136cf8bb5a791c938b6d8b77d1ce599dd5ae799958066",
+        "size_in_bytes": 1221,
+        "sha256_in_prefix": "7db4c08b1dfd97d0aa0136cf8bb5a791c938b6d8b77d1ce599dd5ae799958066"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/cytoolz/tests/__pycache__/test_dicttoolz.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "0ea3d23d03dd1f5cb98ac8972d5b6571e0d34fc877f5b51b9ba427eeeca2dbb5",
+        "size_in_bytes": 21526,
+        "sha256_in_prefix": "0ea3d23d03dd1f5cb98ac8972d5b6571e0d34fc877f5b51b9ba427eeeca2dbb5"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/cytoolz/tests/__pycache__/test_docstrings.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "a1166ab347ef4242b90f658cbe2ff1a266d7160591785c0d6282724acf497492",
+        "size_in_bytes": 5266,
+        "sha256_in_prefix": "a1166ab347ef4242b90f658cbe2ff1a266d7160591785c0d6282724acf497492"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/cytoolz/tests/__pycache__/test_doctests.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "afcbbea7bce8ea72145950df301fc732b000e82cbb734a22db17ad7fdae5fd08",
+        "size_in_bytes": 1394,
+        "sha256_in_prefix": "afcbbea7bce8ea72145950df301fc732b000e82cbb734a22db17ad7fdae5fd08"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/cytoolz/tests/__pycache__/test_embedded_sigs.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "e89f4915d0808a92c84e9a25c3827e5a894be29fe50b5285de63af2a2ae371b9",
+        "size_in_bytes": 6109,
+        "sha256_in_prefix": "e89f4915d0808a92c84e9a25c3827e5a894be29fe50b5285de63af2a2ae371b9"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/cytoolz/tests/__pycache__/test_functoolz.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "00bee4bb80e90de12bbd35193c995b68196dd36524f02ce2732a067aa5c17627",
+        "size_in_bytes": 52240,
+        "sha256_in_prefix": "00bee4bb80e90de12bbd35193c995b68196dd36524f02ce2732a067aa5c17627"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/cytoolz/tests/__pycache__/test_inspect_args.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "a4ecaf4d23c3624fdec539cdf4c2b977e2444e19e8369928a387a161af9b4210",
+        "size_in_bytes": 29503,
+        "sha256_in_prefix": "a4ecaf4d23c3624fdec539cdf4c2b977e2444e19e8369928a387a161af9b4210"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/cytoolz/tests/__pycache__/test_itertoolz.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "39df726a7fc1669f77aff37a6edef2ff9e837e006e850335c2439e15eda17969",
+        "size_in_bytes": 39652,
+        "sha256_in_prefix": "39df726a7fc1669f77aff37a6edef2ff9e837e006e850335c2439e15eda17969"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/cytoolz/tests/__pycache__/test_none_safe.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "dec4f9a91a4f48ed6adb74ce68b22c824fb74ef24324b4294447fcf6affe68e5",
+        "size_in_bytes": 30607,
+        "sha256_in_prefix": "dec4f9a91a4f48ed6adb74ce68b22c824fb74ef24324b4294447fcf6affe68e5"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/cytoolz/tests/__pycache__/test_package.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "6ad673f2bc70aa2fa20d75b50be49c8dd36557928f2f41962e8d42516ca821ea",
+        "size_in_bytes": 780,
+        "sha256_in_prefix": "6ad673f2bc70aa2fa20d75b50be49c8dd36557928f2f41962e8d42516ca821ea"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/cytoolz/tests/__pycache__/test_recipes.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "53705a8194db1f78009d5ef9626a0af72659ff3f8e789ed3b7f5f418041bc767",
+        "size_in_bytes": 1936,
+        "sha256_in_prefix": "53705a8194db1f78009d5ef9626a0af72659ff3f8e789ed3b7f5f418041bc767"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/cytoolz/tests/__pycache__/test_serialization.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "aaf604abd699470210acce891889c6f048b4135d4f2276555eb30102a06145ff",
+        "size_in_bytes": 10749,
+        "sha256_in_prefix": "aaf604abd699470210acce891889c6f048b4135d4f2276555eb30102a06145ff"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/cytoolz/tests/__pycache__/test_signatures.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "9e6572abfd475552a9619c1ace6168d8b1991a641203b6415a83e33be6aae1c9",
+        "size_in_bytes": 4826,
+        "sha256_in_prefix": "9e6572abfd475552a9619c1ace6168d8b1991a641203b6415a83e33be6aae1c9"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/cytoolz/tests/__pycache__/test_tlz.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "1fa9ce3ccee37c7b14781fdb97a7e8d22639349b9d56db58f729f35ff69f8749",
+        "size_in_bytes": 3087,
+        "sha256_in_prefix": "1fa9ce3ccee37c7b14781fdb97a7e8d22639349b9d56db58f729f35ff69f8749"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/cytoolz/tests/__pycache__/test_utils.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "46548d7d0b5666a5df78002771f56a107357dd06419c0eb2127d7d1902b48299",
+        "size_in_bytes": 1653,
+        "sha256_in_prefix": "46548d7d0b5666a5df78002771f56a107357dd06419c0eb2127d7d1902b48299"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/cytoolz/tests/dev_skip_test.py",
+        "path_type": "hardlink",
+        "sha256": "33f385d077b809203317dbd71fb99ffc5e79ab3acafc53cce6ba1239a4f48df0",
+        "size_in_bytes": 1054,
+        "sha256_in_prefix": "33f385d077b809203317dbd71fb99ffc5e79ab3acafc53cce6ba1239a4f48df0"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/cytoolz/tests/test_compatibility.py",
+        "path_type": "hardlink",
+        "sha256": "712afc4f5f70d3b12a3e45dc6c828f6ed8ae4e676687ffbf9985460acb02a0d6",
+        "size_in_bytes": 264,
+        "sha256_in_prefix": "712afc4f5f70d3b12a3e45dc6c828f6ed8ae4e676687ffbf9985460acb02a0d6"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/cytoolz/tests/test_curried.py",
+        "path_type": "hardlink",
+        "sha256": "845cc0705494ac3cb81873954357dfb90f53dcaa645ba3b3e39577d6195bfe78",
+        "size_in_bytes": 3782,
+        "sha256_in_prefix": "845cc0705494ac3cb81873954357dfb90f53dcaa645ba3b3e39577d6195bfe78"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/cytoolz/tests/test_curried_toolzlike.py",
+        "path_type": "hardlink",
+        "sha256": "3e9a5a2a92ea7344ccff2f2f97eb8117494ae2b488208eab53d383965d878f18",
+        "size_in_bytes": 1401,
+        "sha256_in_prefix": "3e9a5a2a92ea7344ccff2f2f97eb8117494ae2b488208eab53d383965d878f18"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/cytoolz/tests/test_dev_skip_test.py",
+        "path_type": "hardlink",
+        "sha256": "10a7a2ee35b1509a5cc0ebc45185a989f6a3cb44c41a695f3e4e5a0e88e4f958",
+        "size_in_bytes": 381,
+        "sha256_in_prefix": "10a7a2ee35b1509a5cc0ebc45185a989f6a3cb44c41a695f3e4e5a0e88e4f958"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/cytoolz/tests/test_dicttoolz.py",
+        "path_type": "hardlink",
+        "sha256": "e517d56086a670e8f8fe44212854f0640d3ff4680eb415f017043074f057a835",
+        "size_in_bytes": 10248,
+        "sha256_in_prefix": "e517d56086a670e8f8fe44212854f0640d3ff4680eb415f017043074f057a835"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/cytoolz/tests/test_docstrings.py",
+        "path_type": "hardlink",
+        "sha256": "6289157060e7828cfc3460f1ef848db01857cfece78a7ce72c15f8fc3a84b148",
+        "size_in_bytes": 3239,
+        "sha256_in_prefix": "6289157060e7828cfc3460f1ef848db01857cfece78a7ce72c15f8fc3a84b148"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/cytoolz/tests/test_doctests.py",
+        "path_type": "hardlink",
+        "sha256": "872febfe8a0fc0639cec8473f22ca6306d5686a5baa47578755253c951e5cbe6",
+        "size_in_bytes": 465,
+        "sha256_in_prefix": "872febfe8a0fc0639cec8473f22ca6306d5686a5baa47578755253c951e5cbe6"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/cytoolz/tests/test_embedded_sigs.py",
+        "path_type": "hardlink",
+        "sha256": "a55aa93d6c9f4040390f795cd529356ca2f2a1f2841bd91eed9763cf786a4d2f",
+        "size_in_bytes": 3896,
+        "sha256_in_prefix": "a55aa93d6c9f4040390f795cd529356ca2f2a1f2841bd91eed9763cf786a4d2f"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/cytoolz/tests/test_functoolz.py",
+        "path_type": "hardlink",
+        "sha256": "a948bb8a6769caa2d41d68b792405725bb36be69a2cfc82c6d4f1c133d49b110",
+        "size_in_bytes": 26010,
+        "sha256_in_prefix": "a948bb8a6769caa2d41d68b792405725bb36be69a2cfc82c6d4f1c133d49b110"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/cytoolz/tests/test_inspect_args.py",
+        "path_type": "hardlink",
+        "sha256": "0e4931757d6a489ed2e3ccff225618ce73ccb45005b2ec5b20f29a5ddc919f4d",
+        "size_in_bytes": 16573,
+        "sha256_in_prefix": "0e4931757d6a489ed2e3ccff225618ce73ccb45005b2ec5b20f29a5ddc919f4d"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/cytoolz/tests/test_itertoolz.py",
+        "path_type": "hardlink",
+        "sha256": "75d7f511690b448ded9f588281a084d4717ca7b3c7931641da5c3cfcbd5cebe0",
+        "size_in_bytes": 19710,
+        "sha256_in_prefix": "75d7f511690b448ded9f588281a084d4717ca7b3c7931641da5c3cfcbd5cebe0"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/cytoolz/tests/test_none_safe.py",
+        "path_type": "hardlink",
+        "sha256": "b40c0f900aa1e80ec6fd112934c170735d94d7ea95fd81b194af6faa5b5f9630",
+        "size_in_bytes": 12215,
+        "sha256_in_prefix": "b40c0f900aa1e80ec6fd112934c170735d94d7ea95fd81b194af6faa5b5f9630"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/cytoolz/tests/test_package.py",
+        "path_type": "hardlink",
+        "sha256": "1acec1dcbf4e9a4a0832f15deb3c77a02fdfb5be5e976a0b8da6fc99d2cf71f4",
+        "size_in_bytes": 301,
+        "sha256_in_prefix": "1acec1dcbf4e9a4a0832f15deb3c77a02fdfb5be5e976a0b8da6fc99d2cf71f4"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/cytoolz/tests/test_recipes.py",
+        "path_type": "hardlink",
+        "sha256": "37efbe6c9f47f566076d5dc3ade0920ca2407446486f50b9e41ce2eceb73c277",
+        "size_in_bytes": 822,
+        "sha256_in_prefix": "37efbe6c9f47f566076d5dc3ade0920ca2407446486f50b9e41ce2eceb73c277"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/cytoolz/tests/test_serialization.py",
+        "path_type": "hardlink",
+        "sha256": "35b22b883d45481dbbd767e6bb0c39167810c1240cc9c077ef5daab20d378fbd",
+        "size_in_bytes": 5793,
+        "sha256_in_prefix": "35b22b883d45481dbbd767e6bb0c39167810c1240cc9c077ef5daab20d378fbd"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/cytoolz/tests/test_signatures.py",
+        "path_type": "hardlink",
+        "sha256": "c5fc8539c2f2048ae57ba0d7fea7d1d437d68ad00ac7361c53db6bd1415e0849",
+        "size_in_bytes": 2877,
+        "sha256_in_prefix": "c5fc8539c2f2048ae57ba0d7fea7d1d437d68ad00ac7361c53db6bd1415e0849"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/cytoolz/tests/test_tlz.py",
+        "path_type": "hardlink",
+        "sha256": "b113cb6502bb87b91018a3371a5c5070dee51a4d70ca9b39eb9a0d620b9bdad9",
+        "size_in_bytes": 1486,
+        "sha256_in_prefix": "b113cb6502bb87b91018a3371a5c5070dee51a4d70ca9b39eb9a0d620b9bdad9"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/cytoolz/tests/test_utils.py",
+        "path_type": "hardlink",
+        "sha256": "88ebc05e5f6051848b76b8ebcfda19771da397db8fc40f6e0d77b399ae9f631e",
+        "size_in_bytes": 385,
+        "sha256_in_prefix": "88ebc05e5f6051848b76b8ebcfda19771da397db8fc40f6e0d77b399ae9f631e"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/cytoolz/utils.c",
+        "path_type": "hardlink",
+        "sha256": "94e12e7978bd36366812b02e94628ccb02ddf887792a7fe53db5e5e5efce647e",
+        "size_in_bytes": 366754,
+        "sha256_in_prefix": "94e12e7978bd36366812b02e94628ccb02ddf887792a7fe53db5e5e5efce647e"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/cytoolz/utils.cpython-313-darwin.so",
+        "path_type": "hardlink",
+        "sha256": "321c497010c9f5eb242e8862aabfe6892725238b640e63c609e2db9a6f4717a0",
+        "size_in_bytes": 96896,
+        "sha256_in_prefix": "321c497010c9f5eb242e8862aabfe6892725238b640e63c609e2db9a6f4717a0"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/cytoolz/utils.pxd",
+        "path_type": "hardlink",
+        "sha256": "7447cc5456a039a4c131befe9f3195106dd9b90498cf879af752ad74edd751e8",
+        "size_in_bytes": 33,
+        "sha256_in_prefix": "7447cc5456a039a4c131befe9f3195106dd9b90498cf879af752ad74edd751e8"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/cytoolz/utils.pyx",
+        "path_type": "hardlink",
+        "sha256": "f8d0212b6fbcd99424bf53a5d02b6f3897d8ec36b103a0eeb85d358c7cdcc59c",
+        "size_in_bytes": 1341,
+        "sha256_in_prefix": "f8d0212b6fbcd99424bf53a5d02b6f3897d8ec36b103a0eeb85d358c7cdcc59c"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/cytoolz-1.2.0.dist-info/INSTALLER",
+        "path_type": "hardlink",
+        "sha256": "bc33022edcb7639ff53355b4e91dade50a0bbf0299efeb6171d1ec0ba5029cfc",
+        "size_in_bytes": 6,
+        "sha256_in_prefix": "bc33022edcb7639ff53355b4e91dade50a0bbf0299efeb6171d1ec0ba5029cfc"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/cytoolz-1.2.0.dist-info/METADATA",
+        "path_type": "hardlink",
+        "sha256": "e4ca3e857e0e3adcb2faa7b5227f400bb699bb918d70c6474141092b28972946",
+        "size_in_bytes": 5259,
+        "sha256_in_prefix": "e4ca3e857e0e3adcb2faa7b5227f400bb699bb918d70c6474141092b28972946"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/cytoolz-1.2.0.dist-info/RECORD",
+        "path_type": "hardlink",
+        "sha256": "784569f508512ab0758515c1939670393a782c980fd6a82c72c10311b5124c53",
+        "size_in_bytes": 6285,
+        "sha256_in_prefix": "784569f508512ab0758515c1939670393a782c980fd6a82c72c10311b5124c53"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/cytoolz-1.2.0.dist-info/REQUESTED",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/cytoolz-1.2.0.dist-info/WHEEL",
+        "path_type": "hardlink",
+        "sha256": "fa7cea6b74bfe5195d0a29419948e2bdf8d6261cd1d3348703911ff8da443eb0",
+        "size_in_bytes": 109,
+        "sha256_in_prefix": "fa7cea6b74bfe5195d0a29419948e2bdf8d6261cd1d3348703911ff8da443eb0"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/cytoolz-1.2.0.dist-info/direct_url.json",
+        "path_type": "hardlink",
+        "sha256": "7499fdb60902ace6eb601acd94ad9363f336a6f3daa899fd2fb70522737094ab",
+        "size_in_bytes": 110,
+        "sha256_in_prefix": "7499fdb60902ace6eb601acd94ad9363f336a6f3daa899fd2fb70522737094ab"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/cytoolz-1.2.0.dist-info/licenses/LICENSE.txt",
+        "path_type": "hardlink",
+        "sha256": "e8447f3095a6bcc4d9f8c814c5a78977bf435c9103769dfecb66dfc8ebfcbc25",
+        "size_in_bytes": 1494,
+        "sha256_in_prefix": "e8447f3095a6bcc4d9f8c814c5a78977bf435c9103769dfecb66dfc8ebfcbc25"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/cytoolz-1.2.0.dist-info/top_level.txt",
+        "path_type": "hardlink",
+        "sha256": "f95bb693a507a8068567fc78f981fd8abbce3c56705ea86216780b59bf7f2a5d",
+        "size_in_bytes": 8,
+        "sha256_in_prefix": "f95bb693a507a8068567fc78f981fd8abbce3c56705ea86216780b59bf7f2a5d"
+      }
+    ]
+  },
+  "link": {
+    "source": "/Users/adi/miniconda3/pkgs/cytoolz-1.2.0-py313h2f871a8_0",
+    "type": 1
+  }
+}

@@ -1,0 +1,38 @@
+	    SUMMARY OF THE HDF4 CONFIGURATION
+	    =================================
+
+General Information:
+-------------------
+		   HDF4 Version: 4.2.13
+		  Configured on: Sat Jun  6 09:51:21 GMT 2026
+		  Configured by: ec2-user@ip-10-3-100-43.ec2.internal
+		 Configure mode: production
+		    Host system: aarch64-apple-darwin20.0.0
+              Uname information: Darwin ip-10-3-100-43.ec2.internal 22.6.0 Darwin Kernel Version 22.6.0: Thu Mar  6 21:46:02 PST 2025; root:xnu-8796.141.3.711.5~1/RELEASE_ARM64_T6020 arm64
+		      Libraries: 
+	     Installation point: /Users/adi/Documents/ClimateChangeOS/envs
+
+Compiling Options:
+------------------
+               Compilation Mode: production
+                     C compiler: /Users/ec2-user/croot/hdf4_1780739442747/_build_env/bin/arm64-apple-darwin20.0.0-clang
+                         CFLAGS:  -ftree-vectorize -fPIC -fstack-protector-strong -O2 -pipe -isystem /Users/adi/Documents/ClimateChangeOS/envs/include -fdebug-prefix-map=/Users/ec2-user/croot/hdf4_1780739442747/work=/usr/local/src/conda/hdf4-4.2.13 -fdebug-prefix-map=/Users/adi/Documents/ClimateChangeOS/envs=/usr/local/src/conda-prefix -Wno-error=implicit-function-declaration -Wno-error=incompatible-pointer-types -Wno-error=implicit-int -O
+                       CPPFLAGS: -D_FORTIFY_SOURCE=2 -DNDEBUG -isystem /Users/adi/Documents/ClimateChangeOS/envs/include -mmacosx-version-min=12.1 -DBIG_LONGS -DSWAP 
+               Shared Libraries: yes
+               Static Libraries: yes
+  Statically Linked Executables: no
+                        LDFLAGS: -Wl,-headerpad_max_install_names -Wl,-dead_strip_dylibs -Wl,-rpath,/Users/adi/Documents/ClimateChangeOS/envs/lib -L/Users/adi/Documents/ClimateChangeOS/envs/lib -Wl,-flat_namespace -Wl,-undefined,suppress
+ 	 	Extra libraries: -ljpeg -lz 
+ 		       Archiver: arm64-apple-darwin20.0.0-ar
+ 		 	 Ranlib: arm64-apple-darwin20.0.0-ranlib
+
+Languages:
+----------
+                        Fortran: no
+
+                           Java: no
+
+Features:
+---------
+               SZIP compression: disabled
+   Support for netCDF API 2.3.2: no

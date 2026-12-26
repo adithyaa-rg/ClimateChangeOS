@@ -1,0 +1,106 @@
+{
+  "name": "libarrow-dataset",
+  "version": "26.0.1",
+  "build": "h2c531f0_0_cpu",
+  "build_number": 0,
+  "channel": "https://conda.anaconda.org/conda-forge/osx-arm64",
+  "subdir": "osx-arm64",
+  "fn": "libarrow-dataset-26.0.1-h2c531f0_0_cpu.conda",
+  "md5": "dcde4f10ce83818cd012c98143f3dcc5",
+  "url": "https://conda.anaconda.org/conda-forge/osx-arm64/libarrow-dataset-26.0.1-h2c531f0_0_cpu.conda",
+  "sha256": "d952c78e3dafae3e81df415ccbf961954a8a9c6d6a1524bab61cc51fe57c3024",
+  "depends": [
+    "__osx >=12.0",
+    "libabseil * cxx17*",
+    "libabseil >=20260817.0,<20260818.0a0",
+    "libarrow 26.0.1 hd9f920c_0_cpu",
+    "libarrow-acero 26.0.1 h2c531f0_0_cpu",
+    "libarrow-compute 26.0.1 h32faca2_0_cpu",
+    "libcxx >=21",
+    "libopentelemetry-cpp >=1.30.0,<1.31.0a0",
+    "libparquet 26.0.1 ha773193_0_cpu",
+    "libprotobuf >=7.35.1,<7.35.2.0a0"
+  ],
+  "constrains": [],
+  "license": "Apache-2.0",
+  "timestamp": 1793795218000,
+  "size": 520101,
+  "requested_spec": "None",
+  "package_tarball_full_path": "/Users/adi/miniconda3/pkgs/libarrow-dataset-26.0.1-h2c531f0_0_cpu.conda",
+  "extracted_package_dir": "/Users/adi/miniconda3/pkgs/libarrow-dataset-26.0.1-h2c531f0_0_cpu",
+  "files": [
+    "lib/cmake/ArrowDataset/ArrowDatasetConfig.cmake",
+    "lib/cmake/ArrowDataset/ArrowDatasetConfigVersion.cmake",
+    "lib/cmake/ArrowDataset/ArrowDatasetTargets-release.cmake",
+    "lib/cmake/ArrowDataset/ArrowDatasetTargets.cmake",
+    "lib/libarrow_dataset.2600.1.0.dylib",
+    "lib/libarrow_dataset.2600.dylib",
+    "lib/libarrow_dataset.dylib",
+    "lib/pkgconfig/arrow-dataset.pc"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "lib/cmake/ArrowDataset/ArrowDatasetConfig.cmake",
+        "path_type": "hardlink",
+        "sha256": "80ddb23ab3dbc10e81e10660b2295d9515e5974a551c39bb731c6fe483164f21",
+        "size_in_bytes": 2793,
+        "sha256_in_prefix": "80ddb23ab3dbc10e81e10660b2295d9515e5974a551c39bb731c6fe483164f21"
+      },
+      {
+        "_path": "lib/cmake/ArrowDataset/ArrowDatasetConfigVersion.cmake",
+        "path_type": "hardlink",
+        "sha256": "5b75b5982c89196c1c7648146ec2cddc74c58a0bd227bb637184471a9049ad8c",
+        "size_in_bytes": 2765,
+        "sha256_in_prefix": "5b75b5982c89196c1c7648146ec2cddc74c58a0bd227bb637184471a9049ad8c"
+      },
+      {
+        "_path": "lib/cmake/ArrowDataset/ArrowDatasetTargets-release.cmake",
+        "path_type": "hardlink",
+        "sha256": "e8799fcd2b2df91a48c0148033227ab3d5bf717b17179eea42dca9d403690925",
+        "size_in_bytes": 1266,
+        "sha256_in_prefix": "e8799fcd2b2df91a48c0148033227ab3d5bf717b17179eea42dca9d403690925"
+      },
+      {
+        "_path": "lib/cmake/ArrowDataset/ArrowDatasetTargets.cmake",
+        "path_type": "hardlink",
+        "sha256": "388b8ca9ad8c33dfea968816d28e2f1d8cdb1757dfa34c85b26e0ffc99ee926d",
+        "size_in_bytes": 4289,
+        "sha256_in_prefix": "388b8ca9ad8c33dfea968816d28e2f1d8cdb1757dfa34c85b26e0ffc99ee926d"
+      },
+      {
+        "_path": "lib/libarrow_dataset.2600.1.0.dylib",
+        "path_type": "hardlink",
+        "sha256": "486c26757e265eb5f6559ee1904eb625c51ba6d148e5e2edef118fac387d913c",
+        "size_in_bytes": 2489600,
+        "sha256_in_prefix": "486c26757e265eb5f6559ee1904eb625c51ba6d148e5e2edef118fac387d913c"
+      },
+      {
+        "_path": "lib/libarrow_dataset.2600.dylib",
+        "path_type": "softlink",
+        "sha256": "486c26757e265eb5f6559ee1904eb625c51ba6d148e5e2edef118fac387d913c",
+        "size_in_bytes": 2489600
+      },
+      {
+        "_path": "lib/libarrow_dataset.dylib",
+        "path_type": "softlink",
+        "sha256": "486c26757e265eb5f6559ee1904eb625c51ba6d148e5e2edef118fac387d913c",
+        "size_in_bytes": 2489600
+      },
+      {
+        "_path": "lib/pkgconfig/arrow-dataset.pc",
+        "prefix_placeholder": "/Users/runner/miniforge3/conda-bld/apache-arrow_1793792885166/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placeh",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "a0e4e91d4027fe1a97a8d32e08ed3d7454c47642a288c12a625db0b1b9fd398d",
+        "size_in_bytes": 1374,
+        "sha256_in_prefix": "dc793c95a0e4aad0b6c24aa9640fb9bab9f62c541a7255026e1028777a56a92a"
+      }
+    ]
+  },
+  "link": {
+    "source": "/Users/adi/miniconda3/pkgs/libarrow-dataset-26.0.1-h2c531f0_0_cpu",
+    "type": 1
+  }
+}

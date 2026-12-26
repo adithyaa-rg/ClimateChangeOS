@@ -1,0 +1,289 @@
+{
+  "name": "libnetcdf",
+  "version": "4.10.1",
+  "build": "h33379d7_2",
+  "build_number": 2,
+  "channel": "https://repo.anaconda.com/pkgs/main/osx-arm64",
+  "subdir": "osx-arm64",
+  "fn": "libnetcdf-4.10.1-h33379d7_2.conda",
+  "md5": "994a7d0c6978ee290696d5f7560f17f1",
+  "url": "https://repo.anaconda.com/pkgs/main/osx-arm64/libnetcdf-4.10.1-h33379d7_2.conda",
+  "sha256": "991d341ecc8ca385ea50b7e18340ad3a9bcc0d1aebbf2b30a844b2ff117d728c",
+  "depends": [
+    "__osx >=12.1",
+    "libcxx >=20",
+    "libzlib >=1.3.2,<2.0a0",
+    "zstd >=1.5.7,<1.6.0a0",
+    "openssl >=3.5.9,<4.0a0",
+    "hdf4 >=4.2.13,<4.2.14.0a0",
+    "libxml2 >=2.15.4,<2.16.0a0",
+    "libcurl >=8.23.0,<9.0a0",
+    "blosc >=1.21.7,<2.0a0",
+    "libaec >=1.1.7,<2.0a0",
+    "bzip2 >=1.0.8,<2",
+    "libzip >=1.8.0,<2",
+    "zlib >=1.3.1,<2",
+    "hdf5 >=2.2.0,<2.2.1.0a0"
+  ],
+  "constrains": [],
+  "license": "BSD-3-Clause",
+  "timestamp": 1794902326000,
+  "size": 1020947,
+  "requested_spec": "None",
+  "package_tarball_full_path": "/Users/adi/miniconda3/pkgs/libnetcdf-4.10.1-h33379d7_2.conda",
+  "extracted_package_dir": "/Users/adi/miniconda3/pkgs/libnetcdf-4.10.1-h33379d7_2",
+  "files": [
+    "bin/nc-config",
+    "bin/nccopy",
+    "bin/ncdump",
+    "bin/ncgen",
+    "bin/ncgen3",
+    "include/netcdf.h",
+    "include/netcdf_aux.h",
+    "include/netcdf_dispatch.h",
+    "include/netcdf_filter.h",
+    "include/netcdf_filter_build.h",
+    "include/netcdf_json.h",
+    "include/netcdf_mem.h",
+    "include/netcdf_meta.h",
+    "include/netcdf_proplist.h",
+    "include/netcdf_vutils.h",
+    "lib/cmake/netCDF/netCDFConfig.cmake",
+    "lib/cmake/netCDF/netCDFConfigVersion.cmake",
+    "lib/cmake/netCDF/netCDFTargets-release.cmake",
+    "lib/cmake/netCDF/netCDFTargets.cmake",
+    "lib/libnetcdf.22.dylib",
+    "lib/libnetcdf.a",
+    "lib/libnetcdf.dylib",
+    "lib/libnetcdf.settings",
+    "lib/pkgconfig/netcdf.pc",
+    "share/man/man1/nccopy.1",
+    "share/man/man1/ncdump.1",
+    "share/man/man1/ncgen.1",
+    "share/man/man1/ncgen3.1",
+    "share/man/man3/netcdf.3"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "bin/nc-config",
+        "prefix_placeholder": "/Users/ec2-user/croot/libnetcdf_1794902046563/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_pl",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "175a3f877417aa8992889af57ce94a789ca3bb36bc5981a79c70707df6e1d91b",
+        "size_in_bytes": 12243,
+        "sha256_in_prefix": "4fc04d3e7fd6f0c7ec850c7b3d781f8497f3cbabdcff1187a5e6fed4b95bc8c7"
+      },
+      {
+        "_path": "bin/nccopy",
+        "path_type": "hardlink",
+        "sha256": "fd0ce6aa2e85f93f58dcd7c82683c81c91c166728be2709b7afa8152e23355e2",
+        "size_in_bytes": 129296,
+        "sha256_in_prefix": "fd0ce6aa2e85f93f58dcd7c82683c81c91c166728be2709b7afa8152e23355e2"
+      },
+      {
+        "_path": "bin/ncdump",
+        "path_type": "hardlink",
+        "sha256": "27f6018c9ebc25b2fd195d09f1c956c66e32a47fc4fe7f48c8eb4243f6acf9f3",
+        "size_in_bytes": 148720,
+        "sha256_in_prefix": "27f6018c9ebc25b2fd195d09f1c956c66e32a47fc4fe7f48c8eb4243f6acf9f3"
+      },
+      {
+        "_path": "bin/ncgen",
+        "path_type": "hardlink",
+        "sha256": "ce2eed04be49e1becc152a04449b0b318ebcb3164b927448e063b50e14018e77",
+        "size_in_bytes": 258208,
+        "sha256_in_prefix": "ce2eed04be49e1becc152a04449b0b318ebcb3164b927448e063b50e14018e77"
+      },
+      {
+        "_path": "bin/ncgen3",
+        "path_type": "hardlink",
+        "sha256": "c6e61d180244e7fd355aeebe7211c2f7432350d3c9df367ae6bb9c0421c06948",
+        "size_in_bytes": 144096,
+        "sha256_in_prefix": "c6e61d180244e7fd355aeebe7211c2f7432350d3c9df367ae6bb9c0421c06948"
+      },
+      {
+        "_path": "include/netcdf.h",
+        "path_type": "hardlink",
+        "sha256": "2bff59e03bcb5a724e1d085ee237061d1afccbf478bfa42e01009eb7de147e3a",
+        "size_in_bytes": 76792,
+        "sha256_in_prefix": "2bff59e03bcb5a724e1d085ee237061d1afccbf478bfa42e01009eb7de147e3a"
+      },
+      {
+        "_path": "include/netcdf_aux.h",
+        "path_type": "hardlink",
+        "sha256": "1b85edb53d5206dfdca561a807eaf6053345db1d6a3475906737171175604879",
+        "size_in_bytes": 9956,
+        "sha256_in_prefix": "1b85edb53d5206dfdca561a807eaf6053345db1d6a3475906737171175604879"
+      },
+      {
+        "_path": "include/netcdf_dispatch.h",
+        "path_type": "hardlink",
+        "sha256": "6d2aac4793e12c7ae37323be50372cfc6fd814cacaa8b622d101ec20a0e3a7f5",
+        "size_in_bytes": 13071,
+        "sha256_in_prefix": "6d2aac4793e12c7ae37323be50372cfc6fd814cacaa8b622d101ec20a0e3a7f5"
+      },
+      {
+        "_path": "include/netcdf_filter.h",
+        "path_type": "hardlink",
+        "sha256": "99f6ea9151b1ff97c4edba02ffd1f52ce006b5746da29439fe3756a0ae3a937d",
+        "size_in_bytes": 5778,
+        "sha256_in_prefix": "99f6ea9151b1ff97c4edba02ffd1f52ce006b5746da29439fe3756a0ae3a937d"
+      },
+      {
+        "_path": "include/netcdf_filter_build.h",
+        "path_type": "hardlink",
+        "sha256": "2792201071bc2038ce029d922bd11a525bedba3ef28223428075ce4475997406",
+        "size_in_bytes": 7080,
+        "sha256_in_prefix": "2792201071bc2038ce029d922bd11a525bedba3ef28223428075ce4475997406"
+      },
+      {
+        "_path": "include/netcdf_json.h",
+        "path_type": "hardlink",
+        "sha256": "06cfa2229b9acd23bdff596e36a2da1be012120826c24f37f166caaa56fbaecf",
+        "size_in_bytes": 41268,
+        "sha256_in_prefix": "06cfa2229b9acd23bdff596e36a2da1be012120826c24f37f166caaa56fbaecf"
+      },
+      {
+        "_path": "include/netcdf_mem.h",
+        "path_type": "hardlink",
+        "sha256": "0bf58dc001590f3bb090fc6ae95c955d566d4ad02ade9474b888310c7528c82f",
+        "size_in_bytes": 1337,
+        "sha256_in_prefix": "0bf58dc001590f3bb090fc6ae95c955d566d4ad02ade9474b888310c7528c82f"
+      },
+      {
+        "_path": "include/netcdf_meta.h",
+        "path_type": "hardlink",
+        "sha256": "e7e0fb9f44fe3241de3a0404f84910c6cf7fbdc634c0ac2a5880ee23bbdee25f",
+        "size_in_bytes": 3227,
+        "sha256_in_prefix": "e7e0fb9f44fe3241de3a0404f84910c6cf7fbdc634c0ac2a5880ee23bbdee25f"
+      },
+      {
+        "_path": "include/netcdf_proplist.h",
+        "path_type": "hardlink",
+        "sha256": "9729ff472d9c9ed8e69c454da71cc20cee13d47d817b698e7d1ff2e611dd751a",
+        "size_in_bytes": 16262,
+        "sha256_in_prefix": "9729ff472d9c9ed8e69c454da71cc20cee13d47d817b698e7d1ff2e611dd751a"
+      },
+      {
+        "_path": "include/netcdf_vutils.h",
+        "path_type": "hardlink",
+        "sha256": "7b4cb56ee4dadd61ba60fd32771b24910980acda83d023c3c27bd755ead97a23",
+        "size_in_bytes": 12303,
+        "sha256_in_prefix": "7b4cb56ee4dadd61ba60fd32771b24910980acda83d023c3c27bd755ead97a23"
+      },
+      {
+        "_path": "lib/cmake/netCDF/netCDFConfig.cmake",
+        "prefix_placeholder": "/Users/ec2-user/croot/libnetcdf_1794902046563/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_pl",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "93bf5fef29db8895a0ce40e69e263a13ed4bc15ad0a415ae4d4c37f2b8ae31d6",
+        "size_in_bytes": 4834,
+        "sha256_in_prefix": "476a4f1b079a174817c7b2d7dfcba64c5b3c02782237f288af12590028a5e09f"
+      },
+      {
+        "_path": "lib/cmake/netCDF/netCDFConfigVersion.cmake",
+        "path_type": "hardlink",
+        "sha256": "04a2bc2b09311621f6c1e0ac026df704fd70aec7864c7378638736128fbc2653",
+        "size_in_bytes": 2765,
+        "sha256_in_prefix": "04a2bc2b09311621f6c1e0ac026df704fd70aec7864c7378638736128fbc2653"
+      },
+      {
+        "_path": "lib/cmake/netCDF/netCDFTargets-release.cmake",
+        "path_type": "hardlink",
+        "sha256": "0b477e027591bb75c8a842fa6e01e716a1f610a4a867f52ea88d47bed67a5a95",
+        "size_in_bytes": 861,
+        "sha256_in_prefix": "0b477e027591bb75c8a842fa6e01e716a1f610a4a867f52ea88d47bed67a5a95"
+      },
+      {
+        "_path": "lib/cmake/netCDF/netCDFTargets.cmake",
+        "path_type": "hardlink",
+        "sha256": "d3e3ae45b25503968412326c680bf9310d910596272e8f6bd880447a5600adb1",
+        "size_in_bytes": 4115,
+        "sha256_in_prefix": "d3e3ae45b25503968412326c680bf9310d910596272e8f6bd880447a5600adb1"
+      },
+      {
+        "_path": "lib/libnetcdf.22.dylib",
+        "prefix_placeholder": "/Users/ec2-user/croot/libnetcdf_1794902046563/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_pl",
+        "file_mode": "binary",
+        "path_type": "hardlink",
+        "sha256": "a3bae393bb0dd08af3ce112a25813eb97e9fffe2e861be53f40030bb6f80ca2c",
+        "size_in_bytes": 1659936,
+        "sha256_in_prefix": "490632136f28f01e5d6ab4661dda493af6e327eb40732c77203b564e36711af6"
+      },
+      {
+        "_path": "lib/libnetcdf.a",
+        "prefix_placeholder": "/Users/ec2-user/croot/libnetcdf_1794902046563/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_pl",
+        "file_mode": "binary",
+        "path_type": "hardlink",
+        "sha256": "fd30342b30f351708f2642bc2c9fd5af20134c33e75b137cde5f0f513366a4fd",
+        "size_in_bytes": 2473232,
+        "sha256_in_prefix": "107e97727f3fe45aea71454aed9c599e3072d36afdb4c38c187094e808468712"
+      },
+      {
+        "_path": "lib/libnetcdf.dylib",
+        "path_type": "softlink",
+        "sha256": "a3bae393bb0dd08af3ce112a25813eb97e9fffe2e861be53f40030bb6f80ca2c",
+        "size_in_bytes": 1659936
+      },
+      {
+        "_path": "lib/libnetcdf.settings",
+        "prefix_placeholder": "/Users/ec2-user/croot/libnetcdf_1794902046563/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_pl",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "9ca9084cca6680b4eb0729f5f2a328524de1fc14fd4dca89c2ca78813a2d1696",
+        "size_in_bytes": 4295,
+        "sha256_in_prefix": "06285ee15eb3953dd31fe19d56844762175123104b788432e888e6ed32b4f0fb"
+      },
+      {
+        "_path": "lib/pkgconfig/netcdf.pc",
+        "prefix_placeholder": "/Users/ec2-user/croot/libnetcdf_1794902046563/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_pl",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "afc7718a6c0be193402e29ddd9a6e37b47b40c1eff5ff1b1530a2c10b121a8e5",
+        "size_in_bytes": 1376,
+        "sha256_in_prefix": "6bb4e991184ee8d7319981249f480c44b42b1ad7e8895ec3be0e3bc23d45a370"
+      },
+      {
+        "_path": "share/man/man1/nccopy.1",
+        "path_type": "hardlink",
+        "sha256": "c3a4df35df0e0e3ab7e45da48048db551c5f00ab50b2e22e2b408c0af6b24d36",
+        "size_in_bytes": 24876,
+        "sha256_in_prefix": "c3a4df35df0e0e3ab7e45da48048db551c5f00ab50b2e22e2b408c0af6b24d36"
+      },
+      {
+        "_path": "share/man/man1/ncdump.1",
+        "path_type": "hardlink",
+        "sha256": "26569d430bdafb7ffcfa0b36c749d3abd1df27d22b3af5c76fbc1667913a2d1d",
+        "size_in_bytes": 13775,
+        "sha256_in_prefix": "26569d430bdafb7ffcfa0b36c749d3abd1df27d22b3af5c76fbc1667913a2d1d"
+      },
+      {
+        "_path": "share/man/man1/ncgen.1",
+        "path_type": "hardlink",
+        "sha256": "2c835a805d7b7fa37dce7870c91dd577f858c355bf5771dcf822bedb0e770d8c",
+        "size_in_bytes": 44634,
+        "sha256_in_prefix": "2c835a805d7b7fa37dce7870c91dd577f858c355bf5771dcf822bedb0e770d8c"
+      },
+      {
+        "_path": "share/man/man1/ncgen3.1",
+        "path_type": "hardlink",
+        "sha256": "5bc6fe2182cf9d58f1bbf308c26ecf48f077e91db5660437c993b3c7e8967658",
+        "size_in_bytes": 14921,
+        "sha256_in_prefix": "5bc6fe2182cf9d58f1bbf308c26ecf48f077e91db5660437c993b3c7e8967658"
+      },
+      {
+        "_path": "share/man/man3/netcdf.3",
+        "path_type": "hardlink",
+        "sha256": "425cfcc9179f12b48f1df26e2ba04f1e652fa731f39407e3bc58b043fd2a8ec4",
+        "size_in_bytes": 63921,
+        "sha256_in_prefix": "425cfcc9179f12b48f1df26e2ba04f1e652fa731f39407e3bc58b043fd2a8ec4"
+      }
+    ]
+  },
+  "link": {
+    "source": "/Users/adi/miniconda3/pkgs/libnetcdf-4.10.1-h33379d7_2",
+    "type": 1
+  }
+}

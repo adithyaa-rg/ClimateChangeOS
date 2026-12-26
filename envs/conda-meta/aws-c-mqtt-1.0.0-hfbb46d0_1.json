@@ -1,0 +1,194 @@
+{
+  "name": "aws-c-mqtt",
+  "version": "1.0.0",
+  "build": "hfbb46d0_1",
+  "build_number": 1,
+  "channel": "https://conda.anaconda.org/conda-forge/osx-arm64",
+  "subdir": "osx-arm64",
+  "fn": "aws-c-mqtt-1.0.0-hfbb46d0_1.conda",
+  "md5": "e9730645d48134156d2d3d68929e4cc2",
+  "url": "https://conda.anaconda.org/conda-forge/osx-arm64/aws-c-mqtt-1.0.0-hfbb46d0_1.conda",
+  "sha256": "14c289dc0ef4052d8b12dc5e39c60dcf1046e0821e144fffb9b142c21513e586",
+  "depends": [
+    "__osx >=11.0",
+    "aws-c-http >=1.0.0,<1.1.0a0",
+    "aws-c-io >=1.0.0,<1.1.0a0",
+    "aws-c-common >=1.0.2,<1.1.0a0"
+  ],
+  "constrains": [],
+  "license": "Apache-2.0",
+  "timestamp": 1790934688000,
+  "size": 187225,
+  "requested_spec": "None",
+  "package_tarball_full_path": "/Users/adi/miniconda3/pkgs/aws-c-mqtt-1.0.0-hfbb46d0_1.conda",
+  "extracted_package_dir": "/Users/adi/miniconda3/pkgs/aws-c-mqtt-1.0.0-hfbb46d0_1",
+  "files": [
+    "bin/elastipubsub",
+    "bin/elastipubsub5",
+    "bin/elastishadow",
+    "bin/mqtt5canary",
+    "include/aws/mqtt/client.h",
+    "include/aws/mqtt/exports.h",
+    "include/aws/mqtt/mqtt.h",
+    "include/aws/mqtt/private/mqtt_client_test_helper.h",
+    "include/aws/mqtt/request-response/request_response_client.h",
+    "include/aws/mqtt/v5/mqtt5_client.h",
+    "include/aws/mqtt/v5/mqtt5_listener.h",
+    "include/aws/mqtt/v5/mqtt5_packet_storage.h",
+    "include/aws/mqtt/v5/mqtt5_types.h",
+    "lib/cmake/aws-c-mqtt/aws-c-mqtt-config.cmake",
+    "lib/cmake/aws-c-mqtt/shared/aws-c-mqtt-targets-release.cmake",
+    "lib/cmake/aws-c-mqtt/shared/aws-c-mqtt-targets.cmake",
+    "lib/libaws-c-mqtt.1.0.0.dylib",
+    "lib/libaws-c-mqtt.1.0.dylib",
+    "lib/libaws-c-mqtt.dylib"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "bin/elastipubsub",
+        "prefix_placeholder": "/Users/runner/miniforge3/conda-bld/bld/rattler-build_aws-c-mqtt_1790934688/host_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_p",
+        "file_mode": "binary",
+        "path_type": "hardlink",
+        "sha256": "ee72fb39a5ec83c646087f57454fac54764757600ef00f53f0d4c7b483e310ec",
+        "size_in_bytes": 90624,
+        "sha256_in_prefix": "5236fc8cb19282244b171a2e92ab6aa525dd86c51d9e19560f14c845ed9875f7"
+      },
+      {
+        "_path": "bin/elastipubsub5",
+        "prefix_placeholder": "/Users/runner/miniforge3/conda-bld/bld/rattler-build_aws-c-mqtt_1790934688/host_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_p",
+        "file_mode": "binary",
+        "path_type": "hardlink",
+        "sha256": "43aac00d8e8a5fad68f5713dace15f50828fbf366b49d61dce944d008ffb850e",
+        "size_in_bytes": 90880,
+        "sha256_in_prefix": "732fd41b51bda05dbf784834d4e6106fa8a2af171c714c6450495808589ddcb1"
+      },
+      {
+        "_path": "bin/elastishadow",
+        "prefix_placeholder": "/Users/runner/miniforge3/conda-bld/bld/rattler-build_aws-c-mqtt_1790934688/host_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_p",
+        "file_mode": "binary",
+        "path_type": "hardlink",
+        "sha256": "6f8437c3d4d6375a06a3197cf00a7780c0983b9c8b44f37e61fd3c1471d42288",
+        "size_in_bytes": 92432,
+        "sha256_in_prefix": "1b1978397bcf6d119a6b390a80bb1ae1942e8a5b22a6d7740cf6cf8b7cc6c3f7"
+      },
+      {
+        "_path": "bin/mqtt5canary",
+        "path_type": "hardlink",
+        "sha256": "4d41d9398650de5b341c03b99eefb2c8f9798c0e4c6fc12ee306b359df344330",
+        "size_in_bytes": 90448,
+        "sha256_in_prefix": "4d41d9398650de5b341c03b99eefb2c8f9798c0e4c6fc12ee306b359df344330"
+      },
+      {
+        "_path": "include/aws/mqtt/client.h",
+        "path_type": "hardlink",
+        "sha256": "be8678454d0d5ab281890bb9bd0452788aca3ec4798649b117baaccffa1101f2",
+        "size_in_bytes": 29170,
+        "sha256_in_prefix": "be8678454d0d5ab281890bb9bd0452788aca3ec4798649b117baaccffa1101f2"
+      },
+      {
+        "_path": "include/aws/mqtt/exports.h",
+        "path_type": "hardlink",
+        "sha256": "5c4f7674789db42728a365bac7f5366de87cf81c4c2e2e2da6492d807530a556",
+        "size_in_bytes": 923,
+        "sha256_in_prefix": "5c4f7674789db42728a365bac7f5366de87cf81c4c2e2e2da6492d807530a556"
+      },
+      {
+        "_path": "include/aws/mqtt/mqtt.h",
+        "path_type": "hardlink",
+        "sha256": "65a18267cbaa8cea217a4f34528edb900c132204266d0b1382ae98c39da44549",
+        "size_in_bytes": 5603,
+        "sha256_in_prefix": "65a18267cbaa8cea217a4f34528edb900c132204266d0b1382ae98c39da44549"
+      },
+      {
+        "_path": "include/aws/mqtt/private/mqtt_client_test_helper.h",
+        "path_type": "hardlink",
+        "sha256": "5f446cf0474ff5f290c43185dbf5fa558b0169ffe68af3373b37073710d388c1",
+        "size_in_bytes": 1090,
+        "sha256_in_prefix": "5f446cf0474ff5f290c43185dbf5fa558b0169ffe68af3373b37073710d388c1"
+      },
+      {
+        "_path": "include/aws/mqtt/request-response/request_response_client.h",
+        "path_type": "hardlink",
+        "sha256": "412c5ce0a17910e013281bb89c260f6decca4b42ae0f08126dac5a8302f125ae",
+        "size_in_bytes": 9909,
+        "sha256_in_prefix": "412c5ce0a17910e013281bb89c260f6decca4b42ae0f08126dac5a8302f125ae"
+      },
+      {
+        "_path": "include/aws/mqtt/v5/mqtt5_client.h",
+        "path_type": "hardlink",
+        "sha256": "af06cd038a76dd716397a9b6c391eab920d87d675b23d8b0ea349b6859621304",
+        "size_in_bytes": 30882,
+        "sha256_in_prefix": "af06cd038a76dd716397a9b6c391eab920d87d675b23d8b0ea349b6859621304"
+      },
+      {
+        "_path": "include/aws/mqtt/v5/mqtt5_listener.h",
+        "path_type": "hardlink",
+        "sha256": "db1ae186806ea891a26b7d96d8a3d48efdeae392e602ed4cbc40f3a6aefc9c62",
+        "size_in_bytes": 2674,
+        "sha256_in_prefix": "db1ae186806ea891a26b7d96d8a3d48efdeae392e602ed4cbc40f3a6aefc9c62"
+      },
+      {
+        "_path": "include/aws/mqtt/v5/mqtt5_packet_storage.h",
+        "path_type": "hardlink",
+        "sha256": "c47168264bab41eeff45c9661c6763b76a67d126af481f2f40002fcf20513436",
+        "size_in_bytes": 9907,
+        "sha256_in_prefix": "c47168264bab41eeff45c9661c6763b76a67d126af481f2f40002fcf20513436"
+      },
+      {
+        "_path": "include/aws/mqtt/v5/mqtt5_types.h",
+        "path_type": "hardlink",
+        "sha256": "5b9cbb1841dd2a0b22a8fa5728024421e7d21ad3576b03b6e93ed968b93f0fe6",
+        "size_in_bytes": 16386,
+        "sha256_in_prefix": "5b9cbb1841dd2a0b22a8fa5728024421e7d21ad3576b03b6e93ed968b93f0fe6"
+      },
+      {
+        "_path": "lib/cmake/aws-c-mqtt/aws-c-mqtt-config.cmake",
+        "path_type": "hardlink",
+        "sha256": "f23b325f9f814f2cc23fe568f27e0564233f116ca405dde965152f1436812b69",
+        "size_in_bytes": 564,
+        "sha256_in_prefix": "f23b325f9f814f2cc23fe568f27e0564233f116ca405dde965152f1436812b69"
+      },
+      {
+        "_path": "lib/cmake/aws-c-mqtt/shared/aws-c-mqtt-targets-release.cmake",
+        "path_type": "hardlink",
+        "sha256": "57e4e0f65a4201395e1189fb68685d909a0b00b77bd3ab15212668fa5ce0c242",
+        "size_in_bytes": 885,
+        "sha256_in_prefix": "57e4e0f65a4201395e1189fb68685d909a0b00b77bd3ab15212668fa5ce0c242"
+      },
+      {
+        "_path": "lib/cmake/aws-c-mqtt/shared/aws-c-mqtt-targets.cmake",
+        "path_type": "hardlink",
+        "sha256": "3f18af332276213abe5306a95bd65889df41d516a12618cb5ff97bd1f219cce3",
+        "size_in_bytes": 4298,
+        "sha256_in_prefix": "3f18af332276213abe5306a95bd65889df41d516a12618cb5ff97bd1f219cce3"
+      },
+      {
+        "_path": "lib/libaws-c-mqtt.1.0.0.dylib",
+        "prefix_placeholder": "/Users/runner/miniforge3/conda-bld/bld/rattler-build_aws-c-mqtt_1790934688/host_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_p",
+        "file_mode": "binary",
+        "path_type": "hardlink",
+        "sha256": "f43cc0b94af8166a31993d483a967b9d3b65dfb71c96462e5a4a018f3dffca49",
+        "size_in_bytes": 416592,
+        "sha256_in_prefix": "38df2cca00f3fbf44272d868d2ac7285f683bc7ac09f150cd31d56fc90f3c06a"
+      },
+      {
+        "_path": "lib/libaws-c-mqtt.1.0.dylib",
+        "path_type": "softlink",
+        "sha256": "f43cc0b94af8166a31993d483a967b9d3b65dfb71c96462e5a4a018f3dffca49",
+        "size_in_bytes": 25
+      },
+      {
+        "_path": "lib/libaws-c-mqtt.dylib",
+        "path_type": "softlink",
+        "sha256": "f43cc0b94af8166a31993d483a967b9d3b65dfb71c96462e5a4a018f3dffca49",
+        "size_in_bytes": 23
+      }
+    ]
+  },
+  "link": {
+    "source": "/Users/adi/miniconda3/pkgs/aws-c-mqtt-1.0.0-hfbb46d0_1",
+    "type": 1
+  }
+}

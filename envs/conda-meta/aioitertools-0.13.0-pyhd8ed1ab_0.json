@@ -1,0 +1,310 @@
+{
+  "name": "aioitertools",
+  "version": "0.13.0",
+  "build": "pyhd8ed1ab_0",
+  "build_number": 0,
+  "channel": "https://conda.anaconda.org/conda-forge/noarch",
+  "subdir": "noarch",
+  "fn": "aioitertools-0.13.0-pyhd8ed1ab_0.conda",
+  "md5": "65d5134ff98cb3727022a4f23993a2e6",
+  "url": "https://conda.anaconda.org/conda-forge/noarch/aioitertools-0.13.0-pyhd8ed1ab_0.conda",
+  "sha256": "41bc8d85274c5badabe6c333cdd2e77e9c6bc0fb64251211988a71e1fd83486b",
+  "depends": [
+    "python >=3.10",
+    "typing_extensions >=4.0"
+  ],
+  "constrains": [],
+  "noarch": "python",
+  "license": "MIT",
+  "package_type": "noarch_python",
+  "timestamp": 1768757675000,
+  "size": 25450,
+  "requested_spec": "None",
+  "package_tarball_full_path": "/Users/adi/miniconda3/pkgs/aioitertools-0.13.0-pyhd8ed1ab_0.conda",
+  "extracted_package_dir": "/Users/adi/miniconda3/pkgs/aioitertools-0.13.0-pyhd8ed1ab_0",
+  "files": [
+    "lib/python3.13/site-packages/aioitertools-0.13.0.dist-info/INSTALLER",
+    "lib/python3.13/site-packages/aioitertools-0.13.0.dist-info/METADATA",
+    "lib/python3.13/site-packages/aioitertools-0.13.0.dist-info/RECORD",
+    "lib/python3.13/site-packages/aioitertools-0.13.0.dist-info/REQUESTED",
+    "lib/python3.13/site-packages/aioitertools-0.13.0.dist-info/WHEEL",
+    "lib/python3.13/site-packages/aioitertools-0.13.0.dist-info/direct_url.json",
+    "lib/python3.13/site-packages/aioitertools-0.13.0.dist-info/licenses/LICENSE",
+    "lib/python3.13/site-packages/aioitertools/__init__.py",
+    "lib/python3.13/site-packages/aioitertools/__version__.py",
+    "lib/python3.13/site-packages/aioitertools/asyncio.py",
+    "lib/python3.13/site-packages/aioitertools/builtins.py",
+    "lib/python3.13/site-packages/aioitertools/helpers.py",
+    "lib/python3.13/site-packages/aioitertools/itertools.py",
+    "lib/python3.13/site-packages/aioitertools/more_itertools.py",
+    "lib/python3.13/site-packages/aioitertools/py.typed",
+    "lib/python3.13/site-packages/aioitertools/tests/__init__.py",
+    "lib/python3.13/site-packages/aioitertools/tests/__main__.py",
+    "lib/python3.13/site-packages/aioitertools/tests/asyncio.py",
+    "lib/python3.13/site-packages/aioitertools/tests/builtins.py",
+    "lib/python3.13/site-packages/aioitertools/tests/helpers.py",
+    "lib/python3.13/site-packages/aioitertools/tests/itertools.py",
+    "lib/python3.13/site-packages/aioitertools/tests/more_itertools.py",
+    "lib/python3.13/site-packages/aioitertools/types.py",
+    "lib/python3.13/site-packages/aioitertools/__pycache__/__init__.cpython-313.pyc",
+    "lib/python3.13/site-packages/aioitertools/__pycache__/__version__.cpython-313.pyc",
+    "lib/python3.13/site-packages/aioitertools/__pycache__/asyncio.cpython-313.pyc",
+    "lib/python3.13/site-packages/aioitertools/__pycache__/builtins.cpython-313.pyc",
+    "lib/python3.13/site-packages/aioitertools/__pycache__/helpers.cpython-313.pyc",
+    "lib/python3.13/site-packages/aioitertools/__pycache__/itertools.cpython-313.pyc",
+    "lib/python3.13/site-packages/aioitertools/__pycache__/more_itertools.cpython-313.pyc",
+    "lib/python3.13/site-packages/aioitertools/tests/__pycache__/__init__.cpython-313.pyc",
+    "lib/python3.13/site-packages/aioitertools/tests/__pycache__/__main__.cpython-313.pyc",
+    "lib/python3.13/site-packages/aioitertools/tests/__pycache__/asyncio.cpython-313.pyc",
+    "lib/python3.13/site-packages/aioitertools/tests/__pycache__/builtins.cpython-313.pyc",
+    "lib/python3.13/site-packages/aioitertools/tests/__pycache__/helpers.cpython-313.pyc",
+    "lib/python3.13/site-packages/aioitertools/tests/__pycache__/itertools.cpython-313.pyc",
+    "lib/python3.13/site-packages/aioitertools/tests/__pycache__/more_itertools.cpython-313.pyc",
+    "lib/python3.13/site-packages/aioitertools/__pycache__/types.cpython-313.pyc"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "site-packages/aioitertools-0.13.0.dist-info/INSTALLER",
+        "path_type": "hardlink",
+        "sha256": "d0edee15f91b406f3f99726e44eb990be6e34fd0345b52b910c568e0eef6a2a8",
+        "size_in_bytes": 5,
+        "sha256_in_prefix": "d0edee15f91b406f3f99726e44eb990be6e34fd0345b52b910c568e0eef6a2a8"
+      },
+      {
+        "_path": "site-packages/aioitertools-0.13.0.dist-info/METADATA",
+        "path_type": "hardlink",
+        "sha256": "91cc60bedec3f5f9760a37747dc07830081560c7ef42c3f9a8eb75626b1be01d",
+        "size_in_bytes": 3288,
+        "sha256_in_prefix": "91cc60bedec3f5f9760a37747dc07830081560c7ef42c3f9a8eb75626b1be01d"
+      },
+      {
+        "_path": "site-packages/aioitertools-0.13.0.dist-info/RECORD",
+        "path_type": "hardlink",
+        "sha256": "0f54b53ba3d459313a451987ff64e05aff79d085678e3041864f4f57849a2c59",
+        "size_in_bytes": 2824,
+        "sha256_in_prefix": "0f54b53ba3d459313a451987ff64e05aff79d085678e3041864f4f57849a2c59"
+      },
+      {
+        "_path": "site-packages/aioitertools-0.13.0.dist-info/REQUESTED",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "site-packages/aioitertools-0.13.0.dist-info/WHEEL",
+        "path_type": "hardlink",
+        "sha256": "1b68144734c4b66791f27add5d425f3620775585718a03d0f9b110ba3a4d88db",
+        "size_in_bytes": 82,
+        "sha256_in_prefix": "1b68144734c4b66791f27add5d425f3620775585718a03d0f9b110ba3a4d88db"
+      },
+      {
+        "_path": "site-packages/aioitertools-0.13.0.dist-info/direct_url.json",
+        "path_type": "hardlink",
+        "sha256": "24f0fca3f64664a995a40a14c3c26e83fa52b355b407801b96379b68d1f06058",
+        "size_in_bytes": 108,
+        "sha256_in_prefix": "24f0fca3f64664a995a40a14c3c26e83fa52b355b407801b96379b68d1f06058"
+      },
+      {
+        "_path": "site-packages/aioitertools-0.13.0.dist-info/licenses/LICENSE",
+        "path_type": "hardlink",
+        "sha256": "ab0c171dc3ef8bf325a84bb77d855421f2611335ddf6e08816b2922c4edc0f76",
+        "size_in_bytes": 1071,
+        "sha256_in_prefix": "ab0c171dc3ef8bf325a84bb77d855421f2611335ddf6e08816b2922c4edc0f76"
+      },
+      {
+        "_path": "site-packages/aioitertools/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "b1049c7804e2ca589ef6b97da8327498de6afe3e18a901836178b0465e991822",
+        "size_in_bytes": 683,
+        "sha256_in_prefix": "b1049c7804e2ca589ef6b97da8327498de6afe3e18a901836178b0465e991822"
+      },
+      {
+        "_path": "site-packages/aioitertools/__version__.py",
+        "path_type": "hardlink",
+        "sha256": "49f6060adbc40803d2ef0e544f24a0aadb3523c6d3b78d552863d132a3ed25d8",
+        "size_in_bytes": 157,
+        "sha256_in_prefix": "49f6060adbc40803d2ef0e544f24a0aadb3523c6d3b78d552863d132a3ed25d8"
+      },
+      {
+        "_path": "site-packages/aioitertools/asyncio.py",
+        "path_type": "hardlink",
+        "sha256": "d868e18d32096e8babea9f221442e2607be6e466c09226fbc4d6264dfd436def",
+        "size_in_bytes": 8347,
+        "sha256_in_prefix": "d868e18d32096e8babea9f221442e2607be6e466c09226fbc4d6264dfd436def"
+      },
+      {
+        "_path": "site-packages/aioitertools/builtins.py",
+        "path_type": "hardlink",
+        "sha256": "5d9606ac36d52a4ee51a8bf5766f0a6cbd4f9bdf0d69cb55aaeec6a2bffefe58",
+        "size_in_bytes": 9676,
+        "sha256_in_prefix": "5d9606ac36d52a4ee51a8bf5766f0a6cbd4f9bdf0d69cb55aaeec6a2bffefe58"
+      },
+      {
+        "_path": "site-packages/aioitertools/helpers.py",
+        "path_type": "hardlink",
+        "sha256": "9d2913125ad55430a39074ce5ba0cd840d47f01f835638b57577c22572859b34",
+        "size_in_bytes": 469,
+        "sha256_in_prefix": "9d2913125ad55430a39074ce5ba0cd840d47f01f835638b57577c22572859b34"
+      },
+      {
+        "_path": "site-packages/aioitertools/itertools.py",
+        "path_type": "hardlink",
+        "sha256": "310b86c0ce50e76f92700e3ebd7adf03f2a88ac99401139ce1ef32eb70e1820c",
+        "size_in_bytes": 15385,
+        "sha256_in_prefix": "310b86c0ce50e76f92700e3ebd7adf03f2a88ac99401139ce1ef32eb70e1820c"
+      },
+      {
+        "_path": "site-packages/aioitertools/more_itertools.py",
+        "path_type": "hardlink",
+        "sha256": "82d9c69173e3a73faa23c2263663f0b7fec599e675547bcae14df8cad76a3a64",
+        "size_in_bytes": 2551,
+        "sha256_in_prefix": "82d9c69173e3a73faa23c2263663f0b7fec599e675547bcae14df8cad76a3a64"
+      },
+      {
+        "_path": "site-packages/aioitertools/py.typed",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "site-packages/aioitertools/tests/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "e2cc4fc73abb0de106e8f9e0f3992cbcf48896adbeccccac3c565322423a5ab6",
+        "size_in_bytes": 245,
+        "sha256_in_prefix": "e2cc4fc73abb0de106e8f9e0f3992cbcf48896adbeccccac3c565322423a5ab6"
+      },
+      {
+        "_path": "site-packages/aioitertools/tests/__main__.py",
+        "path_type": "hardlink",
+        "sha256": "90a430905efdd06b2d35d5a1c031db211bcdabe9eb9f8382f67d451903fa49b3",
+        "size_in_bytes": 190,
+        "sha256_in_prefix": "90a430905efdd06b2d35d5a1c031db211bcdabe9eb9f8382f67d451903fa49b3"
+      },
+      {
+        "_path": "site-packages/aioitertools/tests/asyncio.py",
+        "path_type": "hardlink",
+        "sha256": "bc30d5c0ec31d09cdc37e6297ba2b89a8af76adaf0fe35b58d313802a5279693",
+        "size_in_bytes": 7752,
+        "sha256_in_prefix": "bc30d5c0ec31d09cdc37e6297ba2b89a8af76adaf0fe35b58d313802a5279693"
+      },
+      {
+        "_path": "site-packages/aioitertools/tests/builtins.py",
+        "path_type": "hardlink",
+        "sha256": "d93d72d043f31170a8081ab8bb6c50a928d41b8c861558369e8d6212b233c8c0",
+        "size_in_bytes": 10694,
+        "sha256_in_prefix": "d93d72d043f31170a8081ab8bb6c50a928d41b8c861558369e8d6212b233c8c0"
+      },
+      {
+        "_path": "site-packages/aioitertools/tests/helpers.py",
+        "path_type": "hardlink",
+        "sha256": "dc72f7ffd838e11cc0296b24f54e0c64ca77086514864414558e0c55bff0dcea",
+        "size_in_bytes": 1457,
+        "sha256_in_prefix": "dc72f7ffd838e11cc0296b24f54e0c64ca77086514864414558e0c55bff0dcea"
+      },
+      {
+        "_path": "site-packages/aioitertools/tests/itertools.py",
+        "path_type": "hardlink",
+        "sha256": "855a16bcf0fb83fd098223034b1b96d7bf29d168e71162fb966123d61aba3f61",
+        "size_in_bytes": 23023,
+        "sha256_in_prefix": "855a16bcf0fb83fd098223034b1b96d7bf29d168e71162fb966123d61aba3f61"
+      },
+      {
+        "_path": "site-packages/aioitertools/tests/more_itertools.py",
+        "path_type": "hardlink",
+        "sha256": "e38e16d16a027d566ac7e15796cee6712f90e8dff56083e394a9f984cabf18f3",
+        "size_in_bytes": 3247,
+        "sha256_in_prefix": "e38e16d16a027d566ac7e15796cee6712f90e8dff56083e394a9f984cabf18f3"
+      },
+      {
+        "_path": "site-packages/aioitertools/types.py",
+        "path_type": "hardlink",
+        "sha256": "0ba9e7cff1eea6913a7dcd0b0db6a00231d31fc743ab4d760746df6fde590ca9",
+        "size_in_bytes": 1100,
+        "sha256_in_prefix": "0ba9e7cff1eea6913a7dcd0b0db6a00231d31fc743ab4d760746df6fde590ca9"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/aioitertools/__pycache__/__init__.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 997
+      },
+      {
+        "_path": "lib/python3.13/site-packages/aioitertools/__pycache__/__version__.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 328
+      },
+      {
+        "_path": "lib/python3.13/site-packages/aioitertools/__pycache__/asyncio.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 9476
+      },
+      {
+        "_path": "lib/python3.13/site-packages/aioitertools/__pycache__/builtins.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 13623
+      },
+      {
+        "_path": "lib/python3.13/site-packages/aioitertools/__pycache__/helpers.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 1115
+      },
+      {
+        "_path": "lib/python3.13/site-packages/aioitertools/__pycache__/itertools.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 21443
+      },
+      {
+        "_path": "lib/python3.13/site-packages/aioitertools/__pycache__/more_itertools.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 3868
+      },
+      {
+        "_path": "lib/python3.13/site-packages/aioitertools/tests/__pycache__/__init__.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 399
+      },
+      {
+        "_path": "lib/python3.13/site-packages/aioitertools/tests/__pycache__/__main__.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 329
+      },
+      {
+        "_path": "lib/python3.13/site-packages/aioitertools/tests/__pycache__/asyncio.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 16598
+      },
+      {
+        "_path": "lib/python3.13/site-packages/aioitertools/tests/__pycache__/builtins.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 28457
+      },
+      {
+        "_path": "lib/python3.13/site-packages/aioitertools/tests/__pycache__/helpers.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 3625
+      },
+      {
+        "_path": "lib/python3.13/site-packages/aioitertools/tests/__pycache__/itertools.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 56062
+      },
+      {
+        "_path": "lib/python3.13/site-packages/aioitertools/tests/__pycache__/more_itertools.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 9418
+      },
+      {
+        "_path": "lib/python3.13/site-packages/aioitertools/__pycache__/types.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 1590
+      }
+    ]
+  },
+  "link": {
+    "source": "/Users/adi/miniconda3/pkgs/aioitertools-0.13.0-pyhd8ed1ab_0",
+    "type": 1
+  }
+}

@@ -1,0 +1,11 @@
+prefix=/Users/adi/Documents/ClimateChangeOS/envs
+exec_prefix=/Users/adi/Documents/ClimateChangeOS/envs
+libdir=/Users/adi/Documents/ClimateChangeOS/envs/lib
+includedir=/Users/adi/Documents/ClimateChangeOS/envs/include
+
+Name: libturbojpeg
+Description: A SIMD-accelerated JPEG codec that provides the TurboJPEG API
+Version: 3.2.2
+
+Libs: -L${libdir} -lturbojpeg
+Cflags: -I${includedir}

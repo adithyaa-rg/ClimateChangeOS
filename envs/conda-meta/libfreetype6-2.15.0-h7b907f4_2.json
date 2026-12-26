@@ -1,0 +1,46 @@
+{
+  "name": "libfreetype6",
+  "version": "2.15.0",
+  "build": "h7b907f4_2",
+  "build_number": 2,
+  "channel": "https://conda.anaconda.org/conda-forge/osx-arm64",
+  "subdir": "osx-arm64",
+  "fn": "libfreetype6-2.15.0-h7b907f4_2.conda",
+  "md5": "bd9b49c70d019acbe0d797f2a4f2b873",
+  "url": "https://conda.anaconda.org/conda-forge/osx-arm64/libfreetype6-2.15.0-h7b907f4_2.conda",
+  "sha256": "3df4738ba7f25aedfe030263257ed16742209d5eec24c9c5db35f6809d0db458",
+  "depends": [
+    "__osx >=11.0",
+    "libpng >=1.6.59,<1.7.0a0",
+    "libbrotlidec >=1.2.1,<1.3.0a0",
+    "libzlib >=1.3.2,<2.0a0"
+  ],
+  "constrains": [
+    "freetype >=2.13.3"
+  ],
+  "license": "GPL-2.0-only OR FTL",
+  "timestamp": 1797619768000,
+  "size": 417649,
+  "requested_spec": "None",
+  "package_tarball_full_path": "/Users/adi/miniconda3/pkgs/libfreetype6-2.15.0-h7b907f4_2.conda",
+  "extracted_package_dir": "/Users/adi/miniconda3/pkgs/libfreetype6-2.15.0-h7b907f4_2",
+  "files": [
+    "lib/libfreetype.6.dylib"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "lib/libfreetype.6.dylib",
+        "path_type": "hardlink",
+        "sha256": "af8cf2f29c73b195bf12a1133343ee0e3c4ac211f9d0f02fd7166ce14540a120",
+        "size_in_bytes": 805344,
+        "sha256_in_prefix": "af8cf2f29c73b195bf12a1133343ee0e3c4ac211f9d0f02fd7166ce14540a120"
+      }
+    ]
+  },
+  "link": {
+    "source": "/Users/adi/miniconda3/pkgs/libfreetype6-2.15.0-h7b907f4_2",
+    "type": 1
+  }
+}

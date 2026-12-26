@@ -1,0 +1,194 @@
+{
+  "name": "pqdm",
+  "version": "0.2.0",
+  "build": "pyhd8ed1ab_1",
+  "build_number": 1,
+  "channel": "https://conda.anaconda.org/conda-forge/noarch",
+  "subdir": "noarch",
+  "fn": "pqdm-0.2.0-pyhd8ed1ab_1.conda",
+  "md5": "296b00aa40198a645b50290254fd61bf",
+  "url": "https://conda.anaconda.org/conda-forge/noarch/pqdm-0.2.0-pyhd8ed1ab_1.conda",
+  "sha256": "32addecdb186109acd179fae5499c5bf09ee7bfd4049dfa082adf9ff808a4e7b",
+  "depends": [
+    "tqdm",
+    "typing-extensions",
+    "bounded-pool-executor",
+    "python >=3.9"
+  ],
+  "constrains": [],
+  "noarch": "python",
+  "license": "MIT",
+  "package_type": "noarch_python",
+  "timestamp": 1736588158000,
+  "size": 12479,
+  "requested_spec": "None",
+  "package_tarball_full_path": "/Users/adi/miniconda3/pkgs/pqdm-0.2.0-pyhd8ed1ab_1.conda",
+  "extracted_package_dir": "/Users/adi/miniconda3/pkgs/pqdm-0.2.0-pyhd8ed1ab_1",
+  "files": [
+    "lib/python3.13/site-packages/pqdm-0.2.0.dist-info/AUTHORS.rst",
+    "lib/python3.13/site-packages/pqdm-0.2.0.dist-info/INSTALLER",
+    "lib/python3.13/site-packages/pqdm-0.2.0.dist-info/LICENSE",
+    "lib/python3.13/site-packages/pqdm-0.2.0.dist-info/METADATA",
+    "lib/python3.13/site-packages/pqdm-0.2.0.dist-info/RECORD",
+    "lib/python3.13/site-packages/pqdm-0.2.0.dist-info/REQUESTED",
+    "lib/python3.13/site-packages/pqdm-0.2.0.dist-info/WHEEL",
+    "lib/python3.13/site-packages/pqdm-0.2.0.dist-info/direct_url.json",
+    "lib/python3.13/site-packages/pqdm-0.2.0.dist-info/top_level.txt",
+    "lib/python3.13/site-packages/pqdm/__init__.py",
+    "lib/python3.13/site-packages/pqdm/_base.py",
+    "lib/python3.13/site-packages/pqdm/constants.py",
+    "lib/python3.13/site-packages/pqdm/processes.py",
+    "lib/python3.13/site-packages/pqdm/threads.py",
+    "lib/python3.13/site-packages/pqdm/utils.py",
+    "lib/python3.13/site-packages/pqdm/__pycache__/__init__.cpython-313.pyc",
+    "lib/python3.13/site-packages/pqdm/__pycache__/_base.cpython-313.pyc",
+    "lib/python3.13/site-packages/pqdm/__pycache__/constants.cpython-313.pyc",
+    "lib/python3.13/site-packages/pqdm/__pycache__/processes.cpython-313.pyc",
+    "lib/python3.13/site-packages/pqdm/__pycache__/threads.cpython-313.pyc",
+    "lib/python3.13/site-packages/pqdm/__pycache__/utils.cpython-313.pyc"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "site-packages/pqdm-0.2.0.dist-info/AUTHORS.rst",
+        "path_type": "hardlink",
+        "sha256": "b188386b6b86deb0688f3045615be3d132d57625786e8d0114dd1ffbd0fc2957",
+        "size_in_bytes": 236,
+        "sha256_in_prefix": "b188386b6b86deb0688f3045615be3d132d57625786e8d0114dd1ffbd0fc2957"
+      },
+      {
+        "_path": "site-packages/pqdm-0.2.0.dist-info/INSTALLER",
+        "path_type": "hardlink",
+        "sha256": "d0edee15f91b406f3f99726e44eb990be6e34fd0345b52b910c568e0eef6a2a8",
+        "size_in_bytes": 5,
+        "sha256_in_prefix": "d0edee15f91b406f3f99726e44eb990be6e34fd0345b52b910c568e0eef6a2a8"
+      },
+      {
+        "_path": "site-packages/pqdm-0.2.0.dist-info/LICENSE",
+        "path_type": "hardlink",
+        "sha256": "26eb7ffd30fbb27cc167fea075b88087c6fa661b9469da1de8b2d4d1aba96f79",
+        "size_in_bytes": 1075,
+        "sha256_in_prefix": "26eb7ffd30fbb27cc167fea075b88087c6fa661b9469da1de8b2d4d1aba96f79"
+      },
+      {
+        "_path": "site-packages/pqdm-0.2.0.dist-info/METADATA",
+        "path_type": "hardlink",
+        "sha256": "c45b74f862e5614aaf203f011abb14a974239eeef011eaed744e585a964b0b13",
+        "size_in_bytes": 3478,
+        "sha256_in_prefix": "c45b74f862e5614aaf203f011abb14a974239eeef011eaed744e585a964b0b13"
+      },
+      {
+        "_path": "site-packages/pqdm-0.2.0.dist-info/RECORD",
+        "path_type": "hardlink",
+        "sha256": "6fa06da3cd7dec1917d42b6aef67848e24ab99a102db7c89f6740c0049b3e3f3",
+        "size_in_bytes": 1424,
+        "sha256_in_prefix": "6fa06da3cd7dec1917d42b6aef67848e24ab99a102db7c89f6740c0049b3e3f3"
+      },
+      {
+        "_path": "site-packages/pqdm-0.2.0.dist-info/REQUESTED",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "site-packages/pqdm-0.2.0.dist-info/WHEEL",
+        "path_type": "hardlink",
+        "sha256": "f479b6381fa3d5070252af4982e86dedac8620864145374e5c3d6a83d70280f3",
+        "size_in_bytes": 109,
+        "sha256_in_prefix": "f479b6381fa3d5070252af4982e86dedac8620864145374e5c3d6a83d70280f3"
+      },
+      {
+        "_path": "site-packages/pqdm-0.2.0.dist-info/direct_url.json",
+        "path_type": "hardlink",
+        "sha256": "ac096fed710dbee6cb7508f807c188597893013a85669a6fb1bf12337e5295c2",
+        "size_in_bytes": 100,
+        "sha256_in_prefix": "ac096fed710dbee6cb7508f807c188597893013a85669a6fb1bf12337e5295c2"
+      },
+      {
+        "_path": "site-packages/pqdm-0.2.0.dist-info/top_level.txt",
+        "path_type": "hardlink",
+        "sha256": "8f3363635e189853259637a666d6e77912648e1f3d7f049225a5ab2fa3170dd4",
+        "size_in_bytes": 5,
+        "sha256_in_prefix": "8f3363635e189853259637a666d6e77912648e1f3d7f049225a5ab2fa3170dd4"
+      },
+      {
+        "_path": "site-packages/pqdm/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "e8065bc78cf7a45e34fe39be5b1dab397154120c1cc4e60d1a930166360a1762",
+        "size_in_bytes": 139,
+        "sha256_in_prefix": "e8065bc78cf7a45e34fe39be5b1dab397154120c1cc4e60d1a930166360a1762"
+      },
+      {
+        "_path": "site-packages/pqdm/_base.py",
+        "path_type": "hardlink",
+        "sha256": "2e2618bff1bb444db08ce996ae43481d3beb6807e49b9129eaf5d211359a4d8f",
+        "size_in_bytes": 3097,
+        "sha256_in_prefix": "2e2618bff1bb444db08ce996ae43481d3beb6807e49b9129eaf5d211359a4d8f"
+      },
+      {
+        "_path": "site-packages/pqdm/constants.py",
+        "path_type": "hardlink",
+        "sha256": "2ae63e4c5cf56233f709785c0ca4e63172be668cabdd0cfdda544d7b9bd61d5c",
+        "size_in_bytes": 229,
+        "sha256_in_prefix": "2ae63e4c5cf56233f709785c0ca4e63172be668cabdd0cfdda544d7b9bd61d5c"
+      },
+      {
+        "_path": "site-packages/pqdm/processes.py",
+        "path_type": "hardlink",
+        "sha256": "887867a602ad13b5c0d95537b1aeabb2967b4bdf13d3f6c75837d349ca011539",
+        "size_in_bytes": 1041,
+        "sha256_in_prefix": "887867a602ad13b5c0d95537b1aeabb2967b4bdf13d3f6c75837d349ca011539"
+      },
+      {
+        "_path": "site-packages/pqdm/threads.py",
+        "path_type": "hardlink",
+        "sha256": "bad5af452998e60caaeac3def111e6f1c6fb385e0dff55eec23569917ac0162c",
+        "size_in_bytes": 1037,
+        "sha256_in_prefix": "bad5af452998e60caaeac3def111e6f1c6fb385e0dff55eec23569917ac0162c"
+      },
+      {
+        "_path": "site-packages/pqdm/utils.py",
+        "path_type": "hardlink",
+        "sha256": "79777662a230628b86ef230f6b3093a7c439032b002440f5ff22b0887d57bf87",
+        "size_in_bytes": 1025,
+        "sha256_in_prefix": "79777662a230628b86ef230f6b3093a7c439032b002440f5ff22b0887d57bf87"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/pqdm/__pycache__/__init__.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 303
+      },
+      {
+        "_path": "lib/python3.13/site-packages/pqdm/__pycache__/_base.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 4179
+      },
+      {
+        "_path": "lib/python3.13/site-packages/pqdm/__pycache__/constants.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 754
+      },
+      {
+        "_path": "lib/python3.13/site-packages/pqdm/__pycache__/processes.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 1309
+      },
+      {
+        "_path": "lib/python3.13/site-packages/pqdm/__pycache__/threads.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 1305
+      },
+      {
+        "_path": "lib/python3.13/site-packages/pqdm/__pycache__/utils.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 1420
+      }
+    ]
+  },
+  "link": {
+    "source": "/Users/adi/miniconda3/pkgs/pqdm-0.2.0-pyhd8ed1ab_1",
+    "type": 1
+  }
+}

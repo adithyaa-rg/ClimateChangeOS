@@ -1,0 +1,1184 @@
+{
+  "name": "libgoogle-cloud",
+  "version": "3.12.0",
+  "build": "hc3e21d7_2",
+  "build_number": 2,
+  "channel": "https://conda.anaconda.org/conda-forge/osx-arm64",
+  "subdir": "osx-arm64",
+  "fn": "libgoogle-cloud-3.12.0-hc3e21d7_2.conda",
+  "md5": "69e3223887c809aa0a3d69e47c9976a4",
+  "url": "https://conda.anaconda.org/conda-forge/osx-arm64/libgoogle-cloud-3.12.0-hc3e21d7_2.conda",
+  "sha256": "f48786ef6b475ad0ac00848de91a36bc631c4761a281e3e3e7105054cd4f0da5",
+  "depends": [
+    "__osx >=12.0",
+    "libabseil * cxx17*",
+    "libabseil >=20260817.0,<20260818.0a0",
+    "libcurl >=8.23.0,<9.0a0",
+    "libcxx >=21",
+    "libgrpc >=1.85.0,<1.86.0a0",
+    "libopentelemetry-cpp >=1.30.0,<1.31.0a0",
+    "libprotobuf >=7.35.1,<7.35.2.0a0",
+    "openssl >=3.5.9,<4.0a0"
+  ],
+  "constrains": [
+    "libgoogle-cloud 3.12.0 *_2"
+  ],
+  "license": "Apache-2.0",
+  "timestamp": 1793390016000,
+  "size": 1823595,
+  "requested_spec": "None",
+  "package_tarball_full_path": "/Users/adi/miniconda3/pkgs/libgoogle-cloud-3.12.0-hc3e21d7_2.conda",
+  "extracted_package_dir": "/Users/adi/miniconda3/pkgs/libgoogle-cloud-3.12.0-hc3e21d7_2",
+  "files": [
+    "lib/libgoogle_cloud_cpp_api_annotations_protos.3.12.0.dylib",
+    "lib/libgoogle_cloud_cpp_api_annotations_protos.3.dylib",
+    "lib/libgoogle_cloud_cpp_api_auth_protos.3.12.0.dylib",
+    "lib/libgoogle_cloud_cpp_api_auth_protos.3.dylib",
+    "lib/libgoogle_cloud_cpp_api_backend_protos.3.12.0.dylib",
+    "lib/libgoogle_cloud_cpp_api_backend_protos.3.dylib",
+    "lib/libgoogle_cloud_cpp_api_billing_protos.3.12.0.dylib",
+    "lib/libgoogle_cloud_cpp_api_billing_protos.3.dylib",
+    "lib/libgoogle_cloud_cpp_api_client_protos.3.12.0.dylib",
+    "lib/libgoogle_cloud_cpp_api_client_protos.3.dylib",
+    "lib/libgoogle_cloud_cpp_api_config_change_protos.3.12.0.dylib",
+    "lib/libgoogle_cloud_cpp_api_config_change_protos.3.dylib",
+    "lib/libgoogle_cloud_cpp_api_consumer_protos.3.12.0.dylib",
+    "lib/libgoogle_cloud_cpp_api_consumer_protos.3.dylib",
+    "lib/libgoogle_cloud_cpp_api_context_protos.3.12.0.dylib",
+    "lib/libgoogle_cloud_cpp_api_context_protos.3.dylib",
+    "lib/libgoogle_cloud_cpp_api_control_protos.3.12.0.dylib",
+    "lib/libgoogle_cloud_cpp_api_control_protos.3.dylib",
+    "lib/libgoogle_cloud_cpp_api_distribution_protos.3.12.0.dylib",
+    "lib/libgoogle_cloud_cpp_api_distribution_protos.3.dylib",
+    "lib/libgoogle_cloud_cpp_api_documentation_protos.3.12.0.dylib",
+    "lib/libgoogle_cloud_cpp_api_documentation_protos.3.dylib",
+    "lib/libgoogle_cloud_cpp_api_endpoint_protos.3.12.0.dylib",
+    "lib/libgoogle_cloud_cpp_api_endpoint_protos.3.dylib",
+    "lib/libgoogle_cloud_cpp_api_error_reason_protos.3.12.0.dylib",
+    "lib/libgoogle_cloud_cpp_api_error_reason_protos.3.dylib",
+    "lib/libgoogle_cloud_cpp_api_field_behavior_protos.3.12.0.dylib",
+    "lib/libgoogle_cloud_cpp_api_field_behavior_protos.3.dylib",
+    "lib/libgoogle_cloud_cpp_api_field_info_protos.3.12.0.dylib",
+    "lib/libgoogle_cloud_cpp_api_field_info_protos.3.dylib",
+    "lib/libgoogle_cloud_cpp_api_http_protos.3.12.0.dylib",
+    "lib/libgoogle_cloud_cpp_api_http_protos.3.dylib",
+    "lib/libgoogle_cloud_cpp_api_httpbody_protos.3.12.0.dylib",
+    "lib/libgoogle_cloud_cpp_api_httpbody_protos.3.dylib",
+    "lib/libgoogle_cloud_cpp_api_label_protos.3.12.0.dylib",
+    "lib/libgoogle_cloud_cpp_api_label_protos.3.dylib",
+    "lib/libgoogle_cloud_cpp_api_launch_stage_protos.3.12.0.dylib",
+    "lib/libgoogle_cloud_cpp_api_launch_stage_protos.3.dylib",
+    "lib/libgoogle_cloud_cpp_api_log_protos.3.12.0.dylib",
+    "lib/libgoogle_cloud_cpp_api_log_protos.3.dylib",
+    "lib/libgoogle_cloud_cpp_api_logging_protos.3.12.0.dylib",
+    "lib/libgoogle_cloud_cpp_api_logging_protos.3.dylib",
+    "lib/libgoogle_cloud_cpp_api_metric_protos.3.12.0.dylib",
+    "lib/libgoogle_cloud_cpp_api_metric_protos.3.dylib",
+    "lib/libgoogle_cloud_cpp_api_monitored_resource_protos.3.12.0.dylib",
+    "lib/libgoogle_cloud_cpp_api_monitored_resource_protos.3.dylib",
+    "lib/libgoogle_cloud_cpp_api_monitoring_protos.3.12.0.dylib",
+    "lib/libgoogle_cloud_cpp_api_monitoring_protos.3.dylib",
+    "lib/libgoogle_cloud_cpp_api_policy_protos.3.12.0.dylib",
+    "lib/libgoogle_cloud_cpp_api_policy_protos.3.dylib",
+    "lib/libgoogle_cloud_cpp_api_quota_protos.3.12.0.dylib",
+    "lib/libgoogle_cloud_cpp_api_quota_protos.3.dylib",
+    "lib/libgoogle_cloud_cpp_api_resource_protos.3.12.0.dylib",
+    "lib/libgoogle_cloud_cpp_api_resource_protos.3.dylib",
+    "lib/libgoogle_cloud_cpp_api_routing_protos.3.12.0.dylib",
+    "lib/libgoogle_cloud_cpp_api_routing_protos.3.dylib",
+    "lib/libgoogle_cloud_cpp_api_service_protos.3.12.0.dylib",
+    "lib/libgoogle_cloud_cpp_api_service_protos.3.dylib",
+    "lib/libgoogle_cloud_cpp_api_source_info_protos.3.12.0.dylib",
+    "lib/libgoogle_cloud_cpp_api_source_info_protos.3.dylib",
+    "lib/libgoogle_cloud_cpp_api_system_parameter_protos.3.12.0.dylib",
+    "lib/libgoogle_cloud_cpp_api_system_parameter_protos.3.dylib",
+    "lib/libgoogle_cloud_cpp_api_usage_protos.3.12.0.dylib",
+    "lib/libgoogle_cloud_cpp_api_usage_protos.3.dylib",
+    "lib/libgoogle_cloud_cpp_api_visibility_protos.3.12.0.dylib",
+    "lib/libgoogle_cloud_cpp_api_visibility_protos.3.dylib",
+    "lib/libgoogle_cloud_cpp_cloud_common_common_protos.3.12.0.dylib",
+    "lib/libgoogle_cloud_cpp_cloud_common_common_protos.3.dylib",
+    "lib/libgoogle_cloud_cpp_cloud_extended_operations_protos.3.12.0.dylib",
+    "lib/libgoogle_cloud_cpp_cloud_extended_operations_protos.3.dylib",
+    "lib/libgoogle_cloud_cpp_cloud_location_locations_protos.3.12.0.dylib",
+    "lib/libgoogle_cloud_cpp_cloud_location_locations_protos.3.dylib",
+    "lib/libgoogle_cloud_cpp_cloud_orgpolicy_v1_orgpolicy_protos.3.12.0.dylib",
+    "lib/libgoogle_cloud_cpp_cloud_orgpolicy_v1_orgpolicy_protos.3.dylib",
+    "lib/libgoogle_cloud_cpp_common.3.12.0.dylib",
+    "lib/libgoogle_cloud_cpp_common.3.dylib",
+    "lib/libgoogle_cloud_cpp_grpc_utils.3.12.0.dylib",
+    "lib/libgoogle_cloud_cpp_grpc_utils.3.dylib",
+    "lib/libgoogle_cloud_cpp_iam_credentials_v1_common_protos.3.12.0.dylib",
+    "lib/libgoogle_cloud_cpp_iam_credentials_v1_common_protos.3.dylib",
+    "lib/libgoogle_cloud_cpp_iam_credentials_v1_iamcredentials_protos.3.12.0.dylib",
+    "lib/libgoogle_cloud_cpp_iam_credentials_v1_iamcredentials_protos.3.dylib",
+    "lib/libgoogle_cloud_cpp_iam_v1_iam_policy_protos.3.12.0.dylib",
+    "lib/libgoogle_cloud_cpp_iam_v1_iam_policy_protos.3.dylib",
+    "lib/libgoogle_cloud_cpp_iam_v1_options_protos.3.12.0.dylib",
+    "lib/libgoogle_cloud_cpp_iam_v1_options_protos.3.dylib",
+    "lib/libgoogle_cloud_cpp_iam_v1_policy_protos.3.12.0.dylib",
+    "lib/libgoogle_cloud_cpp_iam_v1_policy_protos.3.dylib",
+    "lib/libgoogle_cloud_cpp_iam_v1_resource_policy_member_protos.3.12.0.dylib",
+    "lib/libgoogle_cloud_cpp_iam_v1_resource_policy_member_protos.3.dylib",
+    "lib/libgoogle_cloud_cpp_longrunning_operations_protos.3.12.0.dylib",
+    "lib/libgoogle_cloud_cpp_longrunning_operations_protos.3.dylib",
+    "lib/libgoogle_cloud_cpp_monitoring.3.12.0.dylib",
+    "lib/libgoogle_cloud_cpp_monitoring.3.dylib",
+    "lib/libgoogle_cloud_cpp_monitoring_protos.3.12.0.dylib",
+    "lib/libgoogle_cloud_cpp_monitoring_protos.3.dylib",
+    "lib/libgoogle_cloud_cpp_opentelemetry.3.12.0.dylib",
+    "lib/libgoogle_cloud_cpp_opentelemetry.3.dylib",
+    "lib/libgoogle_cloud_cpp_rest_internal.3.12.0.dylib",
+    "lib/libgoogle_cloud_cpp_rest_internal.3.dylib",
+    "lib/libgoogle_cloud_cpp_rest_protobuf_internal.3.12.0.dylib",
+    "lib/libgoogle_cloud_cpp_rest_protobuf_internal.3.dylib",
+    "lib/libgoogle_cloud_cpp_rpc_code_protos.3.12.0.dylib",
+    "lib/libgoogle_cloud_cpp_rpc_code_protos.3.dylib",
+    "lib/libgoogle_cloud_cpp_rpc_context_attribute_context_protos.3.12.0.dylib",
+    "lib/libgoogle_cloud_cpp_rpc_context_attribute_context_protos.3.dylib",
+    "lib/libgoogle_cloud_cpp_rpc_error_details_protos.3.12.0.dylib",
+    "lib/libgoogle_cloud_cpp_rpc_error_details_protos.3.dylib",
+    "lib/libgoogle_cloud_cpp_rpc_status_protos.3.12.0.dylib",
+    "lib/libgoogle_cloud_cpp_rpc_status_protos.3.dylib",
+    "lib/libgoogle_cloud_cpp_trace.3.12.0.dylib",
+    "lib/libgoogle_cloud_cpp_trace.3.dylib",
+    "lib/libgoogle_cloud_cpp_trace_protos.3.12.0.dylib",
+    "lib/libgoogle_cloud_cpp_trace_protos.3.dylib",
+    "lib/libgoogle_cloud_cpp_type_calendar_period_protos.3.12.0.dylib",
+    "lib/libgoogle_cloud_cpp_type_calendar_period_protos.3.dylib",
+    "lib/libgoogle_cloud_cpp_type_color_protos.3.12.0.dylib",
+    "lib/libgoogle_cloud_cpp_type_color_protos.3.dylib",
+    "lib/libgoogle_cloud_cpp_type_date_protos.3.12.0.dylib",
+    "lib/libgoogle_cloud_cpp_type_date_protos.3.dylib",
+    "lib/libgoogle_cloud_cpp_type_datetime_protos.3.12.0.dylib",
+    "lib/libgoogle_cloud_cpp_type_datetime_protos.3.dylib",
+    "lib/libgoogle_cloud_cpp_type_dayofweek_protos.3.12.0.dylib",
+    "lib/libgoogle_cloud_cpp_type_dayofweek_protos.3.dylib",
+    "lib/libgoogle_cloud_cpp_type_decimal_protos.3.12.0.dylib",
+    "lib/libgoogle_cloud_cpp_type_decimal_protos.3.dylib",
+    "lib/libgoogle_cloud_cpp_type_expr_protos.3.12.0.dylib",
+    "lib/libgoogle_cloud_cpp_type_expr_protos.3.dylib",
+    "lib/libgoogle_cloud_cpp_type_fraction_protos.3.12.0.dylib",
+    "lib/libgoogle_cloud_cpp_type_fraction_protos.3.dylib",
+    "lib/libgoogle_cloud_cpp_type_interval_protos.3.12.0.dylib",
+    "lib/libgoogle_cloud_cpp_type_interval_protos.3.dylib",
+    "lib/libgoogle_cloud_cpp_type_latlng_protos.3.12.0.dylib",
+    "lib/libgoogle_cloud_cpp_type_latlng_protos.3.dylib",
+    "lib/libgoogle_cloud_cpp_type_localized_text_protos.3.12.0.dylib",
+    "lib/libgoogle_cloud_cpp_type_localized_text_protos.3.dylib",
+    "lib/libgoogle_cloud_cpp_type_money_protos.3.12.0.dylib",
+    "lib/libgoogle_cloud_cpp_type_money_protos.3.dylib",
+    "lib/libgoogle_cloud_cpp_type_month_protos.3.12.0.dylib",
+    "lib/libgoogle_cloud_cpp_type_month_protos.3.dylib",
+    "lib/libgoogle_cloud_cpp_type_phone_number_protos.3.12.0.dylib",
+    "lib/libgoogle_cloud_cpp_type_phone_number_protos.3.dylib",
+    "lib/libgoogle_cloud_cpp_type_postal_address_protos.3.12.0.dylib",
+    "lib/libgoogle_cloud_cpp_type_postal_address_protos.3.dylib",
+    "lib/libgoogle_cloud_cpp_type_quaternion_protos.3.12.0.dylib",
+    "lib/libgoogle_cloud_cpp_type_quaternion_protos.3.dylib",
+    "lib/libgoogle_cloud_cpp_type_timeofday_protos.3.12.0.dylib",
+    "lib/libgoogle_cloud_cpp_type_timeofday_protos.3.dylib",
+    "lib/libgoogle_cloud_cpp_universe_domain.3.12.0.dylib",
+    "lib/libgoogle_cloud_cpp_universe_domain.3.dylib"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "lib/libgoogle_cloud_cpp_api_annotations_protos.3.12.0.dylib",
+        "path_type": "hardlink",
+        "sha256": "55e72f73d4c640c801b41745b2e64fbf91b2de6434f2e10a35da0da1eb1da6d2",
+        "size_in_bytes": 52576,
+        "sha256_in_prefix": "55e72f73d4c640c801b41745b2e64fbf91b2de6434f2e10a35da0da1eb1da6d2"
+      },
+      {
+        "_path": "lib/libgoogle_cloud_cpp_api_annotations_protos.3.dylib",
+        "path_type": "softlink",
+        "sha256": "55e72f73d4c640c801b41745b2e64fbf91b2de6434f2e10a35da0da1eb1da6d2",
+        "size_in_bytes": 52576
+      },
+      {
+        "_path": "lib/libgoogle_cloud_cpp_api_auth_protos.3.12.0.dylib",
+        "path_type": "hardlink",
+        "sha256": "d2a05a2133179e10dc67c90604e9903b019f7feef920a2aa4ccfb188d83d50d1",
+        "size_in_bytes": 89280,
+        "sha256_in_prefix": "d2a05a2133179e10dc67c90604e9903b019f7feef920a2aa4ccfb188d83d50d1"
+      },
+      {
+        "_path": "lib/libgoogle_cloud_cpp_api_auth_protos.3.dylib",
+        "path_type": "softlink",
+        "sha256": "d2a05a2133179e10dc67c90604e9903b019f7feef920a2aa4ccfb188d83d50d1",
+        "size_in_bytes": 89280
+      },
+      {
+        "_path": "lib/libgoogle_cloud_cpp_api_backend_protos.3.12.0.dylib",
+        "path_type": "hardlink",
+        "sha256": "f3f56a6b497bd801b7e9491018ac8edb682521a5a1e0088eb94b7fe7d4709839",
+        "size_in_bytes": 91920,
+        "sha256_in_prefix": "f3f56a6b497bd801b7e9491018ac8edb682521a5a1e0088eb94b7fe7d4709839"
+      },
+      {
+        "_path": "lib/libgoogle_cloud_cpp_api_backend_protos.3.dylib",
+        "path_type": "softlink",
+        "sha256": "f3f56a6b497bd801b7e9491018ac8edb682521a5a1e0088eb94b7fe7d4709839",
+        "size_in_bytes": 91920
+      },
+      {
+        "_path": "lib/libgoogle_cloud_cpp_api_billing_protos.3.12.0.dylib",
+        "path_type": "hardlink",
+        "sha256": "7ae3d73e1b78a342cc088564519eab498cb6bcca4bff89518d1a37829ae7ffd6",
+        "size_in_bytes": 63264,
+        "sha256_in_prefix": "7ae3d73e1b78a342cc088564519eab498cb6bcca4bff89518d1a37829ae7ffd6"
+      },
+      {
+        "_path": "lib/libgoogle_cloud_cpp_api_billing_protos.3.dylib",
+        "path_type": "softlink",
+        "sha256": "7ae3d73e1b78a342cc088564519eab498cb6bcca4bff89518d1a37829ae7ffd6",
+        "size_in_bytes": 63264
+      },
+      {
+        "_path": "lib/libgoogle_cloud_cpp_api_client_protos.3.12.0.dylib",
+        "path_type": "hardlink",
+        "sha256": "73555cd98376cb1cf3247b7e7e7ba8e9e84b9d9ad0d7ff6c911d361c09ecc1f6",
+        "size_in_bytes": 211040,
+        "sha256_in_prefix": "73555cd98376cb1cf3247b7e7e7ba8e9e84b9d9ad0d7ff6c911d361c09ecc1f6"
+      },
+      {
+        "_path": "lib/libgoogle_cloud_cpp_api_client_protos.3.dylib",
+        "path_type": "softlink",
+        "sha256": "73555cd98376cb1cf3247b7e7e7ba8e9e84b9d9ad0d7ff6c911d361c09ecc1f6",
+        "size_in_bytes": 211040
+      },
+      {
+        "_path": "lib/libgoogle_cloud_cpp_api_config_change_protos.3.12.0.dylib",
+        "path_type": "hardlink",
+        "sha256": "c528071083820356ab5546f298a15b227614fec98f58c5c1a7cf2f1975d877dc",
+        "size_in_bytes": 62688,
+        "sha256_in_prefix": "c528071083820356ab5546f298a15b227614fec98f58c5c1a7cf2f1975d877dc"
+      },
+      {
+        "_path": "lib/libgoogle_cloud_cpp_api_config_change_protos.3.dylib",
+        "path_type": "softlink",
+        "sha256": "c528071083820356ab5546f298a15b227614fec98f58c5c1a7cf2f1975d877dc",
+        "size_in_bytes": 62688
+      },
+      {
+        "_path": "lib/libgoogle_cloud_cpp_api_consumer_protos.3.12.0.dylib",
+        "path_type": "hardlink",
+        "sha256": "48a36f28e7536e3c728c74cac61aaacff405d3181490e6ff3ae00411ac5a27b5",
+        "size_in_bytes": 62784,
+        "sha256_in_prefix": "48a36f28e7536e3c728c74cac61aaacff405d3181490e6ff3ae00411ac5a27b5"
+      },
+      {
+        "_path": "lib/libgoogle_cloud_cpp_api_consumer_protos.3.dylib",
+        "path_type": "softlink",
+        "sha256": "48a36f28e7536e3c728c74cac61aaacff405d3181490e6ff3ae00411ac5a27b5",
+        "size_in_bytes": 62784
+      },
+      {
+        "_path": "lib/libgoogle_cloud_cpp_api_context_protos.3.12.0.dylib",
+        "path_type": "hardlink",
+        "sha256": "8056cb32827d2be06a5ab3038d7b6e28ad281e2a1852fc06cbfebee96c87e78a",
+        "size_in_bytes": 63152,
+        "sha256_in_prefix": "8056cb32827d2be06a5ab3038d7b6e28ad281e2a1852fc06cbfebee96c87e78a"
+      },
+      {
+        "_path": "lib/libgoogle_cloud_cpp_api_context_protos.3.dylib",
+        "path_type": "softlink",
+        "sha256": "8056cb32827d2be06a5ab3038d7b6e28ad281e2a1852fc06cbfebee96c87e78a",
+        "size_in_bytes": 63152
+      },
+      {
+        "_path": "lib/libgoogle_cloud_cpp_api_control_protos.3.12.0.dylib",
+        "path_type": "hardlink",
+        "sha256": "98831162b11374d04a947c454378aaf3f3450439515ead8417ed9382c149e6c2",
+        "size_in_bytes": 60128,
+        "sha256_in_prefix": "98831162b11374d04a947c454378aaf3f3450439515ead8417ed9382c149e6c2"
+      },
+      {
+        "_path": "lib/libgoogle_cloud_cpp_api_control_protos.3.dylib",
+        "path_type": "softlink",
+        "sha256": "98831162b11374d04a947c454378aaf3f3450439515ead8417ed9382c149e6c2",
+        "size_in_bytes": 60128
+      },
+      {
+        "_path": "lib/libgoogle_cloud_cpp_api_distribution_protos.3.12.0.dylib",
+        "path_type": "hardlink",
+        "sha256": "4897c8c816876d7452114fb92762b11525d736cb3451457ea04d27bfd2c423f4",
+        "size_in_bytes": 97024,
+        "sha256_in_prefix": "4897c8c816876d7452114fb92762b11525d736cb3451457ea04d27bfd2c423f4"
+      },
+      {
+        "_path": "lib/libgoogle_cloud_cpp_api_distribution_protos.3.dylib",
+        "path_type": "softlink",
+        "sha256": "4897c8c816876d7452114fb92762b11525d736cb3451457ea04d27bfd2c423f4",
+        "size_in_bytes": 97024
+      },
+      {
+        "_path": "lib/libgoogle_cloud_cpp_api_documentation_protos.3.12.0.dylib",
+        "path_type": "hardlink",
+        "sha256": "7ae371bb643341b4ceb313b5331a297f0ad32a7923b9e8fc9f64544f9b1e5e8a",
+        "size_in_bytes": 81136,
+        "sha256_in_prefix": "7ae371bb643341b4ceb313b5331a297f0ad32a7923b9e8fc9f64544f9b1e5e8a"
+      },
+      {
+        "_path": "lib/libgoogle_cloud_cpp_api_documentation_protos.3.dylib",
+        "path_type": "softlink",
+        "sha256": "7ae371bb643341b4ceb313b5331a297f0ad32a7923b9e8fc9f64544f9b1e5e8a",
+        "size_in_bytes": 81136
+      },
+      {
+        "_path": "lib/libgoogle_cloud_cpp_api_endpoint_protos.3.12.0.dylib",
+        "path_type": "hardlink",
+        "sha256": "ab2e14a627acde960e6e6eee08d53bfbd616b34bf851e7190652d2bcfa11be78",
+        "size_in_bytes": 60032,
+        "sha256_in_prefix": "ab2e14a627acde960e6e6eee08d53bfbd616b34bf851e7190652d2bcfa11be78"
+      },
+      {
+        "_path": "lib/libgoogle_cloud_cpp_api_endpoint_protos.3.dylib",
+        "path_type": "softlink",
+        "sha256": "ab2e14a627acde960e6e6eee08d53bfbd616b34bf851e7190652d2bcfa11be78",
+        "size_in_bytes": 60032
+      },
+      {
+        "_path": "lib/libgoogle_cloud_cpp_api_error_reason_protos.3.12.0.dylib",
+        "path_type": "hardlink",
+        "sha256": "be31b4e550005b585a21ff1cb9d401d917f3a8ff6d5975355109f5028d4b4ce6",
+        "size_in_bytes": 52128,
+        "sha256_in_prefix": "be31b4e550005b585a21ff1cb9d401d917f3a8ff6d5975355109f5028d4b4ce6"
+      },
+      {
+        "_path": "lib/libgoogle_cloud_cpp_api_error_reason_protos.3.dylib",
+        "path_type": "softlink",
+        "sha256": "be31b4e550005b585a21ff1cb9d401d917f3a8ff6d5975355109f5028d4b4ce6",
+        "size_in_bytes": 52128
+      },
+      {
+        "_path": "lib/libgoogle_cloud_cpp_api_field_behavior_protos.3.12.0.dylib",
+        "path_type": "hardlink",
+        "sha256": "4ea02767c8fb06a978552ae28646b9264a4980e50a1e6a63a85fb725d92dc78a",
+        "size_in_bytes": 52784,
+        "sha256_in_prefix": "4ea02767c8fb06a978552ae28646b9264a4980e50a1e6a63a85fb725d92dc78a"
+      },
+      {
+        "_path": "lib/libgoogle_cloud_cpp_api_field_behavior_protos.3.dylib",
+        "path_type": "softlink",
+        "sha256": "4ea02767c8fb06a978552ae28646b9264a4980e50a1e6a63a85fb725d92dc78a",
+        "size_in_bytes": 52784
+      },
+      {
+        "_path": "lib/libgoogle_cloud_cpp_api_field_info_protos.3.12.0.dylib",
+        "path_type": "hardlink",
+        "sha256": "aadbdb388f2c43276764c43e4e4d02f7066ad14790404c1d3ee87cb4e4948171",
+        "size_in_bytes": 63136,
+        "sha256_in_prefix": "aadbdb388f2c43276764c43e4e4d02f7066ad14790404c1d3ee87cb4e4948171"
+      },
+      {
+        "_path": "lib/libgoogle_cloud_cpp_api_field_info_protos.3.dylib",
+        "path_type": "softlink",
+        "sha256": "aadbdb388f2c43276764c43e4e4d02f7066ad14790404c1d3ee87cb4e4948171",
+        "size_in_bytes": 63136
+      },
+      {
+        "_path": "lib/libgoogle_cloud_cpp_api_http_protos.3.12.0.dylib",
+        "path_type": "hardlink",
+        "sha256": "93e3e88bb5c73b8f18b3cb2b1c9518a8a793b6dac6a81ed88f99c733c333344d",
+        "size_in_bytes": 81328,
+        "sha256_in_prefix": "93e3e88bb5c73b8f18b3cb2b1c9518a8a793b6dac6a81ed88f99c733c333344d"
+      },
+      {
+        "_path": "lib/libgoogle_cloud_cpp_api_http_protos.3.dylib",
+        "path_type": "softlink",
+        "sha256": "93e3e88bb5c73b8f18b3cb2b1c9518a8a793b6dac6a81ed88f99c733c333344d",
+        "size_in_bytes": 81328
+      },
+      {
+        "_path": "lib/libgoogle_cloud_cpp_api_httpbody_protos.3.12.0.dylib",
+        "path_type": "hardlink",
+        "sha256": "03644055facb9a12662f494b1e404891c0ed281981d1dcb1c1518e7dceaf017f",
+        "size_in_bytes": 60640,
+        "sha256_in_prefix": "03644055facb9a12662f494b1e404891c0ed281981d1dcb1c1518e7dceaf017f"
+      },
+      {
+        "_path": "lib/libgoogle_cloud_cpp_api_httpbody_protos.3.dylib",
+        "path_type": "softlink",
+        "sha256": "03644055facb9a12662f494b1e404891c0ed281981d1dcb1c1518e7dceaf017f",
+        "size_in_bytes": 60640
+      },
+      {
+        "_path": "lib/libgoogle_cloud_cpp_api_label_protos.3.12.0.dylib",
+        "path_type": "hardlink",
+        "sha256": "9c7941b8605b76513a3bff509644e8f427a04e32565cbac2287463f4ee80dd3b",
+        "size_in_bytes": 59296,
+        "sha256_in_prefix": "9c7941b8605b76513a3bff509644e8f427a04e32565cbac2287463f4ee80dd3b"
+      },
+      {
+        "_path": "lib/libgoogle_cloud_cpp_api_label_protos.3.dylib",
+        "path_type": "softlink",
+        "sha256": "9c7941b8605b76513a3bff509644e8f427a04e32565cbac2287463f4ee80dd3b",
+        "size_in_bytes": 59296
+      },
+      {
+        "_path": "lib/libgoogle_cloud_cpp_api_launch_stage_protos.3.12.0.dylib",
+        "path_type": "hardlink",
+        "sha256": "9c57889980421aa281085dd71162ff32be55bc91e2cc8a8e45adbe61e40b2230",
+        "size_in_bytes": 52128,
+        "sha256_in_prefix": "9c57889980421aa281085dd71162ff32be55bc91e2cc8a8e45adbe61e40b2230"
+      },
+      {
+        "_path": "lib/libgoogle_cloud_cpp_api_launch_stage_protos.3.dylib",
+        "path_type": "softlink",
+        "sha256": "9c57889980421aa281085dd71162ff32be55bc91e2cc8a8e45adbe61e40b2230",
+        "size_in_bytes": 52128
+      },
+      {
+        "_path": "lib/libgoogle_cloud_cpp_api_log_protos.3.12.0.dylib",
+        "path_type": "hardlink",
+        "sha256": "9d67917127e99f7a14588187d79454f2ac79a52134a6031f59578854617d025b",
+        "size_in_bytes": 60224,
+        "sha256_in_prefix": "9d67917127e99f7a14588187d79454f2ac79a52134a6031f59578854617d025b"
+      },
+      {
+        "_path": "lib/libgoogle_cloud_cpp_api_log_protos.3.dylib",
+        "path_type": "softlink",
+        "sha256": "9d67917127e99f7a14588187d79454f2ac79a52134a6031f59578854617d025b",
+        "size_in_bytes": 60224
+      },
+      {
+        "_path": "lib/libgoogle_cloud_cpp_api_logging_protos.3.12.0.dylib",
+        "path_type": "hardlink",
+        "sha256": "b89c640b38ac2a948a637c0549002809c3c78d2563af9dad375760815ccdaa3b",
+        "size_in_bytes": 63728,
+        "sha256_in_prefix": "b89c640b38ac2a948a637c0549002809c3c78d2563af9dad375760815ccdaa3b"
+      },
+      {
+        "_path": "lib/libgoogle_cloud_cpp_api_logging_protos.3.dylib",
+        "path_type": "softlink",
+        "sha256": "b89c640b38ac2a948a637c0549002809c3c78d2563af9dad375760815ccdaa3b",
+        "size_in_bytes": 63728
+      },
+      {
+        "_path": "lib/libgoogle_cloud_cpp_api_metric_protos.3.12.0.dylib",
+        "path_type": "hardlink",
+        "sha256": "b3b9da9897f9a2c6987ee054a6e83845bd680f836126f43969f00fb1f2770371",
+        "size_in_bytes": 115840,
+        "sha256_in_prefix": "b3b9da9897f9a2c6987ee054a6e83845bd680f836126f43969f00fb1f2770371"
+      },
+      {
+        "_path": "lib/libgoogle_cloud_cpp_api_metric_protos.3.dylib",
+        "path_type": "softlink",
+        "sha256": "b3b9da9897f9a2c6987ee054a6e83845bd680f836126f43969f00fb1f2770371",
+        "size_in_bytes": 115840
+      },
+      {
+        "_path": "lib/libgoogle_cloud_cpp_api_monitored_resource_protos.3.12.0.dylib",
+        "path_type": "hardlink",
+        "sha256": "d305b850f2c455bd40db9dad3e848e691939774d19cbdf439d41983fd9fd3155",
+        "size_in_bytes": 114272,
+        "sha256_in_prefix": "d305b850f2c455bd40db9dad3e848e691939774d19cbdf439d41983fd9fd3155"
+      },
+      {
+        "_path": "lib/libgoogle_cloud_cpp_api_monitored_resource_protos.3.dylib",
+        "path_type": "softlink",
+        "sha256": "d305b850f2c455bd40db9dad3e848e691939774d19cbdf439d41983fd9fd3155",
+        "size_in_bytes": 114272
+      },
+      {
+        "_path": "lib/libgoogle_cloud_cpp_api_monitoring_protos.3.12.0.dylib",
+        "path_type": "hardlink",
+        "sha256": "81672a431024c8a9341027e9143cb2cbd1fe9e698520db7c33d0dd98763e0588",
+        "size_in_bytes": 63744,
+        "sha256_in_prefix": "81672a431024c8a9341027e9143cb2cbd1fe9e698520db7c33d0dd98763e0588"
+      },
+      {
+        "_path": "lib/libgoogle_cloud_cpp_api_monitoring_protos.3.dylib",
+        "path_type": "softlink",
+        "sha256": "81672a431024c8a9341027e9143cb2cbd1fe9e698520db7c33d0dd98763e0588",
+        "size_in_bytes": 63744
+      },
+      {
+        "_path": "lib/libgoogle_cloud_cpp_api_policy_protos.3.12.0.dylib",
+        "path_type": "hardlink",
+        "sha256": "87bc17b4eea5f4d592ead5199cfd8ebb216963123b246c7f7cf9a602899bf4b4",
+        "size_in_bytes": 62880,
+        "sha256_in_prefix": "87bc17b4eea5f4d592ead5199cfd8ebb216963123b246c7f7cf9a602899bf4b4"
+      },
+      {
+        "_path": "lib/libgoogle_cloud_cpp_api_policy_protos.3.dylib",
+        "path_type": "softlink",
+        "sha256": "87bc17b4eea5f4d592ead5199cfd8ebb216963123b246c7f7cf9a602899bf4b4",
+        "size_in_bytes": 62880
+      },
+      {
+        "_path": "lib/libgoogle_cloud_cpp_api_quota_protos.3.12.0.dylib",
+        "path_type": "hardlink",
+        "sha256": "de476d05d1c97e348438b17e1956b8348f68c30dc99e6345208282b2e74c6fe2",
+        "size_in_bytes": 94464,
+        "sha256_in_prefix": "de476d05d1c97e348438b17e1956b8348f68c30dc99e6345208282b2e74c6fe2"
+      },
+      {
+        "_path": "lib/libgoogle_cloud_cpp_api_quota_protos.3.dylib",
+        "path_type": "softlink",
+        "sha256": "de476d05d1c97e348438b17e1956b8348f68c30dc99e6345208282b2e74c6fe2",
+        "size_in_bytes": 94464
+      },
+      {
+        "_path": "lib/libgoogle_cloud_cpp_api_resource_protos.3.12.0.dylib",
+        "path_type": "hardlink",
+        "sha256": "7c29bf78626bf4d5b1b8999d16255ff263a8e082788bb67db746805e65cccadd",
+        "size_in_bytes": 82256,
+        "sha256_in_prefix": "7c29bf78626bf4d5b1b8999d16255ff263a8e082788bb67db746805e65cccadd"
+      },
+      {
+        "_path": "lib/libgoogle_cloud_cpp_api_resource_protos.3.dylib",
+        "path_type": "softlink",
+        "sha256": "7c29bf78626bf4d5b1b8999d16255ff263a8e082788bb67db746805e65cccadd",
+        "size_in_bytes": 82256
+      },
+      {
+        "_path": "lib/libgoogle_cloud_cpp_api_routing_protos.3.12.0.dylib",
+        "path_type": "hardlink",
+        "sha256": "4a7afa9148599d57dafc31dda9ce29fb7d5bd969d18083ae4f7e2c8fe4d21662",
+        "size_in_bytes": 62352,
+        "sha256_in_prefix": "4a7afa9148599d57dafc31dda9ce29fb7d5bd969d18083ae4f7e2c8fe4d21662"
+      },
+      {
+        "_path": "lib/libgoogle_cloud_cpp_api_routing_protos.3.dylib",
+        "path_type": "softlink",
+        "sha256": "4a7afa9148599d57dafc31dda9ce29fb7d5bd969d18083ae4f7e2c8fe4d21662",
+        "size_in_bytes": 62352
+      },
+      {
+        "_path": "lib/libgoogle_cloud_cpp_api_service_protos.3.12.0.dylib",
+        "path_type": "hardlink",
+        "sha256": "31e76aad48809c491425081f1b2aeb99d27be682a64997cdb7d3ff1fa040dfd5",
+        "size_in_bytes": 114992,
+        "sha256_in_prefix": "31e76aad48809c491425081f1b2aeb99d27be682a64997cdb7d3ff1fa040dfd5"
+      },
+      {
+        "_path": "lib/libgoogle_cloud_cpp_api_service_protos.3.dylib",
+        "path_type": "softlink",
+        "sha256": "31e76aad48809c491425081f1b2aeb99d27be682a64997cdb7d3ff1fa040dfd5",
+        "size_in_bytes": 114992
+      },
+      {
+        "_path": "lib/libgoogle_cloud_cpp_api_source_info_protos.3.12.0.dylib",
+        "path_type": "hardlink",
+        "sha256": "575ac5f52510ccf6fafa2c5c76e541a5941cb691ef30fa126eb7efa50aa5a648",
+        "size_in_bytes": 58128,
+        "sha256_in_prefix": "575ac5f52510ccf6fafa2c5c76e541a5941cb691ef30fa126eb7efa50aa5a648"
+      },
+      {
+        "_path": "lib/libgoogle_cloud_cpp_api_source_info_protos.3.dylib",
+        "path_type": "softlink",
+        "sha256": "575ac5f52510ccf6fafa2c5c76e541a5941cb691ef30fa126eb7efa50aa5a648",
+        "size_in_bytes": 58128
+      },
+      {
+        "_path": "lib/libgoogle_cloud_cpp_api_system_parameter_protos.3.12.0.dylib",
+        "path_type": "hardlink",
+        "sha256": "aa89ac8fe4ba6f0641ddde65916cc0a25c7735f596cbcfc1054c367756396572",
+        "size_in_bytes": 64768,
+        "sha256_in_prefix": "aa89ac8fe4ba6f0641ddde65916cc0a25c7735f596cbcfc1054c367756396572"
+      },
+      {
+        "_path": "lib/libgoogle_cloud_cpp_api_system_parameter_protos.3.dylib",
+        "path_type": "softlink",
+        "sha256": "aa89ac8fe4ba6f0641ddde65916cc0a25c7735f596cbcfc1054c367756396572",
+        "size_in_bytes": 64768
+      },
+      {
+        "_path": "lib/libgoogle_cloud_cpp_api_usage_protos.3.12.0.dylib",
+        "path_type": "hardlink",
+        "sha256": "7b2b1f2b0076741b3932713c0b0660f1aaf5ec5c47f9ed72b7846c1ce9980974",
+        "size_in_bytes": 63472,
+        "sha256_in_prefix": "7b2b1f2b0076741b3932713c0b0660f1aaf5ec5c47f9ed72b7846c1ce9980974"
+      },
+      {
+        "_path": "lib/libgoogle_cloud_cpp_api_usage_protos.3.dylib",
+        "path_type": "softlink",
+        "sha256": "7b2b1f2b0076741b3932713c0b0660f1aaf5ec5c47f9ed72b7846c1ce9980974",
+        "size_in_bytes": 63472
+      },
+      {
+        "_path": "lib/libgoogle_cloud_cpp_api_visibility_protos.3.12.0.dylib",
+        "path_type": "hardlink",
+        "sha256": "ca50e5920d69b8612d69c20d689a26b1f00bb1966b9ee469f05d308e972e075a",
+        "size_in_bytes": 63296,
+        "sha256_in_prefix": "ca50e5920d69b8612d69c20d689a26b1f00bb1966b9ee469f05d308e972e075a"
+      },
+      {
+        "_path": "lib/libgoogle_cloud_cpp_api_visibility_protos.3.dylib",
+        "path_type": "softlink",
+        "sha256": "ca50e5920d69b8612d69c20d689a26b1f00bb1966b9ee469f05d308e972e075a",
+        "size_in_bytes": 63296
+      },
+      {
+        "_path": "lib/libgoogle_cloud_cpp_cloud_common_common_protos.3.12.0.dylib",
+        "path_type": "hardlink",
+        "sha256": "7fb9f698cd6f650ed31c4ef4a3a7528e448659632310ce3aa2f74d1eeae6b46d",
+        "size_in_bytes": 61456,
+        "sha256_in_prefix": "7fb9f698cd6f650ed31c4ef4a3a7528e448659632310ce3aa2f74d1eeae6b46d"
+      },
+      {
+        "_path": "lib/libgoogle_cloud_cpp_cloud_common_common_protos.3.dylib",
+        "path_type": "softlink",
+        "sha256": "7fb9f698cd6f650ed31c4ef4a3a7528e448659632310ce3aa2f74d1eeae6b46d",
+        "size_in_bytes": 61456
+      },
+      {
+        "_path": "lib/libgoogle_cloud_cpp_cloud_extended_operations_protos.3.12.0.dylib",
+        "path_type": "hardlink",
+        "sha256": "360e2fd0c56dac43c462798a311ed7aa453eac2af7c1e260b474960ed4e1e31e",
+        "size_in_bytes": 53920,
+        "sha256_in_prefix": "360e2fd0c56dac43c462798a311ed7aa453eac2af7c1e260b474960ed4e1e31e"
+      },
+      {
+        "_path": "lib/libgoogle_cloud_cpp_cloud_extended_operations_protos.3.dylib",
+        "path_type": "softlink",
+        "sha256": "360e2fd0c56dac43c462798a311ed7aa453eac2af7c1e260b474960ed4e1e31e",
+        "size_in_bytes": 53920
+      },
+      {
+        "_path": "lib/libgoogle_cloud_cpp_cloud_location_locations_protos.3.12.0.dylib",
+        "prefix_placeholder": "/Users/runner/miniforge3/conda-bld/google-cloud-cpp-core_1793388976856/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placeho",
+        "file_mode": "binary",
+        "path_type": "hardlink",
+        "sha256": "b1fcc2032b6d252c5032bd76896e60192c1377ee689a1eb747d2293a96137658",
+        "size_in_bytes": 278224,
+        "sha256_in_prefix": "78ef00b166b824c4feb57c3f083cfe5dbbea4800a995013184ce09799a14cce0"
+      },
+      {
+        "_path": "lib/libgoogle_cloud_cpp_cloud_location_locations_protos.3.dylib",
+        "path_type": "softlink",
+        "sha256": "b1fcc2032b6d252c5032bd76896e60192c1377ee689a1eb747d2293a96137658",
+        "size_in_bytes": 278224
+      },
+      {
+        "_path": "lib/libgoogle_cloud_cpp_cloud_orgpolicy_v1_orgpolicy_protos.3.12.0.dylib",
+        "path_type": "hardlink",
+        "sha256": "c6d8e90a8031b8493b4540a10b4a1cbff680c2c5bd68053e985dfd80d773e806",
+        "size_in_bytes": 89680,
+        "sha256_in_prefix": "c6d8e90a8031b8493b4540a10b4a1cbff680c2c5bd68053e985dfd80d773e806"
+      },
+      {
+        "_path": "lib/libgoogle_cloud_cpp_cloud_orgpolicy_v1_orgpolicy_protos.3.dylib",
+        "path_type": "softlink",
+        "sha256": "c6d8e90a8031b8493b4540a10b4a1cbff680c2c5bd68053e985dfd80d773e806",
+        "size_in_bytes": 89680
+      },
+      {
+        "_path": "lib/libgoogle_cloud_cpp_common.3.12.0.dylib",
+        "prefix_placeholder": "/Users/runner/miniforge3/conda-bld/google-cloud-cpp-core_1793388976856/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placeho",
+        "file_mode": "binary",
+        "path_type": "hardlink",
+        "sha256": "6aa8d0c440d9aa9ed8d06ba7886500281900562d5e8045720b637e8066ded3f0",
+        "size_in_bytes": 564576,
+        "sha256_in_prefix": "c290745eabb91973cf4af5625a1e95a6fd18a059af4c6d25361afff746cdb33a"
+      },
+      {
+        "_path": "lib/libgoogle_cloud_cpp_common.3.dylib",
+        "path_type": "softlink",
+        "sha256": "6aa8d0c440d9aa9ed8d06ba7886500281900562d5e8045720b637e8066ded3f0",
+        "size_in_bytes": 564576
+      },
+      {
+        "_path": "lib/libgoogle_cloud_cpp_grpc_utils.3.12.0.dylib",
+        "prefix_placeholder": "/Users/runner/miniforge3/conda-bld/google-cloud-cpp-core_1793388976856/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placeho",
+        "file_mode": "binary",
+        "path_type": "hardlink",
+        "sha256": "1d4b0655963de633fb60f2aaac0a6b866ceb1d9c9ab7bcaf9c2a4819e70a7c67",
+        "size_in_bytes": 953520,
+        "sha256_in_prefix": "a19a752275d62ca1d1e93d8644ca2ef0fdbebce4f316eca82f9781204cdea056"
+      },
+      {
+        "_path": "lib/libgoogle_cloud_cpp_grpc_utils.3.dylib",
+        "path_type": "softlink",
+        "sha256": "1d4b0655963de633fb60f2aaac0a6b866ceb1d9c9ab7bcaf9c2a4819e70a7c67",
+        "size_in_bytes": 953520
+      },
+      {
+        "_path": "lib/libgoogle_cloud_cpp_iam_credentials_v1_common_protos.3.12.0.dylib",
+        "path_type": "hardlink",
+        "sha256": "c51e381a4271d6eed474f23f4f75ad7dd54d0a4d94e7748e27f11754224c95e5",
+        "size_in_bytes": 116320,
+        "sha256_in_prefix": "c51e381a4271d6eed474f23f4f75ad7dd54d0a4d94e7748e27f11754224c95e5"
+      },
+      {
+        "_path": "lib/libgoogle_cloud_cpp_iam_credentials_v1_common_protos.3.dylib",
+        "path_type": "softlink",
+        "sha256": "c51e381a4271d6eed474f23f4f75ad7dd54d0a4d94e7748e27f11754224c95e5",
+        "size_in_bytes": 116320
+      },
+      {
+        "_path": "lib/libgoogle_cloud_cpp_iam_credentials_v1_iamcredentials_protos.3.12.0.dylib",
+        "prefix_placeholder": "/Users/runner/miniforge3/conda-bld/google-cloud-cpp-core_1793388976856/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placeho",
+        "file_mode": "binary",
+        "path_type": "hardlink",
+        "sha256": "37fd371febe03ceb008b7c40eac81949bf3491a68ab29654c1a68b0e355be8d2",
+        "size_in_bytes": 255456,
+        "sha256_in_prefix": "90c89ab5f9183320cb799cfd07435005fe60257c2c9d22c8bb3400940bd87c30"
+      },
+      {
+        "_path": "lib/libgoogle_cloud_cpp_iam_credentials_v1_iamcredentials_protos.3.dylib",
+        "path_type": "softlink",
+        "sha256": "37fd371febe03ceb008b7c40eac81949bf3491a68ab29654c1a68b0e355be8d2",
+        "size_in_bytes": 255456
+      },
+      {
+        "_path": "lib/libgoogle_cloud_cpp_iam_v1_iam_policy_protos.3.12.0.dylib",
+        "prefix_placeholder": "/Users/runner/miniforge3/conda-bld/google-cloud-cpp-core_1793388976856/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placeho",
+        "file_mode": "binary",
+        "path_type": "hardlink",
+        "sha256": "71e332049c2173e57d5f2bfe9b625a4420e776209963e02e253790a1bfc511fa",
+        "size_in_bytes": 259200,
+        "sha256_in_prefix": "5396f9d13711c84197544dd75b198357f8c8a922a6bdba6aa352c28981a8a548"
+      },
+      {
+        "_path": "lib/libgoogle_cloud_cpp_iam_v1_iam_policy_protos.3.dylib",
+        "path_type": "softlink",
+        "sha256": "71e332049c2173e57d5f2bfe9b625a4420e776209963e02e253790a1bfc511fa",
+        "size_in_bytes": 259200
+      },
+      {
+        "_path": "lib/libgoogle_cloud_cpp_iam_v1_options_protos.3.12.0.dylib",
+        "path_type": "hardlink",
+        "sha256": "63f32e1247f6f38595dee13e04a81a45cb7c450bf90c1e4236db6bb56e039633",
+        "size_in_bytes": 56864,
+        "sha256_in_prefix": "63f32e1247f6f38595dee13e04a81a45cb7c450bf90c1e4236db6bb56e039633"
+      },
+      {
+        "_path": "lib/libgoogle_cloud_cpp_iam_v1_options_protos.3.dylib",
+        "path_type": "softlink",
+        "sha256": "63f32e1247f6f38595dee13e04a81a45cb7c450bf90c1e4236db6bb56e039633",
+        "size_in_bytes": 56864
+      },
+      {
+        "_path": "lib/libgoogle_cloud_cpp_iam_v1_policy_protos.3.12.0.dylib",
+        "path_type": "hardlink",
+        "sha256": "6fae307e9060b3a2063e50a3eaf13b8faf32031cd1f87e0eadbe997ca2f55dda",
+        "size_in_bytes": 95136,
+        "sha256_in_prefix": "6fae307e9060b3a2063e50a3eaf13b8faf32031cd1f87e0eadbe997ca2f55dda"
+      },
+      {
+        "_path": "lib/libgoogle_cloud_cpp_iam_v1_policy_protos.3.dylib",
+        "path_type": "softlink",
+        "sha256": "6fae307e9060b3a2063e50a3eaf13b8faf32031cd1f87e0eadbe997ca2f55dda",
+        "size_in_bytes": 95136
+      },
+      {
+        "_path": "lib/libgoogle_cloud_cpp_iam_v1_resource_policy_member_protos.3.12.0.dylib",
+        "path_type": "hardlink",
+        "sha256": "f2327a4f0839e59b44547cf1eb86f1f795bd8d7dc1ee8d35a22dabebb7b43e79",
+        "size_in_bytes": 58656,
+        "sha256_in_prefix": "f2327a4f0839e59b44547cf1eb86f1f795bd8d7dc1ee8d35a22dabebb7b43e79"
+      },
+      {
+        "_path": "lib/libgoogle_cloud_cpp_iam_v1_resource_policy_member_protos.3.dylib",
+        "path_type": "softlink",
+        "sha256": "f2327a4f0839e59b44547cf1eb86f1f795bd8d7dc1ee8d35a22dabebb7b43e79",
+        "size_in_bytes": 58656
+      },
+      {
+        "_path": "lib/libgoogle_cloud_cpp_longrunning_operations_protos.3.12.0.dylib",
+        "prefix_placeholder": "/Users/runner/miniforge3/conda-bld/google-cloud-cpp-core_1793388976856/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placeho",
+        "file_mode": "binary",
+        "path_type": "hardlink",
+        "sha256": "7fc11f8fd72c80ca9d3bbc1c29caf353b2921c157330cac8c2136cd5c0ba9ca6",
+        "size_in_bytes": 303808,
+        "sha256_in_prefix": "b78d21f745e455a8aa81d7ae921cfc94f20d951b63a761987a19ee2dc2c6dcaa"
+      },
+      {
+        "_path": "lib/libgoogle_cloud_cpp_longrunning_operations_protos.3.dylib",
+        "path_type": "softlink",
+        "sha256": "7fc11f8fd72c80ca9d3bbc1c29caf353b2921c157330cac8c2136cd5c0ba9ca6",
+        "size_in_bytes": 303808
+      },
+      {
+        "_path": "lib/libgoogle_cloud_cpp_monitoring.3.12.0.dylib",
+        "path_type": "hardlink",
+        "sha256": "84d652b2d9c1f7505007e8dffa04169df754aeadaf39bab248ca4ec4df958f0c",
+        "size_in_bytes": 3840224,
+        "sha256_in_prefix": "84d652b2d9c1f7505007e8dffa04169df754aeadaf39bab248ca4ec4df958f0c"
+      },
+      {
+        "_path": "lib/libgoogle_cloud_cpp_monitoring.3.dylib",
+        "path_type": "softlink",
+        "sha256": "84d652b2d9c1f7505007e8dffa04169df754aeadaf39bab248ca4ec4df958f0c",
+        "size_in_bytes": 3840224
+      },
+      {
+        "_path": "lib/libgoogle_cloud_cpp_monitoring_protos.3.12.0.dylib",
+        "prefix_placeholder": "/Users/runner/miniforge3/conda-bld/google-cloud-cpp-core_1793388976856/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placeho",
+        "file_mode": "binary",
+        "path_type": "hardlink",
+        "sha256": "acd46d915f123825787f505d75c574eefbc8eb7a773d5773bb033bc831ba2976",
+        "size_in_bytes": 2458912,
+        "sha256_in_prefix": "3f0a5ee9f79c90508a972eaedf98fc8d4e38175655a7c9e58e039fe45978ea8c"
+      },
+      {
+        "_path": "lib/libgoogle_cloud_cpp_monitoring_protos.3.dylib",
+        "path_type": "softlink",
+        "sha256": "acd46d915f123825787f505d75c574eefbc8eb7a773d5773bb033bc831ba2976",
+        "size_in_bytes": 2458912
+      },
+      {
+        "_path": "lib/libgoogle_cloud_cpp_opentelemetry.3.12.0.dylib",
+        "path_type": "hardlink",
+        "sha256": "4926a0a5fd2a61cc8de4285f69ab420001f8de21f6470e6fa6530cdaaee22ba1",
+        "size_in_bytes": 536256,
+        "sha256_in_prefix": "4926a0a5fd2a61cc8de4285f69ab420001f8de21f6470e6fa6530cdaaee22ba1"
+      },
+      {
+        "_path": "lib/libgoogle_cloud_cpp_opentelemetry.3.dylib",
+        "path_type": "softlink",
+        "sha256": "4926a0a5fd2a61cc8de4285f69ab420001f8de21f6470e6fa6530cdaaee22ba1",
+        "size_in_bytes": 536256
+      },
+      {
+        "_path": "lib/libgoogle_cloud_cpp_rest_internal.3.12.0.dylib",
+        "path_type": "hardlink",
+        "sha256": "00a15c7bf92da441e804d4112458a322a6d5af28cea88e8c936179408be2e04b",
+        "size_in_bytes": 1597472,
+        "sha256_in_prefix": "00a15c7bf92da441e804d4112458a322a6d5af28cea88e8c936179408be2e04b"
+      },
+      {
+        "_path": "lib/libgoogle_cloud_cpp_rest_internal.3.dylib",
+        "path_type": "softlink",
+        "sha256": "00a15c7bf92da441e804d4112458a322a6d5af28cea88e8c936179408be2e04b",
+        "size_in_bytes": 1597472
+      },
+      {
+        "_path": "lib/libgoogle_cloud_cpp_rest_protobuf_internal.3.12.0.dylib",
+        "path_type": "hardlink",
+        "sha256": "dde807b5780151b274108d2c711895f0c59ab0f5ed8716c641d680ef31588954",
+        "size_in_bytes": 332032,
+        "sha256_in_prefix": "dde807b5780151b274108d2c711895f0c59ab0f5ed8716c641d680ef31588954"
+      },
+      {
+        "_path": "lib/libgoogle_cloud_cpp_rest_protobuf_internal.3.dylib",
+        "path_type": "softlink",
+        "sha256": "dde807b5780151b274108d2c711895f0c59ab0f5ed8716c641d680ef31588954",
+        "size_in_bytes": 332032
+      },
+      {
+        "_path": "lib/libgoogle_cloud_cpp_rpc_code_protos.3.12.0.dylib",
+        "path_type": "hardlink",
+        "sha256": "c3d46a77eb7e85482c6cbffdbea4ae5332bb2884a4f8ca5e19b3f93c805118ba",
+        "size_in_bytes": 52032,
+        "sha256_in_prefix": "c3d46a77eb7e85482c6cbffdbea4ae5332bb2884a4f8ca5e19b3f93c805118ba"
+      },
+      {
+        "_path": "lib/libgoogle_cloud_cpp_rpc_code_protos.3.dylib",
+        "path_type": "softlink",
+        "sha256": "c3d46a77eb7e85482c6cbffdbea4ae5332bb2884a4f8ca5e19b3f93c805118ba",
+        "size_in_bytes": 52032
+      },
+      {
+        "_path": "lib/libgoogle_cloud_cpp_rpc_context_attribute_context_protos.3.12.0.dylib",
+        "path_type": "hardlink",
+        "sha256": "b1d07091404f1b8b616cf325be1b053510fdfcd8293bfc76eb48f3cf63a7719d",
+        "size_in_bytes": 152928,
+        "sha256_in_prefix": "b1d07091404f1b8b616cf325be1b053510fdfcd8293bfc76eb48f3cf63a7719d"
+      },
+      {
+        "_path": "lib/libgoogle_cloud_cpp_rpc_context_attribute_context_protos.3.dylib",
+        "path_type": "softlink",
+        "sha256": "b1d07091404f1b8b616cf325be1b053510fdfcd8293bfc76eb48f3cf63a7719d",
+        "size_in_bytes": 152928
+      },
+      {
+        "_path": "lib/libgoogle_cloud_cpp_rpc_error_details_protos.3.12.0.dylib",
+        "path_type": "hardlink",
+        "sha256": "10449d065714771de84b727d7c5b97bc37340b375c5097aa6730780c4a16d363",
+        "size_in_bytes": 155216,
+        "sha256_in_prefix": "10449d065714771de84b727d7c5b97bc37340b375c5097aa6730780c4a16d363"
+      },
+      {
+        "_path": "lib/libgoogle_cloud_cpp_rpc_error_details_protos.3.dylib",
+        "path_type": "softlink",
+        "sha256": "10449d065714771de84b727d7c5b97bc37340b375c5097aa6730780c4a16d363",
+        "size_in_bytes": 155216
+      },
+      {
+        "_path": "lib/libgoogle_cloud_cpp_rpc_status_protos.3.12.0.dylib",
+        "path_type": "hardlink",
+        "sha256": "ad792914576667fb8d79658f2d4fe273a269d037460559700c9291e5068e1079",
+        "size_in_bytes": 60864,
+        "sha256_in_prefix": "ad792914576667fb8d79658f2d4fe273a269d037460559700c9291e5068e1079"
+      },
+      {
+        "_path": "lib/libgoogle_cloud_cpp_rpc_status_protos.3.dylib",
+        "path_type": "softlink",
+        "sha256": "ad792914576667fb8d79658f2d4fe273a269d037460559700c9291e5068e1079",
+        "size_in_bytes": 60864
+      },
+      {
+        "_path": "lib/libgoogle_cloud_cpp_trace.3.12.0.dylib",
+        "path_type": "hardlink",
+        "sha256": "9a0496d7482d22f56044da46cb9a61e6cce21b95c6a4089b29dabac08e7d1e1f",
+        "size_in_bytes": 400304,
+        "sha256_in_prefix": "9a0496d7482d22f56044da46cb9a61e6cce21b95c6a4089b29dabac08e7d1e1f"
+      },
+      {
+        "_path": "lib/libgoogle_cloud_cpp_trace.3.dylib",
+        "path_type": "softlink",
+        "sha256": "9a0496d7482d22f56044da46cb9a61e6cce21b95c6a4089b29dabac08e7d1e1f",
+        "size_in_bytes": 400304
+      },
+      {
+        "_path": "lib/libgoogle_cloud_cpp_trace_protos.3.12.0.dylib",
+        "prefix_placeholder": "/Users/runner/miniforge3/conda-bld/google-cloud-cpp-core_1793388976856/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placeho",
+        "file_mode": "binary",
+        "path_type": "hardlink",
+        "sha256": "bd02bac619fb4b57aaf5a2822ccb018d6f248d5035129e9fcf456206eefeed03",
+        "size_in_bytes": 451424,
+        "sha256_in_prefix": "24a643790acd56bb947e2092ec26a58a289e20469948c2e85978060c8e270986"
+      },
+      {
+        "_path": "lib/libgoogle_cloud_cpp_trace_protos.3.dylib",
+        "path_type": "softlink",
+        "sha256": "bd02bac619fb4b57aaf5a2822ccb018d6f248d5035129e9fcf456206eefeed03",
+        "size_in_bytes": 451424
+      },
+      {
+        "_path": "lib/libgoogle_cloud_cpp_type_calendar_period_protos.3.12.0.dylib",
+        "path_type": "hardlink",
+        "sha256": "ae93a5e438a7a1c8053f9e46b38f302deca51d0fae74bab0fac6a72b9a7f430d",
+        "size_in_bytes": 52176,
+        "sha256_in_prefix": "ae93a5e438a7a1c8053f9e46b38f302deca51d0fae74bab0fac6a72b9a7f430d"
+      },
+      {
+        "_path": "lib/libgoogle_cloud_cpp_type_calendar_period_protos.3.dylib",
+        "path_type": "softlink",
+        "sha256": "ae93a5e438a7a1c8053f9e46b38f302deca51d0fae74bab0fac6a72b9a7f430d",
+        "size_in_bytes": 52176
+      },
+      {
+        "_path": "lib/libgoogle_cloud_cpp_type_color_protos.3.12.0.dylib",
+        "path_type": "hardlink",
+        "sha256": "2ab503f927f64d9e424eb336a4875063a18848b9ae65c180008e1ba29ae297d9",
+        "size_in_bytes": 58144,
+        "sha256_in_prefix": "2ab503f927f64d9e424eb336a4875063a18848b9ae65c180008e1ba29ae297d9"
+      },
+      {
+        "_path": "lib/libgoogle_cloud_cpp_type_color_protos.3.dylib",
+        "path_type": "softlink",
+        "sha256": "2ab503f927f64d9e424eb336a4875063a18848b9ae65c180008e1ba29ae297d9",
+        "size_in_bytes": 58144
+      },
+      {
+        "_path": "lib/libgoogle_cloud_cpp_type_date_protos.3.12.0.dylib",
+        "path_type": "hardlink",
+        "sha256": "22789e4d9cd85c3ac8146e44c7811ffb03b8d755cfdc61da6132132debd9b08a",
+        "size_in_bytes": 56976,
+        "sha256_in_prefix": "22789e4d9cd85c3ac8146e44c7811ffb03b8d755cfdc61da6132132debd9b08a"
+      },
+      {
+        "_path": "lib/libgoogle_cloud_cpp_type_date_protos.3.dylib",
+        "path_type": "softlink",
+        "sha256": "22789e4d9cd85c3ac8146e44c7811ffb03b8d755cfdc61da6132132debd9b08a",
+        "size_in_bytes": 56976
+      },
+      {
+        "_path": "lib/libgoogle_cloud_cpp_type_datetime_protos.3.12.0.dylib",
+        "path_type": "hardlink",
+        "sha256": "809a613b1af1502c942350afaa3b269ca0c72531ab7ca3bf4aa752cb961b2cf5",
+        "size_in_bytes": 63744,
+        "sha256_in_prefix": "809a613b1af1502c942350afaa3b269ca0c72531ab7ca3bf4aa752cb961b2cf5"
+      },
+      {
+        "_path": "lib/libgoogle_cloud_cpp_type_datetime_protos.3.dylib",
+        "path_type": "softlink",
+        "sha256": "809a613b1af1502c942350afaa3b269ca0c72531ab7ca3bf4aa752cb961b2cf5",
+        "size_in_bytes": 63744
+      },
+      {
+        "_path": "lib/libgoogle_cloud_cpp_type_dayofweek_protos.3.12.0.dylib",
+        "path_type": "hardlink",
+        "sha256": "df0aa2a7cdbc8a450794e4054b08912ac80091935b5724bab572e85fc77f5bbf",
+        "size_in_bytes": 52096,
+        "sha256_in_prefix": "df0aa2a7cdbc8a450794e4054b08912ac80091935b5724bab572e85fc77f5bbf"
+      },
+      {
+        "_path": "lib/libgoogle_cloud_cpp_type_dayofweek_protos.3.dylib",
+        "path_type": "softlink",
+        "sha256": "df0aa2a7cdbc8a450794e4054b08912ac80091935b5724bab572e85fc77f5bbf",
+        "size_in_bytes": 52096
+      },
+      {
+        "_path": "lib/libgoogle_cloud_cpp_type_decimal_protos.3.12.0.dylib",
+        "path_type": "hardlink",
+        "sha256": "e842b76c8d6286a439cb610d3926e1d8eeed2e4941af7bc28867a4989aa0ffa3",
+        "size_in_bytes": 57808,
+        "sha256_in_prefix": "e842b76c8d6286a439cb610d3926e1d8eeed2e4941af7bc28867a4989aa0ffa3"
+      },
+      {
+        "_path": "lib/libgoogle_cloud_cpp_type_decimal_protos.3.dylib",
+        "path_type": "softlink",
+        "sha256": "e842b76c8d6286a439cb610d3926e1d8eeed2e4941af7bc28867a4989aa0ffa3",
+        "size_in_bytes": 57808
+      },
+      {
+        "_path": "lib/libgoogle_cloud_cpp_type_expr_protos.3.12.0.dylib",
+        "path_type": "hardlink",
+        "sha256": "3de1aac614586afad3a870af5a1b9529314828d261cb20c5c7825e13d7017411",
+        "size_in_bytes": 57712,
+        "sha256_in_prefix": "3de1aac614586afad3a870af5a1b9529314828d261cb20c5c7825e13d7017411"
+      },
+      {
+        "_path": "lib/libgoogle_cloud_cpp_type_expr_protos.3.dylib",
+        "path_type": "softlink",
+        "sha256": "3de1aac614586afad3a870af5a1b9529314828d261cb20c5c7825e13d7017411",
+        "size_in_bytes": 57712
+      },
+      {
+        "_path": "lib/libgoogle_cloud_cpp_type_fraction_protos.3.12.0.dylib",
+        "path_type": "hardlink",
+        "sha256": "acb1faa9bee794c2d68de9ee2ebd21c86b9ac0bacedddb123b42224f5a438560",
+        "size_in_bytes": 56688,
+        "sha256_in_prefix": "acb1faa9bee794c2d68de9ee2ebd21c86b9ac0bacedddb123b42224f5a438560"
+      },
+      {
+        "_path": "lib/libgoogle_cloud_cpp_type_fraction_protos.3.dylib",
+        "path_type": "softlink",
+        "sha256": "acb1faa9bee794c2d68de9ee2ebd21c86b9ac0bacedddb123b42224f5a438560",
+        "size_in_bytes": 56688
+      },
+      {
+        "_path": "lib/libgoogle_cloud_cpp_type_interval_protos.3.12.0.dylib",
+        "path_type": "hardlink",
+        "sha256": "9e3a241050cf925749c57d004ccfdd521e1c37d295532d58223ccf17a8de0cfb",
+        "size_in_bytes": 57856,
+        "sha256_in_prefix": "9e3a241050cf925749c57d004ccfdd521e1c37d295532d58223ccf17a8de0cfb"
+      },
+      {
+        "_path": "lib/libgoogle_cloud_cpp_type_interval_protos.3.dylib",
+        "path_type": "softlink",
+        "sha256": "9e3a241050cf925749c57d004ccfdd521e1c37d295532d58223ccf17a8de0cfb",
+        "size_in_bytes": 57856
+      },
+      {
+        "_path": "lib/libgoogle_cloud_cpp_type_latlng_protos.3.12.0.dylib",
+        "path_type": "hardlink",
+        "sha256": "fc91c1ceb090eddd2effa29993305c345a59256dd6148bd596b3f1522029e037",
+        "size_in_bytes": 56352,
+        "sha256_in_prefix": "fc91c1ceb090eddd2effa29993305c345a59256dd6148bd596b3f1522029e037"
+      },
+      {
+        "_path": "lib/libgoogle_cloud_cpp_type_latlng_protos.3.dylib",
+        "path_type": "softlink",
+        "sha256": "fc91c1ceb090eddd2effa29993305c345a59256dd6148bd596b3f1522029e037",
+        "size_in_bytes": 56352
+      },
+      {
+        "_path": "lib/libgoogle_cloud_cpp_type_localized_text_protos.3.12.0.dylib",
+        "path_type": "hardlink",
+        "sha256": "a04c0477b5cb61c3e1f867c681954739b8328f7a20c4f7b6945f2df0d3926cf1",
+        "size_in_bytes": 58064,
+        "sha256_in_prefix": "a04c0477b5cb61c3e1f867c681954739b8328f7a20c4f7b6945f2df0d3926cf1"
+      },
+      {
+        "_path": "lib/libgoogle_cloud_cpp_type_localized_text_protos.3.dylib",
+        "path_type": "softlink",
+        "sha256": "a04c0477b5cb61c3e1f867c681954739b8328f7a20c4f7b6945f2df0d3926cf1",
+        "size_in_bytes": 58064
+      },
+      {
+        "_path": "lib/libgoogle_cloud_cpp_type_money_protos.3.12.0.dylib",
+        "path_type": "hardlink",
+        "sha256": "dfffabec3cf718d2097f40ae22d675b166852bf3061cfbbcc84a0ccff00e7e9a",
+        "size_in_bytes": 59072,
+        "sha256_in_prefix": "dfffabec3cf718d2097f40ae22d675b166852bf3061cfbbcc84a0ccff00e7e9a"
+      },
+      {
+        "_path": "lib/libgoogle_cloud_cpp_type_money_protos.3.dylib",
+        "path_type": "softlink",
+        "sha256": "dfffabec3cf718d2097f40ae22d675b166852bf3061cfbbcc84a0ccff00e7e9a",
+        "size_in_bytes": 59072
+      },
+      {
+        "_path": "lib/libgoogle_cloud_cpp_type_month_protos.3.12.0.dylib",
+        "path_type": "hardlink",
+        "sha256": "4390cced4f165026311bbe518d40160f7f77c2f5629d5310d014e151d42a8403",
+        "size_in_bytes": 52064,
+        "sha256_in_prefix": "4390cced4f165026311bbe518d40160f7f77c2f5629d5310d014e151d42a8403"
+      },
+      {
+        "_path": "lib/libgoogle_cloud_cpp_type_month_protos.3.dylib",
+        "path_type": "softlink",
+        "sha256": "4390cced4f165026311bbe518d40160f7f77c2f5629d5310d014e151d42a8403",
+        "size_in_bytes": 52064
+      },
+      {
+        "_path": "lib/libgoogle_cloud_cpp_type_phone_number_protos.3.12.0.dylib",
+        "path_type": "hardlink",
+        "sha256": "2e00999129d651728a512bcc0aee81eb8bb7c629c74f7dded99191963336b40c",
+        "size_in_bytes": 61408,
+        "sha256_in_prefix": "2e00999129d651728a512bcc0aee81eb8bb7c629c74f7dded99191963336b40c"
+      },
+      {
+        "_path": "lib/libgoogle_cloud_cpp_type_phone_number_protos.3.dylib",
+        "path_type": "softlink",
+        "sha256": "2e00999129d651728a512bcc0aee81eb8bb7c629c74f7dded99191963336b40c",
+        "size_in_bytes": 61408
+      },
+      {
+        "_path": "lib/libgoogle_cloud_cpp_type_postal_address_protos.3.12.0.dylib",
+        "path_type": "hardlink",
+        "sha256": "551d4be7a66c23cb89a72e1fc25bc6574313c8db3e77f2cd4b1e349d7b7343db",
+        "size_in_bytes": 60528,
+        "sha256_in_prefix": "551d4be7a66c23cb89a72e1fc25bc6574313c8db3e77f2cd4b1e349d7b7343db"
+      },
+      {
+        "_path": "lib/libgoogle_cloud_cpp_type_postal_address_protos.3.dylib",
+        "path_type": "softlink",
+        "sha256": "551d4be7a66c23cb89a72e1fc25bc6574313c8db3e77f2cd4b1e349d7b7343db",
+        "size_in_bytes": 60528
+      },
+      {
+        "_path": "lib/libgoogle_cloud_cpp_type_quaternion_protos.3.12.0.dylib",
+        "path_type": "hardlink",
+        "sha256": "dea993316cbc461abe4c286dcad863233e968202979cbf0507c342cac08d2179",
+        "size_in_bytes": 56592,
+        "sha256_in_prefix": "dea993316cbc461abe4c286dcad863233e968202979cbf0507c342cac08d2179"
+      },
+      {
+        "_path": "lib/libgoogle_cloud_cpp_type_quaternion_protos.3.dylib",
+        "path_type": "softlink",
+        "sha256": "dea993316cbc461abe4c286dcad863233e968202979cbf0507c342cac08d2179",
+        "size_in_bytes": 56592
+      },
+      {
+        "_path": "lib/libgoogle_cloud_cpp_type_timeofday_protos.3.12.0.dylib",
+        "path_type": "hardlink",
+        "sha256": "3d772e1f54a159289232a86c16ae8d93a21a7c7f641f98c12ba36e7ce5c0d326",
+        "size_in_bytes": 56992,
+        "sha256_in_prefix": "3d772e1f54a159289232a86c16ae8d93a21a7c7f641f98c12ba36e7ce5c0d326"
+      },
+      {
+        "_path": "lib/libgoogle_cloud_cpp_type_timeofday_protos.3.dylib",
+        "path_type": "softlink",
+        "sha256": "3d772e1f54a159289232a86c16ae8d93a21a7c7f641f98c12ba36e7ce5c0d326",
+        "size_in_bytes": 56992
+      },
+      {
+        "_path": "lib/libgoogle_cloud_cpp_universe_domain.3.12.0.dylib",
+        "path_type": "hardlink",
+        "sha256": "1a0e4fc3e71ed1f3aae6c871ad6697ffe6d82f5e78ee34a337920c87f219cf26",
+        "size_in_bytes": 59792,
+        "sha256_in_prefix": "1a0e4fc3e71ed1f3aae6c871ad6697ffe6d82f5e78ee34a337920c87f219cf26"
+      },
+      {
+        "_path": "lib/libgoogle_cloud_cpp_universe_domain.3.dylib",
+        "path_type": "softlink",
+        "sha256": "1a0e4fc3e71ed1f3aae6c871ad6697ffe6d82f5e78ee34a337920c87f219cf26",
+        "size_in_bytes": 59792
+      }
+    ]
+  },
+  "link": {
+    "source": "/Users/adi/miniconda3/pkgs/libgoogle-cloud-3.12.0-hc3e21d7_2",
+    "type": 1
+  }
+}

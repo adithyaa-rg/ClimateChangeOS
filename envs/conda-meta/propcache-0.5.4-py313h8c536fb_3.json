@@ -1,0 +1,195 @@
+{
+  "name": "propcache",
+  "version": "0.5.4",
+  "build": "py313h8c536fb_3",
+  "build_number": 3,
+  "channel": "https://conda.anaconda.org/conda-forge/noarch",
+  "subdir": "osx-arm64",
+  "fn": "propcache-0.5.4-py313h8c536fb_3.conda",
+  "md5": "f26c7725692e30870c02f797acc545ca",
+  "url": "https://conda.anaconda.org/conda-forge/osx-arm64/propcache-0.5.4-py313h8c536fb_3.conda",
+  "sha256": "788a33a8ccc65ed34286b3638b906604f9f2cbdb53782459c6db7f5fe2861b9f",
+  "depends": [
+    "__osx >=11.0",
+    "python_abi 3.13.* *_cp313",
+    "python >=3.13,<3.14.0a0"
+  ],
+  "constrains": [],
+  "license": "Apache-2.0",
+  "timestamp": 1793703445000,
+  "size": 55344,
+  "requested_spec": "None",
+  "package_tarball_full_path": "/Users/adi/miniconda3/pkgs/propcache-0.5.4-py313h8c536fb_3.conda",
+  "extracted_package_dir": "/Users/adi/miniconda3/pkgs/propcache-0.5.4-py313h8c536fb_3",
+  "files": [
+    "lib/python3.13/site-packages/propcache-0.5.4.dist-info/INSTALLER",
+    "lib/python3.13/site-packages/propcache-0.5.4.dist-info/METADATA",
+    "lib/python3.13/site-packages/propcache-0.5.4.dist-info/RECORD",
+    "lib/python3.13/site-packages/propcache-0.5.4.dist-info/REQUESTED",
+    "lib/python3.13/site-packages/propcache-0.5.4.dist-info/WHEEL",
+    "lib/python3.13/site-packages/propcache-0.5.4.dist-info/direct_url.json",
+    "lib/python3.13/site-packages/propcache-0.5.4.dist-info/licenses/LICENSE",
+    "lib/python3.13/site-packages/propcache-0.5.4.dist-info/licenses/NOTICE",
+    "lib/python3.13/site-packages/propcache-0.5.4.dist-info/top_level.txt",
+    "lib/python3.13/site-packages/propcache/__init__.py",
+    "lib/python3.13/site-packages/propcache/__pycache__/__init__.cpython-313.pyc",
+    "lib/python3.13/site-packages/propcache/__pycache__/_helpers.cpython-313.pyc",
+    "lib/python3.13/site-packages/propcache/__pycache__/_helpers_py.cpython-313.pyc",
+    "lib/python3.13/site-packages/propcache/__pycache__/api.cpython-313.pyc",
+    "lib/python3.13/site-packages/propcache/_helpers.py",
+    "lib/python3.13/site-packages/propcache/_helpers_c.cpython-313-darwin.so",
+    "lib/python3.13/site-packages/propcache/_helpers_c.pyx",
+    "lib/python3.13/site-packages/propcache/_helpers_py.py",
+    "lib/python3.13/site-packages/propcache/api.py",
+    "lib/python3.13/site-packages/propcache/py.typed"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "lib/python3.13/site-packages/propcache-0.5.4.dist-info/INSTALLER",
+        "path_type": "hardlink",
+        "sha256": "d0edee15f91b406f3f99726e44eb990be6e34fd0345b52b910c568e0eef6a2a8",
+        "size_in_bytes": 5,
+        "sha256_in_prefix": "d0edee15f91b406f3f99726e44eb990be6e34fd0345b52b910c568e0eef6a2a8"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/propcache-0.5.4.dist-info/METADATA",
+        "path_type": "hardlink",
+        "sha256": "6ed3bac0ad43050ceaf8bd09878ba3d673c94c4da0d4498f903f86c36cc6fb57",
+        "size_in_bytes": 25227,
+        "sha256_in_prefix": "6ed3bac0ad43050ceaf8bd09878ba3d673c94c4da0d4498f903f86c36cc6fb57"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/propcache-0.5.4.dist-info/RECORD",
+        "path_type": "hardlink",
+        "sha256": "0e9c2b70c93643976e3ecd2e7518e02e67aa32474bd0136a60d9d052b2bba62c",
+        "size_in_bytes": 1556,
+        "sha256_in_prefix": "0e9c2b70c93643976e3ecd2e7518e02e67aa32474bd0136a60d9d052b2bba62c"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/propcache-0.5.4.dist-info/REQUESTED",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/propcache-0.5.4.dist-info/WHEEL",
+        "path_type": "hardlink",
+        "sha256": "8f08733d862afde94eae59464bfbbeb309ce1bca0e5cac989702d1da32d5d951",
+        "size_in_bytes": 109,
+        "sha256_in_prefix": "8f08733d862afde94eae59464bfbbeb309ce1bca0e5cac989702d1da32d5d951"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/propcache-0.5.4.dist-info/direct_url.json",
+        "path_type": "hardlink",
+        "sha256": "fd95cbbe4532e4655e5175876e2c7618846d494fb59b7fe94b47c7bf67d906ad",
+        "size_in_bytes": 97,
+        "sha256_in_prefix": "fd95cbbe4532e4655e5175876e2c7618846d494fb59b7fe94b47c7bf67d906ad"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/propcache-0.5.4.dist-info/licenses/LICENSE",
+        "path_type": "hardlink",
+        "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+        "size_in_bytes": 11358,
+        "sha256_in_prefix": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/propcache-0.5.4.dist-info/licenses/NOTICE",
+        "path_type": "hardlink",
+        "sha256": "56d6ac6c8105c0a51304c21db060e361af9a8ea0af9a75c239c28b5d13693838",
+        "size_in_bytes": 609,
+        "sha256_in_prefix": "56d6ac6c8105c0a51304c21db060e361af9a8ea0af9a75c239c28b5d13693838"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/propcache-0.5.4.dist-info/top_level.txt",
+        "path_type": "hardlink",
+        "sha256": "a5517f19ba920084cf3225f6ee47d4dd03fdfae7e146f9000e6b9d0f159d177c",
+        "size_in_bytes": 10,
+        "sha256_in_prefix": "a5517f19ba920084cf3225f6ee47d4dd03fdfae7e146f9000e6b9d0f159d177c"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/propcache/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "c7fc9c8f9cfa822b3622c1f1c796641373dbe39b63da68f9f62e3486f15f198e",
+        "size_in_bytes": 965,
+        "sha256_in_prefix": "c7fc9c8f9cfa822b3622c1f1c796641373dbe39b63da68f9f62e3486f15f198e"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/propcache/__pycache__/__init__.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "c93bcd2a3b4ac898c5bdc2830dc6c287d5122ea619b858133bc231dabebcd3c7",
+        "size_in_bytes": 1259,
+        "sha256_in_prefix": "c93bcd2a3b4ac898c5bdc2830dc6c287d5122ea619b858133bc231dabebcd3c7"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/propcache/__pycache__/_helpers.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "5f84eb7961f493fa3db02afff8889eebf23790ca2ca0e1d384dbc36fe8f441a5",
+        "size_in_bytes": 1012,
+        "sha256_in_prefix": "5f84eb7961f493fa3db02afff8889eebf23790ca2ca0e1d384dbc36fe8f441a5"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/propcache/__pycache__/_helpers_py.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "a099ef70a11593e5cace7e3eca6cfb1556b693b069d47a3a273afab66846c872",
+        "size_in_bytes": 3120,
+        "sha256_in_prefix": "a099ef70a11593e5cace7e3eca6cfb1556b693b069d47a3a273afab66846c872"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/propcache/__pycache__/api.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "4417ae82ab20a0c00c41367c4ed4afacc9363ea514b3c7aaadc4ba6e28aff82c",
+        "size_in_bytes": 306,
+        "sha256_in_prefix": "4417ae82ab20a0c00c41367c4ed4afacc9363ea514b3c7aaadc4ba6e28aff82c"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/propcache/_helpers.py",
+        "path_type": "hardlink",
+        "sha256": "ebc4909ba9044cdf0c9edf4e976e8b25880782607498acb5b69f76f3cf333789",
+        "size_in_bytes": 1553,
+        "sha256_in_prefix": "ebc4909ba9044cdf0c9edf4e976e8b25880782607498acb5b69f76f3cf333789"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/propcache/_helpers_c.cpython-313-darwin.so",
+        "path_type": "hardlink",
+        "sha256": "1f2cd6c4c12672b8860eb9b43ea877da36d252f62d7fc9d0a804fdcf353d7387",
+        "size_in_bytes": 119872,
+        "sha256_in_prefix": "1f2cd6c4c12672b8860eb9b43ea877da36d252f62d7fc9d0a804fdcf353d7387"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/propcache/_helpers_c.pyx",
+        "path_type": "hardlink",
+        "sha256": "7f76385add56f95c527456d013f6394f04db06328ce963b4d7c09d07ddb8d864",
+        "size_in_bytes": 3725,
+        "sha256_in_prefix": "7f76385add56f95c527456d013f6394f04db06328ce963b4d7c09d07ddb8d864"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/propcache/_helpers_py.py",
+        "path_type": "hardlink",
+        "sha256": "1b6f699775c9f13d0baa5790c5831387d4b0237fd4746eebf4a19c4306e2d297",
+        "size_in_bytes": 1910,
+        "sha256_in_prefix": "1b6f699775c9f13d0baa5790c5831387d4b0237fd4746eebf4a19c4306e2d297"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/propcache/api.py",
+        "path_type": "hardlink",
+        "sha256": "c2f801fb2a64908e6e7fbd9555897634519cfd39f35100360b10bb75394be5a9",
+        "size_in_bytes": 179,
+        "sha256_in_prefix": "c2f801fb2a64908e6e7fbd9555897634519cfd39f35100360b10bb75394be5a9"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/propcache/py.typed",
+        "path_type": "hardlink",
+        "sha256": "6b2e4e30ee3be4f95c67f15bba7f666875bb63a3014e4d145cbe33b47c7722e8",
+        "size_in_bytes": 14,
+        "sha256_in_prefix": "6b2e4e30ee3be4f95c67f15bba7f666875bb63a3014e4d145cbe33b47c7722e8"
+      }
+    ]
+  },
+  "link": {
+    "source": "/Users/adi/miniconda3/pkgs/propcache-0.5.4-py313h8c536fb_3",
+    "type": 1
+  }
+}

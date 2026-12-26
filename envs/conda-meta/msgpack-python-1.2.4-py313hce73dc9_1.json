@@ -1,0 +1,172 @@
+{
+  "name": "msgpack-python",
+  "version": "1.2.4",
+  "build": "py313hce73dc9_1",
+  "build_number": 1,
+  "channel": "https://conda.anaconda.org/conda-forge/osx-arm64",
+  "subdir": "osx-arm64",
+  "fn": "msgpack-python-1.2.4-py313hce73dc9_1.conda",
+  "md5": "eab71cf951895d078b2fbf3a64f16224",
+  "url": "https://conda.anaconda.org/conda-forge/osx-arm64/msgpack-python-1.2.4-py313hce73dc9_1.conda",
+  "sha256": "d7688178313f1cb37641fd15ef6761261604c1e660f3f173a509d78aa3fcf4d8",
+  "depends": [
+    "python",
+    "libcxx >=21",
+    "__osx >=11.0",
+    "python_abi 3.13.* *_cp313"
+  ],
+  "constrains": [],
+  "license": "Apache-2.0",
+  "timestamp": 1794903061000,
+  "size": 106918,
+  "requested_spec": "None",
+  "package_tarball_full_path": "/Users/adi/miniconda3/pkgs/msgpack-python-1.2.4-py313hce73dc9_1.conda",
+  "extracted_package_dir": "/Users/adi/miniconda3/pkgs/msgpack-python-1.2.4-py313hce73dc9_1",
+  "files": [
+    "lib/python3.13/site-packages/msgpack/__init__.py",
+    "lib/python3.13/site-packages/msgpack/__pycache__/__init__.cpython-313.pyc",
+    "lib/python3.13/site-packages/msgpack/__pycache__/exceptions.cpython-313.pyc",
+    "lib/python3.13/site-packages/msgpack/__pycache__/ext.cpython-313.pyc",
+    "lib/python3.13/site-packages/msgpack/__pycache__/fallback.cpython-313.pyc",
+    "lib/python3.13/site-packages/msgpack/_cmsgpack.cpython-313-darwin.so",
+    "lib/python3.13/site-packages/msgpack/exceptions.py",
+    "lib/python3.13/site-packages/msgpack/ext.py",
+    "lib/python3.13/site-packages/msgpack/fallback.py",
+    "lib/python3.13/site-packages/msgpack-1.2.4.dist-info/INSTALLER",
+    "lib/python3.13/site-packages/msgpack-1.2.4.dist-info/METADATA",
+    "lib/python3.13/site-packages/msgpack-1.2.4.dist-info/RECORD",
+    "lib/python3.13/site-packages/msgpack-1.2.4.dist-info/REQUESTED",
+    "lib/python3.13/site-packages/msgpack-1.2.4.dist-info/WHEEL",
+    "lib/python3.13/site-packages/msgpack-1.2.4.dist-info/direct_url.json",
+    "lib/python3.13/site-packages/msgpack-1.2.4.dist-info/licenses/COPYING",
+    "lib/python3.13/site-packages/msgpack-1.2.4.dist-info/top_level.txt"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "lib/python3.13/site-packages/msgpack/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "f9b156b52ef0e411c42e717246cc1fcc3f9166d6b946217c64fe0abd2523a038",
+        "size_in_bytes": 1109,
+        "sha256_in_prefix": "f9b156b52ef0e411c42e717246cc1fcc3f9166d6b946217c64fe0abd2523a038"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/msgpack/__pycache__/__init__.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "adacb7befe44726046e9060818ef921b3f1d2d4a15a55242525002cf6e62de7d",
+        "size_in_bytes": 1928,
+        "sha256_in_prefix": "adacb7befe44726046e9060818ef921b3f1d2d4a15a55242525002cf6e62de7d"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/msgpack/__pycache__/exceptions.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "81552d254fb05111a9669b2ad9860f4afd97ef6aa6c7364000a44d5dbd52b426",
+        "size_in_bytes": 2377,
+        "sha256_in_prefix": "81552d254fb05111a9669b2ad9860f4afd97ef6aa6c7364000a44d5dbd52b426"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/msgpack/__pycache__/ext.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "537a263395c6e5b3798dd316e3b80ee5b0f904b7a810df18eb388d8d05ff73e5",
+        "size_in_bytes": 8427,
+        "sha256_in_prefix": "537a263395c6e5b3798dd316e3b80ee5b0f904b7a810df18eb388d8d05ff73e5"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/msgpack/__pycache__/fallback.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "1c1731f49c27cf890d8cb89c7bdc05f149ccfdf8329c9b7f9bed34281dd3e5a8",
+        "size_in_bytes": 43427,
+        "sha256_in_prefix": "1c1731f49c27cf890d8cb89c7bdc05f149ccfdf8329c9b7f9bed34281dd3e5a8"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/msgpack/_cmsgpack.cpython-313-darwin.so",
+        "path_type": "hardlink",
+        "sha256": "8644a31706237c093e042e0bb6e8eec252b685261747779cf5fea778e26b857e",
+        "size_in_bytes": 212192,
+        "sha256_in_prefix": "8644a31706237c093e042e0bb6e8eec252b685261747779cf5fea778e26b857e"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/msgpack/exceptions.py",
+        "path_type": "hardlink",
+        "sha256": "7424d67a2f1da64accb100dc8d093be004e5f47b08047d326edf3338f36a3187",
+        "size_in_bytes": 1081,
+        "sha256_in_prefix": "7424d67a2f1da64accb100dc8d093be004e5f47b08047d326edf3338f36a3187"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/msgpack/ext.py",
+        "path_type": "hardlink",
+        "sha256": "eade5f893bb1d3e65335b4c9bd580fca77bf498600aaeefd17087eb2bc201e9e",
+        "size_in_bytes": 6428,
+        "sha256_in_prefix": "eade5f893bb1d3e65335b4c9bd580fca77bf498600aaeefd17087eb2bc201e9e"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/msgpack/fallback.py",
+        "path_type": "hardlink",
+        "sha256": "e861056d09e61f2dcecd8afb2aa1d81a8f0ca1a8ffb597efc6471f7a6a4652f4",
+        "size_in_bytes": 33710,
+        "sha256_in_prefix": "e861056d09e61f2dcecd8afb2aa1d81a8f0ca1a8ffb597efc6471f7a6a4652f4"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/msgpack-1.2.4.dist-info/INSTALLER",
+        "path_type": "hardlink",
+        "sha256": "bc33022edcb7639ff53355b4e91dade50a0bbf0299efeb6171d1ec0ba5029cfc",
+        "size_in_bytes": 6,
+        "sha256_in_prefix": "bc33022edcb7639ff53355b4e91dade50a0bbf0299efeb6171d1ec0ba5029cfc"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/msgpack-1.2.4.dist-info/METADATA",
+        "path_type": "hardlink",
+        "sha256": "40c51f2c740b8ff4707b6745cb872cf1bb9a577032ffe30969761038a4e5e563",
+        "size_in_bytes": 8273,
+        "sha256_in_prefix": "40c51f2c740b8ff4707b6745cb872cf1bb9a577032ffe30969761038a4e5e563"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/msgpack-1.2.4.dist-info/RECORD",
+        "path_type": "hardlink",
+        "sha256": "4da694d6021ce2d8b17d51f4a473f3312760e1a91b2ce683473742e2307a92fc",
+        "size_in_bytes": 1265,
+        "sha256_in_prefix": "4da694d6021ce2d8b17d51f4a473f3312760e1a91b2ce683473742e2307a92fc"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/msgpack-1.2.4.dist-info/REQUESTED",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/msgpack-1.2.4.dist-info/WHEEL",
+        "path_type": "hardlink",
+        "sha256": "8f08733d862afde94eae59464bfbbeb309ce1bca0e5cac989702d1da32d5d951",
+        "size_in_bytes": 109,
+        "sha256_in_prefix": "8f08733d862afde94eae59464bfbbeb309ce1bca0e5cac989702d1da32d5d951"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/msgpack-1.2.4.dist-info/direct_url.json",
+        "path_type": "hardlink",
+        "sha256": "7b97e4c978f3bd70b96d58f83647569abbad4aef23981f5279315e100a0f5526",
+        "size_in_bytes": 126,
+        "sha256_in_prefix": "7b97e4c978f3bd70b96d58f83647569abbad4aef23981f5279315e100a0f5526"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/msgpack-1.2.4.dist-info/licenses/COPYING",
+        "path_type": "hardlink",
+        "sha256": "492dedba85da5872f78e6091bcd1fea474d660d35acb4dee964b8aab3f007427",
+        "size_in_bytes": 614,
+        "sha256_in_prefix": "492dedba85da5872f78e6091bcd1fea474d660d35acb4dee964b8aab3f007427"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/msgpack-1.2.4.dist-info/top_level.txt",
+        "path_type": "hardlink",
+        "sha256": "dadca4498d695dd880db16130d1ea33f0d2a239646c518a1ca17f84b9859c979",
+        "size_in_bytes": 8,
+        "sha256_in_prefix": "dadca4498d695dd880db16130d1ea33f0d2a239646c518a1ca17f84b9859c979"
+      }
+    ]
+  },
+  "link": {
+    "source": "/Users/adi/miniconda3/pkgs/msgpack-python-1.2.4-py313hce73dc9_1",
+    "type": 1
+  }
+}

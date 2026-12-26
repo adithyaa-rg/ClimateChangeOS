@@ -1,0 +1,612 @@
+{
+  "name": "urllib3",
+  "version": "2.8.1",
+  "build": "pyh5ded981_0",
+  "build_number": 0,
+  "channel": "https://conda.anaconda.org/conda-forge/noarch",
+  "subdir": "noarch",
+  "fn": "urllib3-2.8.1-pyh5ded981_0.conda",
+  "md5": "306e1bc328d8402ae7035cf4c8c2e0c3",
+  "url": "https://conda.anaconda.org/conda-forge/noarch/urllib3-2.8.1-pyh5ded981_0.conda",
+  "sha256": "1bafaa90ef96a9864efec4c4b6ff88c03f2215c62788f58e8aa7cf3ea8732d54",
+  "depends": [
+    "python",
+    "python >=3.11"
+  ],
+  "constrains": [],
+  "noarch": "python",
+  "license": "MIT",
+  "package_type": "noarch_python",
+  "timestamp": 1797321351000,
+  "size": 114813,
+  "requested_spec": "None",
+  "package_tarball_full_path": "/Users/adi/miniconda3/pkgs/urllib3-2.8.1-pyh5ded981_0.conda",
+  "extracted_package_dir": "/Users/adi/miniconda3/pkgs/urllib3-2.8.1-pyh5ded981_0",
+  "files": [
+    "lib/python3.13/site-packages/urllib3/__init__.py",
+    "lib/python3.13/site-packages/urllib3/_base_connection.py",
+    "lib/python3.13/site-packages/urllib3/_collections.py",
+    "lib/python3.13/site-packages/urllib3/_request_methods.py",
+    "lib/python3.13/site-packages/urllib3/_version.py",
+    "lib/python3.13/site-packages/urllib3/connection.py",
+    "lib/python3.13/site-packages/urllib3/connectionpool.py",
+    "lib/python3.13/site-packages/urllib3/contrib/__init__.py",
+    "lib/python3.13/site-packages/urllib3/contrib/emscripten/__init__.py",
+    "lib/python3.13/site-packages/urllib3/contrib/emscripten/connection.py",
+    "lib/python3.13/site-packages/urllib3/contrib/emscripten/emscripten_fetch_worker.js",
+    "lib/python3.13/site-packages/urllib3/contrib/emscripten/fetch.py",
+    "lib/python3.13/site-packages/urllib3/contrib/emscripten/request.py",
+    "lib/python3.13/site-packages/urllib3/contrib/emscripten/response.py",
+    "lib/python3.13/site-packages/urllib3/contrib/pyopenssl.py",
+    "lib/python3.13/site-packages/urllib3/contrib/socks.py",
+    "lib/python3.13/site-packages/urllib3/exceptions.py",
+    "lib/python3.13/site-packages/urllib3/fields.py",
+    "lib/python3.13/site-packages/urllib3/filepost.py",
+    "lib/python3.13/site-packages/urllib3/http2/__init__.py",
+    "lib/python3.13/site-packages/urllib3/http2/connection.py",
+    "lib/python3.13/site-packages/urllib3/http2/probe.py",
+    "lib/python3.13/site-packages/urllib3/poolmanager.py",
+    "lib/python3.13/site-packages/urllib3/py.typed",
+    "lib/python3.13/site-packages/urllib3/response.py",
+    "lib/python3.13/site-packages/urllib3/util/__init__.py",
+    "lib/python3.13/site-packages/urllib3/util/connection.py",
+    "lib/python3.13/site-packages/urllib3/util/proxy.py",
+    "lib/python3.13/site-packages/urllib3/util/request.py",
+    "lib/python3.13/site-packages/urllib3/util/response.py",
+    "lib/python3.13/site-packages/urllib3/util/retry.py",
+    "lib/python3.13/site-packages/urllib3/util/ssl_.py",
+    "lib/python3.13/site-packages/urllib3/util/ssl_match_hostname.py",
+    "lib/python3.13/site-packages/urllib3/util/ssltransport.py",
+    "lib/python3.13/site-packages/urllib3/util/timeout.py",
+    "lib/python3.13/site-packages/urllib3/util/url.py",
+    "lib/python3.13/site-packages/urllib3/util/util.py",
+    "lib/python3.13/site-packages/urllib3/util/wait.py",
+    "lib/python3.13/site-packages/urllib3-2.8.1.dist-info/INSTALLER",
+    "lib/python3.13/site-packages/urllib3-2.8.1.dist-info/METADATA",
+    "lib/python3.13/site-packages/urllib3-2.8.1.dist-info/RECORD",
+    "lib/python3.13/site-packages/urllib3-2.8.1.dist-info/REQUESTED",
+    "lib/python3.13/site-packages/urllib3-2.8.1.dist-info/WHEEL",
+    "lib/python3.13/site-packages/urllib3-2.8.1.dist-info/direct_url.json",
+    "lib/python3.13/site-packages/urllib3-2.8.1.dist-info/licenses/LICENSE.txt",
+    "lib/python3.13/site-packages/urllib3/__pycache__/__init__.cpython-313.pyc",
+    "lib/python3.13/site-packages/urllib3/__pycache__/_base_connection.cpython-313.pyc",
+    "lib/python3.13/site-packages/urllib3/__pycache__/_collections.cpython-313.pyc",
+    "lib/python3.13/site-packages/urllib3/__pycache__/_request_methods.cpython-313.pyc",
+    "lib/python3.13/site-packages/urllib3/__pycache__/_version.cpython-313.pyc",
+    "lib/python3.13/site-packages/urllib3/__pycache__/connection.cpython-313.pyc",
+    "lib/python3.13/site-packages/urllib3/__pycache__/connectionpool.cpython-313.pyc",
+    "lib/python3.13/site-packages/urllib3/contrib/__pycache__/__init__.cpython-313.pyc",
+    "lib/python3.13/site-packages/urllib3/contrib/emscripten/__pycache__/__init__.cpython-313.pyc",
+    "lib/python3.13/site-packages/urllib3/contrib/emscripten/__pycache__/connection.cpython-313.pyc",
+    "lib/python3.13/site-packages/urllib3/contrib/emscripten/__pycache__/fetch.cpython-313.pyc",
+    "lib/python3.13/site-packages/urllib3/contrib/emscripten/__pycache__/request.cpython-313.pyc",
+    "lib/python3.13/site-packages/urllib3/contrib/emscripten/__pycache__/response.cpython-313.pyc",
+    "lib/python3.13/site-packages/urllib3/contrib/__pycache__/pyopenssl.cpython-313.pyc",
+    "lib/python3.13/site-packages/urllib3/contrib/__pycache__/socks.cpython-313.pyc",
+    "lib/python3.13/site-packages/urllib3/__pycache__/exceptions.cpython-313.pyc",
+    "lib/python3.13/site-packages/urllib3/__pycache__/fields.cpython-313.pyc",
+    "lib/python3.13/site-packages/urllib3/__pycache__/filepost.cpython-313.pyc",
+    "lib/python3.13/site-packages/urllib3/http2/__pycache__/__init__.cpython-313.pyc",
+    "lib/python3.13/site-packages/urllib3/http2/__pycache__/connection.cpython-313.pyc",
+    "lib/python3.13/site-packages/urllib3/http2/__pycache__/probe.cpython-313.pyc",
+    "lib/python3.13/site-packages/urllib3/__pycache__/poolmanager.cpython-313.pyc",
+    "lib/python3.13/site-packages/urllib3/__pycache__/response.cpython-313.pyc",
+    "lib/python3.13/site-packages/urllib3/util/__pycache__/__init__.cpython-313.pyc",
+    "lib/python3.13/site-packages/urllib3/util/__pycache__/connection.cpython-313.pyc",
+    "lib/python3.13/site-packages/urllib3/util/__pycache__/proxy.cpython-313.pyc",
+    "lib/python3.13/site-packages/urllib3/util/__pycache__/request.cpython-313.pyc",
+    "lib/python3.13/site-packages/urllib3/util/__pycache__/response.cpython-313.pyc",
+    "lib/python3.13/site-packages/urllib3/util/__pycache__/retry.cpython-313.pyc",
+    "lib/python3.13/site-packages/urllib3/util/__pycache__/ssl_.cpython-313.pyc",
+    "lib/python3.13/site-packages/urllib3/util/__pycache__/ssl_match_hostname.cpython-313.pyc",
+    "lib/python3.13/site-packages/urllib3/util/__pycache__/ssltransport.cpython-313.pyc",
+    "lib/python3.13/site-packages/urllib3/util/__pycache__/timeout.cpython-313.pyc",
+    "lib/python3.13/site-packages/urllib3/util/__pycache__/url.cpython-313.pyc",
+    "lib/python3.13/site-packages/urllib3/util/__pycache__/util.cpython-313.pyc",
+    "lib/python3.13/site-packages/urllib3/util/__pycache__/wait.cpython-313.pyc"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "site-packages/urllib3/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "24ca35b60d67215d40789daf10d0bf4f17e5d1ee61e86ce5f43195935ad645ba",
+        "size_in_bytes": 6979,
+        "sha256_in_prefix": "24ca35b60d67215d40789daf10d0bf4f17e5d1ee61e86ce5f43195935ad645ba"
+      },
+      {
+        "_path": "site-packages/urllib3/_base_connection.py",
+        "path_type": "hardlink",
+        "sha256": "88e5d4b366836ea221995fc82fe7aa83de424bf11d4ac218a310bab39f46a72d",
+        "size_in_bytes": 5739,
+        "sha256_in_prefix": "88e5d4b366836ea221995fc82fe7aa83de424bf11d4ac218a310bab39f46a72d"
+      },
+      {
+        "_path": "site-packages/urllib3/_collections.py",
+        "path_type": "hardlink",
+        "sha256": "d80f8d6b64840b4bdc228da5f40f2a6b9aa687900fb1a87e42b62b91d23c3f90",
+        "size_in_bytes": 17762,
+        "sha256_in_prefix": "d80f8d6b64840b4bdc228da5f40f2a6b9aa687900fb1a87e42b62b91d23c3f90"
+      },
+      {
+        "_path": "site-packages/urllib3/_request_methods.py",
+        "path_type": "hardlink",
+        "sha256": "802785f3948efd45385a83f0607228cffb70f9e33f1153a42c5a7c385b02ec30",
+        "size_in_bytes": 9931,
+        "sha256_in_prefix": "802785f3948efd45385a83f0607228cffb70f9e33f1153a42c5a7c385b02ec30"
+      },
+      {
+        "_path": "site-packages/urllib3/_version.py",
+        "path_type": "hardlink",
+        "sha256": "829453f1811d3b6bad72f7c3aaeaf64f2fb1a79af66bd54e53574b34a21d9696",
+        "size_in_bytes": 520,
+        "sha256_in_prefix": "829453f1811d3b6bad72f7c3aaeaf64f2fb1a79af66bd54e53574b34a21d9696"
+      },
+      {
+        "_path": "site-packages/urllib3/connection.py",
+        "path_type": "hardlink",
+        "sha256": "47bd3cccc35de8dbce202ecdc1a56ca12cdd5436b2a04bbfd551dc176d39e8ae",
+        "size_in_bytes": 49208,
+        "sha256_in_prefix": "47bd3cccc35de8dbce202ecdc1a56ca12cdd5436b2a04bbfd551dc176d39e8ae"
+      },
+      {
+        "_path": "site-packages/urllib3/connectionpool.py",
+        "path_type": "hardlink",
+        "sha256": "97d97d6fa6e7cecc6472ce002215c141d7686c49205dd822dc595e7afadab889",
+        "size_in_bytes": 45914,
+        "sha256_in_prefix": "97d97d6fa6e7cecc6472ce002215c141d7686c49205dd822dc595e7afadab889"
+      },
+      {
+        "_path": "site-packages/urllib3/contrib/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "site-packages/urllib3/contrib/emscripten/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "c325ef7bcae6a97eecd8aa91401c43e56978f23cd63e7e7ed6efd7a100442d57",
+        "size_in_bytes": 836,
+        "sha256_in_prefix": "c325ef7bcae6a97eecd8aa91401c43e56978f23cd63e7e7ed6efd7a100442d57"
+      },
+      {
+        "_path": "site-packages/urllib3/contrib/emscripten/connection.py",
+        "path_type": "hardlink",
+        "sha256": "65f562277f6b9eac6fc1d4b53a78c7df7740992ffa57fb3f8948ccf4d5a13297",
+        "size_in_bytes": 9117,
+        "sha256_in_prefix": "65f562277f6b9eac6fc1d4b53a78c7df7740992ffa57fb3f8948ccf4d5a13297"
+      },
+      {
+        "_path": "site-packages/urllib3/contrib/emscripten/emscripten_fetch_worker.js",
+        "path_type": "hardlink",
+        "sha256": "cf5937cd9e3f84329ddfeb4def0cf3f0b1e31c2da9c4dfeebbc07793d0fd0377",
+        "size_in_bytes": 3677,
+        "sha256_in_prefix": "cf5937cd9e3f84329ddfeb4def0cf3f0b1e31c2da9c4dfeebbc07793d0fd0377"
+      },
+      {
+        "_path": "site-packages/urllib3/contrib/emscripten/fetch.py",
+        "path_type": "hardlink",
+        "sha256": "e7171dfbebe217165dda7072d1a2bbdddb49f53b21d7261953f4945f09f089b9",
+        "size_in_bytes": 23520,
+        "sha256_in_prefix": "e7171dfbebe217165dda7072d1a2bbdddb49f53b21d7261953f4945f09f089b9"
+      },
+      {
+        "_path": "site-packages/urllib3/contrib/emscripten/request.py",
+        "path_type": "hardlink",
+        "sha256": "98bdbcb33cb52af137349856a2be633666aba7c830a650d4fbb8301996398344",
+        "size_in_bytes": 566,
+        "sha256_in_prefix": "98bdbcb33cb52af137349856a2be633666aba7c830a650d4fbb8301996398344"
+      },
+      {
+        "_path": "site-packages/urllib3/contrib/emscripten/response.py",
+        "path_type": "hardlink",
+        "sha256": "083a58d0616896e47723110290cda01f9b837d80ccd042f5156afb07beb0b603",
+        "size_in_bytes": 9719,
+        "sha256_in_prefix": "083a58d0616896e47723110290cda01f9b837d80ccd042f5156afb07beb0b603"
+      },
+      {
+        "_path": "site-packages/urllib3/contrib/pyopenssl.py",
+        "path_type": "hardlink",
+        "sha256": "5acf2f0ae6527e023a4031da552246600f6e753581f4a2f4c19ff4d7c88a8230",
+        "size_in_bytes": 21494,
+        "sha256_in_prefix": "5acf2f0ae6527e023a4031da552246600f6e753581f4a2f4c19ff4d7c88a8230"
+      },
+      {
+        "_path": "site-packages/urllib3/contrib/socks.py",
+        "path_type": "hardlink",
+        "sha256": "81141f708d6928e021e62238fd30c090a6803f737f1f620de49e660652990691",
+        "size_in_bytes": 7566,
+        "sha256_in_prefix": "81141f708d6928e021e62238fd30c090a6803f737f1f620de49e660652990691"
+      },
+      {
+        "_path": "site-packages/urllib3/exceptions.py",
+        "path_type": "hardlink",
+        "sha256": "8503c7a2aa38cb0e3a7ac3525647225505d5520031580825b21e8c6f242d6be4",
+        "size_in_bytes": 9945,
+        "sha256_in_prefix": "8503c7a2aa38cb0e3a7ac3525647225505d5520031580825b21e8c6f242d6be4"
+      },
+      {
+        "_path": "site-packages/urllib3/fields.py",
+        "path_type": "hardlink",
+        "sha256": "6862c5015669554f856c996596f7b8021834fa91fd659050d88cfb95fa648e43",
+        "size_in_bytes": 10801,
+        "sha256_in_prefix": "6862c5015669554f856c996596f7b8021834fa91fd659050d88cfb95fa648e43"
+      },
+      {
+        "_path": "site-packages/urllib3/filepost.py",
+        "path_type": "hardlink",
+        "sha256": "53c78d67e9a928a1e1ae56c7104893c7180ad7a21e8e111aeeecf8db2a80fdd2",
+        "size_in_bytes": 2388,
+        "sha256_in_prefix": "53c78d67e9a928a1e1ae56c7104893c7180ad7a21e8e111aeeecf8db2a80fdd2"
+      },
+      {
+        "_path": "site-packages/urllib3/http2/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "c73ac0487ed1e4035190f24ea2de651a70133aadca2aec97cc8e36adc9f09aab",
+        "size_in_bytes": 1741,
+        "sha256_in_prefix": "c73ac0487ed1e4035190f24ea2de651a70133aadca2aec97cc8e36adc9f09aab"
+      },
+      {
+        "_path": "site-packages/urllib3/http2/connection.py",
+        "path_type": "hardlink",
+        "sha256": "9e3960af8c0b862009bed52ac44127e12f79be27db95346b9ab6911e809cbfad",
+        "size_in_bytes": 12613,
+        "sha256_in_prefix": "9e3960af8c0b862009bed52ac44127e12f79be27db95346b9ab6911e809cbfad"
+      },
+      {
+        "_path": "site-packages/urllib3/http2/probe.py",
+        "path_type": "hardlink",
+        "sha256": "6f32123f8100e97322407ad10907f9c48d5492afb25171c1212c5e68fa6d2cfd",
+        "size_in_bytes": 3227,
+        "sha256_in_prefix": "6f32123f8100e97322407ad10907f9c48d5492afb25171c1212c5e68fa6d2cfd"
+      },
+      {
+        "_path": "site-packages/urllib3/poolmanager.py",
+        "path_type": "hardlink",
+        "sha256": "497b078d8cb76b44ea85c6b7d930bfb3add5910ee63dfc92eed2108b4ecf5d19",
+        "size_in_bytes": 25847,
+        "sha256_in_prefix": "497b078d8cb76b44ea85c6b7d930bfb3add5910ee63dfc92eed2108b4ecf5d19"
+      },
+      {
+        "_path": "site-packages/urllib3/py.typed",
+        "path_type": "hardlink",
+        "sha256": "51a0ae3c56b71fc5006a46edfb91bc48f69c95d4ce1af26fd7ca4f8d42798036",
+        "size_in_bytes": 93,
+        "sha256_in_prefix": "51a0ae3c56b71fc5006a46edfb91bc48f69c95d4ce1af26fd7ca4f8d42798036"
+      },
+      {
+        "_path": "site-packages/urllib3/response.py",
+        "path_type": "hardlink",
+        "sha256": "393374bb4b74f9517ad29441f4e03150a7d33ee49f4bbec935ff66db43dcd369",
+        "size_in_bytes": 55959,
+        "sha256_in_prefix": "393374bb4b74f9517ad29441f4e03150a7d33ee49f4bbec935ff66db43dcd369"
+      },
+      {
+        "_path": "site-packages/urllib3/util/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "faa792d1071e8af6b3bc110a0cd142008fba00271d0ce1384ccbe8ed22cd9404",
+        "size_in_bytes": 1001,
+        "sha256_in_prefix": "faa792d1071e8af6b3bc110a0cd142008fba00271d0ce1384ccbe8ed22cd9404"
+      },
+      {
+        "_path": "site-packages/urllib3/util/connection.py",
+        "path_type": "hardlink",
+        "sha256": "2633bbdb69731e5ccb5cf4e4afd65605d86c7979cc5633126f50c92d5ad74a74",
+        "size_in_bytes": 4444,
+        "sha256_in_prefix": "2633bbdb69731e5ccb5cf4e4afd65605d86c7979cc5633126f50c92d5ad74a74"
+      },
+      {
+        "_path": "site-packages/urllib3/util/proxy.py",
+        "path_type": "hardlink",
+        "sha256": "b1e3fcf90e41e9b07474cb703e3f98719650df4bc7b8ba91bbeb48d096767f3b",
+        "size_in_bytes": 1148,
+        "sha256_in_prefix": "b1e3fcf90e41e9b07474cb703e3f98719650df4bc7b8ba91bbeb48d096767f3b"
+      },
+      {
+        "_path": "site-packages/urllib3/util/request.py",
+        "path_type": "hardlink",
+        "sha256": "d9af3b7ae5309e3ca50777f27994b3fd5b3aeb32c6aaa44a252ddba5366c89b0",
+        "size_in_bytes": 10228,
+        "sha256_in_prefix": "d9af3b7ae5309e3ca50777f27994b3fd5b3aeb32c6aaa44a252ddba5366c89b0"
+      },
+      {
+        "_path": "site-packages/urllib3/util/response.py",
+        "path_type": "hardlink",
+        "sha256": "bd013adfdba81218f5be98c4771bb994d22124249466477ba6a965508d0164e0",
+        "size_in_bytes": 3374,
+        "sha256_in_prefix": "bd013adfdba81218f5be98c4771bb994d22124249466477ba6a965508d0164e0"
+      },
+      {
+        "_path": "site-packages/urllib3/util/retry.py",
+        "path_type": "hardlink",
+        "sha256": "527b808174371a69bb97c31b2f33ee30d4c0e53dd629697942f574af9bc9fc75",
+        "size_in_bytes": 20624,
+        "sha256_in_prefix": "527b808174371a69bb97c31b2f33ee30d4c0e53dd629697942f574af9bc9fc75"
+      },
+      {
+        "_path": "site-packages/urllib3/util/ssl_.py",
+        "path_type": "hardlink",
+        "sha256": "72c779c13f6e2afa22149d75f98a5fab0cdc886193515d9dae62e12354fd61c4",
+        "size_in_bytes": 17856,
+        "sha256_in_prefix": "72c779c13f6e2afa22149d75f98a5fab0cdc886193515d9dae62e12354fd61c4"
+      },
+      {
+        "_path": "site-packages/urllib3/util/ssl_match_hostname.py",
+        "path_type": "hardlink",
+        "sha256": "16de38289cd3cc632629f7ff6573fdd658b65785a19af132d7a3ca05cbf8bd99",
+        "size_in_bytes": 5479,
+        "sha256_in_prefix": "16de38289cd3cc632629f7ff6573fdd658b65785a19af132d7a3ca05cbf8bd99"
+      },
+      {
+        "_path": "site-packages/urllib3/util/ssltransport.py",
+        "path_type": "hardlink",
+        "sha256": "4ecccd28732c870744f66112a07ef809cc9d0c2c10cf4874214879bd74645982",
+        "size_in_bytes": 9012,
+        "sha256_in_prefix": "4ecccd28732c870744f66112a07ef809cc9d0c2c10cf4874214879bd74645982"
+      },
+      {
+        "_path": "site-packages/urllib3/util/timeout.py",
+        "path_type": "hardlink",
+        "sha256": "e1e4f5155799654ee1ee6603d49ab639735ee1fc5e91d36f868594919bac4690",
+        "size_in_bytes": 10346,
+        "sha256_in_prefix": "e1e4f5155799654ee1ee6603d49ab639735ee1fc5e91d36f868594919bac4690"
+      },
+      {
+        "_path": "site-packages/urllib3/util/url.py",
+        "path_type": "hardlink",
+        "sha256": "b2fda11a5cab9671d4ba3f519529073b257d4383ca51f7b91b946f138ea495b4",
+        "size_in_bytes": 20262,
+        "sha256_in_prefix": "b2fda11a5cab9671d4ba3f519529073b257d4383ca51f7b91b946f138ea495b4"
+      },
+      {
+        "_path": "site-packages/urllib3/util/util.py",
+        "path_type": "hardlink",
+        "sha256": "8f795b64ad633f28b00f7e13f08809cdd5846554fee04fb4bd82098bd52378d0",
+        "size_in_bytes": 1146,
+        "sha256_in_prefix": "8f795b64ad633f28b00f7e13f08809cdd5846554fee04fb4bd82098bd52378d0"
+      },
+      {
+        "_path": "site-packages/urllib3/util/wait.py",
+        "path_type": "hardlink",
+        "sha256": "fe987c22b511deca8faa2d0ea29420254947e30ce419e3390a2c80ed7186b662",
+        "size_in_bytes": 4423,
+        "sha256_in_prefix": "fe987c22b511deca8faa2d0ea29420254947e30ce419e3390a2c80ed7186b662"
+      },
+      {
+        "_path": "site-packages/urllib3-2.8.1.dist-info/INSTALLER",
+        "path_type": "hardlink",
+        "sha256": "bc33022edcb7639ff53355b4e91dade50a0bbf0299efeb6171d1ec0ba5029cfc",
+        "size_in_bytes": 6,
+        "sha256_in_prefix": "bc33022edcb7639ff53355b4e91dade50a0bbf0299efeb6171d1ec0ba5029cfc"
+      },
+      {
+        "_path": "site-packages/urllib3-2.8.1.dist-info/METADATA",
+        "path_type": "hardlink",
+        "sha256": "8d8b17e8dc39bab931424002d4d59ebdb82dd623f177a5971710c911baa90e6d",
+        "size_in_bytes": 6932,
+        "sha256_in_prefix": "8d8b17e8dc39bab931424002d4d59ebdb82dd623f177a5971710c911baa90e6d"
+      },
+      {
+        "_path": "site-packages/urllib3-2.8.1.dist-info/RECORD",
+        "path_type": "hardlink",
+        "sha256": "29349cd906d7d1d9f7ddf6ee8e6cd93fc0e28d579b480a389719274615452130",
+        "size_in_bytes": 5712,
+        "sha256_in_prefix": "29349cd906d7d1d9f7ddf6ee8e6cd93fc0e28d579b480a389719274615452130"
+      },
+      {
+        "_path": "site-packages/urllib3-2.8.1.dist-info/REQUESTED",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "site-packages/urllib3-2.8.1.dist-info/WHEEL",
+        "path_type": "hardlink",
+        "sha256": "da266b2640c891e0e1d24f528a428ca85b913feb9aea66f822bd40b04478044c",
+        "size_in_bytes": 87,
+        "sha256_in_prefix": "da266b2640c891e0e1d24f528a428ca85b913feb9aea66f822bd40b04478044c"
+      },
+      {
+        "_path": "site-packages/urllib3-2.8.1.dist-info/direct_url.json",
+        "path_type": "hardlink",
+        "sha256": "a5a08966e1bf65a44a1aa4b6752597af988ff1c95fbf03cd1673a4764c190d12",
+        "size_in_bytes": 127,
+        "sha256_in_prefix": "a5a08966e1bf65a44a1aa4b6752597af988ff1c95fbf03cd1673a4764c190d12"
+      },
+      {
+        "_path": "site-packages/urllib3-2.8.1.dist-info/licenses/LICENSE.txt",
+        "path_type": "hardlink",
+        "sha256": "130e3a64d5fdd5d096a752694634a7d9df284469de86e5732100268041e3d686",
+        "size_in_bytes": 1093,
+        "sha256_in_prefix": "130e3a64d5fdd5d096a752694634a7d9df284469de86e5732100268041e3d686"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/urllib3/__pycache__/__init__.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 7086
+      },
+      {
+        "_path": "lib/python3.13/site-packages/urllib3/__pycache__/_base_connection.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 7193
+      },
+      {
+        "_path": "lib/python3.13/site-packages/urllib3/__pycache__/_collections.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 23086
+      },
+      {
+        "_path": "lib/python3.13/site-packages/urllib3/__pycache__/_request_methods.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 9923
+      },
+      {
+        "_path": "lib/python3.13/site-packages/urllib3/__pycache__/_version.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 599
+      },
+      {
+        "_path": "lib/python3.13/site-packages/urllib3/__pycache__/connection.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 43072
+      },
+      {
+        "_path": "lib/python3.13/site-packages/urllib3/__pycache__/connectionpool.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 40553
+      },
+      {
+        "_path": "lib/python3.13/site-packages/urllib3/contrib/__pycache__/__init__.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 153
+      },
+      {
+        "_path": "lib/python3.13/site-packages/urllib3/contrib/emscripten/__pycache__/__init__.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 952
+      },
+      {
+        "_path": "lib/python3.13/site-packages/urllib3/contrib/emscripten/__pycache__/connection.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 10808
+      },
+      {
+        "_path": "lib/python3.13/site-packages/urllib3/contrib/emscripten/__pycache__/fetch.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 29131
+      },
+      {
+        "_path": "lib/python3.13/site-packages/urllib3/contrib/emscripten/__pycache__/request.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 1429
+      },
+      {
+        "_path": "lib/python3.13/site-packages/urllib3/contrib/emscripten/__pycache__/response.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 12476
+      },
+      {
+        "_path": "lib/python3.13/site-packages/urllib3/contrib/__pycache__/pyopenssl.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 30592
+      },
+      {
+        "_path": "lib/python3.13/site-packages/urllib3/contrib/__pycache__/socks.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 8230
+      },
+      {
+        "_path": "lib/python3.13/site-packages/urllib3/__pycache__/exceptions.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 17377
+      },
+      {
+        "_path": "lib/python3.13/site-packages/urllib3/__pycache__/fields.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 11558
+      },
+      {
+        "_path": "lib/python3.13/site-packages/urllib3/__pycache__/filepost.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 3458
+      },
+      {
+        "_path": "lib/python3.13/site-packages/urllib3/http2/__pycache__/__init__.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 1715
+      },
+      {
+        "_path": "lib/python3.13/site-packages/urllib3/http2/__pycache__/connection.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 17377
+      },
+      {
+        "_path": "lib/python3.13/site-packages/urllib3/http2/__pycache__/probe.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 3806
+      },
+      {
+        "_path": "lib/python3.13/site-packages/urllib3/__pycache__/poolmanager.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 25193
+      },
+      {
+        "_path": "lib/python3.13/site-packages/urllib3/__pycache__/response.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 61042
+      },
+      {
+        "_path": "lib/python3.13/site-packages/urllib3/util/__pycache__/__init__.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 966
+      },
+      {
+        "_path": "lib/python3.13/site-packages/urllib3/util/__pycache__/connection.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 4696
+      },
+      {
+        "_path": "lib/python3.13/site-packages/urllib3/util/__pycache__/proxy.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 1186
+      },
+      {
+        "_path": "lib/python3.13/site-packages/urllib3/util/__pycache__/request.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 10127
+      },
+      {
+        "_path": "lib/python3.13/site-packages/urllib3/util/__pycache__/response.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 2865
+      },
+      {
+        "_path": "lib/python3.13/site-packages/urllib3/util/__pycache__/retry.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 22147
+      },
+      {
+        "_path": "lib/python3.13/site-packages/urllib3/util/__pycache__/ssl_.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 15845
+      },
+      {
+        "_path": "lib/python3.13/site-packages/urllib3/util/__pycache__/ssl_match_hostname.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 5536
+      },
+      {
+        "_path": "lib/python3.13/site-packages/urllib3/util/__pycache__/ssltransport.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 13440
+      },
+      {
+        "_path": "lib/python3.13/site-packages/urllib3/util/__pycache__/timeout.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 11259
+      },
+      {
+        "_path": "lib/python3.13/site-packages/urllib3/util/__pycache__/url.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 21154
+      },
+      {
+        "_path": "lib/python3.13/site-packages/urllib3/util/__pycache__/util.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 2089
+      },
+      {
+        "_path": "lib/python3.13/site-packages/urllib3/util/__pycache__/wait.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 3513
+      }
+    ]
+  },
+  "link": {
+    "source": "/Users/adi/miniconda3/pkgs/urllib3-2.8.1-pyh5ded981_0",
+    "type": 1
+  }
+}

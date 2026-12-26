@@ -1,0 +1,126 @@
+{
+  "name": "libaec",
+  "version": "1.1.8",
+  "build": "he95cea4_1",
+  "build_number": 1,
+  "channel": "https://conda.anaconda.org/conda-forge/osx-arm64",
+  "subdir": "osx-arm64",
+  "fn": "libaec-1.1.8-he95cea4_1.conda",
+  "md5": "99920dfc304454e6d66b6f29006175e8",
+  "url": "https://conda.anaconda.org/conda-forge/osx-arm64/libaec-1.1.8-he95cea4_1.conda",
+  "sha256": "5f4d23cf3f2c1cdfd211397cb34f20ff9f4b8871175da729ad831c259d8087a2",
+  "depends": [
+    "__osx >=11.0",
+    "libcxx >=21"
+  ],
+  "constrains": [],
+  "license": "BSD-2-Clause",
+  "timestamp": 1795003581000,
+  "size": 31373,
+  "requested_spec": "None",
+  "package_tarball_full_path": "/Users/adi/miniconda3/pkgs/libaec-1.1.8-he95cea4_1.conda",
+  "extracted_package_dir": "/Users/adi/miniconda3/pkgs/libaec-1.1.8-he95cea4_1",
+  "files": [
+    "include/libaec.h",
+    "include/szlib.h",
+    "lib/cmake/libaec/libaec-config-version.cmake",
+    "lib/cmake/libaec/libaec-config.cmake",
+    "lib/cmake/libaec/libaec_shared-targets-release.cmake",
+    "lib/cmake/libaec/libaec_shared-targets.cmake",
+    "lib/libaec.0.1.8.dylib",
+    "lib/libaec.0.dylib",
+    "lib/libaec.dylib",
+    "lib/libsz.2.0.1.dylib",
+    "lib/libsz.2.dylib",
+    "lib/libsz.dylib"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "include/libaec.h",
+        "path_type": "hardlink",
+        "sha256": "eef49e4960db081c37423215798d5f800c505663da041393b4ddb73318da7a1b",
+        "size_in_bytes": 6629,
+        "sha256_in_prefix": "eef49e4960db081c37423215798d5f800c505663da041393b4ddb73318da7a1b"
+      },
+      {
+        "_path": "include/szlib.h",
+        "path_type": "hardlink",
+        "sha256": "dd218822ae28a1c2521d59ba0fa114f8223669ef6e4603c727419fede1e325b3",
+        "size_in_bytes": 2739,
+        "sha256_in_prefix": "dd218822ae28a1c2521d59ba0fa114f8223669ef6e4603c727419fede1e325b3"
+      },
+      {
+        "_path": "lib/cmake/libaec/libaec-config-version.cmake",
+        "path_type": "hardlink",
+        "sha256": "db2e16a204963f89bc2522c2794dd684fd33cbe74749a60acb5cf70aea1b4dcd",
+        "size_in_bytes": 2762,
+        "sha256_in_prefix": "db2e16a204963f89bc2522c2794dd684fd33cbe74749a60acb5cf70aea1b4dcd"
+      },
+      {
+        "_path": "lib/cmake/libaec/libaec-config.cmake",
+        "path_type": "hardlink",
+        "sha256": "5e0cf04cbb1e6a4c3ff8781d0d1c42961141b2a6533700fb57648c2bf7ac0a24",
+        "size_in_bytes": 5584,
+        "sha256_in_prefix": "5e0cf04cbb1e6a4c3ff8781d0d1c42961141b2a6533700fb57648c2bf7ac0a24"
+      },
+      {
+        "_path": "lib/cmake/libaec/libaec_shared-targets-release.cmake",
+        "path_type": "hardlink",
+        "sha256": "e8b16bfd6aa4cf3dfbda8e15e7248492139d45ef258bcdb17e0f27fbfbfc7c5c",
+        "size_in_bytes": 1368,
+        "sha256_in_prefix": "e8b16bfd6aa4cf3dfbda8e15e7248492139d45ef258bcdb17e0f27fbfbfc7c5c"
+      },
+      {
+        "_path": "lib/cmake/libaec/libaec_shared-targets.cmake",
+        "path_type": "hardlink",
+        "sha256": "f8673a9dae7a45f25e173db5abd37f2b3823a19182e88a633c83f58dd2d7b62e",
+        "size_in_bytes": 5029,
+        "sha256_in_prefix": "f8673a9dae7a45f25e173db5abd37f2b3823a19182e88a633c83f58dd2d7b62e"
+      },
+      {
+        "_path": "lib/libaec.0.1.8.dylib",
+        "path_type": "hardlink",
+        "sha256": "c53957451f7ca9d9e56041d2d3c9f7313a15a225edc06d302595765e23825223",
+        "size_in_bytes": 70624,
+        "sha256_in_prefix": "c53957451f7ca9d9e56041d2d3c9f7313a15a225edc06d302595765e23825223"
+      },
+      {
+        "_path": "lib/libaec.0.dylib",
+        "path_type": "softlink",
+        "sha256": "c53957451f7ca9d9e56041d2d3c9f7313a15a225edc06d302595765e23825223",
+        "size_in_bytes": 70624
+      },
+      {
+        "_path": "lib/libaec.dylib",
+        "path_type": "softlink",
+        "sha256": "c53957451f7ca9d9e56041d2d3c9f7313a15a225edc06d302595765e23825223",
+        "size_in_bytes": 70624
+      },
+      {
+        "_path": "lib/libsz.2.0.1.dylib",
+        "path_type": "hardlink",
+        "sha256": "c547ea58cbdd36b69e295dbf447dea9ba4157abc2a50d3a2b62b3ae34bf56cd9",
+        "size_in_bytes": 70912,
+        "sha256_in_prefix": "c547ea58cbdd36b69e295dbf447dea9ba4157abc2a50d3a2b62b3ae34bf56cd9"
+      },
+      {
+        "_path": "lib/libsz.2.dylib",
+        "path_type": "softlink",
+        "sha256": "c547ea58cbdd36b69e295dbf447dea9ba4157abc2a50d3a2b62b3ae34bf56cd9",
+        "size_in_bytes": 70912
+      },
+      {
+        "_path": "lib/libsz.dylib",
+        "path_type": "softlink",
+        "sha256": "c547ea58cbdd36b69e295dbf447dea9ba4157abc2a50d3a2b62b3ae34bf56cd9",
+        "size_in_bytes": 70912
+      }
+    ]
+  },
+  "link": {
+    "source": "/Users/adi/miniconda3/pkgs/libaec-1.1.8-he95cea4_1",
+    "type": 1
+  }
+}

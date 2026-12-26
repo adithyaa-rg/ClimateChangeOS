@@ -1,0 +1,180 @@
+{
+  "name": "cftime",
+  "version": "1.6.6",
+  "build": "py311h34054be_1",
+  "build_number": 1,
+  "channel": "https://conda.anaconda.org/conda-forge/osx-arm64",
+  "subdir": "osx-arm64",
+  "fn": "cftime-1.6.6-py311h34054be_1.conda",
+  "md5": "255b85f6ad49cb26231230e58297e3d3",
+  "url": "https://conda.anaconda.org/conda-forge/osx-arm64/cftime-1.6.6-py311h34054be_1.conda",
+  "sha256": "9d005cea62742042dc3e8259e99d66503d421d428de1afdeb383fe6038b8be10",
+  "depends": [
+    "python",
+    "numpy >=2.0.0,<3",
+    "__osx >=11.0",
+    "numpy >=1.23,<3",
+    "_python_abi3_support 1.*",
+    "cpython >=3.11"
+  ],
+  "constrains": [],
+  "noarch": "python",
+  "license": "MIT",
+  "package_type": "noarch_python",
+  "timestamp": 1795435378000,
+  "size": 450828,
+  "requested_spec": "None",
+  "package_tarball_full_path": "/Users/adi/miniconda3/pkgs/cftime-1.6.6-py311h34054be_1.conda",
+  "extracted_package_dir": "/Users/adi/miniconda3/pkgs/cftime-1.6.6-py311h34054be_1",
+  "files": [
+    "etc/conda/test-files/cftime/1/test/__init__.py",
+    "etc/conda/test-files/cftime/1/test/benchmark.py",
+    "etc/conda/test-files/cftime/1/test/test_cftime.py",
+    "lib/python3.13/site-packages/cftime/__init__.py",
+    "lib/python3.13/site-packages/cftime/_cftime.abi3.so",
+    "lib/python3.13/site-packages/cftime/_cftime.c",
+    "lib/python3.13/site-packages/cftime/_cftime.pyx",
+    "lib/python3.13/site-packages/cftime/_strptime.py",
+    "lib/python3.13/site-packages/cftime-1.6.6.dist-info/INSTALLER",
+    "lib/python3.13/site-packages/cftime-1.6.6.dist-info/METADATA",
+    "lib/python3.13/site-packages/cftime-1.6.6.dist-info/RECORD",
+    "lib/python3.13/site-packages/cftime-1.6.6.dist-info/REQUESTED",
+    "lib/python3.13/site-packages/cftime-1.6.6.dist-info/WHEEL",
+    "lib/python3.13/site-packages/cftime-1.6.6.dist-info/direct_url.json",
+    "lib/python3.13/site-packages/cftime-1.6.6.dist-info/licenses/LICENSE",
+    "lib/python3.13/site-packages/cftime-1.6.6.dist-info/top_level.txt",
+    "lib/python3.13/site-packages/cftime/__pycache__/__init__.cpython-313.pyc",
+    "lib/python3.13/site-packages/cftime/__pycache__/_strptime.cpython-313.pyc"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "etc/conda/test-files/cftime/1/test/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "etc/conda/test-files/cftime/1/test/benchmark.py",
+        "path_type": "hardlink",
+        "sha256": "a842eded84ef2bd2bd6ad06be63b2dc81dbd04ea20eb38ce4089a34afb252949",
+        "size_in_bytes": 596,
+        "sha256_in_prefix": "a842eded84ef2bd2bd6ad06be63b2dc81dbd04ea20eb38ce4089a34afb252949"
+      },
+      {
+        "_path": "etc/conda/test-files/cftime/1/test/test_cftime.py",
+        "path_type": "hardlink",
+        "sha256": "dd3fcc0f83698e39aa257335bd8ee262c7db04fe6411c9b40b73eb24766c0080",
+        "size_in_bytes": 101993,
+        "sha256_in_prefix": "dd3fcc0f83698e39aa257335bd8ee262c7db04fe6411c9b40b73eb24766c0080"
+      },
+      {
+        "_path": "site-packages/cftime/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "928e07eafca263f7d49a9d61e120cdf87043fc2e6c16d8990ea31d382cb337bc",
+        "size_in_bytes": 866,
+        "sha256_in_prefix": "928e07eafca263f7d49a9d61e120cdf87043fc2e6c16d8990ea31d382cb337bc"
+      },
+      {
+        "_path": "site-packages/cftime/_cftime.abi3.so",
+        "path_type": "hardlink",
+        "sha256": "597ee569b8265d2f0a8cc87d0aa1d2769778ad45bbdd1d0a18a603db099de1f7",
+        "size_in_bytes": 455408,
+        "sha256_in_prefix": "597ee569b8265d2f0a8cc87d0aa1d2769778ad45bbdd1d0a18a603db099de1f7"
+      },
+      {
+        "_path": "site-packages/cftime/_cftime.c",
+        "path_type": "hardlink",
+        "sha256": "322d766ddfc7990c030bccaa98364e7a15d92e7dfa658398b7633cd2cd018688",
+        "size_in_bytes": 2679602,
+        "sha256_in_prefix": "322d766ddfc7990c030bccaa98364e7a15d92e7dfa658398b7633cd2cd018688"
+      },
+      {
+        "_path": "site-packages/cftime/_cftime.pyx",
+        "path_type": "hardlink",
+        "sha256": "d1c8be75e924423d6010fe03eb481d8bdf6c294506ae33e3d269418db76ba73e",
+        "size_in_bytes": 95785,
+        "sha256_in_prefix": "d1c8be75e924423d6010fe03eb481d8bdf6c294506ae33e3d269418db76ba73e"
+      },
+      {
+        "_path": "site-packages/cftime/_strptime.py",
+        "path_type": "hardlink",
+        "sha256": "a6e70e06d4f556d922a52519cb910fb6c88de3fdfb86dfb9f084e72c7efb1ea8",
+        "size_in_bytes": 6837,
+        "sha256_in_prefix": "a6e70e06d4f556d922a52519cb910fb6c88de3fdfb86dfb9f084e72c7efb1ea8"
+      },
+      {
+        "_path": "site-packages/cftime-1.6.6.dist-info/INSTALLER",
+        "path_type": "hardlink",
+        "sha256": "bc33022edcb7639ff53355b4e91dade50a0bbf0299efeb6171d1ec0ba5029cfc",
+        "size_in_bytes": 6,
+        "sha256_in_prefix": "bc33022edcb7639ff53355b4e91dade50a0bbf0299efeb6171d1ec0ba5029cfc"
+      },
+      {
+        "_path": "site-packages/cftime-1.6.6.dist-info/METADATA",
+        "path_type": "hardlink",
+        "sha256": "e9055f64b73135961f3cf3db983519ceb5188a5df5616a166616d76e7a52a827",
+        "size_in_bytes": 8735,
+        "sha256_in_prefix": "e9055f64b73135961f3cf3db983519ceb5188a5df5616a166616d76e7a52a827"
+      },
+      {
+        "_path": "site-packages/cftime-1.6.6.dist-info/RECORD",
+        "path_type": "hardlink",
+        "sha256": "a2588ce2ed940fd0a7213f197e319982bc98b070c00e2479c54bd490e31476b0",
+        "size_in_bytes": 1147,
+        "sha256_in_prefix": "a2588ce2ed940fd0a7213f197e319982bc98b070c00e2479c54bd490e31476b0"
+      },
+      {
+        "_path": "site-packages/cftime-1.6.6.dist-info/REQUESTED",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "site-packages/cftime-1.6.6.dist-info/WHEEL",
+        "path_type": "hardlink",
+        "sha256": "a4fec6d990945901ea915c70809ad1c8cbd9cd5b8847051dad6f624159e9c4f2",
+        "size_in_bytes": 108,
+        "sha256_in_prefix": "a4fec6d990945901ea915c70809ad1c8cbd9cd5b8847051dad6f624159e9c4f2"
+      },
+      {
+        "_path": "site-packages/cftime-1.6.6.dist-info/direct_url.json",
+        "path_type": "hardlink",
+        "sha256": "1df8be226dd95de1fa5925f1933fc857f21315a21c01a44efbfa87162196a8f9",
+        "size_in_bytes": 118,
+        "sha256_in_prefix": "1df8be226dd95de1fa5925f1933fc857f21315a21c01a44efbfa87162196a8f9"
+      },
+      {
+        "_path": "site-packages/cftime-1.6.6.dist-info/licenses/LICENSE",
+        "path_type": "hardlink",
+        "sha256": "7fdd0c2647de9ed5aa549c21c46778374867793c2f874497b5480df22c7778ff",
+        "size_in_bytes": 1056,
+        "sha256_in_prefix": "7fdd0c2647de9ed5aa549c21c46778374867793c2f874497b5480df22c7778ff"
+      },
+      {
+        "_path": "site-packages/cftime-1.6.6.dist-info/top_level.txt",
+        "path_type": "hardlink",
+        "sha256": "d3f3d00ed5a5680772176fb4acaf76aa4568988d33e201d2e420f746688da897",
+        "size_in_bytes": 7,
+        "sha256_in_prefix": "d3f3d00ed5a5680772176fb4acaf76aa4568988d33e201d2e420f746688da897"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/cftime/__pycache__/__init__.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 1250
+      },
+      {
+        "_path": "lib/python3.13/site-packages/cftime/__pycache__/_strptime.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 7471
+      }
+    ]
+  },
+  "link": {
+    "source": "/Users/adi/miniconda3/pkgs/cftime-1.6.6-py311h34054be_1",
+    "type": 1
+  }
+}

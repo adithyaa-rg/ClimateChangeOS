@@ -1,0 +1,219 @@
+{
+  "name": "multidict",
+  "version": "7.3.0",
+  "build": "py313h628707b_0",
+  "build_number": 0,
+  "channel": "https://conda.anaconda.org/conda-forge/noarch",
+  "subdir": "osx-arm64",
+  "fn": "multidict-7.3.0-py313h628707b_0.conda",
+  "md5": "a423dd2234f9f02e9e7e4c75dcc90296",
+  "url": "https://conda.anaconda.org/conda-forge/osx-arm64/multidict-7.3.0-py313h628707b_0.conda",
+  "sha256": "49b83bbdb7e1538cc1f660ab72e6c57fffb6e5eb1673bf87415bd0029f3010cb",
+  "depends": [
+    "__osx >=11.0",
+    "python_abi 3.13.* *_cp313",
+    "python >=3.13,<3.14.0a0"
+  ],
+  "constrains": [],
+  "license": "Apache-2.0",
+  "timestamp": 1797366815000,
+  "size": 261500,
+  "requested_spec": "None",
+  "package_tarball_full_path": "/Users/adi/miniconda3/pkgs/multidict-7.3.0-py313h628707b_0.conda",
+  "extracted_package_dir": "/Users/adi/miniconda3/pkgs/multidict-7.3.0-py313h628707b_0",
+  "files": [
+    "lib/python3.13/site-packages/multidict-7.3.0.dist-info/INSTALLER",
+    "lib/python3.13/site-packages/multidict-7.3.0.dist-info/METADATA",
+    "lib/python3.13/site-packages/multidict-7.3.0.dist-info/RECORD",
+    "lib/python3.13/site-packages/multidict-7.3.0.dist-info/REQUESTED",
+    "lib/python3.13/site-packages/multidict-7.3.0.dist-info/WHEEL",
+    "lib/python3.13/site-packages/multidict-7.3.0.dist-info/direct_url.json",
+    "lib/python3.13/site-packages/multidict-7.3.0.dist-info/licenses/LICENSE",
+    "lib/python3.13/site-packages/multidict-7.3.0.dist-info/top_level.txt",
+    "lib/python3.13/site-packages/multidict/__init__.pxd",
+    "lib/python3.13/site-packages/multidict/__init__.py",
+    "lib/python3.13/site-packages/multidict/__pycache__/__init__.cpython-313.pyc",
+    "lib/python3.13/site-packages/multidict/__pycache__/_abc.cpython-313.pyc",
+    "lib/python3.13/site-packages/multidict/__pycache__/_compat.cpython-313.pyc",
+    "lib/python3.13/site-packages/multidict/__pycache__/_multidict_py.cpython-313.pyc",
+    "lib/python3.13/site-packages/multidict/_abc.py",
+    "lib/python3.13/site-packages/multidict/_compat.py",
+    "lib/python3.13/site-packages/multidict/_multidict.cpython-313-darwin.so",
+    "lib/python3.13/site-packages/multidict/_multidict_py.py",
+    "lib/python3.13/site-packages/multidict/_testcapi.cpython-313-darwin.so",
+    "lib/python3.13/site-packages/multidict/_testcyapi.cpython-313-darwin.so",
+    "lib/python3.13/site-packages/multidict/multidict_capi.h",
+    "lib/python3.13/site-packages/multidict/multidict_capi_struct.h",
+    "lib/python3.13/site-packages/multidict/py.typed"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "lib/python3.13/site-packages/multidict-7.3.0.dist-info/INSTALLER",
+        "path_type": "hardlink",
+        "sha256": "d0edee15f91b406f3f99726e44eb990be6e34fd0345b52b910c568e0eef6a2a8",
+        "size_in_bytes": 5,
+        "sha256_in_prefix": "d0edee15f91b406f3f99726e44eb990be6e34fd0345b52b910c568e0eef6a2a8"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/multidict-7.3.0.dist-info/METADATA",
+        "path_type": "hardlink",
+        "sha256": "110752173dcbb056277b04f481661c1cbdd5749c64f3dafb6fd082b05f33e5e5",
+        "size_in_bytes": 6130,
+        "sha256_in_prefix": "110752173dcbb056277b04f481661c1cbdd5749c64f3dafb6fd082b05f33e5e5"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/multidict-7.3.0.dist-info/RECORD",
+        "path_type": "hardlink",
+        "sha256": "5d6e1b92be4cd18cd4746b3a7e8819a0f08c23deb10d63cb06f9e364a3e29d6a",
+        "size_in_bytes": 1839,
+        "sha256_in_prefix": "5d6e1b92be4cd18cd4746b3a7e8819a0f08c23deb10d63cb06f9e364a3e29d6a"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/multidict-7.3.0.dist-info/REQUESTED",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/multidict-7.3.0.dist-info/WHEEL",
+        "path_type": "hardlink",
+        "sha256": "8f08733d862afde94eae59464bfbbeb309ce1bca0e5cac989702d1da32d5d951",
+        "size_in_bytes": 109,
+        "sha256_in_prefix": "8f08733d862afde94eae59464bfbbeb309ce1bca0e5cac989702d1da32d5d951"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/multidict-7.3.0.dist-info/direct_url.json",
+        "path_type": "hardlink",
+        "sha256": "068a17baba417b87d6b803561a509e6a708ee7657f2b0f9b26620b07542675fe",
+        "size_in_bytes": 97,
+        "sha256_in_prefix": "068a17baba417b87d6b803561a509e6a708ee7657f2b0f9b26620b07542675fe"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/multidict-7.3.0.dist-info/licenses/LICENSE",
+        "path_type": "hardlink",
+        "sha256": "2e4be5fc6c4c72a466fcb665d726e049a6891981fe536c4f04b6366749461d23",
+        "size_in_bytes": 11313,
+        "sha256_in_prefix": "2e4be5fc6c4c72a466fcb665d726e049a6891981fe536c4f04b6366749461d23"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/multidict-7.3.0.dist-info/top_level.txt",
+        "path_type": "hardlink",
+        "sha256": "f9eb83125924e7faa499f209ed68aa09a6f4d999521595b29de8ca839f6a6504",
+        "size_in_bytes": 10,
+        "sha256_in_prefix": "f9eb83125924e7faa499f209ed68aa09a6f4d999521595b29de8ca839f6a6504"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/multidict/__init__.pxd",
+        "path_type": "hardlink",
+        "sha256": "df6b17dde2af33466324b6f644e5cdba294dd525b14e5e7012cfcb82b8456665",
+        "size_in_bytes": 14042,
+        "sha256_in_prefix": "df6b17dde2af33466324b6f644e5cdba294dd525b14e5e7012cfcb82b8456665"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/multidict/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "034026d4a2f81861240137c899aec4b6c3716f3bd7256557a0a1146d94159cee",
+        "size_in_bytes": 1958,
+        "sha256_in_prefix": "034026d4a2f81861240137c899aec4b6c3716f3bd7256557a0a1146d94159cee"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/multidict/__pycache__/__init__.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "2287c936ec019a7ad5cd5d6b89c038f3471de5e4bd6b8b9e26f1c1daef23bf09",
+        "size_in_bytes": 2553,
+        "sha256_in_prefix": "2287c936ec019a7ad5cd5d6b89c038f3471de5e4bd6b8b9e26f1c1daef23bf09"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/multidict/__pycache__/_abc.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "14397a56e8d86d06698450591d38df719be27025b4c111b9ffbf6fb721262655",
+        "size_in_bytes": 6202,
+        "sha256_in_prefix": "14397a56e8d86d06698450591d38df719be27025b4c111b9ffbf6fb721262655"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/multidict/__pycache__/_compat.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "ab0c36a3acc1fc2355a92d0e2256223fb7177f259282b4a9470515c44c370391",
+        "size_in_bytes": 655,
+        "sha256_in_prefix": "ab0c36a3acc1fc2355a92d0e2256223fb7177f259282b4a9470515c44c370391"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/multidict/__pycache__/_multidict_py.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "035f0621d672bf3c7c608bf140c2e358e2696a32dbe6fb8e3d909a76a827d0d8",
+        "size_in_bytes": 90136,
+        "sha256_in_prefix": "035f0621d672bf3c7c608bf140c2e358e2696a32dbe6fb8e3d909a76a827d0d8"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/multidict/_abc.py",
+        "path_type": "hardlink",
+        "sha256": "268f6f031014033ab206db43e7ef661e19fb9195f1385cd1c5ed5513f2c9bdce",
+        "size_in_bytes": 3262,
+        "sha256_in_prefix": "268f6f031014033ab206db43e7ef661e19fb9195f1385cd1c5ed5513f2c9bdce"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/multidict/_compat.py",
+        "path_type": "hardlink",
+        "sha256": "4dc463092b64da2218d7f0f00cd8fc90da49450f6bb4b8fdd97be4d73d86fda9",
+        "size_in_bytes": 422,
+        "sha256_in_prefix": "4dc463092b64da2218d7f0f00cd8fc90da49450f6bb4b8fdd97be4d73d86fda9"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/multidict/_multidict.cpython-313-darwin.so",
+        "path_type": "hardlink",
+        "sha256": "6cd916f23c47f7e62f361bba2f3d0ce87a6992686e4461fc0a29650753e5a48f",
+        "size_in_bytes": 189120,
+        "sha256_in_prefix": "6cd916f23c47f7e62f361bba2f3d0ce87a6992686e4461fc0a29650753e5a48f"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/multidict/_multidict_py.py",
+        "path_type": "hardlink",
+        "sha256": "2b695832ae64ab39ee806a7a37f626901af58ad0a8d55a81a8542846bda2b687",
+        "size_in_bytes": 62506,
+        "sha256_in_prefix": "2b695832ae64ab39ee806a7a37f626901af58ad0a8d55a81a8542846bda2b687"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/multidict/_testcapi.cpython-313-darwin.so",
+        "path_type": "hardlink",
+        "sha256": "925b9234e9e090941b1028b8a52867bdb124634222eb4832ea2b163c23d764ae",
+        "size_in_bytes": 54560,
+        "sha256_in_prefix": "925b9234e9e090941b1028b8a52867bdb124634222eb4832ea2b163c23d764ae"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/multidict/_testcyapi.cpython-313-darwin.so",
+        "path_type": "hardlink",
+        "sha256": "5059c5466db3744f6e2a3604bc56ac3e38bb36d11faa41e336d5910cc6664aac",
+        "size_in_bytes": 132448,
+        "sha256_in_prefix": "5059c5466db3744f6e2a3604bc56ac3e38bb36d11faa41e336d5910cc6664aac"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/multidict/multidict_capi.h",
+        "path_type": "hardlink",
+        "sha256": "a54d5779549cee730b3038c6d00466ad1d56e5745e2e31f0f21ac3aa1113b1dd",
+        "size_in_bytes": 7209,
+        "sha256_in_prefix": "a54d5779549cee730b3038c6d00466ad1d56e5745e2e31f0f21ac3aa1113b1dd"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/multidict/multidict_capi_struct.h",
+        "path_type": "hardlink",
+        "sha256": "2af326b8c8f9ed99fba266d599ef5f1a8c04af2de153ce6e771d2e8bacc45fb9",
+        "size_in_bytes": 4845,
+        "sha256_in_prefix": "2af326b8c8f9ed99fba266d599ef5f1a8c04af2de153ce6e771d2e8bacc45fb9"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/multidict/py.typed",
+        "path_type": "hardlink",
+        "sha256": "7bd6e66c7dd4171b1a6d0ae73453c6f6ac485f3b706dc33a20a0d89ef670a6b6",
+        "size_in_bytes": 15,
+        "sha256_in_prefix": "7bd6e66c7dd4171b1a6d0ae73453c6f6ac485f3b706dc33a20a0d89ef670a6b6"
+      }
+    ]
+  },
+  "link": {
+    "source": "/Users/adi/miniconda3/pkgs/multidict-7.3.0-py313h628707b_0",
+    "type": 1
+  }
+}

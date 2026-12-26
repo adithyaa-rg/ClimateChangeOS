@@ -1,0 +1,150 @@
+{
+  "name": "aws-c-auth",
+  "version": "1.0.0",
+  "build": "h7ad4001_2",
+  "build_number": 2,
+  "channel": "https://conda.anaconda.org/conda-forge/osx-arm64",
+  "subdir": "osx-arm64",
+  "fn": "aws-c-auth-1.0.0-h7ad4001_2.conda",
+  "md5": "33a5552622d7abdb3672ce0091a08cea",
+  "url": "https://conda.anaconda.org/conda-forge/osx-arm64/aws-c-auth-1.0.0-h7ad4001_2.conda",
+  "sha256": "af68a6e3d81adbb073239fab8167afde1cb9a5758e88bd922be17def25ffe526",
+  "depends": [
+    "__osx >=11.0",
+    "aws-c-io >=1.0.0,<1.1.0a0",
+    "aws-c-common >=1.0.2,<1.1.0a0",
+    "aws-c-cal >=1.0.0,<1.0.1.0a0",
+    "aws-c-sdkutils >=1.0.0,<1.1.0a0",
+    "aws-c-http >=1.0.0,<1.1.0a0"
+  ],
+  "constrains": [],
+  "license": "Apache-2.0",
+  "timestamp": 1790928562000,
+  "size": 116434,
+  "requested_spec": "None",
+  "package_tarball_full_path": "/Users/adi/miniconda3/pkgs/aws-c-auth-1.0.0-h7ad4001_2.conda",
+  "extracted_package_dir": "/Users/adi/miniconda3/pkgs/aws-c-auth-1.0.0-h7ad4001_2",
+  "files": [
+    "include/aws/auth/auth.h",
+    "include/aws/auth/aws_imds_client.h",
+    "include/aws/auth/credentials.h",
+    "include/aws/auth/exports.h",
+    "include/aws/auth/signable.h",
+    "include/aws/auth/signing.h",
+    "include/aws/auth/signing_config.h",
+    "include/aws/auth/signing_result.h",
+    "lib/cmake/aws-c-auth/aws-c-auth-config.cmake",
+    "lib/cmake/aws-c-auth/shared/aws-c-auth-targets-release.cmake",
+    "lib/cmake/aws-c-auth/shared/aws-c-auth-targets.cmake",
+    "lib/libaws-c-auth.1.0.0.dylib",
+    "lib/libaws-c-auth.1.0.dylib",
+    "lib/libaws-c-auth.dylib"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "include/aws/auth/auth.h",
+        "path_type": "hardlink",
+        "sha256": "5cf4340d41686a2ef6ca2049e4447223de476ecf4ad32af7ae7ade7677bc1f05",
+        "size_in_bytes": 3835,
+        "sha256_in_prefix": "5cf4340d41686a2ef6ca2049e4447223de476ecf4ad32af7ae7ade7677bc1f05"
+      },
+      {
+        "_path": "include/aws/auth/aws_imds_client.h",
+        "path_type": "hardlink",
+        "sha256": "469960ce1ecfaf4b5eb8e5d1d64dc373fef1a61c1780e43f7571bf3ce8456909",
+        "size_in_bytes": 19066,
+        "sha256_in_prefix": "469960ce1ecfaf4b5eb8e5d1d64dc373fef1a61c1780e43f7571bf3ce8456909"
+      },
+      {
+        "_path": "include/aws/auth/credentials.h",
+        "path_type": "hardlink",
+        "sha256": "d57219d8e237b800e153441eb1d5bc28918fc50de39dd21f059a876be4c3986e",
+        "size_in_bytes": 53267,
+        "sha256_in_prefix": "d57219d8e237b800e153441eb1d5bc28918fc50de39dd21f059a876be4c3986e"
+      },
+      {
+        "_path": "include/aws/auth/exports.h",
+        "path_type": "hardlink",
+        "sha256": "3ddcb37b60040d141b66a63fb4a168aa19f541e101ea5fe1638ab37524449f2f",
+        "size_in_bytes": 852,
+        "sha256_in_prefix": "3ddcb37b60040d141b66a63fb4a168aa19f541e101ea5fe1638ab37524449f2f"
+      },
+      {
+        "_path": "include/aws/auth/signable.h",
+        "path_type": "hardlink",
+        "sha256": "3ee67dbb4ac736584d92775d72ca5f768277fcc80d5f31bbd93ffd6aaa3b8c7b",
+        "size_in_bytes": 8518,
+        "sha256_in_prefix": "3ee67dbb4ac736584d92775d72ca5f768277fcc80d5f31bbd93ffd6aaa3b8c7b"
+      },
+      {
+        "_path": "include/aws/auth/signing.h",
+        "path_type": "hardlink",
+        "sha256": "833ae094420c3dd66c012790bea45938a37f49240ca3673265ec8bf861404815",
+        "size_in_bytes": 5383,
+        "sha256_in_prefix": "833ae094420c3dd66c012790bea45938a37f49240ca3673265ec8bf861404815"
+      },
+      {
+        "_path": "include/aws/auth/signing_config.h",
+        "path_type": "hardlink",
+        "sha256": "0377237be7b9a0440b53dcd3b89b471f017af9d7706401df3d14dbd0c81342ca",
+        "size_in_bytes": 10863,
+        "sha256_in_prefix": "0377237be7b9a0440b53dcd3b89b471f017af9d7706401df3d14dbd0c81342ca"
+      },
+      {
+        "_path": "include/aws/auth/signing_result.h",
+        "path_type": "hardlink",
+        "sha256": "7fea744cad6d07f0e976d366836486455b70074afe5e6197b4f3403778277bff",
+        "size_in_bytes": 5830,
+        "sha256_in_prefix": "7fea744cad6d07f0e976d366836486455b70074afe5e6197b4f3403778277bff"
+      },
+      {
+        "_path": "lib/cmake/aws-c-auth/aws-c-auth-config.cmake",
+        "path_type": "hardlink",
+        "sha256": "4137ae92d4ff115e1d563a8ab38cd2c67a2791f9404b684f8106d1c7555cd0d9",
+        "size_in_bytes": 682,
+        "sha256_in_prefix": "4137ae92d4ff115e1d563a8ab38cd2c67a2791f9404b684f8106d1c7555cd0d9"
+      },
+      {
+        "_path": "lib/cmake/aws-c-auth/shared/aws-c-auth-targets-release.cmake",
+        "path_type": "hardlink",
+        "sha256": "115e42c583bfaddc8babc6b26ec002a26107e24fa977d6d6f4cb1fb5d43ef696",
+        "size_in_bytes": 885,
+        "sha256_in_prefix": "115e42c583bfaddc8babc6b26ec002a26107e24fa977d6d6f4cb1fb5d43ef696"
+      },
+      {
+        "_path": "lib/cmake/aws-c-auth/shared/aws-c-auth-targets.cmake",
+        "path_type": "hardlink",
+        "sha256": "b1b328f658da7da978683f17aa21cce1d0d7b0e852e1eacc63303dc9c52ec6ba",
+        "size_in_bytes": 4333,
+        "sha256_in_prefix": "b1b328f658da7da978683f17aa21cce1d0d7b0e852e1eacc63303dc9c52ec6ba"
+      },
+      {
+        "_path": "lib/libaws-c-auth.1.0.0.dylib",
+        "prefix_placeholder": "/Users/runner/miniforge3/conda-bld/bld/rattler-build_aws-c-auth_1790928562/host_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_p",
+        "file_mode": "binary",
+        "path_type": "hardlink",
+        "sha256": "bce27db850b47d8ba8d40c5f433cf0d479d77618c216e6dd7af91ac32bb4d1ec",
+        "size_in_bytes": 304048,
+        "sha256_in_prefix": "25112abe3750d087f4c6332705cefd9a6dcf28050437589dbd25ca5ae07ba6fc"
+      },
+      {
+        "_path": "lib/libaws-c-auth.1.0.dylib",
+        "path_type": "softlink",
+        "sha256": "bce27db850b47d8ba8d40c5f433cf0d479d77618c216e6dd7af91ac32bb4d1ec",
+        "size_in_bytes": 25
+      },
+      {
+        "_path": "lib/libaws-c-auth.dylib",
+        "path_type": "softlink",
+        "sha256": "bce27db850b47d8ba8d40c5f433cf0d479d77618c216e6dd7af91ac32bb4d1ec",
+        "size_in_bytes": 23
+      }
+    ]
+  },
+  "link": {
+    "source": "/Users/adi/miniconda3/pkgs/aws-c-auth-1.0.0-h7ad4001_2",
+    "type": 1
+  }
+}

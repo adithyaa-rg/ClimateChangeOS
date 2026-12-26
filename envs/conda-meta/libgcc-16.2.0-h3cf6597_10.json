@@ -1,0 +1,98 @@
+{
+  "name": "libgcc",
+  "version": "16.2.0",
+  "build": "h3cf6597_10",
+  "build_number": 10,
+  "channel": "https://conda.anaconda.org/conda-forge/osx-arm64",
+  "subdir": "osx-arm64",
+  "fn": "libgcc-16.2.0-h3cf6597_10.conda",
+  "md5": "6a0557b75f176a2ce296b65fe8a40a5b",
+  "url": "https://conda.anaconda.org/conda-forge/osx-arm64/libgcc-16.2.0-h3cf6597_10.conda",
+  "sha256": "4a15858d292c3393d9283b179d0ff20173f17c3a32b128a606c3dbca76c529fe",
+  "depends": [
+    "_openmp_mutex"
+  ],
+  "constrains": [
+    "libgcc-ng ==16.2.0 *_10",
+    "libgomp 16.2.0 hcbb3090_10"
+  ],
+  "license": "GPL-3.0-only WITH GCC-exception-3.1",
+  "timestamp": 1797948573000,
+  "size": 368908,
+  "requested_spec": "None",
+  "package_tarball_full_path": "/Users/adi/miniconda3/pkgs/libgcc-16.2.0-h3cf6597_10.conda",
+  "extracted_package_dir": "/Users/adi/miniconda3/pkgs/libgcc-16.2.0-h3cf6597_10",
+  "files": [
+    "lib/libatomic.1.dylib",
+    "lib/libatomic.dylib",
+    "lib/libgcc_s.1.1.dylib",
+    "lib/libquadmath.0.dylib",
+    "lib/libquadmath.dylib",
+    "share/info/libgomp.info",
+    "share/info/libquadmath.info",
+    "share/licenses/gcc-libs/RUNTIME.LIBRARY.EXCEPTION"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "lib/libatomic.1.dylib",
+        "path_type": "hardlink",
+        "sha256": "e2b2bcf188fe84d9d64f33c25ca4c044a0780a6d3011e6aacccb6f462b4a7fc8",
+        "size_in_bytes": 94640,
+        "sha256_in_prefix": "e2b2bcf188fe84d9d64f33c25ca4c044a0780a6d3011e6aacccb6f462b4a7fc8"
+      },
+      {
+        "_path": "lib/libatomic.dylib",
+        "path_type": "softlink",
+        "sha256": "e2b2bcf188fe84d9d64f33c25ca4c044a0780a6d3011e6aacccb6f462b4a7fc8",
+        "size_in_bytes": 94640
+      },
+      {
+        "_path": "lib/libgcc_s.1.1.dylib",
+        "path_type": "hardlink",
+        "sha256": "bbed767af4982b3c2d56c978b870961ac20462904f9e341f7eb23fbbaef6bb0a",
+        "size_in_bytes": 181344,
+        "sha256_in_prefix": "bbed767af4982b3c2d56c978b870961ac20462904f9e341f7eb23fbbaef6bb0a"
+      },
+      {
+        "_path": "lib/libquadmath.0.dylib",
+        "path_type": "hardlink",
+        "sha256": "ff4d6ec37be523d3c21919aa348f4a6952841e232b916ef9be4b117199a9f5e1",
+        "size_in_bytes": 353680,
+        "sha256_in_prefix": "ff4d6ec37be523d3c21919aa348f4a6952841e232b916ef9be4b117199a9f5e1"
+      },
+      {
+        "_path": "lib/libquadmath.dylib",
+        "path_type": "softlink",
+        "sha256": "ff4d6ec37be523d3c21919aa348f4a6952841e232b916ef9be4b117199a9f5e1",
+        "size_in_bytes": 353680
+      },
+      {
+        "_path": "share/info/libgomp.info",
+        "path_type": "hardlink",
+        "sha256": "ee25a92782cf91cbbe6ec44d94da188c29eb02fbb6c243408eb91e52d929d344",
+        "size_in_bytes": 384266,
+        "sha256_in_prefix": "ee25a92782cf91cbbe6ec44d94da188c29eb02fbb6c243408eb91e52d929d344"
+      },
+      {
+        "_path": "share/info/libquadmath.info",
+        "path_type": "hardlink",
+        "sha256": "f956b6e3cb6a38ace2a0bfbfbf5770ce001dc013eea5c9dd05bbcf25545d5eaa",
+        "size_in_bytes": 37235,
+        "sha256_in_prefix": "f956b6e3cb6a38ace2a0bfbfbf5770ce001dc013eea5c9dd05bbcf25545d5eaa"
+      },
+      {
+        "_path": "share/licenses/gcc-libs/RUNTIME.LIBRARY.EXCEPTION",
+        "path_type": "hardlink",
+        "sha256": "9d6b43ce4d8de0c878bf16b54d8e7a10d9bd42b75178153e3af6a815bdc90f74",
+        "size_in_bytes": 3324,
+        "sha256_in_prefix": "9d6b43ce4d8de0c878bf16b54d8e7a10d9bd42b75178153e3af6a815bdc90f74"
+      }
+    ]
+  },
+  "link": {
+    "source": "/Users/adi/miniconda3/pkgs/libgcc-16.2.0-h3cf6597_10",
+    "type": 1
+  }
+}

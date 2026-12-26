@@ -1,0 +1,222 @@
+{
+  "name": "jmespath",
+  "version": "1.1.0",
+  "build": "pyhcf101f3_1",
+  "build_number": 1,
+  "channel": "https://conda.anaconda.org/conda-forge/noarch",
+  "subdir": "noarch",
+  "fn": "jmespath-1.1.0-pyhcf101f3_1.conda",
+  "md5": "cc73a9bd315659dc5307a5270f44786f",
+  "url": "https://conda.anaconda.org/conda-forge/noarch/jmespath-1.1.0-pyhcf101f3_1.conda",
+  "sha256": "904d43d5210584004cf8b38f9657c717661ae55b0fb3f60573be974e50653fa1",
+  "depends": [
+    "python",
+    "python >=3.10"
+  ],
+  "constrains": [],
+  "noarch": "python",
+  "license": "MIT",
+  "package_type": "noarch_python",
+  "timestamp": 1769161799000,
+  "size": 25946,
+  "requested_spec": "None",
+  "package_tarball_full_path": "/Users/adi/miniconda3/pkgs/jmespath-1.1.0-pyhcf101f3_1.conda",
+  "extracted_package_dir": "/Users/adi/miniconda3/pkgs/jmespath-1.1.0-pyhcf101f3_1",
+  "files": [
+    "bin/jp.py",
+    "lib/python3.13/site-packages/jmespath/__init__.py",
+    "lib/python3.13/site-packages/jmespath/ast.py",
+    "lib/python3.13/site-packages/jmespath/compat.py",
+    "lib/python3.13/site-packages/jmespath/exceptions.py",
+    "lib/python3.13/site-packages/jmespath/functions.py",
+    "lib/python3.13/site-packages/jmespath/lexer.py",
+    "lib/python3.13/site-packages/jmespath/parser.py",
+    "lib/python3.13/site-packages/jmespath/visitor.py",
+    "lib/python3.13/site-packages/jmespath-1.1.0.dist-info/INSTALLER",
+    "lib/python3.13/site-packages/jmespath-1.1.0.dist-info/METADATA",
+    "lib/python3.13/site-packages/jmespath-1.1.0.dist-info/RECORD",
+    "lib/python3.13/site-packages/jmespath-1.1.0.dist-info/REQUESTED",
+    "lib/python3.13/site-packages/jmespath-1.1.0.dist-info/WHEEL",
+    "lib/python3.13/site-packages/jmespath-1.1.0.dist-info/direct_url.json",
+    "lib/python3.13/site-packages/jmespath-1.1.0.dist-info/licenses/LICENSE",
+    "lib/python3.13/site-packages/jmespath-1.1.0.dist-info/top_level.txt",
+    "lib/python3.13/site-packages/jmespath/__pycache__/__init__.cpython-313.pyc",
+    "lib/python3.13/site-packages/jmespath/__pycache__/ast.cpython-313.pyc",
+    "lib/python3.13/site-packages/jmespath/__pycache__/compat.cpython-313.pyc",
+    "lib/python3.13/site-packages/jmespath/__pycache__/exceptions.cpython-313.pyc",
+    "lib/python3.13/site-packages/jmespath/__pycache__/functions.cpython-313.pyc",
+    "lib/python3.13/site-packages/jmespath/__pycache__/lexer.cpython-313.pyc",
+    "lib/python3.13/site-packages/jmespath/__pycache__/parser.cpython-313.pyc",
+    "lib/python3.13/site-packages/jmespath/__pycache__/visitor.cpython-313.pyc"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "python-scripts/jp.py",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/bld/rattler-build_jmespath_1769161799/host_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_place",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "25f22468f8a35f124aaf91ed591f17a171d6a2122301a0692c3596aadb423e90",
+        "size_in_bytes": 1945,
+        "sha256_in_prefix": "b6a78eb49a6f51d69294d38466a6e410e50e163dd66bd59a0128be8d214c63ad"
+      },
+      {
+        "_path": "site-packages/jmespath/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "1bdefe3427441afe5dd173812b95de18db16731294a4c114e392e1ef949cd8a3",
+        "size_in_bytes": 281,
+        "sha256_in_prefix": "1bdefe3427441afe5dd173812b95de18db16731294a4c114e392e1ef949cd8a3"
+      },
+      {
+        "_path": "site-packages/jmespath/ast.py",
+        "path_type": "hardlink",
+        "sha256": "4a21d133599d40f46dd76476aa442efc4cdb77e8219391cbcb51e5d631c0caff",
+        "size_in_bytes": 2130,
+        "sha256_in_prefix": "4a21d133599d40f46dd76476aa442efc4cdb77e8219391cbcb51e5d631c0caff"
+      },
+      {
+        "_path": "site-packages/jmespath/compat.py",
+        "path_type": "hardlink",
+        "sha256": "acc1e9be61b7240c57fe5434c8f2b57612f3fb23ae1326cca9dac4aba45102be",
+        "size_in_bytes": 381,
+        "sha256_in_prefix": "acc1e9be61b7240c57fe5434c8f2b57612f3fb23ae1326cca9dac4aba45102be"
+      },
+      {
+        "_path": "site-packages/jmespath/exceptions.py",
+        "path_type": "hardlink",
+        "sha256": "e47468b7806fdd209376f87994041d401b2a49d68a8ee4cf4b21a6934f334af0",
+        "size_in_bytes": 4128,
+        "sha256_in_prefix": "e47468b7806fdd209376f87994041d401b2a49d68a8ee4cf4b21a6934f334af0"
+      },
+      {
+        "_path": "site-packages/jmespath/functions.py",
+        "path_type": "hardlink",
+        "sha256": "73d29131314d9ba2a457a23d42f82386264673bb3120bb3e2f79afc47055fe4c",
+        "size_in_bytes": 12729,
+        "sha256_in_prefix": "73d29131314d9ba2a457a23d42f82386264673bb3120bb3e2f79afc47055fe4c"
+      },
+      {
+        "_path": "site-packages/jmespath/lexer.py",
+        "path_type": "hardlink",
+        "sha256": "2c4dfe74cef99f2f51311f265e65a528a453225cfc9e3bd6cfe33edb2e2de560",
+        "size_in_bytes": 8574,
+        "sha256_in_prefix": "2c4dfe74cef99f2f51311f265e65a528a453225cfc9e3bd6cfe33edb2e2de560"
+      },
+      {
+        "_path": "site-packages/jmespath/parser.py",
+        "path_type": "hardlink",
+        "sha256": "5630d0379ca349ee467f973d227700e84e18c55473621254697059ada0ec5137",
+        "size_in_bytes": 19571,
+        "sha256_in_prefix": "5630d0379ca349ee467f973d227700e84e18c55473621254697059ada0ec5137"
+      },
+      {
+        "_path": "site-packages/jmespath/visitor.py",
+        "path_type": "hardlink",
+        "sha256": "c38a44cfad82ee5f50b37d003f736638c12be799ee256555fa46fe4211182912",
+        "size_in_bytes": 10834,
+        "sha256_in_prefix": "c38a44cfad82ee5f50b37d003f736638c12be799ee256555fa46fe4211182912"
+      },
+      {
+        "_path": "site-packages/jmespath-1.1.0.dist-info/INSTALLER",
+        "path_type": "hardlink",
+        "sha256": "bc33022edcb7639ff53355b4e91dade50a0bbf0299efeb6171d1ec0ba5029cfc",
+        "size_in_bytes": 6,
+        "sha256_in_prefix": "bc33022edcb7639ff53355b4e91dade50a0bbf0299efeb6171d1ec0ba5029cfc"
+      },
+      {
+        "_path": "site-packages/jmespath-1.1.0.dist-info/METADATA",
+        "path_type": "hardlink",
+        "sha256": "6cac9fd11d908386deebae1d43b90b5e8a0e8a2d01797c4db0aae173ec9d6996",
+        "size_in_bytes": 7789,
+        "sha256_in_prefix": "6cac9fd11d908386deebae1d43b90b5e8a0e8a2d01797c4db0aae173ec9d6996"
+      },
+      {
+        "_path": "site-packages/jmespath-1.1.0.dist-info/RECORD",
+        "path_type": "hardlink",
+        "sha256": "2fe1dddca97eecc7e61084de77075e966841af50daf6dce9b0dc7639e5ee6e3f",
+        "size_in_bytes": 1799,
+        "sha256_in_prefix": "2fe1dddca97eecc7e61084de77075e966841af50daf6dce9b0dc7639e5ee6e3f"
+      },
+      {
+        "_path": "site-packages/jmespath-1.1.0.dist-info/REQUESTED",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "site-packages/jmespath-1.1.0.dist-info/WHEEL",
+        "path_type": "hardlink",
+        "sha256": "a842dba36b35633977f599ab0226d70368e33cb5187e756150d4e5c85d6bab46",
+        "size_in_bytes": 92,
+        "sha256_in_prefix": "a842dba36b35633977f599ab0226d70368e33cb5187e756150d4e5c85d6bab46"
+      },
+      {
+        "_path": "site-packages/jmespath-1.1.0.dist-info/direct_url.json",
+        "path_type": "hardlink",
+        "sha256": "769f8988ad782ff2c264c37a6630ba4c114903a79592798eadd0b34a5c713623",
+        "size_in_bytes": 119,
+        "sha256_in_prefix": "769f8988ad782ff2c264c37a6630ba4c114903a79592798eadd0b34a5c713623"
+      },
+      {
+        "_path": "site-packages/jmespath-1.1.0.dist-info/licenses/LICENSE",
+        "path_type": "hardlink",
+        "sha256": "6eefacfa4d71b82d08408c751470ac8d9854538da2142cb27be0287fb13d0ab9",
+        "size_in_bytes": 1113,
+        "sha256_in_prefix": "6eefacfa4d71b82d08408c751470ac8d9854538da2142cb27be0287fb13d0ab9"
+      },
+      {
+        "_path": "site-packages/jmespath-1.1.0.dist-info/top_level.txt",
+        "path_type": "hardlink",
+        "sha256": "beecbfa19d5c92979236b022f092bcfb22063ba6ddb8edeabd6d9c08c4263c7f",
+        "size_in_bytes": 9,
+        "sha256_in_prefix": "beecbfa19d5c92979236b022f092bcfb22063ba6ddb8edeabd6d9c08c4263c7f"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/jmespath/__pycache__/__init__.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 770
+      },
+      {
+        "_path": "lib/python3.13/site-packages/jmespath/__pycache__/ast.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 3308
+      },
+      {
+        "_path": "lib/python3.13/site-packages/jmespath/__pycache__/compat.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 826
+      },
+      {
+        "_path": "lib/python3.13/site-packages/jmespath/__pycache__/exceptions.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 6589
+      },
+      {
+        "_path": "lib/python3.13/site-packages/jmespath/__pycache__/functions.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 15361
+      },
+      {
+        "_path": "lib/python3.13/site-packages/jmespath/__pycache__/lexer.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 9692
+      },
+      {
+        "_path": "lib/python3.13/site-packages/jmespath/__pycache__/parser.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 25830
+      },
+      {
+        "_path": "lib/python3.13/site-packages/jmespath/__pycache__/visitor.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 15002
+      }
+    ]
+  },
+  "link": {
+    "source": "/Users/adi/miniconda3/pkgs/jmespath-1.1.0-pyhcf101f3_1",
+    "type": 1
+  }
+}

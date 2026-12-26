@@ -1,0 +1,562 @@
+{
+  "name": "toolz",
+  "version": "1.2.0",
+  "build": "pyh5ded981_0",
+  "build_number": 0,
+  "channel": "https://conda.anaconda.org/conda-forge/osx-arm64",
+  "subdir": "noarch",
+  "fn": "toolz-1.2.0-pyh5ded981_0.conda",
+  "md5": "17f8db9088267a3cb38d56cc22d268ae",
+  "url": "https://conda.anaconda.org/conda-forge/noarch/toolz-1.2.0-pyh5ded981_0.conda",
+  "sha256": "582d3ab0298347c5f46439c7ce834c7152eb43b0cce1e229568de7235cddad13",
+  "depends": [
+    "python >=3.11",
+    "python"
+  ],
+  "constrains": [],
+  "noarch": "python",
+  "license": "BSD-3-Clause",
+  "package_type": "noarch_python",
+  "timestamp": 1791368097000,
+  "size": 56736,
+  "requested_spec": "None",
+  "package_tarball_full_path": "/Users/adi/miniconda3/pkgs/toolz-1.2.0-pyh5ded981_0.conda",
+  "extracted_package_dir": "/Users/adi/miniconda3/pkgs/toolz-1.2.0-pyh5ded981_0",
+  "files": [
+    "lib/python3.13/site-packages/tlz/__init__.py",
+    "lib/python3.13/site-packages/tlz/_build_tlz.py",
+    "lib/python3.13/site-packages/toolz/__init__.py",
+    "lib/python3.13/site-packages/toolz/_signatures.py",
+    "lib/python3.13/site-packages/toolz/compatibility.py",
+    "lib/python3.13/site-packages/toolz/curried/__init__.py",
+    "lib/python3.13/site-packages/toolz/curried/exceptions.py",
+    "lib/python3.13/site-packages/toolz/curried/operator.py",
+    "lib/python3.13/site-packages/toolz/dicttoolz.py",
+    "lib/python3.13/site-packages/toolz/functoolz.py",
+    "lib/python3.13/site-packages/toolz/itertoolz.py",
+    "lib/python3.13/site-packages/toolz/recipes.py",
+    "lib/python3.13/site-packages/toolz/sandbox/__init__.py",
+    "lib/python3.13/site-packages/toolz/sandbox/core.py",
+    "lib/python3.13/site-packages/toolz/sandbox/parallel.py",
+    "lib/python3.13/site-packages/toolz/sandbox/tests/__init__.py",
+    "lib/python3.13/site-packages/toolz/sandbox/tests/test_core.py",
+    "lib/python3.13/site-packages/toolz/sandbox/tests/test_parallel.py",
+    "lib/python3.13/site-packages/toolz/tests/__init__.py",
+    "lib/python3.13/site-packages/toolz/tests/test_compatibility.py",
+    "lib/python3.13/site-packages/toolz/tests/test_curried.py",
+    "lib/python3.13/site-packages/toolz/tests/test_curried_doctests.py",
+    "lib/python3.13/site-packages/toolz/tests/test_dicttoolz.py",
+    "lib/python3.13/site-packages/toolz/tests/test_functoolz.py",
+    "lib/python3.13/site-packages/toolz/tests/test_inspect_args.py",
+    "lib/python3.13/site-packages/toolz/tests/test_itertoolz.py",
+    "lib/python3.13/site-packages/toolz/tests/test_package.py",
+    "lib/python3.13/site-packages/toolz/tests/test_recipes.py",
+    "lib/python3.13/site-packages/toolz/tests/test_serialization.py",
+    "lib/python3.13/site-packages/toolz/tests/test_signatures.py",
+    "lib/python3.13/site-packages/toolz/tests/test_tlz.py",
+    "lib/python3.13/site-packages/toolz/tests/test_utils.py",
+    "lib/python3.13/site-packages/toolz/utils.py",
+    "lib/python3.13/site-packages/toolz-1.2.0.dist-info/INSTALLER",
+    "lib/python3.13/site-packages/toolz-1.2.0.dist-info/METADATA",
+    "lib/python3.13/site-packages/toolz-1.2.0.dist-info/RECORD",
+    "lib/python3.13/site-packages/toolz-1.2.0.dist-info/REQUESTED",
+    "lib/python3.13/site-packages/toolz-1.2.0.dist-info/WHEEL",
+    "lib/python3.13/site-packages/toolz-1.2.0.dist-info/direct_url.json",
+    "lib/python3.13/site-packages/toolz-1.2.0.dist-info/licenses/LICENSE.txt",
+    "lib/python3.13/site-packages/toolz-1.2.0.dist-info/top_level.txt",
+    "lib/python3.13/site-packages/tlz/__pycache__/__init__.cpython-313.pyc",
+    "lib/python3.13/site-packages/tlz/__pycache__/_build_tlz.cpython-313.pyc",
+    "lib/python3.13/site-packages/toolz/__pycache__/__init__.cpython-313.pyc",
+    "lib/python3.13/site-packages/toolz/__pycache__/_signatures.cpython-313.pyc",
+    "lib/python3.13/site-packages/toolz/__pycache__/compatibility.cpython-313.pyc",
+    "lib/python3.13/site-packages/toolz/curried/__pycache__/__init__.cpython-313.pyc",
+    "lib/python3.13/site-packages/toolz/curried/__pycache__/exceptions.cpython-313.pyc",
+    "lib/python3.13/site-packages/toolz/curried/__pycache__/operator.cpython-313.pyc",
+    "lib/python3.13/site-packages/toolz/__pycache__/dicttoolz.cpython-313.pyc",
+    "lib/python3.13/site-packages/toolz/__pycache__/functoolz.cpython-313.pyc",
+    "lib/python3.13/site-packages/toolz/__pycache__/itertoolz.cpython-313.pyc",
+    "lib/python3.13/site-packages/toolz/__pycache__/recipes.cpython-313.pyc",
+    "lib/python3.13/site-packages/toolz/sandbox/__pycache__/__init__.cpython-313.pyc",
+    "lib/python3.13/site-packages/toolz/sandbox/__pycache__/core.cpython-313.pyc",
+    "lib/python3.13/site-packages/toolz/sandbox/__pycache__/parallel.cpython-313.pyc",
+    "lib/python3.13/site-packages/toolz/sandbox/tests/__pycache__/__init__.cpython-313.pyc",
+    "lib/python3.13/site-packages/toolz/sandbox/tests/__pycache__/test_core.cpython-313.pyc",
+    "lib/python3.13/site-packages/toolz/sandbox/tests/__pycache__/test_parallel.cpython-313.pyc",
+    "lib/python3.13/site-packages/toolz/tests/__pycache__/__init__.cpython-313.pyc",
+    "lib/python3.13/site-packages/toolz/tests/__pycache__/test_compatibility.cpython-313.pyc",
+    "lib/python3.13/site-packages/toolz/tests/__pycache__/test_curried.cpython-313.pyc",
+    "lib/python3.13/site-packages/toolz/tests/__pycache__/test_curried_doctests.cpython-313.pyc",
+    "lib/python3.13/site-packages/toolz/tests/__pycache__/test_dicttoolz.cpython-313.pyc",
+    "lib/python3.13/site-packages/toolz/tests/__pycache__/test_functoolz.cpython-313.pyc",
+    "lib/python3.13/site-packages/toolz/tests/__pycache__/test_inspect_args.cpython-313.pyc",
+    "lib/python3.13/site-packages/toolz/tests/__pycache__/test_itertoolz.cpython-313.pyc",
+    "lib/python3.13/site-packages/toolz/tests/__pycache__/test_package.cpython-313.pyc",
+    "lib/python3.13/site-packages/toolz/tests/__pycache__/test_recipes.cpython-313.pyc",
+    "lib/python3.13/site-packages/toolz/tests/__pycache__/test_serialization.cpython-313.pyc",
+    "lib/python3.13/site-packages/toolz/tests/__pycache__/test_signatures.cpython-313.pyc",
+    "lib/python3.13/site-packages/toolz/tests/__pycache__/test_tlz.cpython-313.pyc",
+    "lib/python3.13/site-packages/toolz/tests/__pycache__/test_utils.cpython-313.pyc",
+    "lib/python3.13/site-packages/toolz/__pycache__/utils.cpython-313.pyc"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "site-packages/tlz/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "287d6932f64e2a4549fd600f5fabd952c0b42862b1190073c6e9960b382f2925",
+        "size_in_bytes": 338,
+        "sha256_in_prefix": "287d6932f64e2a4549fd600f5fabd952c0b42862b1190073c6e9960b382f2925"
+      },
+      {
+        "_path": "site-packages/tlz/_build_tlz.py",
+        "path_type": "hardlink",
+        "sha256": "4672aacfa880af6cabd60ab24f4578634a50620360d0f3c6cb5e19b0e3548738",
+        "size_in_bytes": 3144,
+        "sha256_in_prefix": "4672aacfa880af6cabd60ab24f4578634a50620360d0f3c6cb5e19b0e3548738"
+      },
+      {
+        "_path": "site-packages/toolz/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "f7d49e00a3888d25c2b691aae94aff3d87d55e65a38e1e9ad553fdc622129c8f",
+        "size_in_bytes": 543,
+        "sha256_in_prefix": "f7d49e00a3888d25c2b691aae94aff3d87d55e65a38e1e9ad553fdc622129c8f"
+      },
+      {
+        "_path": "site-packages/toolz/_signatures.py",
+        "path_type": "hardlink",
+        "sha256": "3e64c279860119baa807cade3940daa1e9bd8e121de29f626b7116f869807061",
+        "size_in_bytes": 20644,
+        "sha256_in_prefix": "3e64c279860119baa807cade3940daa1e9bd8e121de29f626b7116f869807061"
+      },
+      {
+        "_path": "site-packages/toolz/compatibility.py",
+        "path_type": "hardlink",
+        "sha256": "822398730bf54da3960df07e0b624fda91482796195fd68fd6ce143f30909f0e",
+        "size_in_bytes": 997,
+        "sha256_in_prefix": "822398730bf54da3960df07e0b624fda91482796195fd68fd6ce143f30909f0e"
+      },
+      {
+        "_path": "site-packages/toolz/curried/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "53f7749c594e5983750c97399f9276ad3a1ab8753b4047b8e42304d6344b4f56",
+        "size_in_bytes": 2700,
+        "sha256_in_prefix": "53f7749c594e5983750c97399f9276ad3a1ab8753b4047b8e42304d6344b4f56"
+      },
+      {
+        "_path": "site-packages/toolz/curried/exceptions.py",
+        "path_type": "hardlink",
+        "sha256": "df543d23e468f88300dde46e0c2e704905d0058969771a279c9af8169d21aae2",
+        "size_in_bytes": 337,
+        "sha256_in_prefix": "df543d23e468f88300dde46e0c2e704905d0058969771a279c9af8169d21aae2"
+      },
+      {
+        "_path": "site-packages/toolz/curried/operator.py",
+        "path_type": "hardlink",
+        "sha256": "6f700bd66102db994ec0917ef184fc7074341e8fe1822da3bca614278740ee1f",
+        "size_in_bytes": 515,
+        "sha256_in_prefix": "6f700bd66102db994ec0917ef184fc7074341e8fe1822da3bca614278740ee1f"
+      },
+      {
+        "_path": "site-packages/toolz/dicttoolz.py",
+        "path_type": "hardlink",
+        "sha256": "b04f3094634b7b385d9a446a07681073149bc1b3baf9cfb84956d8fb2163ba81",
+        "size_in_bytes": 8955,
+        "sha256_in_prefix": "b04f3094634b7b385d9a446a07681073149bc1b3baf9cfb84956d8fb2163ba81"
+      },
+      {
+        "_path": "site-packages/toolz/functoolz.py",
+        "path_type": "hardlink",
+        "sha256": "029b6879a9f4256e4c97a83619fa0953f3f6aaefcc738175150ac6c685e3cf66",
+        "size_in_bytes": 33647,
+        "sha256_in_prefix": "029b6879a9f4256e4c97a83619fa0953f3f6aaefcc738175150ac6c685e3cf66"
+      },
+      {
+        "_path": "site-packages/toolz/itertoolz.py",
+        "path_type": "hardlink",
+        "sha256": "93e4d79bc7c6d68250657846454303ba95c0694c9ef165cb7a8e0bdf150711c6",
+        "size_in_bytes": 27800,
+        "sha256_in_prefix": "93e4d79bc7c6d68250657846454303ba95c0694c9ef165cb7a8e0bdf150711c6"
+      },
+      {
+        "_path": "site-packages/toolz/recipes.py",
+        "path_type": "hardlink",
+        "sha256": "aff8fbd35520dbfa0ee1b1ee9e8cb5c62ce4d0dfa6f5007039bc8221326e1742",
+        "size_in_bytes": 1256,
+        "sha256_in_prefix": "aff8fbd35520dbfa0ee1b1ee9e8cb5c62ce4d0dfa6f5007039bc8221326e1742"
+      },
+      {
+        "_path": "site-packages/toolz/sandbox/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "cac01821a1913a96cdcb6fa56047a255f9490aa10e5fd31620700847d05ce800",
+        "size_in_bytes": 68,
+        "sha256_in_prefix": "cac01821a1913a96cdcb6fa56047a255f9490aa10e5fd31620700847d05ce800"
+      },
+      {
+        "_path": "site-packages/toolz/sandbox/core.py",
+        "path_type": "hardlink",
+        "sha256": "90a6eb5f3a1a29433980e9b63624b88b52287251cc6082bb9b8736b7e13baab4",
+        "size_in_bytes": 4327,
+        "sha256_in_prefix": "90a6eb5f3a1a29433980e9b63624b88b52287251cc6082bb9b8736b7e13baab4"
+      },
+      {
+        "_path": "site-packages/toolz/sandbox/parallel.py",
+        "path_type": "hardlink",
+        "sha256": "045b5e798b9d471d654040280f1b169724823ebc891dd7257671e9c42aab6e37",
+        "size_in_bytes": 2966,
+        "sha256_in_prefix": "045b5e798b9d471d654040280f1b169724823ebc891dd7257671e9c42aab6e37"
+      },
+      {
+        "_path": "site-packages/toolz/sandbox/tests/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "site-packages/toolz/sandbox/tests/test_core.py",
+        "path_type": "hardlink",
+        "sha256": "38ce13274e8297b8911894d09611ede9296f2a02334660d0ce9ad5b80ab1b4d7",
+        "size_in_bytes": 3830,
+        "sha256_in_prefix": "38ce13274e8297b8911894d09611ede9296f2a02334660d0ce9ad5b80ab1b4d7"
+      },
+      {
+        "_path": "site-packages/toolz/sandbox/tests/test_parallel.py",
+        "path_type": "hardlink",
+        "sha256": "2e7e4e4309c4618522fc713fd6ec242b98c6aa11e351989145b35e5bcff8a1e0",
+        "size_in_bytes": 904,
+        "sha256_in_prefix": "2e7e4e4309c4618522fc713fd6ec242b98c6aa11e351989145b35e5bcff8a1e0"
+      },
+      {
+        "_path": "site-packages/toolz/tests/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "site-packages/toolz/tests/test_compatibility.py",
+        "path_type": "hardlink",
+        "sha256": "4f09a972a8917a0060a00c2bcf9f77c3bdd4b4c871c754a9dcc63a2c9e699826",
+        "size_in_bytes": 260,
+        "sha256_in_prefix": "4f09a972a8917a0060a00c2bcf9f77c3bdd4b4c871c754a9dcc63a2c9e699826"
+      },
+      {
+        "_path": "site-packages/toolz/tests/test_curried.py",
+        "path_type": "hardlink",
+        "sha256": "2c5d8f91b686565378274739f13ede913b96365874afb791a55da85b3b9fe233",
+        "size_in_bytes": 3724,
+        "sha256_in_prefix": "2c5d8f91b686565378274739f13ede913b96365874afb791a55da85b3b9fe233"
+      },
+      {
+        "_path": "site-packages/toolz/tests/test_curried_doctests.py",
+        "path_type": "hardlink",
+        "sha256": "f69fd1c0329e1bff045d4a2a285009fb3ca9e0a1e9db0de52c5c4e0795d7ab0c",
+        "size_in_bytes": 274,
+        "sha256_in_prefix": "f69fd1c0329e1bff045d4a2a285009fb3ca9e0a1e9db0de52c5c4e0795d7ab0c"
+      },
+      {
+        "_path": "site-packages/toolz/tests/test_dicttoolz.py",
+        "path_type": "hardlink",
+        "sha256": "a102f4482bbaa3898d128aa8807fc25b72e13fd372fbbe69d173cc07a8b54d55",
+        "size_in_bytes": 10238,
+        "sha256_in_prefix": "a102f4482bbaa3898d128aa8807fc25b72e13fd372fbbe69d173cc07a8b54d55"
+      },
+      {
+        "_path": "site-packages/toolz/tests/test_functoolz.py",
+        "path_type": "hardlink",
+        "sha256": "ac5fb1111159649bea348775379011ca66604f291b8b55b77211903076f98a8b",
+        "size_in_bytes": 25481,
+        "sha256_in_prefix": "ac5fb1111159649bea348775379011ca66604f291b8b55b77211903076f98a8b"
+      },
+      {
+        "_path": "site-packages/toolz/tests/test_inspect_args.py",
+        "path_type": "hardlink",
+        "sha256": "0f524a2e128272cef54993c4dfef3a3d24a2af19cfa0cf9a60eab7157cb75b95",
+        "size_in_bytes": 16539,
+        "sha256_in_prefix": "0f524a2e128272cef54993c4dfef3a3d24a2af19cfa0cf9a60eab7157cb75b95"
+      },
+      {
+        "_path": "site-packages/toolz/tests/test_itertoolz.py",
+        "path_type": "hardlink",
+        "sha256": "f415be3a159f07e27639fa74c093ccad6d193c41dba8283752cf3ff90e91c40d",
+        "size_in_bytes": 19698,
+        "sha256_in_prefix": "f415be3a159f07e27639fa74c093ccad6d193c41dba8283752cf3ff90e91c40d"
+      },
+      {
+        "_path": "site-packages/toolz/tests/test_package.py",
+        "path_type": "hardlink",
+        "sha256": "3e628960b505cea360fcd4af37e5a7ead208680312359f352f852876507a4825",
+        "size_in_bytes": 295,
+        "sha256_in_prefix": "3e628960b505cea360fcd4af37e5a7ead208680312359f352f852876507a4825"
+      },
+      {
+        "_path": "site-packages/toolz/tests/test_recipes.py",
+        "path_type": "hardlink",
+        "sha256": "859fe7b8600e21a7c9ac9c279e3f7e2599da46af6cac85f23d0cb305d352d454",
+        "size_in_bytes": 820,
+        "sha256_in_prefix": "859fe7b8600e21a7c9ac9c279e3f7e2599da46af6cac85f23d0cb305d352d454"
+      },
+      {
+        "_path": "site-packages/toolz/tests/test_serialization.py",
+        "path_type": "hardlink",
+        "sha256": "87057e30e173bef2d5c1979d5020db9b1e3bf7dacb41f0b2173993631a007471",
+        "size_in_bytes": 5759,
+        "sha256_in_prefix": "87057e30e173bef2d5c1979d5020db9b1e3bf7dacb41f0b2173993631a007471"
+      },
+      {
+        "_path": "site-packages/toolz/tests/test_signatures.py",
+        "path_type": "hardlink",
+        "sha256": "5fc2bfad74b5397236db2b1c8f7cd4856c5659354823909fd912725df87fd870",
+        "size_in_bytes": 2873,
+        "sha256_in_prefix": "5fc2bfad74b5397236db2b1c8f7cd4856c5659354823909fd912725df87fd870"
+      },
+      {
+        "_path": "site-packages/toolz/tests/test_tlz.py",
+        "path_type": "hardlink",
+        "sha256": "2d2e480aa89e44b9230143fe0b94e37557a577a4bd38b5d3606807f397d8916c",
+        "size_in_bytes": 1593,
+        "sha256_in_prefix": "2d2e480aa89e44b9230143fe0b94e37557a577a4bd38b5d3606807f397d8916c"
+      },
+      {
+        "_path": "site-packages/toolz/tests/test_utils.py",
+        "path_type": "hardlink",
+        "sha256": "d8b2214bff715de004d7fa2737cebc81978037c1378d35eda67605d16f8bd8e1",
+        "size_in_bytes": 156,
+        "sha256_in_prefix": "d8b2214bff715de004d7fa2737cebc81978037c1378d35eda67605d16f8bd8e1"
+      },
+      {
+        "_path": "site-packages/toolz/utils.py",
+        "path_type": "hardlink",
+        "sha256": "24b957b7cc7f26a4957af98b64f9ede5b649b1d28c0498096f923095c7ce9ec7",
+        "size_in_bytes": 139,
+        "sha256_in_prefix": "24b957b7cc7f26a4957af98b64f9ede5b649b1d28c0498096f923095c7ce9ec7"
+      },
+      {
+        "_path": "site-packages/toolz-1.2.0.dist-info/INSTALLER",
+        "path_type": "hardlink",
+        "sha256": "bc33022edcb7639ff53355b4e91dade50a0bbf0299efeb6171d1ec0ba5029cfc",
+        "size_in_bytes": 6,
+        "sha256_in_prefix": "bc33022edcb7639ff53355b4e91dade50a0bbf0299efeb6171d1ec0ba5029cfc"
+      },
+      {
+        "_path": "site-packages/toolz-1.2.0.dist-info/METADATA",
+        "path_type": "hardlink",
+        "sha256": "d4f718dcebfaec34c8073aec7ab43c6de48112a65149899c29963a7e94302f7b",
+        "size_in_bytes": 5192,
+        "sha256_in_prefix": "d4f718dcebfaec34c8073aec7ab43c6de48112a65149899c29963a7e94302f7b"
+      },
+      {
+        "_path": "site-packages/toolz-1.2.0.dist-info/RECORD",
+        "path_type": "hardlink",
+        "sha256": "242de36927d6e19217c0a14e314ba1b233b69eed772461c32d58859a3f01bdf1",
+        "size_in_bytes": 5168,
+        "sha256_in_prefix": "242de36927d6e19217c0a14e314ba1b233b69eed772461c32d58859a3f01bdf1"
+      },
+      {
+        "_path": "site-packages/toolz-1.2.0.dist-info/REQUESTED",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "site-packages/toolz-1.2.0.dist-info/WHEEL",
+        "path_type": "hardlink",
+        "sha256": "61532836a2b3111b7ec23519c09df7c41180c27165fb872a6d8913b566b88ad1",
+        "size_in_bytes": 91,
+        "sha256_in_prefix": "61532836a2b3111b7ec23519c09df7c41180c27165fb872a6d8913b566b88ad1"
+      },
+      {
+        "_path": "site-packages/toolz-1.2.0.dist-info/direct_url.json",
+        "path_type": "hardlink",
+        "sha256": "7744e2c3881b3bcd27168ca0913e07af514d8d3d44e6393e0878233e175fe1f6",
+        "size_in_bytes": 116,
+        "sha256_in_prefix": "7744e2c3881b3bcd27168ca0913e07af514d8d3d44e6393e0878233e175fe1f6"
+      },
+      {
+        "_path": "site-packages/toolz-1.2.0.dist-info/licenses/LICENSE.txt",
+        "path_type": "hardlink",
+        "sha256": "053664057b295b2f0c1332291a77102f01a099d87926e449e08a117eea9660bf",
+        "size_in_bytes": 1492,
+        "sha256_in_prefix": "053664057b295b2f0c1332291a77102f01a099d87926e449e08a117eea9660bf"
+      },
+      {
+        "_path": "site-packages/toolz-1.2.0.dist-info/top_level.txt",
+        "path_type": "hardlink",
+        "sha256": "a1eb02ce8a5807d5173d1e270f385869ff936e9910a11ea0612b17bd90e0937b",
+        "size_in_bytes": 10,
+        "sha256_in_prefix": "a1eb02ce8a5807d5173d1e270f385869ff936e9910a11ea0612b17bd90e0937b"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/tlz/__pycache__/__init__.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 509
+      },
+      {
+        "_path": "lib/python3.13/site-packages/tlz/__pycache__/_build_tlz.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 4964
+      },
+      {
+        "_path": "lib/python3.13/site-packages/toolz/__pycache__/__init__.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 952
+      },
+      {
+        "_path": "lib/python3.13/site-packages/toolz/__pycache__/_signatures.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 45053
+      },
+      {
+        "_path": "lib/python3.13/site-packages/toolz/__pycache__/compatibility.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 1388
+      },
+      {
+        "_path": "lib/python3.13/site-packages/toolz/curried/__pycache__/__init__.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 5049
+      },
+      {
+        "_path": "lib/python3.13/site-packages/toolz/curried/__pycache__/exceptions.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 880
+      },
+      {
+        "_path": "lib/python3.13/site-packages/toolz/curried/__pycache__/operator.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 776
+      },
+      {
+        "_path": "lib/python3.13/site-packages/toolz/__pycache__/dicttoolz.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 11015
+      },
+      {
+        "_path": "lib/python3.13/site-packages/toolz/__pycache__/functoolz.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 42882
+      },
+      {
+        "_path": "lib/python3.13/site-packages/toolz/__pycache__/itertoolz.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 32786
+      },
+      {
+        "_path": "lib/python3.13/site-packages/toolz/__pycache__/recipes.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 1647
+      },
+      {
+        "_path": "lib/python3.13/site-packages/toolz/sandbox/__pycache__/__init__.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 252
+      },
+      {
+        "_path": "lib/python3.13/site-packages/toolz/sandbox/__pycache__/core.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 5467
+      },
+      {
+        "_path": "lib/python3.13/site-packages/toolz/sandbox/__pycache__/parallel.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 3035
+      },
+      {
+        "_path": "lib/python3.13/site-packages/toolz/sandbox/tests/__pycache__/__init__.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 157
+      },
+      {
+        "_path": "lib/python3.13/site-packages/toolz/sandbox/tests/__pycache__/test_core.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 5534
+      },
+      {
+        "_path": "lib/python3.13/site-packages/toolz/sandbox/tests/__pycache__/test_parallel.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 2059
+      },
+      {
+        "_path": "lib/python3.13/site-packages/toolz/tests/__pycache__/__init__.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 149
+      },
+      {
+        "_path": "lib/python3.13/site-packages/toolz/tests/__pycache__/test_compatibility.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 633
+      },
+      {
+        "_path": "lib/python3.13/site-packages/toolz/tests/__pycache__/test_curried.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 7023
+      },
+      {
+        "_path": "lib/python3.13/site-packages/toolz/tests/__pycache__/test_curried_doctests.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 815
+      },
+      {
+        "_path": "lib/python3.13/site-packages/toolz/tests/__pycache__/test_dicttoolz.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 21259
+      },
+      {
+        "_path": "lib/python3.13/site-packages/toolz/tests/__pycache__/test_functoolz.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 51497
+      },
+      {
+        "_path": "lib/python3.13/site-packages/toolz/tests/__pycache__/test_inspect_args.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 29228
+      },
+      {
+        "_path": "lib/python3.13/site-packages/toolz/tests/__pycache__/test_itertoolz.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 39387
+      },
+      {
+        "_path": "lib/python3.13/site-packages/toolz/tests/__pycache__/test_package.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 517
+      },
+      {
+        "_path": "lib/python3.13/site-packages/toolz/tests/__pycache__/test_recipes.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 1673
+      },
+      {
+        "_path": "lib/python3.13/site-packages/toolz/tests/__pycache__/test_serialization.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 10474
+      },
+      {
+        "_path": "lib/python3.13/site-packages/toolz/tests/__pycache__/test_signatures.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 4563
+      },
+      {
+        "_path": "lib/python3.13/site-packages/toolz/tests/__pycache__/test_tlz.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 2959
+      },
+      {
+        "_path": "lib/python3.13/site-packages/toolz/tests/__pycache__/test_utils.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 679
+      },
+      {
+        "_path": "lib/python3.13/site-packages/toolz/__pycache__/utils.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 371
+      }
+    ]
+  },
+  "link": {
+    "source": "/Users/adi/miniconda3/pkgs/toolz-1.2.0-pyh5ded981_0",
+    "type": 1
+  }
+}
