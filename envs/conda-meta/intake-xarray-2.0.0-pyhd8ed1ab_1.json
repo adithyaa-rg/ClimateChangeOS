@@ -1,0 +1,311 @@
+{
+  "name": "intake-xarray",
+  "version": "2.0.0",
+  "build": "pyhd8ed1ab_1",
+  "build_number": 1,
+  "channel": "https://conda.anaconda.org/conda-forge/osx-arm64",
+  "subdir": "noarch",
+  "fn": "intake-xarray-2.0.0-pyhd8ed1ab_1.conda",
+  "md5": "9ff534be39502e636cb4d25dc6696c66",
+  "url": "https://conda.anaconda.org/conda-forge/noarch/intake-xarray-2.0.0-pyhd8ed1ab_1.conda",
+  "sha256": "e8e7a165a2b8387ff23c85ea06380ab3bf9ff458513581a697286fb72c22eea5",
+  "depends": [
+    "dask >=2.2",
+    "fsspec >=2022",
+    "intake >=2.0",
+    "msgpack-python",
+    "netcdf4",
+    "python >=3.9",
+    "requests",
+    "xarray >=2022",
+    "zarr"
+  ],
+  "constrains": [],
+  "noarch": "python",
+  "license": "BSD-2-Clause",
+  "package_type": "noarch_python",
+  "timestamp": 1734354146000,
+  "size": 20073,
+  "requested_spec": "intake-xarray",
+  "package_tarball_full_path": "/Users/adi/miniconda3/pkgs/intake-xarray-2.0.0-pyhd8ed1ab_1.conda",
+  "extracted_package_dir": "/Users/adi/miniconda3/pkgs/intake-xarray-2.0.0-pyhd8ed1ab_1",
+  "files": [
+    "lib/python3.13/site-packages/intake_xarray-2.0.0.dist-info/INSTALLER",
+    "lib/python3.13/site-packages/intake_xarray-2.0.0.dist-info/LICENSE",
+    "lib/python3.13/site-packages/intake_xarray-2.0.0.dist-info/METADATA",
+    "lib/python3.13/site-packages/intake_xarray-2.0.0.dist-info/RECORD",
+    "lib/python3.13/site-packages/intake_xarray-2.0.0.dist-info/REQUESTED",
+    "lib/python3.13/site-packages/intake_xarray-2.0.0.dist-info/WHEEL",
+    "lib/python3.13/site-packages/intake_xarray-2.0.0.dist-info/direct_url.json",
+    "lib/python3.13/site-packages/intake_xarray-2.0.0.dist-info/entry_points.txt",
+    "lib/python3.13/site-packages/intake_xarray-2.0.0.dist-info/top_level.txt",
+    "lib/python3.13/site-packages/intake_xarray/__init__.py",
+    "lib/python3.13/site-packages/intake_xarray/_version.py",
+    "lib/python3.13/site-packages/intake_xarray/base.py",
+    "lib/python3.13/site-packages/intake_xarray/image.py",
+    "lib/python3.13/site-packages/intake_xarray/netcdf.py",
+    "lib/python3.13/site-packages/intake_xarray/opendap.py",
+    "lib/python3.13/site-packages/intake_xarray/raster.py",
+    "lib/python3.13/site-packages/intake_xarray/tests/__init__.py",
+    "lib/python3.13/site-packages/intake_xarray/tests/conftest.py",
+    "lib/python3.13/site-packages/intake_xarray/tests/test_catalog.py",
+    "lib/python3.13/site-packages/intake_xarray/tests/test_image.py",
+    "lib/python3.13/site-packages/intake_xarray/tests/test_intake_xarray.py",
+    "lib/python3.13/site-packages/intake_xarray/tests/test_network.py",
+    "lib/python3.13/site-packages/intake_xarray/xzarr.py",
+    "lib/python3.13/site-packages/intake_xarray/__pycache__/__init__.cpython-313.pyc",
+    "lib/python3.13/site-packages/intake_xarray/__pycache__/_version.cpython-313.pyc",
+    "lib/python3.13/site-packages/intake_xarray/__pycache__/base.cpython-313.pyc",
+    "lib/python3.13/site-packages/intake_xarray/__pycache__/image.cpython-313.pyc",
+    "lib/python3.13/site-packages/intake_xarray/__pycache__/netcdf.cpython-313.pyc",
+    "lib/python3.13/site-packages/intake_xarray/__pycache__/opendap.cpython-313.pyc",
+    "lib/python3.13/site-packages/intake_xarray/__pycache__/raster.cpython-313.pyc",
+    "lib/python3.13/site-packages/intake_xarray/tests/__pycache__/__init__.cpython-313.pyc",
+    "lib/python3.13/site-packages/intake_xarray/tests/__pycache__/conftest.cpython-313.pyc",
+    "lib/python3.13/site-packages/intake_xarray/tests/__pycache__/test_catalog.cpython-313.pyc",
+    "lib/python3.13/site-packages/intake_xarray/tests/__pycache__/test_image.cpython-313.pyc",
+    "lib/python3.13/site-packages/intake_xarray/tests/__pycache__/test_intake_xarray.cpython-313.pyc",
+    "lib/python3.13/site-packages/intake_xarray/tests/__pycache__/test_network.cpython-313.pyc",
+    "lib/python3.13/site-packages/intake_xarray/__pycache__/xzarr.cpython-313.pyc"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "site-packages/intake_xarray-2.0.0.dist-info/INSTALLER",
+        "path_type": "hardlink",
+        "sha256": "d0edee15f91b406f3f99726e44eb990be6e34fd0345b52b910c568e0eef6a2a8",
+        "size_in_bytes": 5,
+        "sha256_in_prefix": "d0edee15f91b406f3f99726e44eb990be6e34fd0345b52b910c568e0eef6a2a8"
+      },
+      {
+        "_path": "site-packages/intake_xarray-2.0.0.dist-info/LICENSE",
+        "path_type": "hardlink",
+        "sha256": "7d41fed7d4195902ac547daf384d505400b3773c1582f90d04e78f851f5dec05",
+        "size_in_bytes": 1330,
+        "sha256_in_prefix": "7d41fed7d4195902ac547daf384d505400b3773c1582f90d04e78f851f5dec05"
+      },
+      {
+        "_path": "site-packages/intake_xarray-2.0.0.dist-info/METADATA",
+        "path_type": "hardlink",
+        "sha256": "fdf047d2e260ce3dda1acdbdabeeb19831c375db0d2881916c739251484d32a0",
+        "size_in_bytes": 1517,
+        "sha256_in_prefix": "fdf047d2e260ce3dda1acdbdabeeb19831c375db0d2881916c739251484d32a0"
+      },
+      {
+        "_path": "site-packages/intake_xarray-2.0.0.dist-info/RECORD",
+        "path_type": "hardlink",
+        "sha256": "bd9acb1261baed0deaf2bbbebaf569b0ee22c2d3f33dc3d3860270fe8025978a",
+        "size_in_bytes": 2794,
+        "sha256_in_prefix": "bd9acb1261baed0deaf2bbbebaf569b0ee22c2d3f33dc3d3860270fe8025978a"
+      },
+      {
+        "_path": "site-packages/intake_xarray-2.0.0.dist-info/REQUESTED",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "site-packages/intake_xarray-2.0.0.dist-info/WHEEL",
+        "path_type": "hardlink",
+        "sha256": "3d9504c5d7fbd548bfb28ebb417a724ae1ed0a2dfe277c2f1783912ba93f4bc5",
+        "size_in_bytes": 91,
+        "sha256_in_prefix": "3d9504c5d7fbd548bfb28ebb417a724ae1ed0a2dfe277c2f1783912ba93f4bc5"
+      },
+      {
+        "_path": "site-packages/intake_xarray-2.0.0.dist-info/direct_url.json",
+        "path_type": "hardlink",
+        "sha256": "856e4723cd5fbeea285d44a5c0433c6da25fb575791cb699e57f64cfc207b155",
+        "size_in_bytes": 109,
+        "sha256_in_prefix": "856e4723cd5fbeea285d44a5c0433c6da25fb575791cb699e57f64cfc207b155"
+      },
+      {
+        "_path": "site-packages/intake_xarray-2.0.0.dist-info/entry_points.txt",
+        "path_type": "hardlink",
+        "sha256": "4f4523252dbcf64a2d6ac4160f78a04caa7d3c1e55461520c8335f756fde9a43",
+        "size_in_bytes": 238,
+        "sha256_in_prefix": "4f4523252dbcf64a2d6ac4160f78a04caa7d3c1e55461520c8335f756fde9a43"
+      },
+      {
+        "_path": "site-packages/intake_xarray-2.0.0.dist-info/top_level.txt",
+        "path_type": "hardlink",
+        "sha256": "1423185fda5cf5cc5cc71729d450f7119f24c2d47df73e4dcda30e7d6f725d0c",
+        "size_in_bytes": 14,
+        "sha256_in_prefix": "1423185fda5cf5cc5cc71729d450f7119f24c2d47df73e4dcda30e7d6f725d0c"
+      },
+      {
+        "_path": "site-packages/intake_xarray/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "1f0f6acb524b9f54b13553f83c5d258f3c08ee6cf87dc8efe2cb828cc34905f4",
+        "size_in_bytes": 298,
+        "sha256_in_prefix": "1f0f6acb524b9f54b13553f83c5d258f3c08ee6cf87dc8efe2cb828cc34905f4"
+      },
+      {
+        "_path": "site-packages/intake_xarray/_version.py",
+        "path_type": "hardlink",
+        "sha256": "3290b53364a679c486952cf39c1a8219eea46450f4107915d3affbb482cdfee7",
+        "size_in_bytes": 497,
+        "sha256_in_prefix": "3290b53364a679c486952cf39c1a8219eea46450f4107915d3affbb482cdfee7"
+      },
+      {
+        "_path": "site-packages/intake_xarray/base.py",
+        "path_type": "hardlink",
+        "sha256": "56f7ac65cb00bf04d1f7f0fc0d4679ef10172ea843c0d9a3c9e7724b80c3bb0e",
+        "size_in_bytes": 466,
+        "sha256_in_prefix": "56f7ac65cb00bf04d1f7f0fc0d4679ef10172ea843c0d9a3c9e7724b80c3bb0e"
+      },
+      {
+        "_path": "site-packages/intake_xarray/image.py",
+        "path_type": "hardlink",
+        "sha256": "77ec718f106cba4c9d4cab4cbef86fa0e048d66282c9d109a2bf746baa6b9d18",
+        "size_in_bytes": 12950,
+        "sha256_in_prefix": "77ec718f106cba4c9d4cab4cbef86fa0e048d66282c9d109a2bf746baa6b9d18"
+      },
+      {
+        "_path": "site-packages/intake_xarray/netcdf.py",
+        "path_type": "hardlink",
+        "sha256": "10b3b2bae8bc996b47397d9f9c50649d66374d578604a31a75d7efb938191429",
+        "size_in_bytes": 2638,
+        "sha256_in_prefix": "10b3b2bae8bc996b47397d9f9c50649d66374d578604a31a75d7efb938191429"
+      },
+      {
+        "_path": "site-packages/intake_xarray/opendap.py",
+        "path_type": "hardlink",
+        "sha256": "ff1a4743b4f166ea87640b2c086a130cde69cb0c40d410991cba06660a6edc93",
+        "size_in_bytes": 1470,
+        "sha256_in_prefix": "ff1a4743b4f166ea87640b2c086a130cde69cb0c40d410991cba06660a6edc93"
+      },
+      {
+        "_path": "site-packages/intake_xarray/raster.py",
+        "path_type": "hardlink",
+        "sha256": "dcb6683aed529f8e6ae00a5c8b49cede6b2e17b90e853bf2b7f39f12144f3119",
+        "size_in_bytes": 2482,
+        "sha256_in_prefix": "dcb6683aed529f8e6ae00a5c8b49cede6b2e17b90e853bf2b7f39f12144f3119"
+      },
+      {
+        "_path": "site-packages/intake_xarray/tests/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "8b084a9f378124b2b1a51563bf3c22444eb7ff33692017da28b2136ae56987ed",
+        "size_in_bytes": 24,
+        "sha256_in_prefix": "8b084a9f378124b2b1a51563bf3c22444eb7ff33692017da28b2136ae56987ed"
+      },
+      {
+        "_path": "site-packages/intake_xarray/tests/conftest.py",
+        "path_type": "hardlink",
+        "sha256": "2599f60cb991038256d8e79725638771e337e6b05ddce5d9f38d224a2b0d0e9f",
+        "size_in_bytes": 987,
+        "sha256_in_prefix": "2599f60cb991038256d8e79725638771e337e6b05ddce5d9f38d224a2b0d0e9f"
+      },
+      {
+        "_path": "site-packages/intake_xarray/tests/test_catalog.py",
+        "path_type": "hardlink",
+        "sha256": "9919ed0cf28490889714727ed3fa7652c8dfaa2a8cf5b4dc6d4bad2fd8570818",
+        "size_in_bytes": 627,
+        "sha256_in_prefix": "9919ed0cf28490889714727ed3fa7652c8dfaa2a8cf5b4dc6d4bad2fd8570818"
+      },
+      {
+        "_path": "site-packages/intake_xarray/tests/test_image.py",
+        "path_type": "hardlink",
+        "sha256": "e2b9dc4468a69501cae812a5ca7750ff5ae1decc1816e2fb0ebf64eb9addf778",
+        "size_in_bytes": 5381,
+        "sha256_in_prefix": "e2b9dc4468a69501cae812a5ca7750ff5ae1decc1816e2fb0ebf64eb9addf778"
+      },
+      {
+        "_path": "site-packages/intake_xarray/tests/test_intake_xarray.py",
+        "path_type": "hardlink",
+        "sha256": "029279e17f6d6d5e5d39d7b123e09e57f6e0f616a7a6bd3c5966ff31309329c5",
+        "size_in_bytes": 9867,
+        "sha256_in_prefix": "029279e17f6d6d5e5d39d7b123e09e57f6e0f616a7a6bd3c5966ff31309329c5"
+      },
+      {
+        "_path": "site-packages/intake_xarray/tests/test_network.py",
+        "path_type": "hardlink",
+        "sha256": "0ef5c89c0765fd55af19fc0b53d57fd02e5a1b899c247f7ceef5558778861c33",
+        "size_in_bytes": 3293,
+        "sha256_in_prefix": "0ef5c89c0765fd55af19fc0b53d57fd02e5a1b899c247f7ceef5558778861c33"
+      },
+      {
+        "_path": "site-packages/intake_xarray/xzarr.py",
+        "path_type": "hardlink",
+        "sha256": "84437c73134fc75b83dcbdb253def191c4c56efff1de295cf53cc09d6bad1fb6",
+        "size_in_bytes": 1160,
+        "sha256_in_prefix": "84437c73134fc75b83dcbdb253def191c4c56efff1de295cf53cc09d6bad1fb6"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/intake_xarray/__pycache__/__init__.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 506
+      },
+      {
+        "_path": "lib/python3.13/site-packages/intake_xarray/__pycache__/_version.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 541
+      },
+      {
+        "_path": "lib/python3.13/site-packages/intake_xarray/__pycache__/base.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 1273
+      },
+      {
+        "_path": "lib/python3.13/site-packages/intake_xarray/__pycache__/image.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 15969
+      },
+      {
+        "_path": "lib/python3.13/site-packages/intake_xarray/__pycache__/netcdf.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 2951
+      },
+      {
+        "_path": "lib/python3.13/site-packages/intake_xarray/__pycache__/opendap.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 1936
+      },
+      {
+        "_path": "lib/python3.13/site-packages/intake_xarray/__pycache__/raster.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 2912
+      },
+      {
+        "_path": "lib/python3.13/site-packages/intake_xarray/tests/__pycache__/__init__.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 157
+      },
+      {
+        "_path": "lib/python3.13/site-packages/intake_xarray/tests/__pycache__/conftest.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 2196
+      },
+      {
+        "_path": "lib/python3.13/site-packages/intake_xarray/tests/__pycache__/test_catalog.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 1699
+      },
+      {
+        "_path": "lib/python3.13/site-packages/intake_xarray/tests/__pycache__/test_image.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 9364
+      },
+      {
+        "_path": "lib/python3.13/site-packages/intake_xarray/tests/__pycache__/test_intake_xarray.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 19541
+      },
+      {
+        "_path": "lib/python3.13/site-packages/intake_xarray/tests/__pycache__/test_network.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 5081
+      },
+      {
+        "_path": "lib/python3.13/site-packages/intake_xarray/__pycache__/xzarr.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 1613
+      }
+    ]
+  },
+  "link": {
+    "source": "/Users/adi/miniconda3/pkgs/intake-xarray-2.0.0-pyhd8ed1ab_1",
+    "type": 1
+  }
+}

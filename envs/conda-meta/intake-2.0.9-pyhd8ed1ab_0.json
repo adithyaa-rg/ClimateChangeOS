@@ -1,0 +1,839 @@
+{
+  "name": "intake",
+  "version": "2.0.9",
+  "build": "pyhd8ed1ab_0",
+  "build_number": 0,
+  "channel": "https://conda.anaconda.org/conda-forge/osx-arm64",
+  "subdir": "noarch",
+  "fn": "intake-2.0.9-pyhd8ed1ab_0.conda",
+  "md5": "e8501489d6720634f0a165ebf32d42d1",
+  "url": "https://conda.anaconda.org/conda-forge/noarch/intake-2.0.9-pyhd8ed1ab_0.conda",
+  "sha256": "a857279d40df4dc61d99dc3685754cbe62eccc96e48134c346d4304e3eea1c9b",
+  "depends": [
+    "fsspec >=2023.0.0",
+    "networkx",
+    "platformdirs",
+    "python >=3.10",
+    "pyyaml"
+  ],
+  "constrains": [],
+  "noarch": "python",
+  "license": "BSD-2-Clause",
+  "package_type": "noarch_python",
+  "timestamp": 1773073581000,
+  "size": 203370,
+  "requested_spec": "None",
+  "package_tarball_full_path": "/Users/adi/miniconda3/pkgs/intake-2.0.9-pyhd8ed1ab_0.conda",
+  "extracted_package_dir": "/Users/adi/miniconda3/pkgs/intake-2.0.9-pyhd8ed1ab_0",
+  "files": [
+    "lib/python3.13/site-packages/intake-2.0.9.dist-info/INSTALLER",
+    "lib/python3.13/site-packages/intake-2.0.9.dist-info/METADATA",
+    "lib/python3.13/site-packages/intake-2.0.9.dist-info/RECORD",
+    "lib/python3.13/site-packages/intake-2.0.9.dist-info/REQUESTED",
+    "lib/python3.13/site-packages/intake-2.0.9.dist-info/WHEEL",
+    "lib/python3.13/site-packages/intake-2.0.9.dist-info/direct_url.json",
+    "lib/python3.13/site-packages/intake-2.0.9.dist-info/entry_points.txt",
+    "lib/python3.13/site-packages/intake-2.0.9.dist-info/licenses/LICENSE",
+    "lib/python3.13/site-packages/intake-2.0.9.dist-info/top_level.txt",
+    "lib/python3.13/site-packages/intake/__init__.py",
+    "lib/python3.13/site-packages/intake/_version.py",
+    "lib/python3.13/site-packages/intake/catalog/__init__.py",
+    "lib/python3.13/site-packages/intake/catalog/base.py",
+    "lib/python3.13/site-packages/intake/catalog/default.py",
+    "lib/python3.13/site-packages/intake/catalog/entry.py",
+    "lib/python3.13/site-packages/intake/catalog/exceptions.py",
+    "lib/python3.13/site-packages/intake/catalog/gui.py",
+    "lib/python3.13/site-packages/intake/catalog/local.py",
+    "lib/python3.13/site-packages/intake/catalog/utils.py",
+    "lib/python3.13/site-packages/intake/catalog/zarr.py",
+    "lib/python3.13/site-packages/intake/config.py",
+    "lib/python3.13/site-packages/intake/conftest.py",
+    "lib/python3.13/site-packages/intake/container/__init__.py",
+    "lib/python3.13/site-packages/intake/container/base.py",
+    "lib/python3.13/site-packages/intake/interface/__init__.py",
+    "lib/python3.13/site-packages/intake/interface/base.py",
+    "lib/python3.13/site-packages/intake/interface/catalog/__init__.py",
+    "lib/python3.13/site-packages/intake/interface/catalog/add.py",
+    "lib/python3.13/site-packages/intake/interface/catalog/search.py",
+    "lib/python3.13/site-packages/intake/interface/gui.py",
+    "lib/python3.13/site-packages/intake/interface/source/__init__.py",
+    "lib/python3.13/site-packages/intake/interface/source/defined_plots.py",
+    "lib/python3.13/site-packages/intake/readers/__init__.py",
+    "lib/python3.13/site-packages/intake/readers/catalogs.py",
+    "lib/python3.13/site-packages/intake/readers/convert.py",
+    "lib/python3.13/site-packages/intake/readers/datatypes.py",
+    "lib/python3.13/site-packages/intake/readers/entry.py",
+    "lib/python3.13/site-packages/intake/readers/examples.py",
+    "lib/python3.13/site-packages/intake/readers/importlist.py",
+    "lib/python3.13/site-packages/intake/readers/metadata.py",
+    "lib/python3.13/site-packages/intake/readers/mixins.py",
+    "lib/python3.13/site-packages/intake/readers/namespaces.py",
+    "lib/python3.13/site-packages/intake/readers/output.py",
+    "lib/python3.13/site-packages/intake/readers/readers.py",
+    "lib/python3.13/site-packages/intake/readers/search.py",
+    "lib/python3.13/site-packages/intake/readers/transform.py",
+    "lib/python3.13/site-packages/intake/readers/user_parameters.py",
+    "lib/python3.13/site-packages/intake/readers/utils.py",
+    "lib/python3.13/site-packages/intake/source/__init__.py",
+    "lib/python3.13/site-packages/intake/source/base.py",
+    "lib/python3.13/site-packages/intake/source/csv.py",
+    "lib/python3.13/site-packages/intake/source/derived.py",
+    "lib/python3.13/site-packages/intake/source/discovery.py",
+    "lib/python3.13/site-packages/intake/source/jsonfiles.py",
+    "lib/python3.13/site-packages/intake/source/npy.py",
+    "lib/python3.13/site-packages/intake/source/textfiles.py",
+    "lib/python3.13/site-packages/intake/source/tiled.py",
+    "lib/python3.13/site-packages/intake/source/utils.py",
+    "lib/python3.13/site-packages/intake/source/zarr.py",
+    "lib/python3.13/site-packages/intake/util_tests.py",
+    "lib/python3.13/site-packages/intake/utils.py",
+    "lib/python3.13/site-packages/intake/__pycache__/__init__.cpython-313.pyc",
+    "lib/python3.13/site-packages/intake/__pycache__/_version.cpython-313.pyc",
+    "lib/python3.13/site-packages/intake/catalog/__pycache__/__init__.cpython-313.pyc",
+    "lib/python3.13/site-packages/intake/catalog/__pycache__/base.cpython-313.pyc",
+    "lib/python3.13/site-packages/intake/catalog/__pycache__/default.cpython-313.pyc",
+    "lib/python3.13/site-packages/intake/catalog/__pycache__/entry.cpython-313.pyc",
+    "lib/python3.13/site-packages/intake/catalog/__pycache__/exceptions.cpython-313.pyc",
+    "lib/python3.13/site-packages/intake/catalog/__pycache__/gui.cpython-313.pyc",
+    "lib/python3.13/site-packages/intake/catalog/__pycache__/local.cpython-313.pyc",
+    "lib/python3.13/site-packages/intake/catalog/__pycache__/utils.cpython-313.pyc",
+    "lib/python3.13/site-packages/intake/catalog/__pycache__/zarr.cpython-313.pyc",
+    "lib/python3.13/site-packages/intake/__pycache__/config.cpython-313.pyc",
+    "lib/python3.13/site-packages/intake/__pycache__/conftest.cpython-313.pyc",
+    "lib/python3.13/site-packages/intake/container/__pycache__/__init__.cpython-313.pyc",
+    "lib/python3.13/site-packages/intake/container/__pycache__/base.cpython-313.pyc",
+    "lib/python3.13/site-packages/intake/interface/__pycache__/__init__.cpython-313.pyc",
+    "lib/python3.13/site-packages/intake/interface/__pycache__/base.cpython-313.pyc",
+    "lib/python3.13/site-packages/intake/interface/catalog/__pycache__/__init__.cpython-313.pyc",
+    "lib/python3.13/site-packages/intake/interface/catalog/__pycache__/add.cpython-313.pyc",
+    "lib/python3.13/site-packages/intake/interface/catalog/__pycache__/search.cpython-313.pyc",
+    "lib/python3.13/site-packages/intake/interface/__pycache__/gui.cpython-313.pyc",
+    "lib/python3.13/site-packages/intake/interface/source/__pycache__/__init__.cpython-313.pyc",
+    "lib/python3.13/site-packages/intake/interface/source/__pycache__/defined_plots.cpython-313.pyc",
+    "lib/python3.13/site-packages/intake/readers/__pycache__/__init__.cpython-313.pyc",
+    "lib/python3.13/site-packages/intake/readers/__pycache__/catalogs.cpython-313.pyc",
+    "lib/python3.13/site-packages/intake/readers/__pycache__/convert.cpython-313.pyc",
+    "lib/python3.13/site-packages/intake/readers/__pycache__/datatypes.cpython-313.pyc",
+    "lib/python3.13/site-packages/intake/readers/__pycache__/entry.cpython-313.pyc",
+    "lib/python3.13/site-packages/intake/readers/__pycache__/examples.cpython-313.pyc",
+    "lib/python3.13/site-packages/intake/readers/__pycache__/importlist.cpython-313.pyc",
+    "lib/python3.13/site-packages/intake/readers/__pycache__/metadata.cpython-313.pyc",
+    "lib/python3.13/site-packages/intake/readers/__pycache__/mixins.cpython-313.pyc",
+    "lib/python3.13/site-packages/intake/readers/__pycache__/namespaces.cpython-313.pyc",
+    "lib/python3.13/site-packages/intake/readers/__pycache__/output.cpython-313.pyc",
+    "lib/python3.13/site-packages/intake/readers/__pycache__/readers.cpython-313.pyc",
+    "lib/python3.13/site-packages/intake/readers/__pycache__/search.cpython-313.pyc",
+    "lib/python3.13/site-packages/intake/readers/__pycache__/transform.cpython-313.pyc",
+    "lib/python3.13/site-packages/intake/readers/__pycache__/user_parameters.cpython-313.pyc",
+    "lib/python3.13/site-packages/intake/readers/__pycache__/utils.cpython-313.pyc",
+    "lib/python3.13/site-packages/intake/source/__pycache__/__init__.cpython-313.pyc",
+    "lib/python3.13/site-packages/intake/source/__pycache__/base.cpython-313.pyc",
+    "lib/python3.13/site-packages/intake/source/__pycache__/csv.cpython-313.pyc",
+    "lib/python3.13/site-packages/intake/source/__pycache__/derived.cpython-313.pyc",
+    "lib/python3.13/site-packages/intake/source/__pycache__/discovery.cpython-313.pyc",
+    "lib/python3.13/site-packages/intake/source/__pycache__/jsonfiles.cpython-313.pyc",
+    "lib/python3.13/site-packages/intake/source/__pycache__/npy.cpython-313.pyc",
+    "lib/python3.13/site-packages/intake/source/__pycache__/textfiles.cpython-313.pyc",
+    "lib/python3.13/site-packages/intake/source/__pycache__/tiled.cpython-313.pyc",
+    "lib/python3.13/site-packages/intake/source/__pycache__/utils.cpython-313.pyc",
+    "lib/python3.13/site-packages/intake/source/__pycache__/zarr.cpython-313.pyc",
+    "lib/python3.13/site-packages/intake/__pycache__/util_tests.cpython-313.pyc",
+    "lib/python3.13/site-packages/intake/__pycache__/utils.cpython-313.pyc"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "site-packages/intake-2.0.9.dist-info/INSTALLER",
+        "path_type": "hardlink",
+        "sha256": "d0edee15f91b406f3f99726e44eb990be6e34fd0345b52b910c568e0eef6a2a8",
+        "size_in_bytes": 5,
+        "sha256_in_prefix": "d0edee15f91b406f3f99726e44eb990be6e34fd0345b52b910c568e0eef6a2a8"
+      },
+      {
+        "_path": "site-packages/intake-2.0.9.dist-info/METADATA",
+        "path_type": "hardlink",
+        "sha256": "3de0112ee75fbf17e7f1b30d7b7f3468b1093753cfc5f88a9fd916e966c13765",
+        "size_in_bytes": 2881,
+        "sha256_in_prefix": "3de0112ee75fbf17e7f1b30d7b7f3468b1093753cfc5f88a9fd916e966c13765"
+      },
+      {
+        "_path": "site-packages/intake-2.0.9.dist-info/RECORD",
+        "path_type": "hardlink",
+        "sha256": "ea59c358f269d8ddfcf1faa61d25da42ec06dc8adc518c89d33227c8af1a125c",
+        "size_in_bytes": 7864,
+        "sha256_in_prefix": "ea59c358f269d8ddfcf1faa61d25da42ec06dc8adc518c89d33227c8af1a125c"
+      },
+      {
+        "_path": "site-packages/intake-2.0.9.dist-info/REQUESTED",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "site-packages/intake-2.0.9.dist-info/WHEEL",
+        "path_type": "hardlink",
+        "sha256": "6027f0606398322e49870d9f538c8d83012bc9b6f6217e4f13004a57865b741a",
+        "size_in_bytes": 91,
+        "sha256_in_prefix": "6027f0606398322e49870d9f538c8d83012bc9b6f6217e4f13004a57865b741a"
+      },
+      {
+        "_path": "site-packages/intake-2.0.9.dist-info/direct_url.json",
+        "path_type": "hardlink",
+        "sha256": "98e4367440d8e677b14d68b483196f3a56c82e71fec39502792d1c6ca1eaba00",
+        "size_in_bytes": 102,
+        "sha256_in_prefix": "98e4367440d8e677b14d68b483196f3a56c82e71fec39502792d1c6ca1eaba00"
+      },
+      {
+        "_path": "site-packages/intake-2.0.9.dist-info/entry_points.txt",
+        "path_type": "hardlink",
+        "sha256": "92454c25caf31fbce5e4ada208c007a4acc52aa5092eadd2916794294833eea0",
+        "size_in_bytes": 279,
+        "sha256_in_prefix": "92454c25caf31fbce5e4ada208c007a4acc52aa5092eadd2916794294833eea0"
+      },
+      {
+        "_path": "site-packages/intake-2.0.9.dist-info/licenses/LICENSE",
+        "path_type": "hardlink",
+        "sha256": "ca0d95cdb44c606e01d5d70f4bf338df795fa57a739777a10b602453a7172f11",
+        "size_in_bytes": 1286,
+        "sha256_in_prefix": "ca0d95cdb44c606e01d5d70f4bf338df795fa57a739777a10b602453a7172f11"
+      },
+      {
+        "_path": "site-packages/intake-2.0.9.dist-info/top_level.txt",
+        "path_type": "hardlink",
+        "sha256": "cde45ca47b140b33d9f4bc72b138223491285f1fd6cc983822e3d9a0cd67ccd5",
+        "size_in_bytes": 7,
+        "sha256_in_prefix": "cde45ca47b140b33d9f4bc72b138223491285f1fd6cc983822e3d9a0cd67ccd5"
+      },
+      {
+        "_path": "site-packages/intake/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "aaabfc84091b5855c31c4c49e8d0b67091edb23445c388b514b9f186de49dd72",
+        "size_in_bytes": 6789,
+        "sha256_in_prefix": "aaabfc84091b5855c31c4c49e8d0b67091edb23445c388b514b9f186de49dd72"
+      },
+      {
+        "_path": "site-packages/intake/_version.py",
+        "path_type": "hardlink",
+        "sha256": "64d8d78d84356ec76244a5a0cbb63dc02ed754562215fac6f806e0b62f181038",
+        "size_in_bytes": 704,
+        "sha256_in_prefix": "64d8d78d84356ec76244a5a0cbb63dc02ed754562215fac6f806e0b62f181038"
+      },
+      {
+        "_path": "site-packages/intake/catalog/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "86846f01be30dd1f768ffafed82c454c449eeebdfa8e4dd7d20a6d79d423f970",
+        "size_in_bytes": 875,
+        "sha256_in_prefix": "86846f01be30dd1f768ffafed82c454c449eeebdfa8e4dd7d20a6d79d423f970"
+      },
+      {
+        "_path": "site-packages/intake/catalog/base.py",
+        "path_type": "hardlink",
+        "sha256": "146dc89f1661c6a2c1629238422431e9afb7347e63a26ff4600260d13598baf9",
+        "size_in_bytes": 17744,
+        "sha256_in_prefix": "146dc89f1661c6a2c1629238422431e9afb7347e63a26ff4600260d13598baf9"
+      },
+      {
+        "_path": "site-packages/intake/catalog/default.py",
+        "path_type": "hardlink",
+        "sha256": "98811a7b5d2d3c1672398d831215e6ecaab6501336cdb594891ef4bfc6c2ea3a",
+        "size_in_bytes": 3147,
+        "sha256_in_prefix": "98811a7b5d2d3c1672398d831215e6ecaab6501336cdb594891ef4bfc6c2ea3a"
+      },
+      {
+        "_path": "site-packages/intake/catalog/entry.py",
+        "path_type": "hardlink",
+        "sha256": "2b971bdd031ec1be4727896660f4288bc2e48e7d56fda34b177d5136432388ba",
+        "size_in_bytes": 4010,
+        "sha256_in_prefix": "2b971bdd031ec1be4727896660f4288bc2e48e7d56fda34b177d5136432388ba"
+      },
+      {
+        "_path": "site-packages/intake/catalog/exceptions.py",
+        "path_type": "hardlink",
+        "sha256": "b00c08c440a2185917c01a8655670f5d53ca2a0fe442fd3df13107d817f2f71b",
+        "size_in_bytes": 2514,
+        "sha256_in_prefix": "b00c08c440a2185917c01a8655670f5d53ca2a0fe442fd3df13107d817f2f71b"
+      },
+      {
+        "_path": "site-packages/intake/catalog/gui.py",
+        "path_type": "hardlink",
+        "sha256": "4dfd5c1a3125c7e4ca8dd190ba788e0ee00208f6124a0deee61b03e0581d2dc7",
+        "size_in_bytes": 1076,
+        "sha256_in_prefix": "4dfd5c1a3125c7e4ca8dd190ba788e0ee00208f6124a0deee61b03e0581d2dc7"
+      },
+      {
+        "_path": "site-packages/intake/catalog/local.py",
+        "path_type": "hardlink",
+        "sha256": "fc966f57c2cc03e9887e3810aa614d0e307e93f2264c89d8b92f6722c22157e3",
+        "size_in_bytes": 34222,
+        "sha256_in_prefix": "fc966f57c2cc03e9887e3810aa614d0e307e93f2264c89d8b92f6722c22157e3"
+      },
+      {
+        "_path": "site-packages/intake/catalog/utils.py",
+        "path_type": "hardlink",
+        "sha256": "f7ed1a9c86f7dd0dad79f7f4d8d13d920d19b9f5125d3c7f41e593c718252d72",
+        "size_in_bytes": 11580,
+        "sha256_in_prefix": "f7ed1a9c86f7dd0dad79f7f4d8d13d920d19b9f5125d3c7f41e593c718252d72"
+      },
+      {
+        "_path": "site-packages/intake/catalog/zarr.py",
+        "path_type": "hardlink",
+        "sha256": "3b568e0f71948e0328d42bb33c6a52046f83783a4fa81d79b75308580da50711",
+        "size_in_bytes": 3307,
+        "sha256_in_prefix": "3b568e0f71948e0328d42bb33c6a52046f83783a4fa81d79b75308580da50711"
+      },
+      {
+        "_path": "site-packages/intake/config.py",
+        "path_type": "hardlink",
+        "sha256": "40d6582c37763525f97266dadc32aec47abaed7f13803cf319066b6723c26740",
+        "size_in_bytes": 6050,
+        "sha256_in_prefix": "40d6582c37763525f97266dadc32aec47abaed7f13803cf319066b6723c26740"
+      },
+      {
+        "_path": "site-packages/intake/conftest.py",
+        "path_type": "hardlink",
+        "sha256": "e80b8107edab5199ea468eaaa3d7b5a682c19f4ab303aba3cd8f10dd3dd516ef",
+        "size_in_bytes": 2541,
+        "sha256_in_prefix": "e80b8107edab5199ea468eaaa3d7b5a682c19f4ab303aba3cd8f10dd3dd516ef"
+      },
+      {
+        "_path": "site-packages/intake/container/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "0405ad24f5d9177c573dc04c0e38732ef15864422d3b2427308d787b10c510bf",
+        "size_in_bytes": 42,
+        "sha256_in_prefix": "0405ad24f5d9177c573dc04c0e38732ef15864422d3b2427308d787b10c510bf"
+      },
+      {
+        "_path": "site-packages/intake/container/base.py",
+        "path_type": "hardlink",
+        "sha256": "aaa5e6fa9181011078782adc2d3f474d4254686a31d39fe6dc3f8fb27e24f9a8",
+        "size_in_bytes": 68,
+        "sha256_in_prefix": "aaa5e6fa9181011078782adc2d3f474d4254686a31d39fe6dc3f8fb27e24f9a8"
+      },
+      {
+        "_path": "site-packages/intake/interface/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "39a31a0d0ee2171c335069f877f580e528ed8639515347c9d977ed12bb90440d",
+        "size_in_bytes": 1304,
+        "sha256_in_prefix": "39a31a0d0ee2171c335069f877f580e528ed8639515347c9d977ed12bb90440d"
+      },
+      {
+        "_path": "site-packages/intake/interface/base.py",
+        "path_type": "hardlink",
+        "sha256": "142162f48baa9a027cdbfba9e6018efa7208a95328d056738f43b53680ca0f2e",
+        "size_in_bytes": 9051,
+        "sha256_in_prefix": "142162f48baa9a027cdbfba9e6018efa7208a95328d056738f43b53680ca0f2e"
+      },
+      {
+        "_path": "site-packages/intake/interface/catalog/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "784d5440512e0255d8729e59092f82471b9900c6561bf54bc109c182b0eb4607",
+        "size_in_bytes": 328,
+        "sha256_in_prefix": "784d5440512e0255d8729e59092f82471b9900c6561bf54bc109c182b0eb4607"
+      },
+      {
+        "_path": "site-packages/intake/interface/catalog/add.py",
+        "path_type": "hardlink",
+        "sha256": "5aa88906ec386ca5aea455a4694e184b65dfad4fe819e5233077f22e79613137",
+        "size_in_bytes": 9406,
+        "sha256_in_prefix": "5aa88906ec386ca5aea455a4694e184b65dfad4fe819e5233077f22e79613137"
+      },
+      {
+        "_path": "site-packages/intake/interface/catalog/search.py",
+        "path_type": "hardlink",
+        "sha256": "13511f91e691f44cc4245f7f82ad1b838cfb62270d865f6a612c9936173783ea",
+        "size_in_bytes": 1023,
+        "sha256_in_prefix": "13511f91e691f44cc4245f7f82ad1b838cfb62270d865f6a612c9936173783ea"
+      },
+      {
+        "_path": "site-packages/intake/interface/gui.py",
+        "path_type": "hardlink",
+        "sha256": "c877028eb369c34cc40fbdf434cca43781f69f9ed8679ba6bd3b98f6223f9c9e",
+        "size_in_bytes": 7942,
+        "sha256_in_prefix": "c877028eb369c34cc40fbdf434cca43781f69f9ed8679ba6bd3b98f6223f9c9e"
+      },
+      {
+        "_path": "site-packages/intake/interface/source/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "784d5440512e0255d8729e59092f82471b9900c6561bf54bc109c182b0eb4607",
+        "size_in_bytes": 328,
+        "sha256_in_prefix": "784d5440512e0255d8729e59092f82471b9900c6561bf54bc109c182b0eb4607"
+      },
+      {
+        "_path": "site-packages/intake/interface/source/defined_plots.py",
+        "path_type": "hardlink",
+        "sha256": "c1a3cbdf2d0a0bd052a034e3b089b4f3df069740c8a4f35ae449b49fb91c466e",
+        "size_in_bytes": 14604,
+        "sha256_in_prefix": "c1a3cbdf2d0a0bd052a034e3b089b4f3df069740c8a4f35ae449b49fb91c466e"
+      },
+      {
+        "_path": "site-packages/intake/readers/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "159a0426b9030474a95b434877c32a9999d267a929ec4447de511176ea284bec",
+        "size_in_bytes": 1413,
+        "sha256_in_prefix": "159a0426b9030474a95b434877c32a9999d267a929ec4447de511176ea284bec"
+      },
+      {
+        "_path": "site-packages/intake/readers/catalogs.py",
+        "path_type": "hardlink",
+        "sha256": "0576c722f179014d4eff8c1ba819f354b1f9a090a7c45fc7dec8ce7b1f9e7698",
+        "size_in_bytes": 24163,
+        "sha256_in_prefix": "0576c722f179014d4eff8c1ba819f354b1f9a090a7c45fc7dec8ce7b1f9e7698"
+      },
+      {
+        "_path": "site-packages/intake/readers/convert.py",
+        "path_type": "hardlink",
+        "sha256": "dcef07f11e2574cc4c3fe7385380da6226462bbed036311a34ad2d0c8490fc26",
+        "size_in_bytes": 27979,
+        "sha256_in_prefix": "dcef07f11e2574cc4c3fe7385380da6226462bbed036311a34ad2d0c8490fc26"
+      },
+      {
+        "_path": "site-packages/intake/readers/datatypes.py",
+        "path_type": "hardlink",
+        "sha256": "f1ec10abd2a5ce24dacaaf685a341e94c05b1b84f45f54fd7222ee8c04806533",
+        "size_in_bytes": 26421,
+        "sha256_in_prefix": "f1ec10abd2a5ce24dacaaf685a341e94c05b1b84f45f54fd7222ee8c04806533"
+      },
+      {
+        "_path": "site-packages/intake/readers/entry.py",
+        "path_type": "hardlink",
+        "sha256": "ae6d101eae5afd0ae586168c77ea0ac2502faceea68ffc96f05b3494c4283e94",
+        "size_in_bytes": 25612,
+        "sha256_in_prefix": "ae6d101eae5afd0ae586168c77ea0ac2502faceea68ffc96f05b3494c4283e94"
+      },
+      {
+        "_path": "site-packages/intake/readers/examples.py",
+        "path_type": "hardlink",
+        "sha256": "cb1e2e6cd91d24ed948a21ef533e98a8602d7b928151823ae08b8c1ccf8a17f2",
+        "size_in_bytes": 2600,
+        "sha256_in_prefix": "cb1e2e6cd91d24ed948a21ef533e98a8602d7b928151823ae08b8c1ccf8a17f2"
+      },
+      {
+        "_path": "site-packages/intake/readers/importlist.py",
+        "path_type": "hardlink",
+        "sha256": "c2b495be43fa45505f58352cc19013cb9978740d705bd18efeed29e0304ae5a0",
+        "size_in_bytes": 1957,
+        "sha256_in_prefix": "c2b495be43fa45505f58352cc19013cb9978740d705bd18efeed29e0304ae5a0"
+      },
+      {
+        "_path": "site-packages/intake/readers/metadata.py",
+        "path_type": "hardlink",
+        "sha256": "fe2bd6ac47343070565e97c4a85a9499a62f8fa4c1f15c26af39b17384762274",
+        "size_in_bytes": 1375,
+        "sha256_in_prefix": "fe2bd6ac47343070565e97c4a85a9499a62f8fa4c1f15c26af39b17384762274"
+      },
+      {
+        "_path": "site-packages/intake/readers/mixins.py",
+        "path_type": "hardlink",
+        "sha256": "63cc70eabab5b8ae86279000c6e1f60976edc288a3dc6db23c98f2b464868864",
+        "size_in_bytes": 6545,
+        "sha256_in_prefix": "63cc70eabab5b8ae86279000c6e1f60976edc288a3dc6db23c98f2b464868864"
+      },
+      {
+        "_path": "site-packages/intake/readers/namespaces.py",
+        "path_type": "hardlink",
+        "sha256": "9f11b9653fa2821df95618f951446dff87fe6544c462b55051d47dc96b9d9125",
+        "size_in_bytes": 2705,
+        "sha256_in_prefix": "9f11b9653fa2821df95618f951446dff87fe6544c462b55051d47dc96b9d9125"
+      },
+      {
+        "_path": "site-packages/intake/readers/output.py",
+        "path_type": "hardlink",
+        "sha256": "b0e1840a7bec30b6530618c9b78661a90d7434e949a1ed74dcacc6570b5828c7",
+        "size_in_bytes": 7157,
+        "sha256_in_prefix": "b0e1840a7bec30b6530618c9b78661a90d7434e949a1ed74dcacc6570b5828c7"
+      },
+      {
+        "_path": "site-packages/intake/readers/readers.py",
+        "path_type": "hardlink",
+        "sha256": "f6004baaf946e0136a03275822a8fa9ab74c4279395a4d5e2903a75617ba1e8e",
+        "size_in_bytes": 57358,
+        "sha256_in_prefix": "f6004baaf946e0136a03275822a8fa9ab74c4279395a4d5e2903a75617ba1e8e"
+      },
+      {
+        "_path": "site-packages/intake/readers/search.py",
+        "path_type": "hardlink",
+        "sha256": "816173d55ed3a0ba1803c382a74968880a2fa84618dcbe2d606b026742cc10c9",
+        "size_in_bytes": 4099,
+        "sha256_in_prefix": "816173d55ed3a0ba1803c382a74968880a2fa84618dcbe2d606b026742cc10c9"
+      },
+      {
+        "_path": "site-packages/intake/readers/transform.py",
+        "path_type": "hardlink",
+        "sha256": "d9c048fce9e12af3b66102757dafa9114e543f013026864300a573677e09c9e0",
+        "size_in_bytes": 4744,
+        "sha256_in_prefix": "d9c048fce9e12af3b66102757dafa9114e543f013026864300a573677e09c9e0"
+      },
+      {
+        "_path": "site-packages/intake/readers/user_parameters.py",
+        "path_type": "hardlink",
+        "sha256": "5bbb543d9066dd8a40419536f7a86ec9f235456c67cb90e92c7e1ab1116392d1",
+        "size_in_bytes": 9946,
+        "sha256_in_prefix": "5bbb543d9066dd8a40419536f7a86ec9f235456c67cb90e92c7e1ab1116392d1"
+      },
+      {
+        "_path": "site-packages/intake/readers/utils.py",
+        "path_type": "hardlink",
+        "sha256": "3cbc230d84eab7896556a6bc0a1fb4ece8b68398dd08f0b03e575a7a89bd9389",
+        "size_in_bytes": 15642,
+        "sha256_in_prefix": "3cbc230d84eab7896556a6bc0a1fb4ece8b68398dd08f0b03e575a7a89bd9389"
+      },
+      {
+        "_path": "site-packages/intake/source/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "446cd97eafdf9579a19ab29f07e760c7aad72cea950dca1ece3523abefd8e2e6",
+        "size_in_bytes": 2506,
+        "sha256_in_prefix": "446cd97eafdf9579a19ab29f07e760c7aad72cea950dca1ece3523abefd8e2e6"
+      },
+      {
+        "_path": "site-packages/intake/source/base.py",
+        "path_type": "hardlink",
+        "sha256": "b30a2384057ba4bda594db179b16dc510384fb222fd89f0417a22461988da318",
+        "size_in_bytes": 8275,
+        "sha256_in_prefix": "b30a2384057ba4bda594db179b16dc510384fb222fd89f0417a22461988da318"
+      },
+      {
+        "_path": "site-packages/intake/source/csv.py",
+        "path_type": "hardlink",
+        "sha256": "546e1cf989c7dcd284892cc1fc96db491d0edbcced400a710475a7b168a452ed",
+        "size_in_bytes": 1254,
+        "sha256_in_prefix": "546e1cf989c7dcd284892cc1fc96db491d0edbcced400a710475a7b168a452ed"
+      },
+      {
+        "_path": "site-packages/intake/source/derived.py",
+        "path_type": "hardlink",
+        "sha256": "1d232d69804f2cd511739355dc606e1c106b443c77a5782bff5ab389c18a9d69",
+        "size_in_bytes": 16318,
+        "sha256_in_prefix": "1d232d69804f2cd511739355dc606e1c106b443c77a5782bff5ab389c18a9d69"
+      },
+      {
+        "_path": "site-packages/intake/source/discovery.py",
+        "path_type": "hardlink",
+        "sha256": "1bfad52a2ab9f36bbfd80952a61c45e4760be391788d127aa3e3c88ef5b38eff",
+        "size_in_bytes": 6429,
+        "sha256_in_prefix": "1bfad52a2ab9f36bbfd80952a61c45e4760be391788d127aa3e3c88ef5b38eff"
+      },
+      {
+        "_path": "site-packages/intake/source/jsonfiles.py",
+        "path_type": "hardlink",
+        "sha256": "9a9700396e5d184584f5fcfa1cba097bf6f2ef9de1fbf92de7716a5446a65e60",
+        "size_in_bytes": 5489,
+        "sha256_in_prefix": "9a9700396e5d184584f5fcfa1cba097bf6f2ef9de1fbf92de7716a5446a65e60"
+      },
+      {
+        "_path": "site-packages/intake/source/npy.py",
+        "path_type": "hardlink",
+        "sha256": "6efe5fe95da33aa53878a21a1616d19e4444cb3b2cde2fb7c36e9b1b08ba9963",
+        "size_in_bytes": 1551,
+        "sha256_in_prefix": "6efe5fe95da33aa53878a21a1616d19e4444cb3b2cde2fb7c36e9b1b08ba9963"
+      },
+      {
+        "_path": "site-packages/intake/source/textfiles.py",
+        "path_type": "hardlink",
+        "sha256": "7463404775ac06a0c4c7be20d715ce7116f1c654c8fc08a28350af39830c0863",
+        "size_in_bytes": 3026,
+        "sha256_in_prefix": "7463404775ac06a0c4c7be20d715ce7116f1c654c8fc08a28350af39830c0863"
+      },
+      {
+        "_path": "site-packages/intake/source/tiled.py",
+        "path_type": "hardlink",
+        "sha256": "d6c6fe0d814bce36b68a39200f164f2fb190857a9df812c9dcc293bc6122d465",
+        "size_in_bytes": 4495,
+        "sha256_in_prefix": "d6c6fe0d814bce36b68a39200f164f2fb190857a9df812c9dcc293bc6122d465"
+      },
+      {
+        "_path": "site-packages/intake/source/utils.py",
+        "path_type": "hardlink",
+        "sha256": "1a24c0edf78c35f5892258c9626bde8fcc209cfb8f1409afc7a0fb733c465b5b",
+        "size_in_bytes": 7697,
+        "sha256_in_prefix": "1a24c0edf78c35f5892258c9626bde8fcc209cfb8f1409afc7a0fb733c465b5b"
+      },
+      {
+        "_path": "site-packages/intake/source/zarr.py",
+        "path_type": "hardlink",
+        "sha256": "840529a00628cd6318785fc245efe43c34a1c8f084f544f84acc63f1b4dffab5",
+        "size_in_bytes": 1800,
+        "sha256_in_prefix": "840529a00628cd6318785fc245efe43c34a1c8f084f544f84acc63f1b4dffab5"
+      },
+      {
+        "_path": "site-packages/intake/util_tests.py",
+        "path_type": "hardlink",
+        "sha256": "5e3e75fe801ad5421858810e267d73cb3f2b187c14f9781e39ef7355a411748d",
+        "size_in_bytes": 763,
+        "sha256_in_prefix": "5e3e75fe801ad5421858810e267d73cb3f2b187c14f9781e39ef7355a411748d"
+      },
+      {
+        "_path": "site-packages/intake/utils.py",
+        "path_type": "hardlink",
+        "sha256": "4a58ab5a71b7337784ec0c267b10c93379ce8f0c5847e9674b4bf895d568b71f",
+        "size_in_bytes": 10140,
+        "sha256_in_prefix": "4a58ab5a71b7337784ec0c267b10c93379ce8f0c5847e9674b4bf895d568b71f"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/intake/__pycache__/__init__.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 6975
+      },
+      {
+        "_path": "lib/python3.13/site-packages/intake/__pycache__/_version.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 762
+      },
+      {
+        "_path": "lib/python3.13/site-packages/intake/catalog/__pycache__/__init__.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 889
+      },
+      {
+        "_path": "lib/python3.13/site-packages/intake/catalog/__pycache__/base.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 22325
+      },
+      {
+        "_path": "lib/python3.13/site-packages/intake/catalog/__pycache__/default.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 4399
+      },
+      {
+        "_path": "lib/python3.13/site-packages/intake/catalog/__pycache__/entry.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 5230
+      },
+      {
+        "_path": "lib/python3.13/site-packages/intake/catalog/__pycache__/exceptions.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 4449
+      },
+      {
+        "_path": "lib/python3.13/site-packages/intake/catalog/__pycache__/gui.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 1424
+      },
+      {
+        "_path": "lib/python3.13/site-packages/intake/catalog/__pycache__/local.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 44424
+      },
+      {
+        "_path": "lib/python3.13/site-packages/intake/catalog/__pycache__/utils.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 16301
+      },
+      {
+        "_path": "lib/python3.13/site-packages/intake/catalog/__pycache__/zarr.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 3613
+      },
+      {
+        "_path": "lib/python3.13/site-packages/intake/__pycache__/config.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 8609
+      },
+      {
+        "_path": "lib/python3.13/site-packages/intake/__pycache__/conftest.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 4323
+      },
+      {
+        "_path": "lib/python3.13/site-packages/intake/container/__pycache__/__init__.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 270
+      },
+      {
+        "_path": "lib/python3.13/site-packages/intake/container/__pycache__/base.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 496
+      },
+      {
+        "_path": "lib/python3.13/site-packages/intake/interface/__pycache__/__init__.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 1678
+      },
+      {
+        "_path": "lib/python3.13/site-packages/intake/interface/__pycache__/base.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 14118
+      },
+      {
+        "_path": "lib/python3.13/site-packages/intake/interface/catalog/__pycache__/__init__.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 162
+      },
+      {
+        "_path": "lib/python3.13/site-packages/intake/interface/catalog/__pycache__/add.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 15608
+      },
+      {
+        "_path": "lib/python3.13/site-packages/intake/interface/catalog/__pycache__/search.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 1661
+      },
+      {
+        "_path": "lib/python3.13/site-packages/intake/interface/__pycache__/gui.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 13131
+      },
+      {
+        "_path": "lib/python3.13/site-packages/intake/interface/source/__pycache__/__init__.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 161
+      },
+      {
+        "_path": "lib/python3.13/site-packages/intake/interface/source/__pycache__/defined_plots.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 20796
+      },
+      {
+        "_path": "lib/python3.13/site-packages/intake/readers/__pycache__/__init__.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 1959
+      },
+      {
+        "_path": "lib/python3.13/site-packages/intake/readers/__pycache__/catalogs.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 30469
+      },
+      {
+        "_path": "lib/python3.13/site-packages/intake/readers/__pycache__/convert.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 43095
+      },
+      {
+        "_path": "lib/python3.13/site-packages/intake/readers/__pycache__/datatypes.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 38035
+      },
+      {
+        "_path": "lib/python3.13/site-packages/intake/readers/__pycache__/entry.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 34544
+      },
+      {
+        "_path": "lib/python3.13/site-packages/intake/readers/__pycache__/examples.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 3143
+      },
+      {
+        "_path": "lib/python3.13/site-packages/intake/readers/__pycache__/importlist.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 2673
+      },
+      {
+        "_path": "lib/python3.13/site-packages/intake/readers/__pycache__/metadata.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 1478
+      },
+      {
+        "_path": "lib/python3.13/site-packages/intake/readers/__pycache__/mixins.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 9110
+      },
+      {
+        "_path": "lib/python3.13/site-packages/intake/readers/__pycache__/namespaces.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 5505
+      },
+      {
+        "_path": "lib/python3.13/site-packages/intake/readers/__pycache__/output.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 9877
+      },
+      {
+        "_path": "lib/python3.13/site-packages/intake/readers/__pycache__/readers.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 96244
+      },
+      {
+        "_path": "lib/python3.13/site-packages/intake/readers/__pycache__/search.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 8232
+      },
+      {
+        "_path": "lib/python3.13/site-packages/intake/readers/__pycache__/transform.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 6701
+      },
+      {
+        "_path": "lib/python3.13/site-packages/intake/readers/__pycache__/user_parameters.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 17014
+      },
+      {
+        "_path": "lib/python3.13/site-packages/intake/readers/__pycache__/utils.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 26598
+      },
+      {
+        "_path": "lib/python3.13/site-packages/intake/source/__pycache__/__init__.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 4075
+      },
+      {
+        "_path": "lib/python3.13/site-packages/intake/source/__pycache__/base.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 12036
+      },
+      {
+        "_path": "lib/python3.13/site-packages/intake/source/__pycache__/csv.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 2206
+      },
+      {
+        "_path": "lib/python3.13/site-packages/intake/source/__pycache__/derived.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 21312
+      },
+      {
+        "_path": "lib/python3.13/site-packages/intake/source/__pycache__/discovery.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 9121
+      },
+      {
+        "_path": "lib/python3.13/site-packages/intake/source/__pycache__/jsonfiles.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 7330
+      },
+      {
+        "_path": "lib/python3.13/site-packages/intake/source/__pycache__/npy.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 1906
+      },
+      {
+        "_path": "lib/python3.13/site-packages/intake/source/__pycache__/textfiles.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 3369
+      },
+      {
+        "_path": "lib/python3.13/site-packages/intake/source/__pycache__/tiled.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 6493
+      },
+      {
+        "_path": "lib/python3.13/site-packages/intake/source/__pycache__/utils.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 8035
+      },
+      {
+        "_path": "lib/python3.13/site-packages/intake/source/__pycache__/zarr.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 2101
+      },
+      {
+        "_path": "lib/python3.13/site-packages/intake/__pycache__/util_tests.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 1472
+      },
+      {
+        "_path": "lib/python3.13/site-packages/intake/__pycache__/utils.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 15652
+      }
+    ]
+  },
+  "link": {
+    "source": "/Users/adi/miniconda3/pkgs/intake-2.0.9-pyhd8ed1ab_0",
+    "type": 1
+  }
+}

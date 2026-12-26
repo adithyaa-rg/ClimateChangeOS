@@ -1,0 +1,331 @@
+{
+  "name": "msgspec",
+  "version": "0.23.0",
+  "build": "py313hb8bfadf_0",
+  "build_number": 0,
+  "channel": "https://conda.anaconda.org/conda-forge/osx-arm64",
+  "subdir": "osx-arm64",
+  "fn": "msgspec-0.23.0-py313hb8bfadf_0.conda",
+  "md5": "990e00418ac3a336432eaa2c920949d8",
+  "url": "https://conda.anaconda.org/conda-forge/osx-arm64/msgspec-0.23.0-py313hb8bfadf_0.conda",
+  "sha256": "98d1a305f6279eeb92e04fbba8206e45c692799836b52755205ebeece5262f1f",
+  "depends": [
+    "__osx >=11.0",
+    "python >=3.13,<3.14.0a0",
+    "python_abi 3.13.* *_cp313"
+  ],
+  "constrains": [],
+  "license": "BSD-3-Clause",
+  "timestamp": 1795985209000,
+  "size": 213730,
+  "requested_spec": "None",
+  "package_tarball_full_path": "/Users/adi/miniconda3/pkgs/msgspec-0.23.0-py313hb8bfadf_0.conda",
+  "extracted_package_dir": "/Users/adi/miniconda3/pkgs/msgspec-0.23.0-py313hb8bfadf_0",
+  "files": [
+    "lib/python3.13/site-packages/msgspec-0.23.0.dist-info/INSTALLER",
+    "lib/python3.13/site-packages/msgspec-0.23.0.dist-info/METADATA",
+    "lib/python3.13/site-packages/msgspec-0.23.0.dist-info/RECORD",
+    "lib/python3.13/site-packages/msgspec-0.23.0.dist-info/REQUESTED",
+    "lib/python3.13/site-packages/msgspec-0.23.0.dist-info/WHEEL",
+    "lib/python3.13/site-packages/msgspec-0.23.0.dist-info/direct_url.json",
+    "lib/python3.13/site-packages/msgspec-0.23.0.dist-info/licenses/LICENSE",
+    "lib/python3.13/site-packages/msgspec-0.23.0.dist-info/top_level.txt",
+    "lib/python3.13/site-packages/msgspec/__init__.py",
+    "lib/python3.13/site-packages/msgspec/__init__.pyi",
+    "lib/python3.13/site-packages/msgspec/__pycache__/__init__.cpython-313.pyc",
+    "lib/python3.13/site-packages/msgspec/__pycache__/_json_schema.cpython-313.pyc",
+    "lib/python3.13/site-packages/msgspec/__pycache__/_typing_utils.cpython-313.pyc",
+    "lib/python3.13/site-packages/msgspec/__pycache__/_utils.cpython-313.pyc",
+    "lib/python3.13/site-packages/msgspec/__pycache__/_version.cpython-313.pyc",
+    "lib/python3.13/site-packages/msgspec/__pycache__/inspect.cpython-313.pyc",
+    "lib/python3.13/site-packages/msgspec/__pycache__/json.cpython-313.pyc",
+    "lib/python3.13/site-packages/msgspec/__pycache__/msgpack.cpython-313.pyc",
+    "lib/python3.13/site-packages/msgspec/__pycache__/structs.cpython-313.pyc",
+    "lib/python3.13/site-packages/msgspec/__pycache__/toml.cpython-313.pyc",
+    "lib/python3.13/site-packages/msgspec/__pycache__/yaml.cpython-313.pyc",
+    "lib/python3.13/site-packages/msgspec/_core.cpython-313-darwin.so",
+    "lib/python3.13/site-packages/msgspec/_json_schema.py",
+    "lib/python3.13/site-packages/msgspec/_typing_utils.py",
+    "lib/python3.13/site-packages/msgspec/_typing_utils.pyi",
+    "lib/python3.13/site-packages/msgspec/_utils.py",
+    "lib/python3.13/site-packages/msgspec/_version.py",
+    "lib/python3.13/site-packages/msgspec/inspect.py",
+    "lib/python3.13/site-packages/msgspec/json.py",
+    "lib/python3.13/site-packages/msgspec/json.pyi",
+    "lib/python3.13/site-packages/msgspec/msgpack.py",
+    "lib/python3.13/site-packages/msgspec/msgpack.pyi",
+    "lib/python3.13/site-packages/msgspec/py.typed",
+    "lib/python3.13/site-packages/msgspec/structs.py",
+    "lib/python3.13/site-packages/msgspec/structs.pyi",
+    "lib/python3.13/site-packages/msgspec/toml.py",
+    "lib/python3.13/site-packages/msgspec/yaml.py"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "lib/python3.13/site-packages/msgspec-0.23.0.dist-info/INSTALLER",
+        "path_type": "hardlink",
+        "sha256": "d0edee15f91b406f3f99726e44eb990be6e34fd0345b52b910c568e0eef6a2a8",
+        "size_in_bytes": 5,
+        "sha256_in_prefix": "d0edee15f91b406f3f99726e44eb990be6e34fd0345b52b910c568e0eef6a2a8"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/msgspec-0.23.0.dist-info/METADATA",
+        "path_type": "hardlink",
+        "sha256": "35957b8e6e8b127708e31dd4cd706568604fd9962fc9b0af188294ccc3dcc34f",
+        "size_in_bytes": 6170,
+        "sha256_in_prefix": "35957b8e6e8b127708e31dd4cd706568604fd9962fc9b0af188294ccc3dcc34f"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/msgspec-0.23.0.dist-info/RECORD",
+        "path_type": "hardlink",
+        "sha256": "f9eb14b89a19b806451da6ebcf7e5ca2b8ce982f7494588dc3e1621aa284766e",
+        "size_in_bytes": 2592,
+        "sha256_in_prefix": "f9eb14b89a19b806451da6ebcf7e5ca2b8ce982f7494588dc3e1621aa284766e"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/msgspec-0.23.0.dist-info/REQUESTED",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/msgspec-0.23.0.dist-info/WHEEL",
+        "path_type": "hardlink",
+        "sha256": "8f08733d862afde94eae59464bfbbeb309ce1bca0e5cac989702d1da32d5d951",
+        "size_in_bytes": 109,
+        "sha256_in_prefix": "8f08733d862afde94eae59464bfbbeb309ce1bca0e5cac989702d1da32d5d951"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/msgspec-0.23.0.dist-info/direct_url.json",
+        "path_type": "hardlink",
+        "sha256": "fa3891a410c2ba6ee8cd76299b99957b94cfcce3f9ad43ddee946404aa5602f0",
+        "size_in_bytes": 101,
+        "sha256_in_prefix": "fa3891a410c2ba6ee8cd76299b99957b94cfcce3f9ad43ddee946404aa5602f0"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/msgspec-0.23.0.dist-info/licenses/LICENSE",
+        "path_type": "hardlink",
+        "sha256": "6fde8b6723885e8508808f65ac372feb97d3eee2eab2b91d34d796b75b7ac734",
+        "size_in_bytes": 1498,
+        "sha256_in_prefix": "6fde8b6723885e8508808f65ac372feb97d3eee2eab2b91d34d796b75b7ac734"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/msgspec-0.23.0.dist-info/top_level.txt",
+        "path_type": "hardlink",
+        "sha256": "f18b27c5adbd40b85d3ed8cf1a3c9cd619b1de73a629ebbf380936ebcd9976f5",
+        "size_in_bytes": 8,
+        "sha256_in_prefix": "f18b27c5adbd40b85d3ed8cf1a3c9cd619b1de73a629ebbf380936ebcd9976f5"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/msgspec/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "d5330f3406745b0ffde3a1ed17bc20dc5ec47bc5362939520138d710d2202f26",
+        "size_in_bytes": 529,
+        "sha256_in_prefix": "d5330f3406745b0ffde3a1ed17bc20dc5ec47bc5362939520138d710d2202f26"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/msgspec/__init__.pyi",
+        "path_type": "hardlink",
+        "sha256": "29e2ce85856270507917473747c7cf3148d1d57e76d79ed5e6920a03035c3504",
+        "size_in_bytes": 8960,
+        "sha256_in_prefix": "29e2ce85856270507917473747c7cf3148d1d57e76d79ed5e6920a03035c3504"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/msgspec/__pycache__/__init__.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "9db431a0971b9c5fe65696093677b26d1973a9fcdb761112684b0326911880a3",
+        "size_in_bytes": 903,
+        "sha256_in_prefix": "9db431a0971b9c5fe65696093677b26d1973a9fcdb761112684b0326911880a3"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/msgspec/__pycache__/_json_schema.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "49eb69f702c9efe98315467b3d8a3b100e52d30ba96790f77607ad06836e2038",
+        "size_in_bytes": 27695,
+        "sha256_in_prefix": "49eb69f702c9efe98315467b3d8a3b100e52d30ba96790f77607ad06836e2038"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/msgspec/__pycache__/_typing_utils.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "46f4304d64a81c142d7a7cd8046a53aaf25e0fd8b0fadcedecc43683ce33bef3",
+        "size_in_bytes": 1559,
+        "sha256_in_prefix": "46f4304d64a81c142d7a7cd8046a53aaf25e0fd8b0fadcedecc43683ce33bef3"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/msgspec/__pycache__/_utils.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "24f83c170afbe78ea27f64b0ce1fe1edfdc1ece61369584bcc05a83beffe371e",
+        "size_in_bytes": 18827,
+        "sha256_in_prefix": "24f83c170afbe78ea27f64b0ce1fe1edfdc1ece61369584bcc05a83beffe371e"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/msgspec/__pycache__/_version.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "ee6e5ff331b94b4f614e71992421babdf87ccce13350831bd87553ca6ef74548",
+        "size_in_bytes": 600,
+        "sha256_in_prefix": "ee6e5ff331b94b4f614e71992421babdf87ccce13350831bd87553ca6ef74548"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/msgspec/__pycache__/inspect.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "925f53f82f117d9b40aadd20041be4f28afa5144d457a32dd46ef90fe2892847",
+        "size_in_bytes": 36586,
+        "sha256_in_prefix": "925f53f82f117d9b40aadd20041be4f28afa5144d457a32dd46ef90fe2892847"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/msgspec/__pycache__/json.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "0892679a8707683455a9080534a0bd891d388790e095b7308fdd727da364d337",
+        "size_in_bytes": 399,
+        "sha256_in_prefix": "0892679a8707683455a9080534a0bd891d388790e095b7308fdd727da364d337"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/msgspec/__pycache__/msgpack.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "b198b5cb1d247557ffc671b581cd87898e92b83a70bd22ac32a4af246ec9585c",
+        "size_in_bytes": 321,
+        "sha256_in_prefix": "b198b5cb1d247557ffc671b581cd87898e92b83a70bd22ac32a4af246ec9585c"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/msgspec/__pycache__/structs.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "72262597c3bbdab9154ac1c3871b2011fc7c525c61ed1ca6fc422b5dd00febee",
+        "size_in_bytes": 4008,
+        "sha256_in_prefix": "72262597c3bbdab9154ac1c3871b2011fc7c525c61ed1ca6fc422b5dd00febee"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/msgspec/__pycache__/toml.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "e0c50c8606c5bae9bee9c9118a3633bfc043d889e4936b24b8f4b03085238395",
+        "size_in_bytes": 6789,
+        "sha256_in_prefix": "e0c50c8606c5bae9bee9c9118a3633bfc043d889e4936b24b8f4b03085238395"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/msgspec/__pycache__/yaml.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "2441f9376e7b2c6ffa21bb47e49369cc72523a1fabcd873b6145e719970dd5be",
+        "size_in_bytes": 6202,
+        "sha256_in_prefix": "2441f9376e7b2c6ffa21bb47e49369cc72523a1fabcd873b6145e719970dd5be"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/msgspec/_core.cpython-313-darwin.so",
+        "path_type": "hardlink",
+        "sha256": "3f79ea5d0898ddb0bb400a09c79ba6f8f80ce9db519ae78e4e58aa6c94072025",
+        "size_in_bytes": 397952,
+        "sha256_in_prefix": "3f79ea5d0898ddb0bb400a09c79ba6f8f80ce9db519ae78e4e58aa6c94072025"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/msgspec/_json_schema.py",
+        "path_type": "hardlink",
+        "sha256": "91df196183b903e8d22e9f7bdba0e03a2254bab6435bc1cee21bdd0d39018544",
+        "size_in_bytes": 20591,
+        "sha256_in_prefix": "91df196183b903e8d22e9f7bdba0e03a2254bab6435bc1cee21bdd0d39018544"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/msgspec/_typing_utils.py",
+        "path_type": "hardlink",
+        "sha256": "aa6e8036f1f0a5e1e3e853899c660bb3bf84e23723ecce38a2a649e4d724cfb8",
+        "size_in_bytes": 1247,
+        "sha256_in_prefix": "aa6e8036f1f0a5e1e3e853899c660bb3bf84e23723ecce38a2a649e4d724cfb8"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/msgspec/_typing_utils.pyi",
+        "path_type": "hardlink",
+        "sha256": "125873413c0bc1233dab8a2db7ffc579432262d0d4a589c3d06953b2890327a3",
+        "size_in_bytes": 170,
+        "sha256_in_prefix": "125873413c0bc1233dab8a2db7ffc579432262d0d4a589c3d06953b2890327a3"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/msgspec/_utils.py",
+        "path_type": "hardlink",
+        "sha256": "87afb532f882991df77c369d390b903f2f8648ef33caa6fc89bc2b1eb6ca1804",
+        "size_in_bytes": 19151,
+        "sha256_in_prefix": "87afb532f882991df77c369d390b903f2f8648ef33caa6fc89bc2b1eb6ca1804"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/msgspec/_version.py",
+        "path_type": "hardlink",
+        "sha256": "dde481798fb8747a8ce7fbd68af4c44f55c506be1e593674b2c098450782dcf5",
+        "size_in_bytes": 522,
+        "sha256_in_prefix": "dde481798fb8747a8ce7fbd68af4c44f55c506be1e593674b2c098450782dcf5"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/msgspec/inspect.py",
+        "path_type": "hardlink",
+        "sha256": "a7c13efe90951803181878b02c07143350903b8929703b9d0202707d2d290c0e",
+        "size_in_bytes": 30639,
+        "sha256_in_prefix": "a7c13efe90951803181878b02c07143350903b8929703b9d0202707d2d290c0e"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/msgspec/json.py",
+        "path_type": "hardlink",
+        "sha256": "908ce99b6347b339007c06cd71e9b1abf8541cab77ab11f6f72001287d0c9d3b",
+        "size_in_bytes": 212,
+        "sha256_in_prefix": "908ce99b6347b339007c06cd71e9b1abf8541cab77ab11f6f72001287d0c9d3b"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/msgspec/json.pyi",
+        "path_type": "hardlink",
+        "sha256": "7de6786672448fd55a6446b961b16ad4e5d138124993bfa98e65e5a110ce3fcc",
+        "size_in_bytes": 3133,
+        "sha256_in_prefix": "7de6786672448fd55a6446b961b16ad4e5d138124993bfa98e65e5a110ce3fcc"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/msgspec/msgpack.py",
+        "path_type": "hardlink",
+        "sha256": "25244b704aa9c82830cbfc03d65a05dea1cdff2b670902dcf115f7dee0136c25",
+        "size_in_bytes": 154,
+        "sha256_in_prefix": "25244b704aa9c82830cbfc03d65a05dea1cdff2b670902dcf115f7dee0136c25"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/msgspec/msgpack.pyi",
+        "path_type": "hardlink",
+        "sha256": "20dcf4c4492e7c950d552b1933cfd10bb32960588d7db48bd69a3f17c0d44b50",
+        "size_in_bytes": 2651,
+        "sha256_in_prefix": "20dcf4c4492e7c950d552b1933cfd10bb32960588d7db48bd69a3f17c0d44b50"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/msgspec/py.typed",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/msgspec/structs.py",
+        "path_type": "hardlink",
+        "sha256": "b32a4cf9b2dc9c1ec56f71133a3423c6c1f327f133f1792adb35c9d8b7cb3659",
+        "size_in_bytes": 3040,
+        "sha256_in_prefix": "b32a4cf9b2dc9c1ec56f71133a3423c6c1f327f133f1792adb35c9d8b7cb3659"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/msgspec/structs.pyi",
+        "path_type": "hardlink",
+        "sha256": "7c189c9d2b0329e37a17d1ac9642012ed907cae340a0ff6515e0bce1285dd2ad",
+        "size_in_bytes": 1145,
+        "sha256_in_prefix": "7c189c9d2b0329e37a17d1ac9642012ed907cae340a0ff6515e0bce1285dd2ad"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/msgspec/toml.py",
+        "path_type": "hardlink",
+        "sha256": "6899b7fe2dbe46e2ec155d081546b047afca4a7016c31aa0af2fb43d6a924ba7",
+        "size_in_bytes": 5729,
+        "sha256_in_prefix": "6899b7fe2dbe46e2ec155d081546b047afca4a7016c31aa0af2fb43d6a924ba7"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/msgspec/yaml.py",
+        "path_type": "hardlink",
+        "sha256": "a721e5cbc28bcf9d62ca3dbc6a90add012f2096cdc66b34e9e05c124b8218181",
+        "size_in_bytes": 5435,
+        "sha256_in_prefix": "a721e5cbc28bcf9d62ca3dbc6a90add012f2096cdc66b34e9e05c124b8218181"
+      }
+    ]
+  },
+  "link": {
+    "source": "/Users/adi/miniconda3/pkgs/msgspec-0.23.0-py313hb8bfadf_0",
+    "type": 1
+  }
+}

@@ -1,0 +1,212 @@
+{
+  "name": "google-crc32c",
+  "version": "1.9.1",
+  "build": "py313ha3a6510_0",
+  "build_number": 0,
+  "channel": "https://conda.anaconda.org/conda-forge/osx-arm64",
+  "subdir": "osx-arm64",
+  "fn": "google-crc32c-1.9.1-py313ha3a6510_0.conda",
+  "md5": "dcd91849e1af7fa7d6804edf6ec59002",
+  "url": "https://conda.anaconda.org/conda-forge/osx-arm64/google-crc32c-1.9.1-py313ha3a6510_0.conda",
+  "sha256": "e2ac5d04f51675b64839ac11085923dd607bf8fe1f0fc29862fad5c38ec954c4",
+  "depends": [
+    "python",
+    "__osx >=11.0",
+    "libcrc32c >=1.1,<2.0a0",
+    "python_abi 3.13.* *_cp313"
+  ],
+  "constrains": [],
+  "license": "Apache-2.0",
+  "timestamp": 1796398164000,
+  "size": 32692,
+  "requested_spec": "None",
+  "package_tarball_full_path": "/Users/adi/miniconda3/pkgs/google-crc32c-1.9.1-py313ha3a6510_0.conda",
+  "extracted_package_dir": "/Users/adi/miniconda3/pkgs/google-crc32c-1.9.1-py313ha3a6510_0",
+  "files": [
+    "lib/python3.13/site-packages/google_crc32c/__config__.py",
+    "lib/python3.13/site-packages/google_crc32c/__init__.py",
+    "lib/python3.13/site-packages/google_crc32c/__pycache__/__config__.cpython-313.pyc",
+    "lib/python3.13/site-packages/google_crc32c/__pycache__/__init__.cpython-313.pyc",
+    "lib/python3.13/site-packages/google_crc32c/__pycache__/_checksum.cpython-313.pyc",
+    "lib/python3.13/site-packages/google_crc32c/__pycache__/cext.cpython-313.pyc",
+    "lib/python3.13/site-packages/google_crc32c/__pycache__/python.cpython-313.pyc",
+    "lib/python3.13/site-packages/google_crc32c/_checksum.py",
+    "lib/python3.13/site-packages/google_crc32c/_crc32c.c",
+    "lib/python3.13/site-packages/google_crc32c/_crc32c.cpython-313-darwin.so",
+    "lib/python3.13/site-packages/google_crc32c/cext.py",
+    "lib/python3.13/site-packages/google_crc32c/py.typed",
+    "lib/python3.13/site-packages/google_crc32c/python.py",
+    "lib/python3.13/site-packages/google_crc32c-1.9.1.dist-info/INSTALLER",
+    "lib/python3.13/site-packages/google_crc32c-1.9.1.dist-info/METADATA",
+    "lib/python3.13/site-packages/google_crc32c-1.9.1.dist-info/RECORD",
+    "lib/python3.13/site-packages/google_crc32c-1.9.1.dist-info/REQUESTED",
+    "lib/python3.13/site-packages/google_crc32c-1.9.1.dist-info/WHEEL",
+    "lib/python3.13/site-packages/google_crc32c-1.9.1.dist-info/direct_url.json",
+    "lib/python3.13/site-packages/google_crc32c-1.9.1.dist-info/licenses/LICENSE",
+    "lib/python3.13/site-packages/google_crc32c-1.9.1.dist-info/top_level.txt",
+    "lib/python3.13/site-packages/google_crc32c-1.9.1.dist-info/zip-safe"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "lib/python3.13/site-packages/google_crc32c/__config__.py",
+        "path_type": "hardlink",
+        "sha256": "f434a520061f1e64e43222fdec637263960ae08ab85b54e4c234e0d5d12eccce",
+        "size_in_bytes": 1089,
+        "sha256_in_prefix": "f434a520061f1e64e43222fdec637263960ae08ab85b54e4c234e0d5d12eccce"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/google_crc32c/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "44edd0c5df011c1509eb43c4f40b3f2b6863facc02617a416c1947be128419f6",
+        "size_in_bytes": 1512,
+        "sha256_in_prefix": "44edd0c5df011c1509eb43c4f40b3f2b6863facc02617a416c1947be128419f6"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/google_crc32c/__pycache__/__config__.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "004cf6de3ac7cae383b205c4afc1a07c761293a6fa52804f5bf28ef092fbda8e",
+        "size_in_bytes": 1234,
+        "sha256_in_prefix": "004cf6de3ac7cae383b205c4afc1a07c761293a6fa52804f5bf28ef092fbda8e"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/google_crc32c/__pycache__/__init__.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "e04bb337dccfd4e6a526ff8f3eed4b90e5706e0824f8e631a27e0baedaf22dd6",
+        "size_in_bytes": 1186,
+        "sha256_in_prefix": "e04bb337dccfd4e6a526ff8f3eed4b90e5706e0824f8e631a27e0baedaf22dd6"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/google_crc32c/__pycache__/_checksum.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "09dd9a2932336ad6881fb0f92a78c31ffac8da48aad15242c986dd43202d74ff",
+        "size_in_bytes": 3278,
+        "sha256_in_prefix": "09dd9a2932336ad6881fb0f92a78c31ffac8da48aad15242c986dd43202d74ff"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/google_crc32c/__pycache__/cext.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "6455f3bc7f23b7c06b245c1de1e020c096c5e2eed323f1d4306d042f84d63109",
+        "size_in_bytes": 1829,
+        "sha256_in_prefix": "6455f3bc7f23b7c06b245c1de1e020c096c5e2eed323f1d4306d042f84d63109"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/google_crc32c/__pycache__/python.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "0113fb6b4cd943363c50771c1022fdb3ae74c575c2331331fa5d953010bd2157",
+        "size_in_bytes": 5729,
+        "sha256_in_prefix": "0113fb6b4cd943363c50771c1022fdb3ae74c575c2331331fa5d953010bd2157"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/google_crc32c/_checksum.py",
+        "path_type": "hardlink",
+        "sha256": "b3ae9e26640b4894621fea441be4cbc0068691c768fdf772047b1d5156587a9f",
+        "size_in_bytes": 2650,
+        "sha256_in_prefix": "b3ae9e26640b4894621fea441be4cbc0068691c768fdf772047b1d5156587a9f"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/google_crc32c/_crc32c.c",
+        "path_type": "hardlink",
+        "sha256": "0c41d32f0f5a1d5a954579eb7f7b11c207c2b2936378e16081fa860e50db2c7d",
+        "size_in_bytes": 2757,
+        "sha256_in_prefix": "0c41d32f0f5a1d5a954579eb7f7b11c207c2b2936378e16081fa860e50db2c7d"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/google_crc32c/_crc32c.cpython-313-darwin.so",
+        "path_type": "hardlink",
+        "sha256": "1f5243463e7b3ca7a49c8536f18813b5b43e0dce33f51b0ee1db07396365fb96",
+        "size_in_bytes": 68928,
+        "sha256_in_prefix": "1f5243463e7b3ca7a49c8536f18813b5b43e0dce33f51b0ee1db07396365fb96"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/google_crc32c/cext.py",
+        "path_type": "hardlink",
+        "sha256": "fd475d49f5bcc093f6e7029f6094ddbca6319afe5c58b1ff1ed6285a339690f7",
+        "size_in_bytes": 1751,
+        "sha256_in_prefix": "fd475d49f5bcc093f6e7029f6094ddbca6319afe5c58b1ff1ed6285a339690f7"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/google_crc32c/py.typed",
+        "path_type": "hardlink",
+        "sha256": "dab4ffc2d8b3c762709a7cc0afab57766b04744e4f229e24ba6ed8b0384ec3fc",
+        "size_in_bytes": 76,
+        "sha256_in_prefix": "dab4ffc2d8b3c762709a7cc0afab57766b04744e4f229e24ba6ed8b0384ec3fc"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/google_crc32c/python.py",
+        "path_type": "hardlink",
+        "sha256": "1f1739b9116c76b9794ab4c2c8eb50e9e0d17d9b94ffc3ea2f39724202fce3dd",
+        "size_in_bytes": 6230,
+        "sha256_in_prefix": "1f1739b9116c76b9794ab4c2c8eb50e9e0d17d9b94ffc3ea2f39724202fce3dd"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/google_crc32c-1.9.1.dist-info/INSTALLER",
+        "path_type": "hardlink",
+        "sha256": "bc33022edcb7639ff53355b4e91dade50a0bbf0299efeb6171d1ec0ba5029cfc",
+        "size_in_bytes": 6,
+        "sha256_in_prefix": "bc33022edcb7639ff53355b4e91dade50a0bbf0299efeb6171d1ec0ba5029cfc"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/google_crc32c-1.9.1.dist-info/METADATA",
+        "path_type": "hardlink",
+        "sha256": "c7cc7e3650921dc872cbcf848000802d7170925c4cac95d75fe70ee0dd01c6fe",
+        "size_in_bytes": 2228,
+        "sha256_in_prefix": "c7cc7e3650921dc872cbcf848000802d7170925c4cac95d75fe70ee0dd01c6fe"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/google_crc32c-1.9.1.dist-info/RECORD",
+        "path_type": "hardlink",
+        "sha256": "04a2318959b5f15d2fe8f27c65a5c005e2dffa4849c2eed9f29073175bd54977",
+        "size_in_bytes": 1755,
+        "sha256_in_prefix": "04a2318959b5f15d2fe8f27c65a5c005e2dffa4849c2eed9f29073175bd54977"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/google_crc32c-1.9.1.dist-info/REQUESTED",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/google_crc32c-1.9.1.dist-info/WHEEL",
+        "path_type": "hardlink",
+        "sha256": "8f08733d862afde94eae59464bfbbeb309ce1bca0e5cac989702d1da32d5d951",
+        "size_in_bytes": 109,
+        "sha256_in_prefix": "8f08733d862afde94eae59464bfbbeb309ce1bca0e5cac989702d1da32d5d951"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/google_crc32c-1.9.1.dist-info/direct_url.json",
+        "path_type": "hardlink",
+        "sha256": "e07fa6392bdc2923e1ef487e644466b3538e066edd0aca0e42c7e4adb6f9d8c0",
+        "size_in_bytes": 125,
+        "sha256_in_prefix": "e07fa6392bdc2923e1ef487e644466b3538e066edd0aca0e42c7e4adb6f9d8c0"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/google_crc32c-1.9.1.dist-info/licenses/LICENSE",
+        "path_type": "hardlink",
+        "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+        "size_in_bytes": 11358,
+        "sha256_in_prefix": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/google_crc32c-1.9.1.dist-info/top_level.txt",
+        "path_type": "hardlink",
+        "sha256": "afb3cb3e52a37e13192ea791b0a5c841d2336dedc5aefff6fdbf1799cbd9e054",
+        "size_in_bytes": 14,
+        "sha256_in_prefix": "afb3cb3e52a37e13192ea791b0a5c841d2336dedc5aefff6fdbf1799cbd9e054"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/google_crc32c-1.9.1.dist-info/zip-safe",
+        "path_type": "hardlink",
+        "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+        "size_in_bytes": 1,
+        "sha256_in_prefix": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+      }
+    ]
+  },
+  "link": {
+    "source": "/Users/adi/miniconda3/pkgs/google-crc32c-1.9.1-py313ha3a6510_0",
+    "type": 1
+  }
+}

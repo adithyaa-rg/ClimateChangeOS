@@ -1,0 +1,2482 @@
+{
+  "name": "zarr",
+  "version": "3.5.0",
+  "build": "pyhc364b38_0",
+  "build_number": 0,
+  "channel": "https://conda.anaconda.org/conda-forge/osx-arm64",
+  "subdir": "noarch",
+  "fn": "zarr-3.5.0-pyhc364b38_0.conda",
+  "md5": "c5f0ab6d752138b46976ff21ac08df89",
+  "url": "https://conda.anaconda.org/conda-forge/noarch/zarr-3.5.0-pyhc364b38_0.conda",
+  "sha256": "5ca14b28c785e7a7c5778ec1ba611052232aa2b6babc189479c004f380e46884",
+  "depends": [
+    "python >=3.12",
+    "packaging >=24.0",
+    "numpy >=2",
+    "numcodecs >=0.18.0",
+    "typing_extensions >=4.14",
+    "donfig >=0.8",
+    "google-crc32c >=1.5",
+    "msgspec >=0.19",
+    "python"
+  ],
+  "constrains": [
+    "fsspec >=2023.10.0",
+    "obstore >=0.5.1"
+  ],
+  "noarch": "python",
+  "license": "MIT",
+  "package_type": "noarch_python",
+  "timestamp": 1798132198000,
+  "size": 632698,
+  "requested_spec": "None",
+  "package_tarball_full_path": "/Users/adi/miniconda3/pkgs/zarr-3.5.0-pyhc364b38_0.conda",
+  "extracted_package_dir": "/Users/adi/miniconda3/pkgs/zarr-3.5.0-pyhc364b38_0",
+  "files": [
+    "etc/conda/test-files/zarr/1/pyproject.toml",
+    "etc/conda/test-files/zarr/1/tests/__init__.py",
+    "etc/conda/test-files/zarr/1/tests/benchmarks/__init__.py",
+    "etc/conda/test-files/zarr/1/tests/benchmarks/common.py",
+    "etc/conda/test-files/zarr/1/tests/benchmarks/conftest.py",
+    "etc/conda/test-files/zarr/1/tests/benchmarks/test_e2e.py",
+    "etc/conda/test-files/zarr/1/tests/benchmarks/test_indexing.py",
+    "etc/conda/test-files/zarr/1/tests/conftest.py",
+    "etc/conda/test-files/zarr/1/tests/package_with_entrypoint/__init__.py",
+    "etc/conda/test-files/zarr/1/tests/package_with_entrypoint-0.1.dist-info/entry_points.txt",
+    "etc/conda/test-files/zarr/1/tests/test_abc/__init__.py",
+    "etc/conda/test-files/zarr/1/tests/test_abc/test_codec.py",
+    "etc/conda/test-files/zarr/1/tests/test_api/test_asynchronous.py",
+    "etc/conda/test-files/zarr/1/tests/test_api/test_synchronous.py",
+    "etc/conda/test-files/zarr/1/tests/test_api.py",
+    "etc/conda/test-files/zarr/1/tests/test_array.py",
+    "etc/conda/test-files/zarr/1/tests/test_array_spec.py",
+    "etc/conda/test-files/zarr/1/tests/test_array_stateful.py",
+    "etc/conda/test-files/zarr/1/tests/test_attributes.py",
+    "etc/conda/test-files/zarr/1/tests/test_buffer.py",
+    "etc/conda/test-files/zarr/1/tests/test_chunk_grids.py",
+    "etc/conda/test-files/zarr/1/tests/test_chunk_key_encodings.py",
+    "etc/conda/test-files/zarr/1/tests/test_chunk_transform.py",
+    "etc/conda/test-files/zarr/1/tests/test_cli/conftest.py",
+    "etc/conda/test-files/zarr/1/tests/test_cli/test_migrate_v3.py",
+    "etc/conda/test-files/zarr/1/tests/test_coalesce.py",
+    "etc/conda/test-files/zarr/1/tests/test_codec_entrypoints.py",
+    "etc/conda/test-files/zarr/1/tests/test_codec_pipeline.py",
+    "etc/conda/test-files/zarr/1/tests/test_codec_pipeline_suite.py",
+    "etc/conda/test-files/zarr/1/tests/test_codecs/__init__.py",
+    "etc/conda/test-files/zarr/1/tests/test_codecs/test_blosc.py",
+    "etc/conda/test-files/zarr/1/tests/test_codecs/test_bytes.py",
+    "etc/conda/test-files/zarr/1/tests/test_codecs/test_cast_value.py",
+    "etc/conda/test-files/zarr/1/tests/test_codecs/test_codecs.py",
+    "etc/conda/test-files/zarr/1/tests/test_codecs/test_crc32c.py",
+    "etc/conda/test-files/zarr/1/tests/test_codecs/test_gzip.py",
+    "etc/conda/test-files/zarr/1/tests/test_codecs/test_numcodecs.py",
+    "etc/conda/test-files/zarr/1/tests/test_codecs/test_scale_offset.py",
+    "etc/conda/test-files/zarr/1/tests/test_codecs/test_sharding.py",
+    "etc/conda/test-files/zarr/1/tests/test_codecs/test_sharding_unit.py",
+    "etc/conda/test-files/zarr/1/tests/test_codecs/test_transpose.py",
+    "etc/conda/test-files/zarr/1/tests/test_codecs/test_vlen.py",
+    "etc/conda/test-files/zarr/1/tests/test_codecs/test_zstd.py",
+    "etc/conda/test-files/zarr/1/tests/test_common.py",
+    "etc/conda/test-files/zarr/1/tests/test_config.py",
+    "etc/conda/test-files/zarr/1/tests/test_decode_limit.py",
+    "etc/conda/test-files/zarr/1/tests/test_docs.py",
+    "etc/conda/test-files/zarr/1/tests/test_dtype/__init__.py",
+    "etc/conda/test-files/zarr/1/tests/test_dtype/conftest.py",
+    "etc/conda/test-files/zarr/1/tests/test_dtype/test_common.py",
+    "etc/conda/test-files/zarr/1/tests/test_dtype/test_npy/test_bool.py",
+    "etc/conda/test-files/zarr/1/tests/test_dtype/test_npy/test_bytes.py",
+    "etc/conda/test-files/zarr/1/tests/test_dtype/test_npy/test_common.py",
+    "etc/conda/test-files/zarr/1/tests/test_dtype/test_npy/test_complex.py",
+    "etc/conda/test-files/zarr/1/tests/test_dtype/test_npy/test_float.py",
+    "etc/conda/test-files/zarr/1/tests/test_dtype/test_npy/test_int.py",
+    "etc/conda/test-files/zarr/1/tests/test_dtype/test_npy/test_string.py",
+    "etc/conda/test-files/zarr/1/tests/test_dtype/test_npy/test_structured.py",
+    "etc/conda/test-files/zarr/1/tests/test_dtype/test_npy/test_time.py",
+    "etc/conda/test-files/zarr/1/tests/test_dtype/test_wrapper.py",
+    "etc/conda/test-files/zarr/1/tests/test_dtype_registry.py",
+    "etc/conda/test-files/zarr/1/tests/test_errors.py",
+    "etc/conda/test-files/zarr/1/tests/test_examples.py",
+    "etc/conda/test-files/zarr/1/tests/test_experimental/test_cache_store.py",
+    "etc/conda/test-files/zarr/1/tests/test_fastpath_equivalence.py",
+    "etc/conda/test-files/zarr/1/tests/test_fused_pipeline.py",
+    "etc/conda/test-files/zarr/1/tests/test_group.py",
+    "etc/conda/test-files/zarr/1/tests/test_indexing.py",
+    "etc/conda/test-files/zarr/1/tests/test_info.py",
+    "etc/conda/test-files/zarr/1/tests/test_json.py",
+    "etc/conda/test-files/zarr/1/tests/test_json_parse.py",
+    "etc/conda/test-files/zarr/1/tests/test_metadata/__init__.py",
+    "etc/conda/test-files/zarr/1/tests/test_metadata/conftest.py",
+    "etc/conda/test-files/zarr/1/tests/test_metadata/test_consolidated.py",
+    "etc/conda/test-files/zarr/1/tests/test_metadata/test_io.py",
+    "etc/conda/test-files/zarr/1/tests/test_metadata/test_repair.py",
+    "etc/conda/test-files/zarr/1/tests/test_metadata/test_v2.py",
+    "etc/conda/test-files/zarr/1/tests/test_metadata/test_v3.py",
+    "etc/conda/test-files/zarr/1/tests/test_pipeline_parity.py",
+    "etc/conda/test-files/zarr/1/tests/test_properties.py",
+    "etc/conda/test-files/zarr/1/tests/test_registry.py",
+    "etc/conda/test-files/zarr/1/tests/test_regression/__init__.py",
+    "etc/conda/test-files/zarr/1/tests/test_regression/scripts/__init__.py",
+    "etc/conda/test-files/zarr/1/tests/test_regression/scripts/v2.18.py",
+    "etc/conda/test-files/zarr/1/tests/test_regression/scripts/v3.0.8.py",
+    "etc/conda/test-files/zarr/1/tests/test_regression/test_v2_dtype_regression.py",
+    "etc/conda/test-files/zarr/1/tests/test_resize.py",
+    "etc/conda/test-files/zarr/1/tests/test_store/__init__.py",
+    "etc/conda/test-files/zarr/1/tests/test_store/test_core.py",
+    "etc/conda/test-files/zarr/1/tests/test_store/test_fsspec.py",
+    "etc/conda/test-files/zarr/1/tests/test_store/test_fsspec_get_ranges.py",
+    "etc/conda/test-files/zarr/1/tests/test_store/test_get_ranges.py",
+    "etc/conda/test-files/zarr/1/tests/test_store/test_latency.py",
+    "etc/conda/test-files/zarr/1/tests/test_store/test_local.py",
+    "etc/conda/test-files/zarr/1/tests/test_store/test_logging.py",
+    "etc/conda/test-files/zarr/1/tests/test_store/test_memory.py",
+    "etc/conda/test-files/zarr/1/tests/test_store/test_object.py",
+    "etc/conda/test-files/zarr/1/tests/test_store/test_stateful.py",
+    "etc/conda/test-files/zarr/1/tests/test_store/test_utils.py",
+    "etc/conda/test-files/zarr/1/tests/test_store/test_wrapper.py",
+    "etc/conda/test-files/zarr/1/tests/test_store/test_zip.py",
+    "etc/conda/test-files/zarr/1/tests/test_sync.py",
+    "etc/conda/test-files/zarr/1/tests/test_tree.py",
+    "etc/conda/test-files/zarr/1/tests/test_unified_chunk_grid.py",
+    "etc/conda/test-files/zarr/1/tests/test_url_pipeline/__init__.py",
+    "etc/conda/test-files/zarr/1/tests/test_url_pipeline/conftest.py",
+    "etc/conda/test-files/zarr/1/tests/test_url_pipeline/test_open_path.py",
+    "etc/conda/test-files/zarr/1/tests/test_url_pipeline/test_parser.py",
+    "etc/conda/test-files/zarr/1/tests/test_url_pipeline/test_pipeline_object.py",
+    "etc/conda/test-files/zarr/1/tests/test_url_pipeline/test_resolver.py",
+    "etc/conda/test-files/zarr/1/tests/test_url_pipeline/test_spec_examples.py",
+    "etc/conda/test-files/zarr/1/tests/test_v2.py",
+    "etc/conda/test-files/zarr/1/tests/test_version_derivation.py",
+    "etc/conda/test-files/zarr/1/tests/test_zarr.py",
+    "bin/zarr",
+    "lib/python3.13/site-packages/zarr/__init__.py",
+    "lib/python3.13/site-packages/zarr/_cli/__init__.py",
+    "lib/python3.13/site-packages/zarr/_cli/cli.py",
+    "lib/python3.13/site-packages/zarr/_compat.py",
+    "lib/python3.13/site-packages/zarr/_version.py",
+    "lib/python3.13/site-packages/zarr/abc/__init__.py",
+    "lib/python3.13/site-packages/zarr/abc/buffer.py",
+    "lib/python3.13/site-packages/zarr/abc/codec.py",
+    "lib/python3.13/site-packages/zarr/abc/metadata.py",
+    "lib/python3.13/site-packages/zarr/abc/numcodec.py",
+    "lib/python3.13/site-packages/zarr/abc/store.py",
+    "lib/python3.13/site-packages/zarr/abc/url_pipeline.py",
+    "lib/python3.13/site-packages/zarr/api/__init__.py",
+    "lib/python3.13/site-packages/zarr/api/asynchronous.py",
+    "lib/python3.13/site-packages/zarr/api/synchronous.py",
+    "lib/python3.13/site-packages/zarr/buffer/__init__.py",
+    "lib/python3.13/site-packages/zarr/buffer/cpu.py",
+    "lib/python3.13/site-packages/zarr/buffer/gpu.py",
+    "lib/python3.13/site-packages/zarr/codecs/__init__.py",
+    "lib/python3.13/site-packages/zarr/codecs/_deprecated_enum.py",
+    "lib/python3.13/site-packages/zarr/codecs/_v2.py",
+    "lib/python3.13/site-packages/zarr/codecs/blosc.py",
+    "lib/python3.13/site-packages/zarr/codecs/bytes.py",
+    "lib/python3.13/site-packages/zarr/codecs/cast_value.py",
+    "lib/python3.13/site-packages/zarr/codecs/crc32c_.py",
+    "lib/python3.13/site-packages/zarr/codecs/gzip.py",
+    "lib/python3.13/site-packages/zarr/codecs/numcodecs/__init__.py",
+    "lib/python3.13/site-packages/zarr/codecs/numcodecs/_codecs.py",
+    "lib/python3.13/site-packages/zarr/codecs/scale_offset.py",
+    "lib/python3.13/site-packages/zarr/codecs/sharding.py",
+    "lib/python3.13/site-packages/zarr/codecs/transpose.py",
+    "lib/python3.13/site-packages/zarr/codecs/vlen_utf8.py",
+    "lib/python3.13/site-packages/zarr/codecs/zstd.py",
+    "lib/python3.13/site-packages/zarr/core/__init__.py",
+    "lib/python3.13/site-packages/zarr/core/_coalesce.py",
+    "lib/python3.13/site-packages/zarr/core/_info.py",
+    "lib/python3.13/site-packages/zarr/core/_json.py",
+    "lib/python3.13/site-packages/zarr/core/_tree.py",
+    "lib/python3.13/site-packages/zarr/core/array.py",
+    "lib/python3.13/site-packages/zarr/core/array_spec.py",
+    "lib/python3.13/site-packages/zarr/core/attributes.py",
+    "lib/python3.13/site-packages/zarr/core/buffer/__init__.py",
+    "lib/python3.13/site-packages/zarr/core/buffer/core.py",
+    "lib/python3.13/site-packages/zarr/core/buffer/cpu.py",
+    "lib/python3.13/site-packages/zarr/core/buffer/gpu.py",
+    "lib/python3.13/site-packages/zarr/core/chunk_grids.py",
+    "lib/python3.13/site-packages/zarr/core/chunk_key_encodings.py",
+    "lib/python3.13/site-packages/zarr/core/chunk_utils.py",
+    "lib/python3.13/site-packages/zarr/core/codec_pipeline.py",
+    "lib/python3.13/site-packages/zarr/core/common.py",
+    "lib/python3.13/site-packages/zarr/core/config.py",
+    "lib/python3.13/site-packages/zarr/core/context.py",
+    "lib/python3.13/site-packages/zarr/core/decode_limit.py",
+    "lib/python3.13/site-packages/zarr/core/dtype/__init__.py",
+    "lib/python3.13/site-packages/zarr/core/dtype/common.py",
+    "lib/python3.13/site-packages/zarr/core/dtype/npy/__init__.py",
+    "lib/python3.13/site-packages/zarr/core/dtype/npy/bool.py",
+    "lib/python3.13/site-packages/zarr/core/dtype/npy/bytes.py",
+    "lib/python3.13/site-packages/zarr/core/dtype/npy/common.py",
+    "lib/python3.13/site-packages/zarr/core/dtype/npy/complex.py",
+    "lib/python3.13/site-packages/zarr/core/dtype/npy/float.py",
+    "lib/python3.13/site-packages/zarr/core/dtype/npy/int.py",
+    "lib/python3.13/site-packages/zarr/core/dtype/npy/string.py",
+    "lib/python3.13/site-packages/zarr/core/dtype/npy/structured.py",
+    "lib/python3.13/site-packages/zarr/core/dtype/npy/time.py",
+    "lib/python3.13/site-packages/zarr/core/dtype/registry.py",
+    "lib/python3.13/site-packages/zarr/core/dtype/wrapper.py",
+    "lib/python3.13/site-packages/zarr/core/group.py",
+    "lib/python3.13/site-packages/zarr/core/indexing.py",
+    "lib/python3.13/site-packages/zarr/core/json_parse.py",
+    "lib/python3.13/site-packages/zarr/core/metadata/__init__.py",
+    "lib/python3.13/site-packages/zarr/core/metadata/common.py",
+    "lib/python3.13/site-packages/zarr/core/metadata/io.py",
+    "lib/python3.13/site-packages/zarr/core/metadata/repair.py",
+    "lib/python3.13/site-packages/zarr/core/metadata/v2.py",
+    "lib/python3.13/site-packages/zarr/core/metadata/v3.py",
+    "lib/python3.13/site-packages/zarr/core/sync.py",
+    "lib/python3.13/site-packages/zarr/core/sync_group.py",
+    "lib/python3.13/site-packages/zarr/dtype.py",
+    "lib/python3.13/site-packages/zarr/errors.py",
+    "lib/python3.13/site-packages/zarr/experimental/__init__.py",
+    "lib/python3.13/site-packages/zarr/experimental/cache_store.py",
+    "lib/python3.13/site-packages/zarr/metadata/__init__.py",
+    "lib/python3.13/site-packages/zarr/metadata/migrate_v3.py",
+    "lib/python3.13/site-packages/zarr/py.typed",
+    "lib/python3.13/site-packages/zarr/registry.py",
+    "lib/python3.13/site-packages/zarr/storage/__init__.py",
+    "lib/python3.13/site-packages/zarr/storage/_common.py",
+    "lib/python3.13/site-packages/zarr/storage/_fsspec.py",
+    "lib/python3.13/site-packages/zarr/storage/_local.py",
+    "lib/python3.13/site-packages/zarr/storage/_logging.py",
+    "lib/python3.13/site-packages/zarr/storage/_memory.py",
+    "lib/python3.13/site-packages/zarr/storage/_obstore.py",
+    "lib/python3.13/site-packages/zarr/storage/_url_pipeline.py",
+    "lib/python3.13/site-packages/zarr/storage/_utils.py",
+    "lib/python3.13/site-packages/zarr/storage/_wrapper.py",
+    "lib/python3.13/site-packages/zarr/storage/_zip.py",
+    "lib/python3.13/site-packages/zarr/testing/__init__.py",
+    "lib/python3.13/site-packages/zarr/testing/buffer.py",
+    "lib/python3.13/site-packages/zarr/testing/stateful.py",
+    "lib/python3.13/site-packages/zarr/testing/store.py",
+    "lib/python3.13/site-packages/zarr/testing/strategies.py",
+    "lib/python3.13/site-packages/zarr/testing/utils.py",
+    "lib/python3.13/site-packages/zarr/types.py",
+    "lib/python3.13/site-packages/zarr-3.5.0.dist-info/INSTALLER",
+    "lib/python3.13/site-packages/zarr-3.5.0.dist-info/METADATA",
+    "lib/python3.13/site-packages/zarr-3.5.0.dist-info/RECORD",
+    "lib/python3.13/site-packages/zarr-3.5.0.dist-info/REQUESTED",
+    "lib/python3.13/site-packages/zarr-3.5.0.dist-info/WHEEL",
+    "lib/python3.13/site-packages/zarr-3.5.0.dist-info/direct_url.json",
+    "lib/python3.13/site-packages/zarr-3.5.0.dist-info/entry_points.txt",
+    "lib/python3.13/site-packages/zarr-3.5.0.dist-info/licenses/LICENSE.txt",
+    "lib/python3.13/site-packages/zarr/__pycache__/__init__.cpython-313.pyc",
+    "lib/python3.13/site-packages/zarr/_cli/__pycache__/__init__.cpython-313.pyc",
+    "lib/python3.13/site-packages/zarr/_cli/__pycache__/cli.cpython-313.pyc",
+    "lib/python3.13/site-packages/zarr/__pycache__/_compat.cpython-313.pyc",
+    "lib/python3.13/site-packages/zarr/__pycache__/_version.cpython-313.pyc",
+    "lib/python3.13/site-packages/zarr/abc/__pycache__/__init__.cpython-313.pyc",
+    "lib/python3.13/site-packages/zarr/abc/__pycache__/buffer.cpython-313.pyc",
+    "lib/python3.13/site-packages/zarr/abc/__pycache__/codec.cpython-313.pyc",
+    "lib/python3.13/site-packages/zarr/abc/__pycache__/metadata.cpython-313.pyc",
+    "lib/python3.13/site-packages/zarr/abc/__pycache__/numcodec.cpython-313.pyc",
+    "lib/python3.13/site-packages/zarr/abc/__pycache__/store.cpython-313.pyc",
+    "lib/python3.13/site-packages/zarr/abc/__pycache__/url_pipeline.cpython-313.pyc",
+    "lib/python3.13/site-packages/zarr/api/__pycache__/__init__.cpython-313.pyc",
+    "lib/python3.13/site-packages/zarr/api/__pycache__/asynchronous.cpython-313.pyc",
+    "lib/python3.13/site-packages/zarr/api/__pycache__/synchronous.cpython-313.pyc",
+    "lib/python3.13/site-packages/zarr/buffer/__pycache__/__init__.cpython-313.pyc",
+    "lib/python3.13/site-packages/zarr/buffer/__pycache__/cpu.cpython-313.pyc",
+    "lib/python3.13/site-packages/zarr/buffer/__pycache__/gpu.cpython-313.pyc",
+    "lib/python3.13/site-packages/zarr/codecs/__pycache__/__init__.cpython-313.pyc",
+    "lib/python3.13/site-packages/zarr/codecs/__pycache__/_deprecated_enum.cpython-313.pyc",
+    "lib/python3.13/site-packages/zarr/codecs/__pycache__/_v2.cpython-313.pyc",
+    "lib/python3.13/site-packages/zarr/codecs/__pycache__/blosc.cpython-313.pyc",
+    "lib/python3.13/site-packages/zarr/codecs/__pycache__/bytes.cpython-313.pyc",
+    "lib/python3.13/site-packages/zarr/codecs/__pycache__/cast_value.cpython-313.pyc",
+    "lib/python3.13/site-packages/zarr/codecs/__pycache__/crc32c_.cpython-313.pyc",
+    "lib/python3.13/site-packages/zarr/codecs/__pycache__/gzip.cpython-313.pyc",
+    "lib/python3.13/site-packages/zarr/codecs/numcodecs/__pycache__/__init__.cpython-313.pyc",
+    "lib/python3.13/site-packages/zarr/codecs/numcodecs/__pycache__/_codecs.cpython-313.pyc",
+    "lib/python3.13/site-packages/zarr/codecs/__pycache__/scale_offset.cpython-313.pyc",
+    "lib/python3.13/site-packages/zarr/codecs/__pycache__/sharding.cpython-313.pyc",
+    "lib/python3.13/site-packages/zarr/codecs/__pycache__/transpose.cpython-313.pyc",
+    "lib/python3.13/site-packages/zarr/codecs/__pycache__/vlen_utf8.cpython-313.pyc",
+    "lib/python3.13/site-packages/zarr/codecs/__pycache__/zstd.cpython-313.pyc",
+    "lib/python3.13/site-packages/zarr/core/__pycache__/__init__.cpython-313.pyc",
+    "lib/python3.13/site-packages/zarr/core/__pycache__/_coalesce.cpython-313.pyc",
+    "lib/python3.13/site-packages/zarr/core/__pycache__/_info.cpython-313.pyc",
+    "lib/python3.13/site-packages/zarr/core/__pycache__/_json.cpython-313.pyc",
+    "lib/python3.13/site-packages/zarr/core/__pycache__/_tree.cpython-313.pyc",
+    "lib/python3.13/site-packages/zarr/core/__pycache__/array.cpython-313.pyc",
+    "lib/python3.13/site-packages/zarr/core/__pycache__/array_spec.cpython-313.pyc",
+    "lib/python3.13/site-packages/zarr/core/__pycache__/attributes.cpython-313.pyc",
+    "lib/python3.13/site-packages/zarr/core/buffer/__pycache__/__init__.cpython-313.pyc",
+    "lib/python3.13/site-packages/zarr/core/buffer/__pycache__/core.cpython-313.pyc",
+    "lib/python3.13/site-packages/zarr/core/buffer/__pycache__/cpu.cpython-313.pyc",
+    "lib/python3.13/site-packages/zarr/core/buffer/__pycache__/gpu.cpython-313.pyc",
+    "lib/python3.13/site-packages/zarr/core/__pycache__/chunk_grids.cpython-313.pyc",
+    "lib/python3.13/site-packages/zarr/core/__pycache__/chunk_key_encodings.cpython-313.pyc",
+    "lib/python3.13/site-packages/zarr/core/__pycache__/chunk_utils.cpython-313.pyc",
+    "lib/python3.13/site-packages/zarr/core/__pycache__/codec_pipeline.cpython-313.pyc",
+    "lib/python3.13/site-packages/zarr/core/__pycache__/common.cpython-313.pyc",
+    "lib/python3.13/site-packages/zarr/core/__pycache__/config.cpython-313.pyc",
+    "lib/python3.13/site-packages/zarr/core/__pycache__/context.cpython-313.pyc",
+    "lib/python3.13/site-packages/zarr/core/__pycache__/decode_limit.cpython-313.pyc",
+    "lib/python3.13/site-packages/zarr/core/dtype/__pycache__/__init__.cpython-313.pyc",
+    "lib/python3.13/site-packages/zarr/core/dtype/__pycache__/common.cpython-313.pyc",
+    "lib/python3.13/site-packages/zarr/core/dtype/npy/__pycache__/__init__.cpython-313.pyc",
+    "lib/python3.13/site-packages/zarr/core/dtype/npy/__pycache__/bool.cpython-313.pyc",
+    "lib/python3.13/site-packages/zarr/core/dtype/npy/__pycache__/bytes.cpython-313.pyc",
+    "lib/python3.13/site-packages/zarr/core/dtype/npy/__pycache__/common.cpython-313.pyc",
+    "lib/python3.13/site-packages/zarr/core/dtype/npy/__pycache__/complex.cpython-313.pyc",
+    "lib/python3.13/site-packages/zarr/core/dtype/npy/__pycache__/float.cpython-313.pyc",
+    "lib/python3.13/site-packages/zarr/core/dtype/npy/__pycache__/int.cpython-313.pyc",
+    "lib/python3.13/site-packages/zarr/core/dtype/npy/__pycache__/string.cpython-313.pyc",
+    "lib/python3.13/site-packages/zarr/core/dtype/npy/__pycache__/structured.cpython-313.pyc",
+    "lib/python3.13/site-packages/zarr/core/dtype/npy/__pycache__/time.cpython-313.pyc",
+    "lib/python3.13/site-packages/zarr/core/dtype/__pycache__/registry.cpython-313.pyc",
+    "lib/python3.13/site-packages/zarr/core/dtype/__pycache__/wrapper.cpython-313.pyc",
+    "lib/python3.13/site-packages/zarr/core/__pycache__/group.cpython-313.pyc",
+    "lib/python3.13/site-packages/zarr/core/__pycache__/indexing.cpython-313.pyc",
+    "lib/python3.13/site-packages/zarr/core/__pycache__/json_parse.cpython-313.pyc",
+    "lib/python3.13/site-packages/zarr/core/metadata/__pycache__/__init__.cpython-313.pyc",
+    "lib/python3.13/site-packages/zarr/core/metadata/__pycache__/common.cpython-313.pyc",
+    "lib/python3.13/site-packages/zarr/core/metadata/__pycache__/io.cpython-313.pyc",
+    "lib/python3.13/site-packages/zarr/core/metadata/__pycache__/repair.cpython-313.pyc",
+    "lib/python3.13/site-packages/zarr/core/metadata/__pycache__/v2.cpython-313.pyc",
+    "lib/python3.13/site-packages/zarr/core/metadata/__pycache__/v3.cpython-313.pyc",
+    "lib/python3.13/site-packages/zarr/core/__pycache__/sync.cpython-313.pyc",
+    "lib/python3.13/site-packages/zarr/core/__pycache__/sync_group.cpython-313.pyc",
+    "lib/python3.13/site-packages/zarr/__pycache__/dtype.cpython-313.pyc",
+    "lib/python3.13/site-packages/zarr/__pycache__/errors.cpython-313.pyc",
+    "lib/python3.13/site-packages/zarr/experimental/__pycache__/__init__.cpython-313.pyc",
+    "lib/python3.13/site-packages/zarr/experimental/__pycache__/cache_store.cpython-313.pyc",
+    "lib/python3.13/site-packages/zarr/metadata/__pycache__/__init__.cpython-313.pyc",
+    "lib/python3.13/site-packages/zarr/metadata/__pycache__/migrate_v3.cpython-313.pyc",
+    "lib/python3.13/site-packages/zarr/__pycache__/registry.cpython-313.pyc",
+    "lib/python3.13/site-packages/zarr/storage/__pycache__/__init__.cpython-313.pyc",
+    "lib/python3.13/site-packages/zarr/storage/__pycache__/_common.cpython-313.pyc",
+    "lib/python3.13/site-packages/zarr/storage/__pycache__/_fsspec.cpython-313.pyc",
+    "lib/python3.13/site-packages/zarr/storage/__pycache__/_local.cpython-313.pyc",
+    "lib/python3.13/site-packages/zarr/storage/__pycache__/_logging.cpython-313.pyc",
+    "lib/python3.13/site-packages/zarr/storage/__pycache__/_memory.cpython-313.pyc",
+    "lib/python3.13/site-packages/zarr/storage/__pycache__/_obstore.cpython-313.pyc",
+    "lib/python3.13/site-packages/zarr/storage/__pycache__/_url_pipeline.cpython-313.pyc",
+    "lib/python3.13/site-packages/zarr/storage/__pycache__/_utils.cpython-313.pyc",
+    "lib/python3.13/site-packages/zarr/storage/__pycache__/_wrapper.cpython-313.pyc",
+    "lib/python3.13/site-packages/zarr/storage/__pycache__/_zip.cpython-313.pyc",
+    "lib/python3.13/site-packages/zarr/testing/__pycache__/__init__.cpython-313.pyc",
+    "lib/python3.13/site-packages/zarr/testing/__pycache__/buffer.cpython-313.pyc",
+    "lib/python3.13/site-packages/zarr/testing/__pycache__/stateful.cpython-313.pyc",
+    "lib/python3.13/site-packages/zarr/testing/__pycache__/store.cpython-313.pyc",
+    "lib/python3.13/site-packages/zarr/testing/__pycache__/strategies.cpython-313.pyc",
+    "lib/python3.13/site-packages/zarr/testing/__pycache__/utils.cpython-313.pyc",
+    "lib/python3.13/site-packages/zarr/__pycache__/types.cpython-313.pyc"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "etc/conda/test-files/zarr/1/pyproject.toml",
+        "path_type": "hardlink",
+        "sha256": "348911bd531ac5d9f39daf4b05baa651735b488ce6dd0632f717e66e4d8c378a",
+        "size_in_bytes": 16604,
+        "sha256_in_prefix": "348911bd531ac5d9f39daf4b05baa651735b488ce6dd0632f717e66e4d8c378a"
+      },
+      {
+        "_path": "etc/conda/test-files/zarr/1/tests/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "etc/conda/test-files/zarr/1/tests/benchmarks/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "etc/conda/test-files/zarr/1/tests/benchmarks/common.py",
+        "path_type": "hardlink",
+        "sha256": "19d0d537b494d2ce1bc25ab178ec14a956c7926168674dd46f1de3bbd694912f",
+        "size_in_bytes": 178,
+        "sha256_in_prefix": "19d0d537b494d2ce1bc25ab178ec14a956c7926168674dd46f1de3bbd694912f"
+      },
+      {
+        "_path": "etc/conda/test-files/zarr/1/tests/benchmarks/conftest.py",
+        "path_type": "hardlink",
+        "sha256": "6b26593c5dec5b0b055b9c1d7ad28503bc1750cab4967fdaf6a1fd002238f2ff",
+        "size_in_bytes": 484,
+        "sha256_in_prefix": "6b26593c5dec5b0b055b9c1d7ad28503bc1750cab4967fdaf6a1fd002238f2ff"
+      },
+      {
+        "_path": "etc/conda/test-files/zarr/1/tests/benchmarks/test_e2e.py",
+        "path_type": "hardlink",
+        "sha256": "b3c2653f1b81915f46417427fe136751437799c75f8ba1abe0dbf405a56e0962",
+        "size_in_bytes": 9082,
+        "sha256_in_prefix": "b3c2653f1b81915f46417427fe136751437799c75f8ba1abe0dbf405a56e0962"
+      },
+      {
+        "_path": "etc/conda/test-files/zarr/1/tests/benchmarks/test_indexing.py",
+        "path_type": "hardlink",
+        "sha256": "1c0463f4441d1e544c22a354e107202d62bc10503e06ac45fff0aae9cfac8706",
+        "size_in_bytes": 11100,
+        "sha256_in_prefix": "1c0463f4441d1e544c22a354e107202d62bc10503e06ac45fff0aae9cfac8706"
+      },
+      {
+        "_path": "etc/conda/test-files/zarr/1/tests/conftest.py",
+        "path_type": "hardlink",
+        "sha256": "019e515eee1f2a52d5de78db9c1a5219fa9e346635ab0216e8840534ae478404",
+        "size_in_bytes": 20915,
+        "sha256_in_prefix": "019e515eee1f2a52d5de78db9c1a5219fa9e346635ab0216e8840534ae478404"
+      },
+      {
+        "_path": "etc/conda/test-files/zarr/1/tests/package_with_entrypoint/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "042244820971261f9b53ebd5c265ef769b5587334a051df3cadc820b92bfbe9a",
+        "size_in_bytes": 3447,
+        "sha256_in_prefix": "042244820971261f9b53ebd5c265ef769b5587334a051df3cadc820b92bfbe9a"
+      },
+      {
+        "_path": "etc/conda/test-files/zarr/1/tests/package_with_entrypoint-0.1.dist-info/entry_points.txt",
+        "path_type": "hardlink",
+        "sha256": "867272df3ad15523793ec17118b9bb7c2d63c91e999248d134e25482aa05c71c",
+        "size_in_bytes": 773,
+        "sha256_in_prefix": "867272df3ad15523793ec17118b9bb7c2d63c91e999248d134e25482aa05c71c"
+      },
+      {
+        "_path": "etc/conda/test-files/zarr/1/tests/test_abc/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "etc/conda/test-files/zarr/1/tests/test_abc/test_codec.py",
+        "path_type": "hardlink",
+        "sha256": "7f9df7b5ed0be047731a807038bc21d3d3472d9d5af3d979feec8a50e8de9972",
+        "size_in_bytes": 338,
+        "sha256_in_prefix": "7f9df7b5ed0be047731a807038bc21d3d3472d9d5af3d979feec8a50e8de9972"
+      },
+      {
+        "_path": "etc/conda/test-files/zarr/1/tests/test_api/test_asynchronous.py",
+        "path_type": "hardlink",
+        "sha256": "e54ed63db0fa0ba3c9ad9cf05a2e553328e363929023e6c7efa2f7ec6a0d8429",
+        "size_in_bytes": 4062,
+        "sha256_in_prefix": "e54ed63db0fa0ba3c9ad9cf05a2e553328e363929023e6c7efa2f7ec6a0d8429"
+      },
+      {
+        "_path": "etc/conda/test-files/zarr/1/tests/test_api/test_synchronous.py",
+        "path_type": "hardlink",
+        "sha256": "c43cae887e19958dd0dad7a8acc02e14a4375084b68f1283d9177668b6066e55",
+        "size_in_bytes": 5428,
+        "sha256_in_prefix": "c43cae887e19958dd0dad7a8acc02e14a4375084b68f1283d9177668b6066e55"
+      },
+      {
+        "_path": "etc/conda/test-files/zarr/1/tests/test_api.py",
+        "path_type": "hardlink",
+        "sha256": "ff5a3cb4c33dcdfae6aab5c53a5ca43c967319707b7f061193265a440662bfbd",
+        "size_in_bytes": 76052,
+        "sha256_in_prefix": "ff5a3cb4c33dcdfae6aab5c53a5ca43c967319707b7f061193265a440662bfbd"
+      },
+      {
+        "_path": "etc/conda/test-files/zarr/1/tests/test_array.py",
+        "path_type": "hardlink",
+        "sha256": "74dbe1c7c03df37e898f99fefae26e2de8593899074abed9ce533cbedb44be8b",
+        "size_in_bytes": 101280,
+        "sha256_in_prefix": "74dbe1c7c03df37e898f99fefae26e2de8593899074abed9ce533cbedb44be8b"
+      },
+      {
+        "_path": "etc/conda/test-files/zarr/1/tests/test_array_spec.py",
+        "path_type": "hardlink",
+        "sha256": "027dae9e674f7883eb9a480c383c5a558f626540a9a131fd61f14b71c356353a",
+        "size_in_bytes": 7788,
+        "sha256_in_prefix": "027dae9e674f7883eb9a480c383c5a558f626540a9a131fd61f14b71c356353a"
+      },
+      {
+        "_path": "etc/conda/test-files/zarr/1/tests/test_array_stateful.py",
+        "path_type": "hardlink",
+        "sha256": "521cf3693163fe222c78657c24ba380c04a21b08da262d4bb1849e82a57ed0c2",
+        "size_in_bytes": 13897,
+        "sha256_in_prefix": "521cf3693163fe222c78657c24ba380c04a21b08da262d4bb1849e82a57ed0c2"
+      },
+      {
+        "_path": "etc/conda/test-files/zarr/1/tests/test_attributes.py",
+        "path_type": "hardlink",
+        "sha256": "7bb8a13e01d5be8a215d423d84a89366c4d2f7838c462a700dda0afef0728c13",
+        "size_in_bytes": 2779,
+        "sha256_in_prefix": "7bb8a13e01d5be8a215d423d84a89366c4d2f7838c462a700dda0afef0728c13"
+      },
+      {
+        "_path": "etc/conda/test-files/zarr/1/tests/test_buffer.py",
+        "path_type": "hardlink",
+        "sha256": "e5b8d802b52351c62d1990a9d9a05b5af4127d663b3ddff718b929e099f948d5",
+        "size_in_bytes": 13901,
+        "sha256_in_prefix": "e5b8d802b52351c62d1990a9d9a05b5af4127d663b3ddff718b929e099f948d5"
+      },
+      {
+        "_path": "etc/conda/test-files/zarr/1/tests/test_chunk_grids.py",
+        "path_type": "hardlink",
+        "sha256": "d7c8337cf5677dc208af7d1c7101132c179a57779ab2c1b1ad409c30024168d6",
+        "size_in_bytes": 21488,
+        "sha256_in_prefix": "d7c8337cf5677dc208af7d1c7101132c179a57779ab2c1b1ad409c30024168d6"
+      },
+      {
+        "_path": "etc/conda/test-files/zarr/1/tests/test_chunk_key_encodings.py",
+        "path_type": "hardlink",
+        "sha256": "81a6971983d7099b1ac1d365eaf3aa62544bfaa3fe67f2c00dd58efed2bf1083",
+        "size_in_bytes": 3581,
+        "sha256_in_prefix": "81a6971983d7099b1ac1d365eaf3aa62544bfaa3fe67f2c00dd58efed2bf1083"
+      },
+      {
+        "_path": "etc/conda/test-files/zarr/1/tests/test_chunk_transform.py",
+        "path_type": "hardlink",
+        "sha256": "eeee0bc6b8ba548b9064ca74e65b0319dd4e470453f461c7f0ee7ed5df29dee4",
+        "size_in_bytes": 5779,
+        "sha256_in_prefix": "eeee0bc6b8ba548b9064ca74e65b0319dd4e470453f461c7f0ee7ed5df29dee4"
+      },
+      {
+        "_path": "etc/conda/test-files/zarr/1/tests/test_cli/conftest.py",
+        "path_type": "hardlink",
+        "sha256": "1f1b8add9cd36e5dc0403d5aada43910d0cda755259019062c391ec2b2e26f23",
+        "size_in_bytes": 4371,
+        "sha256_in_prefix": "1f1b8add9cd36e5dc0403d5aada43910d0cda755259019062c391ec2b2e26f23"
+      },
+      {
+        "_path": "etc/conda/test-files/zarr/1/tests/test_cli/test_migrate_v3.py",
+        "path_type": "hardlink",
+        "sha256": "b17c29a73ffcb32f9ae40a8d73f9cd60f93c2a86018f6f8aba5edf4a15023409",
+        "size_in_bytes": 25211,
+        "sha256_in_prefix": "b17c29a73ffcb32f9ae40a8d73f9cd60f93c2a86018f6f8aba5edf4a15023409"
+      },
+      {
+        "_path": "etc/conda/test-files/zarr/1/tests/test_coalesce.py",
+        "path_type": "hardlink",
+        "sha256": "8018a8dca84b8329da1041304ce8097b583b91ada746e20864dd09393fc0c68b",
+        "size_in_bytes": 24571,
+        "sha256_in_prefix": "8018a8dca84b8329da1041304ce8097b583b91ada746e20864dd09393fc0c68b"
+      },
+      {
+        "_path": "etc/conda/test-files/zarr/1/tests/test_codec_entrypoints.py",
+        "path_type": "hardlink",
+        "sha256": "9b1db1fe28589c5fa5416ad3a58eba2f754c72df34006c210632cbd360766256",
+        "size_in_bytes": 1217,
+        "sha256_in_prefix": "9b1db1fe28589c5fa5416ad3a58eba2f754c72df34006c210632cbd360766256"
+      },
+      {
+        "_path": "etc/conda/test-files/zarr/1/tests/test_codec_pipeline.py",
+        "path_type": "hardlink",
+        "sha256": "d758cd4fb92a6f65cd821d8f280a332c77a626a7a3e906ee2d700fdeceb0e110",
+        "size_in_bytes": 13533,
+        "sha256_in_prefix": "d758cd4fb92a6f65cd821d8f280a332c77a626a7a3e906ee2d700fdeceb0e110"
+      },
+      {
+        "_path": "etc/conda/test-files/zarr/1/tests/test_codec_pipeline_suite.py",
+        "path_type": "hardlink",
+        "sha256": "3da0fb6cac09b7715054185ec37084d4e43f7ea56a4a4e2df31c9d72949559af",
+        "size_in_bytes": 22416,
+        "sha256_in_prefix": "3da0fb6cac09b7715054185ec37084d4e43f7ea56a4a4e2df31c9d72949559af"
+      },
+      {
+        "_path": "etc/conda/test-files/zarr/1/tests/test_codecs/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "etc/conda/test-files/zarr/1/tests/test_codecs/test_blosc.py",
+        "path_type": "hardlink",
+        "sha256": "77e0e4dfc4f3ccbf6a9ba44854a603b8759b29a2e7485a52c916497fd13a1803",
+        "size_in_bytes": 9984,
+        "sha256_in_prefix": "77e0e4dfc4f3ccbf6a9ba44854a603b8759b29a2e7485a52c916497fd13a1803"
+      },
+      {
+        "_path": "etc/conda/test-files/zarr/1/tests/test_codecs/test_bytes.py",
+        "path_type": "hardlink",
+        "sha256": "cb17eb2d01739bd07560ff917cfdd24059d57b737cbce2fb31ddeb4fe81d2a46",
+        "size_in_bytes": 24751,
+        "sha256_in_prefix": "cb17eb2d01739bd07560ff917cfdd24059d57b737cbce2fb31ddeb4fe81d2a46"
+      },
+      {
+        "_path": "etc/conda/test-files/zarr/1/tests/test_codecs/test_cast_value.py",
+        "path_type": "hardlink",
+        "sha256": "f5d4fac8dabc0fb29b64bcd179258546763af6f2a133db91ea65b92f1b8293fc",
+        "size_in_bytes": 19317,
+        "sha256_in_prefix": "f5d4fac8dabc0fb29b64bcd179258546763af6f2a133db91ea65b92f1b8293fc"
+      },
+      {
+        "_path": "etc/conda/test-files/zarr/1/tests/test_codecs/test_codecs.py",
+        "path_type": "hardlink",
+        "sha256": "9abcf27597e2fcee9dc9b272d6c9c0e44e61156a1a6d5048bf9e4a3e6f52c414",
+        "size_in_bytes": 16000,
+        "sha256_in_prefix": "9abcf27597e2fcee9dc9b272d6c9c0e44e61156a1a6d5048bf9e4a3e6f52c414"
+      },
+      {
+        "_path": "etc/conda/test-files/zarr/1/tests/test_codecs/test_crc32c.py",
+        "path_type": "hardlink",
+        "sha256": "dd311a42c761a6deef7aa2ad5e129c520e8ed0994b6822164489d561dfe9a82c",
+        "size_in_bytes": 1137,
+        "sha256_in_prefix": "dd311a42c761a6deef7aa2ad5e129c520e8ed0994b6822164489d561dfe9a82c"
+      },
+      {
+        "_path": "etc/conda/test-files/zarr/1/tests/test_codecs/test_gzip.py",
+        "path_type": "hardlink",
+        "sha256": "fa6b6424dcbd6d9fa890b8ceb556c4a9ced6fc2c838c0f62398f8f37a1da84ca",
+        "size_in_bytes": 2707,
+        "sha256_in_prefix": "fa6b6424dcbd6d9fa890b8ceb556c4a9ced6fc2c838c0f62398f8f37a1da84ca"
+      },
+      {
+        "_path": "etc/conda/test-files/zarr/1/tests/test_codecs/test_numcodecs.py",
+        "path_type": "hardlink",
+        "sha256": "1a49fd5159e35d5cf56e580f362e9ebba410b64d1ab8d7be1b8c77ea7e719305",
+        "size_in_bytes": 31233,
+        "sha256_in_prefix": "1a49fd5159e35d5cf56e580f362e9ebba410b64d1ab8d7be1b8c77ea7e719305"
+      },
+      {
+        "_path": "etc/conda/test-files/zarr/1/tests/test_codecs/test_scale_offset.py",
+        "path_type": "hardlink",
+        "sha256": "51f536b33a90e55092f8af4b7134f75b3b878fa29ce8120af56ed97e4b3c49bc",
+        "size_in_bytes": 16786,
+        "sha256_in_prefix": "51f536b33a90e55092f8af4b7134f75b3b878fa29ce8120af56ed97e4b3c49bc"
+      },
+      {
+        "_path": "etc/conda/test-files/zarr/1/tests/test_codecs/test_sharding.py",
+        "path_type": "hardlink",
+        "sha256": "b5c6ffa5c6e92c6e899c476d7a9686f2e41ee4a6556126ffab3584e02b9d0856",
+        "size_in_bytes": 55551,
+        "sha256_in_prefix": "b5c6ffa5c6e92c6e899c476d7a9686f2e41ee4a6556126ffab3584e02b9d0856"
+      },
+      {
+        "_path": "etc/conda/test-files/zarr/1/tests/test_codecs/test_sharding_unit.py",
+        "path_type": "hardlink",
+        "sha256": "1595ddd392339cbbe48840531e02c32ed314ca166c7dd9078b4c363b24ee1acc",
+        "size_in_bytes": 43593,
+        "sha256_in_prefix": "1595ddd392339cbbe48840531e02c32ed314ca166c7dd9078b4c363b24ee1acc"
+      },
+      {
+        "_path": "etc/conda/test-files/zarr/1/tests/test_codecs/test_transpose.py",
+        "path_type": "hardlink",
+        "sha256": "00b3dbbf7dde9d606a53e0ff0e70ed7fc8b3906c92bb61191a8a537052a9cd56",
+        "size_in_bytes": 4529,
+        "sha256_in_prefix": "00b3dbbf7dde9d606a53e0ff0e70ed7fc8b3906c92bb61191a8a537052a9cd56"
+      },
+      {
+        "_path": "etc/conda/test-files/zarr/1/tests/test_codecs/test_vlen.py",
+        "path_type": "hardlink",
+        "sha256": "aae47650d634d525a2a4387739bc916b83adaaec2d3a686235439ac897195123",
+        "size_in_bytes": 6344,
+        "sha256_in_prefix": "aae47650d634d525a2a4387739bc916b83adaaec2d3a686235439ac897195123"
+      },
+      {
+        "_path": "etc/conda/test-files/zarr/1/tests/test_codecs/test_zstd.py",
+        "path_type": "hardlink",
+        "sha256": "64b178f1cb6a218545db2b75c32b6d120b8baad232f2566b2f1631c7f706d827",
+        "size_in_bytes": 1721,
+        "sha256_in_prefix": "64b178f1cb6a218545db2b75c32b6d120b8baad232f2566b2f1631c7f706d827"
+      },
+      {
+        "_path": "etc/conda/test-files/zarr/1/tests/test_common.py",
+        "path_type": "hardlink",
+        "sha256": "d75f9fa87ae21cdb03b3e9cc449a4651b1036e16f1d68d1021a3eef3f762c7e1",
+        "size_in_bytes": 11327,
+        "sha256_in_prefix": "d75f9fa87ae21cdb03b3e9cc449a4651b1036e16f1d68d1021a3eef3f762c7e1"
+      },
+      {
+        "_path": "etc/conda/test-files/zarr/1/tests/test_config.py",
+        "path_type": "hardlink",
+        "sha256": "80ef40a3b89dd6f4d58e12065619bfe6b3cb4853b7a164439dcea0d8a9ca5d1c",
+        "size_in_bytes": 17903,
+        "sha256_in_prefix": "80ef40a3b89dd6f4d58e12065619bfe6b3cb4853b7a164439dcea0d8a9ca5d1c"
+      },
+      {
+        "_path": "etc/conda/test-files/zarr/1/tests/test_decode_limit.py",
+        "path_type": "hardlink",
+        "sha256": "d8d9018beffb16126f96af1d3c8a39ab3a8c182ae57816064eac9a71f1d639a2",
+        "size_in_bytes": 38571,
+        "sha256_in_prefix": "d8d9018beffb16126f96af1d3c8a39ab3a8c182ae57816064eac9a71f1d639a2"
+      },
+      {
+        "_path": "etc/conda/test-files/zarr/1/tests/test_docs.py",
+        "path_type": "hardlink",
+        "sha256": "bfc0b5283135cefb75e63b52b0a64f8f98846c79fe29b6195657be4bbf550d4a",
+        "size_in_bytes": 13619,
+        "sha256_in_prefix": "bfc0b5283135cefb75e63b52b0a64f8f98846c79fe29b6195657be4bbf550d4a"
+      },
+      {
+        "_path": "etc/conda/test-files/zarr/1/tests/test_dtype/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "etc/conda/test-files/zarr/1/tests/test_dtype/conftest.py",
+        "path_type": "hardlink",
+        "sha256": "48b8436b7c53fc4fb182a58883c910f9228a539081cb8879e9c08868a7492430",
+        "size_in_bytes": 3467,
+        "sha256_in_prefix": "48b8436b7c53fc4fb182a58883c910f9228a539081cb8879e9c08868a7492430"
+      },
+      {
+        "_path": "etc/conda/test-files/zarr/1/tests/test_dtype/test_common.py",
+        "path_type": "hardlink",
+        "sha256": "0e72fabc3e95b8d98577d03aa191ad6b74ec58677568fc3f8ab53fbd2e129996",
+        "size_in_bytes": 841,
+        "sha256_in_prefix": "0e72fabc3e95b8d98577d03aa191ad6b74ec58677568fc3f8ab53fbd2e129996"
+      },
+      {
+        "_path": "etc/conda/test-files/zarr/1/tests/test_dtype/test_npy/test_bool.py",
+        "path_type": "hardlink",
+        "sha256": "cd4b8d2d163834721b75e26bbd3104f316cffc47db813997cf80093bee13f938",
+        "size_in_bytes": 1176,
+        "sha256_in_prefix": "cd4b8d2d163834721b75e26bbd3104f316cffc47db813997cf80093bee13f938"
+      },
+      {
+        "_path": "etc/conda/test-files/zarr/1/tests/test_dtype/test_npy/test_bytes.py",
+        "path_type": "hardlink",
+        "sha256": "1dc4c644955438f991f84c253b6d9d53c4757b364528c8e8109f6b30ed930764",
+        "size_in_bytes": 11313,
+        "sha256_in_prefix": "1dc4c644955438f991f84c253b6d9d53c4757b364528c8e8109f6b30ed930764"
+      },
+      {
+        "_path": "etc/conda/test-files/zarr/1/tests/test_dtype/test_npy/test_common.py",
+        "path_type": "hardlink",
+        "sha256": "f7571e46ee268b8e4d6362c64b2f399231092e65be883280cb8b1d227e0c2b63",
+        "size_in_bytes": 12578,
+        "sha256_in_prefix": "f7571e46ee268b8e4d6362c64b2f399231092e65be883280cb8b1d227e0c2b63"
+      },
+      {
+        "_path": "etc/conda/test-files/zarr/1/tests/test_dtype/test_npy/test_complex.py",
+        "path_type": "hardlink",
+        "sha256": "4644099bd3292d7fc2c865245c53de5466fda61b1c4184ae8fdb31ba863c1672",
+        "size_in_bytes": 3366,
+        "sha256_in_prefix": "4644099bd3292d7fc2c865245c53de5466fda61b1c4184ae8fdb31ba863c1672"
+      },
+      {
+        "_path": "etc/conda/test-files/zarr/1/tests/test_dtype/test_npy/test_float.py",
+        "path_type": "hardlink",
+        "sha256": "cf800f38892c295e03c89b9b775a1baaa237db5c320135edcdb79ced4a111842",
+        "size_in_bytes": 6982,
+        "sha256_in_prefix": "cf800f38892c295e03c89b9b775a1baaa237db5c320135edcdb79ced4a111842"
+      },
+      {
+        "_path": "etc/conda/test-files/zarr/1/tests/test_dtype/test_npy/test_int.py",
+        "path_type": "hardlink",
+        "sha256": "c07b932f5a90c1ebddbda475bb209b2fa5dc0e16f7126c2bb29ddf3b5ee6f463",
+        "size_in_bytes": 11855,
+        "sha256_in_prefix": "c07b932f5a90c1ebddbda475bb209b2fa5dc0e16f7126c2bb29ddf3b5ee6f463"
+      },
+      {
+        "_path": "etc/conda/test-files/zarr/1/tests/test_dtype/test_npy/test_string.py",
+        "path_type": "hardlink",
+        "sha256": "932dcbff885a5b4005d1d817e7e8142c8ff7515ff470f60a070e7e6217678eee",
+        "size_in_bytes": 3315,
+        "sha256_in_prefix": "932dcbff885a5b4005d1d817e7e8142c8ff7515ff470f60a070e7e6217678eee"
+      },
+      {
+        "_path": "etc/conda/test-files/zarr/1/tests/test_dtype/test_npy/test_structured.py",
+        "path_type": "hardlink",
+        "sha256": "1c1d4818ed97f2126683e38ab1b845a207c59bba53ef81842b450516e6fddf3b",
+        "size_in_bytes": 20135,
+        "sha256_in_prefix": "1c1d4818ed97f2126683e38ab1b845a207c59bba53ef81842b450516e6fddf3b"
+      },
+      {
+        "_path": "etc/conda/test-files/zarr/1/tests/test_dtype/test_npy/test_time.py",
+        "path_type": "hardlink",
+        "sha256": "4a1c75cf52316e12d9c588e8f2c240d127e8c5919788e458a7d6a770dadc8317",
+        "size_in_bytes": 11883,
+        "sha256_in_prefix": "4a1c75cf52316e12d9c588e8f2c240d127e8c5919788e458a7d6a770dadc8317"
+      },
+      {
+        "_path": "etc/conda/test-files/zarr/1/tests/test_dtype/test_wrapper.py",
+        "path_type": "hardlink",
+        "sha256": "a0cc916fdcd7064601a5dabf2828f576801cd5935b2feb61a8658cf8f292c192",
+        "size_in_bytes": 9374,
+        "sha256_in_prefix": "a0cc916fdcd7064601a5dabf2828f576801cd5935b2feb61a8658cf8f292c192"
+      },
+      {
+        "_path": "etc/conda/test-files/zarr/1/tests/test_dtype_registry.py",
+        "path_type": "hardlink",
+        "sha256": "e6ed1401aac8f680adb52fbaaff8f9824afee1682f317174375976c3fea8344c",
+        "size_in_bytes": 16717,
+        "sha256_in_prefix": "e6ed1401aac8f680adb52fbaaff8f9824afee1682f317174375976c3fea8344c"
+      },
+      {
+        "_path": "etc/conda/test-files/zarr/1/tests/test_errors.py",
+        "path_type": "hardlink",
+        "sha256": "5ebc7eb59935dd12b50108992bdc074ab9267050bebcea758fbd54c764b0f396",
+        "size_in_bytes": 3162,
+        "sha256_in_prefix": "5ebc7eb59935dd12b50108992bdc074ab9267050bebcea758fbd54c764b0f396"
+      },
+      {
+        "_path": "etc/conda/test-files/zarr/1/tests/test_examples.py",
+        "path_type": "hardlink",
+        "sha256": "9763106b699a9bc475ad4bb7ab4430070e9020a99899e4c4944b55d16c10d0d1",
+        "size_in_bytes": 1557,
+        "sha256_in_prefix": "9763106b699a9bc475ad4bb7ab4430070e9020a99899e4c4944b55d16c10d0d1"
+      },
+      {
+        "_path": "etc/conda/test-files/zarr/1/tests/test_experimental/test_cache_store.py",
+        "path_type": "hardlink",
+        "sha256": "ec87cd692085eb690021a1a99f255523715343f0467fbd04c01085bab48a28b5",
+        "size_in_bytes": 50136,
+        "sha256_in_prefix": "ec87cd692085eb690021a1a99f255523715343f0467fbd04c01085bab48a28b5"
+      },
+      {
+        "_path": "etc/conda/test-files/zarr/1/tests/test_fastpath_equivalence.py",
+        "path_type": "hardlink",
+        "sha256": "dd8838c55e00cf4b88188d1798b14b78d4a27c9c2ebfeaef512a88d7e28358ef",
+        "size_in_bytes": 18104,
+        "sha256_in_prefix": "dd8838c55e00cf4b88188d1798b14b78d4a27c9c2ebfeaef512a88d7e28358ef"
+      },
+      {
+        "_path": "etc/conda/test-files/zarr/1/tests/test_fused_pipeline.py",
+        "path_type": "hardlink",
+        "sha256": "1cb152370bf991b8a268ffcadb0e92e87e39866e924d4e6c6e65055bc4dc5180",
+        "size_in_bytes": 48522,
+        "sha256_in_prefix": "1cb152370bf991b8a268ffcadb0e92e87e39866e924d4e6c6e65055bc4dc5180"
+      },
+      {
+        "_path": "etc/conda/test-files/zarr/1/tests/test_group.py",
+        "path_type": "hardlink",
+        "sha256": "769ec8130faf897e8de13b1cedc696f569e544e888acc9cf83be35426ebc43eb",
+        "size_in_bytes": 100717,
+        "sha256_in_prefix": "769ec8130faf897e8de13b1cedc696f569e544e888acc9cf83be35426ebc43eb"
+      },
+      {
+        "_path": "etc/conda/test-files/zarr/1/tests/test_indexing.py",
+        "path_type": "hardlink",
+        "sha256": "f92dafd94a717c6074287f8b204a58b0c8afb3bceeff4745026b98ab92dce131",
+        "size_in_bytes": 119980,
+        "sha256_in_prefix": "f92dafd94a717c6074287f8b204a58b0c8afb3bceeff4745026b98ab92dce131"
+      },
+      {
+        "_path": "etc/conda/test-files/zarr/1/tests/test_info.py",
+        "path_type": "hardlink",
+        "sha256": "41e366a2190fc643f1364232348105511e9b879c754ad49346f088cb8e0ca891",
+        "size_in_bytes": 4425,
+        "sha256_in_prefix": "41e366a2190fc643f1364232348105511e9b879c754ad49346f088cb8e0ca891"
+      },
+      {
+        "_path": "etc/conda/test-files/zarr/1/tests/test_json.py",
+        "path_type": "hardlink",
+        "sha256": "f02962ca30f5fd2bea54b922be1c199cae8d1a4c66b518218fa406ed2203682f",
+        "size_in_bytes": 4260,
+        "sha256_in_prefix": "f02962ca30f5fd2bea54b922be1c199cae8d1a4c66b518218fa406ed2203682f"
+      },
+      {
+        "_path": "etc/conda/test-files/zarr/1/tests/test_json_parse.py",
+        "path_type": "hardlink",
+        "sha256": "bf7113b3c021dad8807cbdee54138878d847aa1cae551d6d34826bed3ca5a21a",
+        "size_in_bytes": 3334,
+        "sha256_in_prefix": "bf7113b3c021dad8807cbdee54138878d847aa1cae551d6d34826bed3ca5a21a"
+      },
+      {
+        "_path": "etc/conda/test-files/zarr/1/tests/test_metadata/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "etc/conda/test-files/zarr/1/tests/test_metadata/conftest.py",
+        "path_type": "hardlink",
+        "sha256": "20fca856e53eaa0dde8a236be8efe537fd097038c69a58b37e709fe10dab4003",
+        "size_in_bytes": 1383,
+        "sha256_in_prefix": "20fca856e53eaa0dde8a236be8efe537fd097038c69a58b37e709fe10dab4003"
+      },
+      {
+        "_path": "etc/conda/test-files/zarr/1/tests/test_metadata/test_consolidated.py",
+        "path_type": "hardlink",
+        "sha256": "ee4dc6a93a9c54ef20be65e307c2fb226979ca6cf7e5b520dc6190741bb5dbe4",
+        "size_in_bytes": 38109,
+        "sha256_in_prefix": "ee4dc6a93a9c54ef20be65e307c2fb226979ca6cf7e5b520dc6190741bb5dbe4"
+      },
+      {
+        "_path": "etc/conda/test-files/zarr/1/tests/test_metadata/test_io.py",
+        "path_type": "hardlink",
+        "sha256": "9758b066c8db489a657ae04e79cf38cc61d1da248e41e06f47997e890a0fd8b7",
+        "size_in_bytes": 7936,
+        "sha256_in_prefix": "9758b066c8db489a657ae04e79cf38cc61d1da248e41e06f47997e890a0fd8b7"
+      },
+      {
+        "_path": "etc/conda/test-files/zarr/1/tests/test_metadata/test_repair.py",
+        "path_type": "hardlink",
+        "sha256": "12e53244720e682d9370528b173116a8d7aaad9c40ed1cdda324543db0251ddc",
+        "size_in_bytes": 69371,
+        "sha256_in_prefix": "12e53244720e682d9370528b173116a8d7aaad9c40ed1cdda324543db0251ddc"
+      },
+      {
+        "_path": "etc/conda/test-files/zarr/1/tests/test_metadata/test_v2.py",
+        "path_type": "hardlink",
+        "sha256": "83bd50156486f871ce314c31ac7da7b932146c8a1c114c3e41f2352fc9eeb024",
+        "size_in_bytes": 16121,
+        "sha256_in_prefix": "83bd50156486f871ce314c31ac7da7b932146c8a1c114c3e41f2352fc9eeb024"
+      },
+      {
+        "_path": "etc/conda/test-files/zarr/1/tests/test_metadata/test_v3.py",
+        "path_type": "hardlink",
+        "sha256": "4b34290f996e358be3c1a7ec6a3dfbfea42a4cb147d568cb94d1bbd4bf108dc9",
+        "size_in_bytes": 20560,
+        "sha256_in_prefix": "4b34290f996e358be3c1a7ec6a3dfbfea42a4cb147d568cb94d1bbd4bf108dc9"
+      },
+      {
+        "_path": "etc/conda/test-files/zarr/1/tests/test_pipeline_parity.py",
+        "path_type": "hardlink",
+        "sha256": "705f2af8f1136226be0ba5750f2e705c0568aba22adb0232cca140f6bef740a8",
+        "size_in_bytes": 21179,
+        "sha256_in_prefix": "705f2af8f1136226be0ba5750f2e705c0568aba22adb0232cca140f6bef740a8"
+      },
+      {
+        "_path": "etc/conda/test-files/zarr/1/tests/test_properties.py",
+        "path_type": "hardlink",
+        "sha256": "236ff9e6c9b7943c8ec9b4c26ddbd88c7452b949cfa1b146556c469a0354b1a7",
+        "size_in_bytes": 30463,
+        "sha256_in_prefix": "236ff9e6c9b7943c8ec9b4c26ddbd88c7452b949cfa1b146556c469a0354b1a7"
+      },
+      {
+        "_path": "etc/conda/test-files/zarr/1/tests/test_registry.py",
+        "path_type": "hardlink",
+        "sha256": "ab308c2a1a89e5c8fc0b65d5ca58f99933f8c4758f62d89cb148f1b47279402c",
+        "size_in_bytes": 18778,
+        "sha256_in_prefix": "ab308c2a1a89e5c8fc0b65d5ca58f99933f8c4758f62d89cb148f1b47279402c"
+      },
+      {
+        "_path": "etc/conda/test-files/zarr/1/tests/test_regression/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "etc/conda/test-files/zarr/1/tests/test_regression/scripts/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "etc/conda/test-files/zarr/1/tests/test_regression/scripts/v2.18.py",
+        "path_type": "hardlink",
+        "sha256": "63b019b6d2ec1dd85fafa3026ee91fccc68c52027a2f7e0c0e797d281e8b177c",
+        "size_in_bytes": 2526,
+        "sha256_in_prefix": "63b019b6d2ec1dd85fafa3026ee91fccc68c52027a2f7e0c0e797d281e8b177c"
+      },
+      {
+        "_path": "etc/conda/test-files/zarr/1/tests/test_regression/scripts/v3.0.8.py",
+        "path_type": "hardlink",
+        "sha256": "e17893625d79e00e1ac6aae48e505cbb33827f8e8a790a555469bae0ea7e6d21",
+        "size_in_bytes": 1950,
+        "sha256_in_prefix": "e17893625d79e00e1ac6aae48e505cbb33827f8e8a790a555469bae0ea7e6d21"
+      },
+      {
+        "_path": "etc/conda/test-files/zarr/1/tests/test_regression/test_v2_dtype_regression.py",
+        "path_type": "hardlink",
+        "sha256": "7569d08caf2eb8bf0377133ba36041fd464af03d44e253d4edf6fa74709a72a5",
+        "size_in_bytes": 8489,
+        "sha256_in_prefix": "7569d08caf2eb8bf0377133ba36041fd464af03d44e253d4edf6fa74709a72a5"
+      },
+      {
+        "_path": "etc/conda/test-files/zarr/1/tests/test_resize.py",
+        "path_type": "hardlink",
+        "sha256": "06adc0749574a3a7f3c2b2047a87d2d0b7209742a5675b83efbcc3573ff6d305",
+        "size_in_bytes": 7346,
+        "sha256_in_prefix": "06adc0749574a3a7f3c2b2047a87d2d0b7209742a5675b83efbcc3573ff6d305"
+      },
+      {
+        "_path": "etc/conda/test-files/zarr/1/tests/test_store/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "etc/conda/test-files/zarr/1/tests/test_store/test_core.py",
+        "path_type": "hardlink",
+        "sha256": "8f9963436d523db2b44769613904175f250ba40ad41dd6ddcea3b3f6c3f2f47a",
+        "size_in_bytes": 17098,
+        "sha256_in_prefix": "8f9963436d523db2b44769613904175f250ba40ad41dd6ddcea3b3f6c3f2f47a"
+      },
+      {
+        "_path": "etc/conda/test-files/zarr/1/tests/test_store/test_fsspec.py",
+        "path_type": "hardlink",
+        "sha256": "3d8062b06cff5a10ddb169807abfa5f2b4de90fd2ed8c37f99a21000b8de081a",
+        "size_in_bytes": 34988,
+        "sha256_in_prefix": "3d8062b06cff5a10ddb169807abfa5f2b4de90fd2ed8c37f99a21000b8de081a"
+      },
+      {
+        "_path": "etc/conda/test-files/zarr/1/tests/test_store/test_fsspec_get_ranges.py",
+        "path_type": "hardlink",
+        "sha256": "25e5d1cbb05b349981aaa69ae0552bb09bf6a79652be5076b38ead621d42c6d1",
+        "size_in_bytes": 4449,
+        "sha256_in_prefix": "25e5d1cbb05b349981aaa69ae0552bb09bf6a79652be5076b38ead621d42c6d1"
+      },
+      {
+        "_path": "etc/conda/test-files/zarr/1/tests/test_store/test_get_ranges.py",
+        "path_type": "hardlink",
+        "sha256": "618ca7939fbc2f1906924366bad2a15a6be381f032a0bfe5c6f304f2900b972e",
+        "size_in_bytes": 6820,
+        "sha256_in_prefix": "618ca7939fbc2f1906924366bad2a15a6be381f032a0bfe5c6f304f2900b972e"
+      },
+      {
+        "_path": "etc/conda/test-files/zarr/1/tests/test_store/test_latency.py",
+        "path_type": "hardlink",
+        "sha256": "21380e2d7e9f9112e9d9de0415abcf004885f754ee280edccc296581e88111c8",
+        "size_in_bytes": 6584,
+        "sha256_in_prefix": "21380e2d7e9f9112e9d9de0415abcf004885f754ee280edccc296581e88111c8"
+      },
+      {
+        "_path": "etc/conda/test-files/zarr/1/tests/test_store/test_local.py",
+        "path_type": "hardlink",
+        "sha256": "1f64165e593f2d62e89380feeb8591e345d152f392e55d24c5f3318c7d5b153c",
+        "size_in_bytes": 17678,
+        "sha256_in_prefix": "1f64165e593f2d62e89380feeb8591e345d152f392e55d24c5f3318c7d5b153c"
+      },
+      {
+        "_path": "etc/conda/test-files/zarr/1/tests/test_store/test_logging.py",
+        "path_type": "hardlink",
+        "sha256": "19dd21fd7206276e01ca23bf0b0dae264d4703dd50373c1e07c83d2504311925",
+        "size_in_bytes": 6908,
+        "sha256_in_prefix": "19dd21fd7206276e01ca23bf0b0dae264d4703dd50373c1e07c83d2504311925"
+      },
+      {
+        "_path": "etc/conda/test-files/zarr/1/tests/test_store/test_memory.py",
+        "path_type": "hardlink",
+        "sha256": "eb039962a6b73feb0184edbf630d688cf1fa2601c49f06f930e12ea448d54666",
+        "size_in_bytes": 21607,
+        "sha256_in_prefix": "eb039962a6b73feb0184edbf630d688cf1fa2601c49f06f930e12ea448d54666"
+      },
+      {
+        "_path": "etc/conda/test-files/zarr/1/tests/test_store/test_object.py",
+        "path_type": "hardlink",
+        "sha256": "38717b1e87aa61d16f2e394c1c4a3b0c6114fb789d5d8261defe1655dc458b0a",
+        "size_in_bytes": 8557,
+        "sha256_in_prefix": "38717b1e87aa61d16f2e394c1c4a3b0c6114fb789d5d8261defe1655dc458b0a"
+      },
+      {
+        "_path": "etc/conda/test-files/zarr/1/tests/test_store/test_stateful.py",
+        "path_type": "hardlink",
+        "sha256": "ead7366cc89623f9bacf30554a1298e7b690d70c28d93bdecc4d381f361c6c45",
+        "size_in_bytes": 1933,
+        "sha256_in_prefix": "ead7366cc89623f9bacf30554a1298e7b690d70c28d93bdecc4d381f361c6c45"
+      },
+      {
+        "_path": "etc/conda/test-files/zarr/1/tests/test_store/test_utils.py",
+        "path_type": "hardlink",
+        "sha256": "a4d70f6b11d8d20fb40947208df0c825cf2cbc390fd55623d4db2af82c3efa53",
+        "size_in_bytes": 4708,
+        "sha256_in_prefix": "a4d70f6b11d8d20fb40947208df0c825cf2cbc390fd55623d4db2af82c3efa53"
+      },
+      {
+        "_path": "etc/conda/test-files/zarr/1/tests/test_store/test_wrapper.py",
+        "path_type": "hardlink",
+        "sha256": "d327b071896b30cc6c92ceea9f65a4b025c10d129d9137564bd992ed63793ab8",
+        "size_in_bytes": 6402,
+        "sha256_in_prefix": "d327b071896b30cc6c92ceea9f65a4b025c10d129d9137564bd992ed63793ab8"
+      },
+      {
+        "_path": "etc/conda/test-files/zarr/1/tests/test_store/test_zip.py",
+        "path_type": "hardlink",
+        "sha256": "56a6141cbfcefbe56c4d7a510c4254fad1fddf19f55808ed338c16803e0669a3",
+        "size_in_bytes": 38146,
+        "sha256_in_prefix": "56a6141cbfcefbe56c4d7a510c4254fad1fddf19f55808ed338c16803e0669a3"
+      },
+      {
+        "_path": "etc/conda/test-files/zarr/1/tests/test_sync.py",
+        "path_type": "hardlink",
+        "sha256": "ce0d88d73674705bf80612f036d978da63bd40f604d07130ed86a1de072ac0af",
+        "size_in_bytes": 5303,
+        "sha256_in_prefix": "ce0d88d73674705bf80612f036d978da63bd40f604d07130ed86a1de072ac0af"
+      },
+      {
+        "_path": "etc/conda/test-files/zarr/1/tests/test_tree.py",
+        "path_type": "hardlink",
+        "sha256": "9c7244482ed9bbbc7297442c265ca71ab07f4cce11bcb884d17786a489852cfc",
+        "size_in_bytes": 3181,
+        "sha256_in_prefix": "9c7244482ed9bbbc7297442c265ca71ab07f4cce11bcb884d17786a489852cfc"
+      },
+      {
+        "_path": "etc/conda/test-files/zarr/1/tests/test_unified_chunk_grid.py",
+        "path_type": "hardlink",
+        "sha256": "bd20af50ad0f6fdec2d984c6b275c9b528fd719c88cd015760565ca564e0b952",
+        "size_in_bytes": 128746,
+        "sha256_in_prefix": "bd20af50ad0f6fdec2d984c6b275c9b528fd719c88cd015760565ca564e0b952"
+      },
+      {
+        "_path": "etc/conda/test-files/zarr/1/tests/test_url_pipeline/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "etc/conda/test-files/zarr/1/tests/test_url_pipeline/conftest.py",
+        "path_type": "hardlink",
+        "sha256": "d98c06e8b06d68a3fd301a0cdcb0eb3f29fa83f6d6854a464325e3f95d169e4c",
+        "size_in_bytes": 548,
+        "sha256_in_prefix": "d98c06e8b06d68a3fd301a0cdcb0eb3f29fa83f6d6854a464325e3f95d169e4c"
+      },
+      {
+        "_path": "etc/conda/test-files/zarr/1/tests/test_url_pipeline/test_open_path.py",
+        "path_type": "hardlink",
+        "sha256": "53ca932469b4ee4918981308d93bb4c764ba877386f2f037542446e916ddf5eb",
+        "size_in_bytes": 19252,
+        "sha256_in_prefix": "53ca932469b4ee4918981308d93bb4c764ba877386f2f037542446e916ddf5eb"
+      },
+      {
+        "_path": "etc/conda/test-files/zarr/1/tests/test_url_pipeline/test_parser.py",
+        "path_type": "hardlink",
+        "sha256": "ee6465490561909a03637a9db6b0c2612ed52f9094f9f48302b31f3cdc93c9c8",
+        "size_in_bytes": 9643,
+        "sha256_in_prefix": "ee6465490561909a03637a9db6b0c2612ed52f9094f9f48302b31f3cdc93c9c8"
+      },
+      {
+        "_path": "etc/conda/test-files/zarr/1/tests/test_url_pipeline/test_pipeline_object.py",
+        "path_type": "hardlink",
+        "sha256": "cf580b1606d0dc33c31c8cbb818f11939dc334c1220d685c929fa83feeeeefc6",
+        "size_in_bytes": 4587,
+        "sha256_in_prefix": "cf580b1606d0dc33c31c8cbb818f11939dc334c1220d685c929fa83feeeeefc6"
+      },
+      {
+        "_path": "etc/conda/test-files/zarr/1/tests/test_url_pipeline/test_resolver.py",
+        "path_type": "hardlink",
+        "sha256": "e70a31d843c9c6d499de10059cec0f581450e9886f76b85d4fb2bafadc4a52f5",
+        "size_in_bytes": 43439,
+        "sha256_in_prefix": "e70a31d843c9c6d499de10059cec0f581450e9886f76b85d4fb2bafadc4a52f5"
+      },
+      {
+        "_path": "etc/conda/test-files/zarr/1/tests/test_url_pipeline/test_spec_examples.py",
+        "path_type": "hardlink",
+        "sha256": "51dacf0bae60319868d6cb5f93b4f0e21e0ca76adf107764fc8f9abce35f9a2f",
+        "size_in_bytes": 11764,
+        "sha256_in_prefix": "51dacf0bae60319868d6cb5f93b4f0e21e0ca76adf107764fc8f9abce35f9a2f"
+      },
+      {
+        "_path": "etc/conda/test-files/zarr/1/tests/test_v2.py",
+        "path_type": "hardlink",
+        "sha256": "6e4a6acebf8e26fe7a6f5dd219addad354c59663f2a7dff416681a8c2ef823c0",
+        "size_in_bytes": 24728,
+        "sha256_in_prefix": "6e4a6acebf8e26fe7a6f5dd219addad354c59663f2a7dff416681a8c2ef823c0"
+      },
+      {
+        "_path": "etc/conda/test-files/zarr/1/tests/test_version_derivation.py",
+        "path_type": "hardlink",
+        "sha256": "90b01e04d3e44343886ac89ca324a94c9db4445c77f48574651f1344885b7843",
+        "size_in_bytes": 1574,
+        "sha256_in_prefix": "90b01e04d3e44343886ac89ca324a94c9db4445c77f48574651f1344885b7843"
+      },
+      {
+        "_path": "etc/conda/test-files/zarr/1/tests/test_zarr.py",
+        "path_type": "hardlink",
+        "sha256": "0407b4a5353513896efed70b485db97ee67d0d1c777d0541cc31ff8ed8393752",
+        "size_in_bytes": 690,
+        "sha256_in_prefix": "0407b4a5353513896efed70b485db97ee67d0d1c777d0541cc31ff8ed8393752"
+      },
+      {
+        "_path": "python-scripts/zarr",
+        "prefix_placeholder": "/opt/conda-bld/feedstock_root/build_artifacts/bld/rattler-build_zarr_hc364b38_1798132198/host_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placeho",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "3c815d9eba2f9991329f4c73fec346855dca22249342c16634695085fc8efb08",
+        "size_in_bytes": 441,
+        "sha256_in_prefix": "817de9a1168377deda1a2f60a557b23d92913ee249addb26ea3e506409d0d139"
+      },
+      {
+        "_path": "site-packages/zarr/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "bd682c92311d7ca26a61ae93df8061b7fc1f7a23a440d46fbcbab6311bb15347",
+        "size_in_bytes": 4362,
+        "sha256_in_prefix": "bd682c92311d7ca26a61ae93df8061b7fc1f7a23a440d46fbcbab6311bb15347"
+      },
+      {
+        "_path": "site-packages/zarr/_cli/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "site-packages/zarr/_cli/cli.py",
+        "path_type": "hardlink",
+        "sha256": "b9323478128e921f0b6a7af50f25f61f181c59e55bb695674ab6068ace478361",
+        "size_in_bytes": 5852,
+        "sha256_in_prefix": "b9323478128e921f0b6a7af50f25f61f181c59e55bb695674ab6068ace478361"
+      },
+      {
+        "_path": "site-packages/zarr/_compat.py",
+        "path_type": "hardlink",
+        "sha256": "34d7fb7ff682475c074d9759587cf337eef34a5996ddf05515026af712718983",
+        "size_in_bytes": 3519,
+        "sha256_in_prefix": "34d7fb7ff682475c074d9759587cf337eef34a5996ddf05515026af712718983"
+      },
+      {
+        "_path": "site-packages/zarr/_version.py",
+        "path_type": "hardlink",
+        "sha256": "d95c1643f44c634c45d9d4e5fda9e347604ac02d1b125686c4c225530e34aff9",
+        "size_in_bytes": 520,
+        "sha256_in_prefix": "d95c1643f44c634c45d9d4e5fda9e347604ac02d1b125686c4c225530e34aff9"
+      },
+      {
+        "_path": "site-packages/zarr/abc/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "site-packages/zarr/abc/buffer.py",
+        "path_type": "hardlink",
+        "sha256": "10756be43c20ef9f43cc512ac0dd9d88068d794717945ebc96fc8505b68225b0",
+        "size_in_bytes": 196,
+        "sha256_in_prefix": "10756be43c20ef9f43cc512ac0dd9d88068d794717945ebc96fc8505b68225b0"
+      },
+      {
+        "_path": "site-packages/zarr/abc/codec.py",
+        "path_type": "hardlink",
+        "sha256": "67d199a9d386d6a1fa16e1bfa06890382f95ddd804212c042aa9e93c9705f4ea",
+        "size_in_bytes": 17842,
+        "sha256_in_prefix": "67d199a9d386d6a1fa16e1bfa06890382f95ddd804212c042aa9e93c9705f4ea"
+      },
+      {
+        "_path": "site-packages/zarr/abc/metadata.py",
+        "path_type": "hardlink",
+        "sha256": "7352243d35f7ac43bfe6963d4f4e4e1fab996e7855bc61d457ef866ccc69ce83",
+        "size_in_bytes": 1405,
+        "sha256_in_prefix": "7352243d35f7ac43bfe6963d4f4e4e1fab996e7855bc61d457ef866ccc69ce83"
+      },
+      {
+        "_path": "site-packages/zarr/abc/numcodec.py",
+        "path_type": "hardlink",
+        "sha256": "03fa7b4a4311920ee24da1e1ba63a7384ecd1a70abf921775eedd458ab8728a6",
+        "size_in_bytes": 4916,
+        "sha256_in_prefix": "03fa7b4a4311920ee24da1e1ba63a7384ecd1a70abf921775eedd458ab8728a6"
+      },
+      {
+        "_path": "site-packages/zarr/abc/store.py",
+        "path_type": "hardlink",
+        "sha256": "3a9d12233f4303473c922cf1427fc5df1c5cac161250d45d92d90fe01abcf8f9",
+        "size_in_bytes": 24588,
+        "sha256_in_prefix": "3a9d12233f4303473c922cf1427fc5df1c5cac161250d45d92d90fe01abcf8f9"
+      },
+      {
+        "_path": "site-packages/zarr/abc/url_pipeline.py",
+        "path_type": "hardlink",
+        "sha256": "8b75357094a61eab5e96176217a3a7948948b10be6f2d49d4e2a333a38ee5cda",
+        "size_in_bytes": 2073,
+        "sha256_in_prefix": "8b75357094a61eab5e96176217a3a7948948b10be6f2d49d4e2a333a38ee5cda"
+      },
+      {
+        "_path": "site-packages/zarr/api/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "site-packages/zarr/api/asynchronous.py",
+        "path_type": "hardlink",
+        "sha256": "7cc084ea8923372d844511a869f8358c5cc0ce23bcbfc4eb981691d6ef756b0d",
+        "size_in_bytes": 53387,
+        "sha256_in_prefix": "7cc084ea8923372d844511a869f8358c5cc0ce23bcbfc4eb981691d6ef756b0d"
+      },
+      {
+        "_path": "site-packages/zarr/api/synchronous.py",
+        "path_type": "hardlink",
+        "sha256": "2bd28a6ab8189a1173d950de9571a6e9dcca10d3db8af11eba1cb047394e02a6",
+        "size_in_bytes": 58545,
+        "sha256_in_prefix": "2bd28a6ab8189a1173d950de9571a6e9dcca10d3db8af11eba1cb047394e02a6"
+      },
+      {
+        "_path": "site-packages/zarr/buffer/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "a89fcfda21625b0c16d449cd273267465bf4256819411d3d38260339e3abe84e",
+        "size_in_bytes": 283,
+        "sha256_in_prefix": "a89fcfda21625b0c16d449cd273267465bf4256819411d3d38260339e3abe84e"
+      },
+      {
+        "_path": "site-packages/zarr/buffer/cpu.py",
+        "path_type": "hardlink",
+        "sha256": "64c5df3376e0c64fc36abf51f4168db6dda8685f43df8a76fc1cff087b200d81",
+        "size_in_bytes": 270,
+        "sha256_in_prefix": "64c5df3376e0c64fc36abf51f4168db6dda8685f43df8a76fc1cff087b200d81"
+      },
+      {
+        "_path": "site-packages/zarr/buffer/gpu.py",
+        "path_type": "hardlink",
+        "sha256": "e828ea07b0456f8a06d5092a1753b6545f254f749eb768b83c33e181b5985e9c",
+        "size_in_bytes": 137,
+        "sha256_in_prefix": "e828ea07b0456f8a06d5092a1753b6545f254f749eb768b83c33e181b5985e9c"
+      },
+      {
+        "_path": "site-packages/zarr/codecs/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "7983f2ff4f773b3ed6ee89fbe65a2de1b56a703c9f027b95e380a956694079f3",
+        "size_in_bytes": 3670,
+        "sha256_in_prefix": "7983f2ff4f773b3ed6ee89fbe65a2de1b56a703c9f027b95e380a956694079f3"
+      },
+      {
+        "_path": "site-packages/zarr/codecs/_deprecated_enum.py",
+        "path_type": "hardlink",
+        "sha256": "b4348b10f8fcf38ff91d1385a57978da4fa7f19022e1b257927f125a733bf574",
+        "size_in_bytes": 2346,
+        "sha256_in_prefix": "b4348b10f8fcf38ff91d1385a57978da4fa7f19022e1b257927f125a733bf574"
+      },
+      {
+        "_path": "site-packages/zarr/codecs/_v2.py",
+        "path_type": "hardlink",
+        "sha256": "ff555d85bbabcd1f9902a52153dd526bbe1c188d55f709e9656286c694b41202",
+        "size_in_bytes": 7774,
+        "sha256_in_prefix": "ff555d85bbabcd1f9902a52153dd526bbe1c188d55f709e9656286c694b41202"
+      },
+      {
+        "_path": "site-packages/zarr/codecs/blosc.py",
+        "path_type": "hardlink",
+        "sha256": "ad12e03c0d609ab55a0a27a9769ade01362be4b84bb545a13de6e27a304f25f7",
+        "size_in_bytes": 12091,
+        "sha256_in_prefix": "ad12e03c0d609ab55a0a27a9769ade01362be4b84bb545a13de6e27a304f25f7"
+      },
+      {
+        "_path": "site-packages/zarr/codecs/bytes.py",
+        "path_type": "hardlink",
+        "sha256": "ae1c74b7e4997377591b6fea7a175349e81b47bfcc657e95451f3845fda8157b",
+        "size_in_bytes": 13475,
+        "sha256_in_prefix": "ae1c74b7e4997377591b6fea7a175349e81b47bfcc657e95451f3845fda8157b"
+      },
+      {
+        "_path": "site-packages/zarr/codecs/cast_value.py",
+        "path_type": "hardlink",
+        "sha256": "3c0e2003ef3fc798d38adc21b271c092e6c9a33f14334b39ca2f19a488c69d7d",
+        "size_in_bytes": 16389,
+        "sha256_in_prefix": "3c0e2003ef3fc798d38adc21b271c092e6c9a33f14334b39ca2f19a488c69d7d"
+      },
+      {
+        "_path": "site-packages/zarr/codecs/crc32c_.py",
+        "path_type": "hardlink",
+        "sha256": "139abec44788209824c34d3d85874dadf2e92ddeb50235e6f6f1d195ee8379dc",
+        "size_in_bytes": 2517,
+        "sha256_in_prefix": "139abec44788209824c34d3d85874dadf2e92ddeb50235e6f6f1d195ee8379dc"
+      },
+      {
+        "_path": "site-packages/zarr/codecs/gzip.py",
+        "path_type": "hardlink",
+        "sha256": "7ad05040e80ab8e18641493ee5e7d7227bcacf13e9131101a8f6fd2f595677c5",
+        "size_in_bytes": 2745,
+        "sha256_in_prefix": "7ad05040e80ab8e18641493ee5e7d7227bcacf13e9131101a8f6fd2f595677c5"
+      },
+      {
+        "_path": "site-packages/zarr/codecs/numcodecs/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "f44e273dd0e3d74960084b2a36571f020f17e0c3e6564fd5b277ce04cf1dd1b2",
+        "size_in_bytes": 901,
+        "sha256_in_prefix": "f44e273dd0e3d74960084b2a36571f020f17e0c3e6564fd5b277ce04cf1dd1b2"
+      },
+      {
+        "_path": "site-packages/zarr/codecs/numcodecs/_codecs.py",
+        "path_type": "hardlink",
+        "sha256": "4776416217bf2e17fbefed26a6bebdfe7544c33b981ce0f41f714873ac71fcdf",
+        "size_in_bytes": 17181,
+        "sha256_in_prefix": "4776416217bf2e17fbefed26a6bebdfe7544c33b981ce0f41f714873ac71fcdf"
+      },
+      {
+        "_path": "site-packages/zarr/codecs/scale_offset.py",
+        "path_type": "hardlink",
+        "sha256": "9e5c997b3473b5beafb9ed826931c86742960d218930b0767e66b548d84156bd",
+        "size_in_bytes": 19773,
+        "sha256_in_prefix": "9e5c997b3473b5beafb9ed826931c86742960d218930b0767e66b548d84156bd"
+      },
+      {
+        "_path": "site-packages/zarr/codecs/sharding.py",
+        "path_type": "hardlink",
+        "sha256": "447d11dd3e5275d63e0a8f543e5e01030e70d81edb638a5cc62c1ecc02854737",
+        "size_in_bytes": 80045,
+        "sha256_in_prefix": "447d11dd3e5275d63e0a8f543e5e01030e70d81edb638a5cc62c1ecc02854737"
+      },
+      {
+        "_path": "site-packages/zarr/codecs/transpose.py",
+        "path_type": "hardlink",
+        "sha256": "91b3886623b09eeec0621aeca31c5ce32186224e6a79ed7d625cca6711b7668f",
+        "size_in_bytes": 4479,
+        "sha256_in_prefix": "91b3886623b09eeec0621aeca31c5ce32186224e6a79ed7d625cca6711b7668f"
+      },
+      {
+        "_path": "site-packages/zarr/codecs/vlen_utf8.py",
+        "path_type": "hardlink",
+        "sha256": "e9d73bd575d87c937c15580d87e6bddff8301241322b7a467eb294cc09344cd0",
+        "size_in_bytes": 5335,
+        "sha256_in_prefix": "e9d73bd575d87c937c15580d87e6bddff8301241322b7a467eb294cc09344cd0"
+      },
+      {
+        "_path": "site-packages/zarr/codecs/zstd.py",
+        "path_type": "hardlink",
+        "sha256": "1e345e449107e57759d4bca76cbe1283f51400c11805398c933faf4f06599a06",
+        "size_in_bytes": 3522,
+        "sha256_in_prefix": "1e345e449107e57759d4bca76cbe1283f51400c11805398c933faf4f06599a06"
+      },
+      {
+        "_path": "site-packages/zarr/core/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "bcfc914cd56741721b9452c181d6dcb3d0811ac2fac5add19841ab41b1d55d06",
+        "size_in_bytes": 283,
+        "sha256_in_prefix": "bcfc914cd56741721b9452c181d6dcb3d0811ac2fac5add19841ab41b1d55d06"
+      },
+      {
+        "_path": "site-packages/zarr/core/_coalesce.py",
+        "path_type": "hardlink",
+        "sha256": "839c1c9905ab1ecaab0eb2f035f4f7b567f13c569f3dbe3c9da8a8eadc8ab908",
+        "size_in_bytes": 8414,
+        "sha256_in_prefix": "839c1c9905ab1ecaab0eb2f035f4f7b567f13c569f3dbe3c9da8a8eadc8ab908"
+      },
+      {
+        "_path": "site-packages/zarr/core/_info.py",
+        "path_type": "hardlink",
+        "sha256": "b75cff8c0e97e245d02886c9fa95a73cfdbbb0864401383928b1f63e009c0139",
+        "size_in_bytes": 5193,
+        "sha256_in_prefix": "b75cff8c0e97e245d02886c9fa95a73cfdbbb0864401383928b1f63e009c0139"
+      },
+      {
+        "_path": "site-packages/zarr/core/_json.py",
+        "path_type": "hardlink",
+        "sha256": "991e51d60f984d734114caa2663db32ca919bed2939d534c6a169102d10f41ff",
+        "size_in_bytes": 4648,
+        "sha256_in_prefix": "991e51d60f984d734114caa2663db32ca919bed2939d534c6a169102d10f41ff"
+      },
+      {
+        "_path": "site-packages/zarr/core/_tree.py",
+        "path_type": "hardlink",
+        "sha256": "593bf9bda7d9393bb8608cc425efd6b521fb7b9f67c7accf7efaf1b159e648b5",
+        "size_in_bytes": 5074,
+        "sha256_in_prefix": "593bf9bda7d9393bb8608cc425efd6b521fb7b9f67c7accf7efaf1b159e648b5"
+      },
+      {
+        "_path": "site-packages/zarr/core/array.py",
+        "path_type": "hardlink",
+        "sha256": "84a97cbb1c3ce80babfdadb5974861effba1bf0c28abaad2531debff5621cb26",
+        "size_in_bytes": 232145,
+        "sha256_in_prefix": "84a97cbb1c3ce80babfdadb5974861effba1bf0c28abaad2531debff5621cb26"
+      },
+      {
+        "_path": "site-packages/zarr/core/array_spec.py",
+        "path_type": "hardlink",
+        "sha256": "a2b6d15297a37a3760f2b94f40ba229b710a53fd740b8f29cb9b2cc32ba5d37b",
+        "size_in_bytes": 7349,
+        "sha256_in_prefix": "a2b6d15297a37a3760f2b94f40ba229b710a53fd740b8f29cb9b2cc32ba5d37b"
+      },
+      {
+        "_path": "site-packages/zarr/core/attributes.py",
+        "path_type": "hardlink",
+        "sha256": "c1135a223bcb316f2d821d62c38741d6cd3cc6f8041780cc856d1af4747cd421",
+        "size_in_bytes": 1687,
+        "sha256_in_prefix": "c1135a223bcb316f2d821d62c38741d6cd3cc6f8041780cc856d1af4747cd421"
+      },
+      {
+        "_path": "site-packages/zarr/core/buffer/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "8e7bdc9da29d6967cea6634f39d7f869d15e62787681368af9d148d1d5732717",
+        "size_in_bytes": 421,
+        "sha256_in_prefix": "8e7bdc9da29d6967cea6634f39d7f869d15e62787681368af9d148d1d5732717"
+      },
+      {
+        "_path": "site-packages/zarr/core/buffer/core.py",
+        "path_type": "hardlink",
+        "sha256": "7bfc8bc597facb66a38555f7f9c3db080016c37d1d76da44a3ffec47540965f5",
+        "size_in_bytes": 18968,
+        "sha256_in_prefix": "7bfc8bc597facb66a38555f7f9c3db080016c37d1d76da44a3ffec47540965f5"
+      },
+      {
+        "_path": "site-packages/zarr/core/buffer/cpu.py",
+        "path_type": "hardlink",
+        "sha256": "7040953a8d1edff05173c9530333baab6ead9ece98c5c6401c16da3fea1baed0",
+        "size_in_bytes": 11607,
+        "sha256_in_prefix": "7040953a8d1edff05173c9530333baab6ead9ece98c5c6401c16da3fea1baed0"
+      },
+      {
+        "_path": "site-packages/zarr/core/buffer/gpu.py",
+        "path_type": "hardlink",
+        "sha256": "f784fade015d59ced88ebbbbd84dc9025d44936b7a0a10ee8d13d4e3c8048bc2",
+        "size_in_bytes": 7787,
+        "sha256_in_prefix": "f784fade015d59ced88ebbbbd84dc9025d44936b7a0a10ee8d13d4e3c8048bc2"
+      },
+      {
+        "_path": "site-packages/zarr/core/chunk_grids.py",
+        "path_type": "hardlink",
+        "sha256": "fc3db5433d43d7c248055dee21b2a3a770517e8d42016f4d4ff33a1922227ecc",
+        "size_in_bytes": 37086,
+        "sha256_in_prefix": "fc3db5433d43d7c248055dee21b2a3a770517e8d42016f4d4ff33a1922227ecc"
+      },
+      {
+        "_path": "site-packages/zarr/core/chunk_key_encodings.py",
+        "path_type": "hardlink",
+        "sha256": "63f22395c81981df42914f628b786bea265c6392e4d8f52ee77582d54d6de544",
+        "size_in_bytes": 4664,
+        "sha256_in_prefix": "63f22395c81981df42914f628b786bea265c6392e4d8f52ee77582d54d6de544"
+      },
+      {
+        "_path": "site-packages/zarr/core/chunk_utils.py",
+        "path_type": "hardlink",
+        "sha256": "477f81b680b1ff8b6e333e49ff799872afbb408b826c158419173bf0c1d572e1",
+        "size_in_bytes": 15759,
+        "sha256_in_prefix": "477f81b680b1ff8b6e333e49ff799872afbb408b826c158419173bf0c1d572e1"
+      },
+      {
+        "_path": "site-packages/zarr/core/codec_pipeline.py",
+        "path_type": "hardlink",
+        "sha256": "14448688b9b39074877d4fd9c0a07da4234893bd78be305c34a95ba48390bfba",
+        "size_in_bytes": 58224,
+        "sha256_in_prefix": "14448688b9b39074877d4fd9c0a07da4234893bd78be305c34a95ba48390bfba"
+      },
+      {
+        "_path": "site-packages/zarr/core/common.py",
+        "path_type": "hardlink",
+        "sha256": "490c78193625ea5e4f7f850bbe70987dabf4682e1131f126a704d8b8e9684e72",
+        "size_in_bytes": 24232,
+        "sha256_in_prefix": "490c78193625ea5e4f7f850bbe70987dabf4682e1131f126a704d8b8e9684e72"
+      },
+      {
+        "_path": "site-packages/zarr/core/config.py",
+        "path_type": "hardlink",
+        "sha256": "afb703619294bcc7d8512dd1a54ed8ea6a91783b720e255204b9283e18206de1",
+        "size_in_bytes": 7429,
+        "sha256_in_prefix": "afb703619294bcc7d8512dd1a54ed8ea6a91783b720e255204b9283e18206de1"
+      },
+      {
+        "_path": "site-packages/zarr/core/context.py",
+        "path_type": "hardlink",
+        "sha256": "c07f27f0526049dd599b197e9dd7ae982baee18879c67eeccfdb5007adf6a50b",
+        "size_in_bytes": 3483,
+        "sha256_in_prefix": "c07f27f0526049dd599b197e9dd7ae982baee18879c67eeccfdb5007adf6a50b"
+      },
+      {
+        "_path": "site-packages/zarr/core/decode_limit.py",
+        "path_type": "hardlink",
+        "sha256": "ff49440ad441673485e20cff6a7f38f131e20b98873faefe86bce1958645835e",
+        "size_in_bytes": 17658,
+        "sha256_in_prefix": "ff49440ad441673485e20cff6a7f38f131e20b98873faefe86bce1958645835e"
+      },
+      {
+        "_path": "site-packages/zarr/core/dtype/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "229df75baeae42b17c41d48de0627a81ce4145ee720315fa135ede849ca2e0ac",
+        "size_in_bytes": 9624,
+        "sha256_in_prefix": "229df75baeae42b17c41d48de0627a81ce4145ee720315fa135ede849ca2e0ac"
+      },
+      {
+        "_path": "site-packages/zarr/core/dtype/common.py",
+        "path_type": "hardlink",
+        "sha256": "05a1664bd03422af426b512da48673ca220863d63619f574f3d48e4c0d21afd2",
+        "size_in_bytes": 10064,
+        "sha256_in_prefix": "05a1664bd03422af426b512da48673ca220863d63619f574f3d48e4c0d21afd2"
+      },
+      {
+        "_path": "site-packages/zarr/core/dtype/npy/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "site-packages/zarr/core/dtype/npy/bool.py",
+        "path_type": "hardlink",
+        "sha256": "b72009f8321a2690b4584f4eed1f595d3316aff2f642da44afa5b82d83d4ab6d",
+        "size_in_bytes": 8875,
+        "sha256_in_prefix": "b72009f8321a2690b4584f4eed1f595d3316aff2f642da44afa5b82d83d4ab6d"
+      },
+      {
+        "_path": "site-packages/zarr/core/dtype/npy/bytes.py",
+        "path_type": "hardlink",
+        "sha256": "9f524c3595dc84932349f43d2162ffc9871b575bbd9152f177617a7c8d32ec40",
+        "size_in_bytes": 41763,
+        "sha256_in_prefix": "9f524c3595dc84932349f43d2162ffc9871b575bbd9152f177617a7c8d32ec40"
+      },
+      {
+        "_path": "site-packages/zarr/core/dtype/npy/common.py",
+        "path_type": "hardlink",
+        "sha256": "4f9633ea5d0f3813c3c9447dad02f95381a129a05041f9d27597d833f471245d",
+        "size_in_bytes": 14273,
+        "sha256_in_prefix": "4f9633ea5d0f3813c3c9447dad02f95381a129a05041f9d27597d833f471245d"
+      },
+      {
+        "_path": "site-packages/zarr/core/dtype/npy/complex.py",
+        "path_type": "hardlink",
+        "sha256": "142882e1e3560ca000689c2820efdaf4a2ab2ea8204d031c8fa52103c6812785",
+        "size_in_bytes": 12861,
+        "sha256_in_prefix": "142882e1e3560ca000689c2820efdaf4a2ab2ea8204d031c8fa52103c6812785"
+      },
+      {
+        "_path": "site-packages/zarr/core/dtype/npy/float.py",
+        "path_type": "hardlink",
+        "sha256": "13bf6385315a870911a8a4413f94577213b51ad9c02b99f360d40b56a0f07c54",
+        "size_in_bytes": 13602,
+        "sha256_in_prefix": "13bf6385315a870911a8a4413f94577213b51ad9c02b99f360d40b56a0f07c54"
+      },
+      {
+        "_path": "site-packages/zarr/core/dtype/npy/int.py",
+        "path_type": "hardlink",
+        "sha256": "717a2e7bfb9369d170e7d1606e63d50498418e74f4b815c212988ee26d5af1f6",
+        "size_in_bytes": 48692,
+        "sha256_in_prefix": "717a2e7bfb9369d170e7d1606e63d50498418e74f4b815c212988ee26d5af1f6"
+      },
+      {
+        "_path": "site-packages/zarr/core/dtype/npy/string.py",
+        "path_type": "hardlink",
+        "sha256": "a6f1be465648f2f57153d45ba2968611c75e72dd8283db92926b7b51877afa07",
+        "size_in_bytes": 22195,
+        "sha256_in_prefix": "a6f1be465648f2f57153d45ba2968611c75e72dd8283db92926b7b51877afa07"
+      },
+      {
+        "_path": "site-packages/zarr/core/dtype/npy/structured.py",
+        "path_type": "hardlink",
+        "sha256": "c61355584cdddafddb13e58c1a935b7cd00d98d1660f3e4876c962badf09868c",
+        "size_in_bytes": 33089,
+        "sha256_in_prefix": "c61355584cdddafddb13e58c1a935b7cd00d98d1660f3e4876c962badf09868c"
+      },
+      {
+        "_path": "site-packages/zarr/core/dtype/npy/time.py",
+        "path_type": "hardlink",
+        "sha256": "71bb00cf7a24e20404e82a9d772fe14c74e1c408b33efd898f939f5043ee6f2a",
+        "size_in_bytes": 29672,
+        "sha256_in_prefix": "71bb00cf7a24e20404e82a9d772fe14c74e1c408b33efd898f939f5043ee6f2a"
+      },
+      {
+        "_path": "site-packages/zarr/core/dtype/registry.py",
+        "path_type": "hardlink",
+        "sha256": "ef3fb95f21190db0eca0f6aa3cc9cb584da7ceb1c456e1e24732926d2a8e59be",
+        "size_in_bytes": 10694,
+        "sha256_in_prefix": "ef3fb95f21190db0eca0f6aa3cc9cb584da7ceb1c456e1e24732926d2a8e59be"
+      },
+      {
+        "_path": "site-packages/zarr/core/dtype/wrapper.py",
+        "path_type": "hardlink",
+        "sha256": "7027e59183b813397fc6905a41330856d3eb451202ba3a964c5aa04c47a9e55d",
+        "size_in_bytes": 10133,
+        "sha256_in_prefix": "7027e59183b813397fc6905a41330856d3eb451202ba3a964c5aa04c47a9e55d"
+      },
+      {
+        "_path": "site-packages/zarr/core/group.py",
+        "path_type": "hardlink",
+        "sha256": "11fbb50162eaa3ff07e07037760916cc6a25c7295b85485b2d6eb3db606bcded",
+        "size_in_bytes": 153311,
+        "sha256_in_prefix": "11fbb50162eaa3ff07e07037760916cc6a25c7295b85485b2d6eb3db606bcded"
+      },
+      {
+        "_path": "site-packages/zarr/core/indexing.py",
+        "path_type": "hardlink",
+        "sha256": "68254735004dd815054d0cb0cb9df6fa6c5a75689bed9ef1cd66e437da3e1acb",
+        "size_in_bytes": 73011,
+        "sha256_in_prefix": "68254735004dd815054d0cb0cb9df6fa6c5a75689bed9ef1cd66e437da3e1acb"
+      },
+      {
+        "_path": "site-packages/zarr/core/json_parse.py",
+        "path_type": "hardlink",
+        "sha256": "c8255ffa5bfa6a3b15f36857df16e7f09ca4f39abde94edaf217c2adf9aaf889",
+        "size_in_bytes": 2731,
+        "sha256_in_prefix": "c8255ffa5bfa6a3b15f36857df16e7f09ca4f39abde94edaf217c2adf9aaf889"
+      },
+      {
+        "_path": "site-packages/zarr/core/metadata/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "c1aed0e95896a09dea31c1f2d4c55d097f86f3780ab8aba654b434f2a4736fcf",
+        "size_in_bytes": 388,
+        "sha256_in_prefix": "c1aed0e95896a09dea31c1f2d4c55d097f86f3780ab8aba654b434f2a4736fcf"
+      },
+      {
+        "_path": "site-packages/zarr/core/metadata/common.py",
+        "path_type": "hardlink",
+        "sha256": "0a9ce9b24ed9734d46c6a511fd8a580b5cc4c8b6eaba1c599ad2fbca02580933",
+        "size_in_bytes": 261,
+        "sha256_in_prefix": "0a9ce9b24ed9734d46c6a511fd8a580b5cc4c8b6eaba1c599ad2fbca02580933"
+      },
+      {
+        "_path": "site-packages/zarr/core/metadata/io.py",
+        "path_type": "hardlink",
+        "sha256": "831f018bdefbdb194c9162d20300f255e1e15e7611915e3b17159f804d37745d",
+        "size_in_bytes": 11104,
+        "sha256_in_prefix": "831f018bdefbdb194c9162d20300f255e1e15e7611915e3b17159f804d37745d"
+      },
+      {
+        "_path": "site-packages/zarr/core/metadata/repair.py",
+        "path_type": "hardlink",
+        "sha256": "a0b9ce1c0a56eedcff0a9407d3ff5717923dd7878469f850137387b791de85a4",
+        "size_in_bytes": 17406,
+        "sha256_in_prefix": "a0b9ce1c0a56eedcff0a9407d3ff5717923dd7878469f850137387b791de85a4"
+      },
+      {
+        "_path": "site-packages/zarr/core/metadata/v2.py",
+        "path_type": "hardlink",
+        "sha256": "85ae988b06e2df0e6708b0ef5b47348b0207dd34c8c9725a2a1ad19dea66176c",
+        "size_in_bytes": 14710,
+        "sha256_in_prefix": "85ae988b06e2df0e6708b0ef5b47348b0207dd34c8c9725a2a1ad19dea66176c"
+      },
+      {
+        "_path": "site-packages/zarr/core/metadata/v3.py",
+        "path_type": "hardlink",
+        "sha256": "1dc3b0f49d77987b0a89f48b6f1b4fd06cf004335b6f31c957b6b9cae0f749ca",
+        "size_in_bytes": 32876,
+        "sha256_in_prefix": "1dc3b0f49d77987b0a89f48b6f1b4fd06cf004335b6f31c957b6b9cae0f749ca"
+      },
+      {
+        "_path": "site-packages/zarr/core/sync.py",
+        "path_type": "hardlink",
+        "sha256": "8c9f8763db2dbf57700fd1f3cf014aef17fd57ede0a39f9caf4a6867fe336a86",
+        "size_in_bytes": 7386,
+        "sha256_in_prefix": "8c9f8763db2dbf57700fd1f3cf014aef17fd57ede0a39f9caf4a6867fe336a86"
+      },
+      {
+        "_path": "site-packages/zarr/core/sync_group.py",
+        "path_type": "hardlink",
+        "sha256": "89695150f8fc2cfef2b197d5df93b7dd239da6a6704b003965218df400c51e42",
+        "size_in_bytes": 6080,
+        "sha256_in_prefix": "89695150f8fc2cfef2b197d5df93b7dd239da6a6704b003965218df400c51e42"
+      },
+      {
+        "_path": "site-packages/zarr/dtype.py",
+        "path_type": "hardlink",
+        "sha256": "e575591893014d97b3349f57e8802f9afcc5e3d799c3a92dfd7c016f9ad4fdac",
+        "size_in_bytes": 2588,
+        "sha256_in_prefix": "e575591893014d97b3349f57e8802f9afcc5e3d799c3a92dfd7c016f9ad4fdac"
+      },
+      {
+        "_path": "site-packages/zarr/errors.py",
+        "path_type": "hardlink",
+        "sha256": "b317a9102d41d0addd9b850e6fba83c900c5b7954047b25cb6016056d9aba956",
+        "size_in_bytes": 4463,
+        "sha256_in_prefix": "b317a9102d41d0addd9b850e6fba83c900c5b7954047b25cb6016056d9aba956"
+      },
+      {
+        "_path": "site-packages/zarr/experimental/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "b0ef3293c3407745b247ea3482ba77ff63a57e3283d29f60ea7b326828460279",
+        "size_in_bytes": 183,
+        "sha256_in_prefix": "b0ef3293c3407745b247ea3482ba77ff63a57e3283d29f60ea7b326828460279"
+      },
+      {
+        "_path": "site-packages/zarr/experimental/cache_store.py",
+        "path_type": "hardlink",
+        "sha256": "0c8aea3db0d255d896c1f4ab2c2a05d0b13e76f63c5e1a099421b7af026896f9",
+        "size_in_bytes": 18776,
+        "sha256_in_prefix": "0c8aea3db0d255d896c1f4ab2c2a05d0b13e76f63c5e1a099421b7af026896f9"
+      },
+      {
+        "_path": "site-packages/zarr/metadata/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "site-packages/zarr/metadata/migrate_v3.py",
+        "path_type": "hardlink",
+        "sha256": "8668af50dcd9a3075eb6ae158d7e7e022556b9218acb73b312b49171d9891378",
+        "size_in_bytes": 11146,
+        "sha256_in_prefix": "8668af50dcd9a3075eb6ae158d7e7e022556b9218acb73b312b49171d9891378"
+      },
+      {
+        "_path": "site-packages/zarr/py.typed",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "site-packages/zarr/registry.py",
+        "path_type": "hardlink",
+        "sha256": "2ae3102f54f582c7107ad599182d20d840843a1ec8cf9787598d86ace41816c5",
+        "size_in_bytes": 29255,
+        "sha256_in_prefix": "2ae3102f54f582c7107ad599182d20d840843a1ec8cf9787598d86ace41816c5"
+      },
+      {
+        "_path": "site-packages/zarr/storage/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "bac8fd8fcf3608dcc8be1b7a4a5cca8ebebc3d670824f669abef8228c8150f5f",
+        "size_in_bytes": 1872,
+        "sha256_in_prefix": "bac8fd8fcf3608dcc8be1b7a4a5cca8ebebc3d670824f669abef8228c8150f5f"
+      },
+      {
+        "_path": "site-packages/zarr/storage/_common.py",
+        "path_type": "hardlink",
+        "sha256": "d7023ca1f9be3ec9878eff9a36435a729f6c2a0662c0bd274e5501d559f8063a",
+        "size_in_bytes": 26508,
+        "sha256_in_prefix": "d7023ca1f9be3ec9878eff9a36435a729f6c2a0662c0bd274e5501d559f8063a"
+      },
+      {
+        "_path": "site-packages/zarr/storage/_fsspec.py",
+        "path_type": "hardlink",
+        "sha256": "d54a79c53ff83636c6821953c2ffd07c0ad454c98bd6f9d93db5e4329b09a00c",
+        "size_in_bytes": 17905,
+        "sha256_in_prefix": "d54a79c53ff83636c6821953c2ffd07c0ad454c98bd6f9d93db5e4329b09a00c"
+      },
+      {
+        "_path": "site-packages/zarr/storage/_local.py",
+        "path_type": "hardlink",
+        "sha256": "a42f0733123bed859f932389b34da7b1d4e67614940ada291ece9d356949c5e8",
+        "size_in_bytes": 14901,
+        "sha256_in_prefix": "a42f0733123bed859f932389b34da7b1d4e67614940ada291ece9d356949c5e8"
+      },
+      {
+        "_path": "site-packages/zarr/storage/_logging.py",
+        "path_type": "hardlink",
+        "sha256": "05113cd8896d53c14191a8ed90b774afe7327ecdbc9682b9f5967aeab0ed1804",
+        "size_in_bytes": 8156,
+        "sha256_in_prefix": "05113cd8896d53c14191a8ed90b774afe7327ecdbc9682b9f5967aeab0ed1804"
+      },
+      {
+        "_path": "site-packages/zarr/storage/_memory.py",
+        "path_type": "hardlink",
+        "sha256": "aef37958460e7a36437a3cacb4a263553e394dd76d106b0be92fcdd93d03cc68",
+        "size_in_bytes": 24427,
+        "sha256_in_prefix": "aef37958460e7a36437a3cacb4a263553e394dd76d106b0be92fcdd93d03cc68"
+      },
+      {
+        "_path": "site-packages/zarr/storage/_obstore.py",
+        "path_type": "hardlink",
+        "sha256": "41e0557325cd90a920d8c18cfc4a421cb54eef32e575a726a571d443ce59443d",
+        "size_in_bytes": 18784,
+        "sha256_in_prefix": "41e0557325cd90a920d8c18cfc4a421cb54eef32e575a726a571d443ce59443d"
+      },
+      {
+        "_path": "site-packages/zarr/storage/_url_pipeline.py",
+        "path_type": "hardlink",
+        "sha256": "442ccc46274bc467d4ebd68a009c1aa502665d39545fffeb313f30074a28c8ac",
+        "size_in_bytes": 18654,
+        "sha256_in_prefix": "442ccc46274bc467d4ebd68a009c1aa502665d39545fffeb313f30074a28c8ac"
+      },
+      {
+        "_path": "site-packages/zarr/storage/_utils.py",
+        "path_type": "hardlink",
+        "sha256": "5249268be2b3694926505cfe395208b50387712ab54896a9e2efc6b479d2eb71",
+        "size_in_bytes": 9782,
+        "sha256_in_prefix": "5249268be2b3694926505cfe395208b50387712ab54896a9e2efc6b479d2eb71"
+      },
+      {
+        "_path": "site-packages/zarr/storage/_wrapper.py",
+        "path_type": "hardlink",
+        "sha256": "ee3994d60ee82fb9d66e1936c478bbe1d0285ca8dcfad1849109c2c924ab9a28",
+        "size_in_bytes": 7545,
+        "sha256_in_prefix": "ee3994d60ee82fb9d66e1936c478bbe1d0285ca8dcfad1849109c2c924ab9a28"
+      },
+      {
+        "_path": "site-packages/zarr/storage/_zip.py",
+        "path_type": "hardlink",
+        "sha256": "e13fd833f20954ab8177e0aba7427ddd8f01b53ee0610f216fb7cc9425fa96d2",
+        "size_in_bytes": 18242,
+        "sha256_in_prefix": "e13fd833f20954ab8177e0aba7427ddd8f01b53ee0610f216fb7cc9425fa96d2"
+      },
+      {
+        "_path": "site-packages/zarr/testing/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "1e9c6ffc243f553924405c4b4252a3f69a7240babb8bded332c210ea70cc8d20",
+        "size_in_bytes": 954,
+        "sha256_in_prefix": "1e9c6ffc243f553924405c4b4252a3f69a7240babb8bded332c210ea70cc8d20"
+      },
+      {
+        "_path": "site-packages/zarr/testing/buffer.py",
+        "path_type": "hardlink",
+        "sha256": "7161d692c0f2ce899222b3255c490f2f7f83a38c9476ad1b63f443017af73d07",
+        "size_in_bytes": 3285,
+        "sha256_in_prefix": "7161d692c0f2ce899222b3255c490f2f7f83a38c9476ad1b63f443017af73d07"
+      },
+      {
+        "_path": "site-packages/zarr/testing/stateful.py",
+        "path_type": "hardlink",
+        "sha256": "1a12bcc6c264bcea98d621280f2e26b20c9b0f9b98dc29765e37721affda9fdc",
+        "size_in_bytes": 26481,
+        "sha256_in_prefix": "1a12bcc6c264bcea98d621280f2e26b20c9b0f9b98dc29765e37721affda9fdc"
+      },
+      {
+        "_path": "site-packages/zarr/testing/store.py",
+        "path_type": "hardlink",
+        "sha256": "1f5d949d2afbe9b5ca3df1286206076145614aa1e940fecf2d00f8654894e606",
+        "size_in_bytes": 33511,
+        "sha256_in_prefix": "1f5d949d2afbe9b5ca3df1286206076145614aa1e940fecf2d00f8654894e606"
+      },
+      {
+        "_path": "site-packages/zarr/testing/strategies.py",
+        "path_type": "hardlink",
+        "sha256": "9224088ea266b689bf86661842ba22f8a0431ef18addb048c248c0faa3f37d7b",
+        "size_in_bytes": 48263,
+        "sha256_in_prefix": "9224088ea266b689bf86661842ba22f8a0431ef18addb048c248c0faa3f37d7b"
+      },
+      {
+        "_path": "site-packages/zarr/testing/utils.py",
+        "path_type": "hardlink",
+        "sha256": "079f13553d08a106cde677ebc39ea2a130253ae418c65911f7f0b22a492df310",
+        "size_in_bytes": 1096,
+        "sha256_in_prefix": "079f13553d08a106cde677ebc39ea2a130253ae418c65911f7f0b22a492df310"
+      },
+      {
+        "_path": "site-packages/zarr/types.py",
+        "path_type": "hardlink",
+        "sha256": "ec116c9843075e22cc9dcbd800375eb68ed7704dd16827052c95b64de7812e06",
+        "size_in_bytes": 915,
+        "sha256_in_prefix": "ec116c9843075e22cc9dcbd800375eb68ed7704dd16827052c95b64de7812e06"
+      },
+      {
+        "_path": "site-packages/zarr-3.5.0.dist-info/INSTALLER",
+        "path_type": "hardlink",
+        "sha256": "bc33022edcb7639ff53355b4e91dade50a0bbf0299efeb6171d1ec0ba5029cfc",
+        "size_in_bytes": 6,
+        "sha256_in_prefix": "bc33022edcb7639ff53355b4e91dade50a0bbf0299efeb6171d1ec0ba5029cfc"
+      },
+      {
+        "_path": "site-packages/zarr-3.5.0.dist-info/METADATA",
+        "path_type": "hardlink",
+        "sha256": "342035795ce0c65886dfd849c713a2a5b14e7885584fb0657b69a7f0ae471ca1",
+        "size_in_bytes": 6248,
+        "sha256_in_prefix": "342035795ce0c65886dfd849c713a2a5b14e7885584fb0657b69a7f0ae471ca1"
+      },
+      {
+        "_path": "site-packages/zarr-3.5.0.dist-info/RECORD",
+        "path_type": "hardlink",
+        "sha256": "7f98c5c46a021568b85b75b6f36355b6487f8892ae40f4fe5e1e3d76a68a150a",
+        "size_in_bytes": 14526,
+        "sha256_in_prefix": "7f98c5c46a021568b85b75b6f36355b6487f8892ae40f4fe5e1e3d76a68a150a"
+      },
+      {
+        "_path": "site-packages/zarr-3.5.0.dist-info/REQUESTED",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "site-packages/zarr-3.5.0.dist-info/WHEEL",
+        "path_type": "hardlink",
+        "sha256": "da266b2640c891e0e1d24f528a428ca85b913feb9aea66f822bd40b04478044c",
+        "size_in_bytes": 87,
+        "sha256_in_prefix": "da266b2640c891e0e1d24f528a428ca85b913feb9aea66f822bd40b04478044c"
+      },
+      {
+        "_path": "site-packages/zarr-3.5.0.dist-info/direct_url.json",
+        "path_type": "hardlink",
+        "sha256": "5d1092b401a52a8026c5ffbd2b03078dc5477fa10d6aa0d31f41a15cadc47f82",
+        "size_in_bytes": 127,
+        "sha256_in_prefix": "5d1092b401a52a8026c5ffbd2b03078dc5477fa10d6aa0d31f41a15cadc47f82"
+      },
+      {
+        "_path": "site-packages/zarr-3.5.0.dist-info/entry_points.txt",
+        "path_type": "hardlink",
+        "sha256": "f3b10388814ecebf5ba47f8734f49044328cfa9f6e9c066b06fc9b44334211cc",
+        "size_in_bytes": 75,
+        "sha256_in_prefix": "f3b10388814ecebf5ba47f8734f49044328cfa9f6e9c066b06fc9b44334211cc"
+      },
+      {
+        "_path": "site-packages/zarr-3.5.0.dist-info/licenses/LICENSE.txt",
+        "path_type": "hardlink",
+        "sha256": "1d7756f33d3da20d53b162c2eb9beba91ee0dc1aeb4659728b6dc8f2f75941cb",
+        "size_in_bytes": 1124,
+        "sha256_in_prefix": "1d7756f33d3da20d53b162c2eb9beba91ee0dc1aeb4659728b6dc8f2f75941cb"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/zarr/__pycache__/__init__.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 5276
+      },
+      {
+        "_path": "lib/python3.13/site-packages/zarr/_cli/__pycache__/__init__.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 147
+      },
+      {
+        "_path": "lib/python3.13/site-packages/zarr/_cli/__pycache__/cli.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 6776
+      },
+      {
+        "_path": "lib/python3.13/site-packages/zarr/__pycache__/_compat.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 4741
+      },
+      {
+        "_path": "lib/python3.13/site-packages/zarr/__pycache__/_version.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 596
+      },
+      {
+        "_path": "lib/python3.13/site-packages/zarr/abc/__pycache__/__init__.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 146
+      },
+      {
+        "_path": "lib/python3.13/site-packages/zarr/abc/__pycache__/buffer.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 313
+      },
+      {
+        "_path": "lib/python3.13/site-packages/zarr/abc/__pycache__/codec.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 22589
+      },
+      {
+        "_path": "lib/python3.13/site-packages/zarr/abc/__pycache__/metadata.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 2344
+      },
+      {
+        "_path": "lib/python3.13/site-packages/zarr/abc/__pycache__/numcodec.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 6080
+      },
+      {
+        "_path": "lib/python3.13/site-packages/zarr/abc/__pycache__/store.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 29088
+      },
+      {
+        "_path": "lib/python3.13/site-packages/zarr/abc/__pycache__/url_pipeline.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 2532
+      },
+      {
+        "_path": "lib/python3.13/site-packages/zarr/api/__pycache__/__init__.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 146
+      },
+      {
+        "_path": "lib/python3.13/site-packages/zarr/api/__pycache__/asynchronous.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 54084
+      },
+      {
+        "_path": "lib/python3.13/site-packages/zarr/api/__pycache__/synchronous.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 55447
+      },
+      {
+        "_path": "lib/python3.13/site-packages/zarr/buffer/__pycache__/__init__.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 466
+      },
+      {
+        "_path": "lib/python3.13/site-packages/zarr/buffer/__pycache__/cpu.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 341
+      },
+      {
+        "_path": "lib/python3.13/site-packages/zarr/buffer/__pycache__/gpu.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 271
+      },
+      {
+        "_path": "lib/python3.13/site-packages/zarr/codecs/__pycache__/__init__.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 3653
+      },
+      {
+        "_path": "lib/python3.13/site-packages/zarr/codecs/__pycache__/_deprecated_enum.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 3036
+      },
+      {
+        "_path": "lib/python3.13/site-packages/zarr/codecs/__pycache__/_v2.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 8768
+      },
+      {
+        "_path": "lib/python3.13/site-packages/zarr/codecs/__pycache__/blosc.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 14427
+      },
+      {
+        "_path": "lib/python3.13/site-packages/zarr/codecs/__pycache__/bytes.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 15557
+      },
+      {
+        "_path": "lib/python3.13/site-packages/zarr/codecs/__pycache__/cast_value.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 16971
+      },
+      {
+        "_path": "lib/python3.13/site-packages/zarr/codecs/__pycache__/crc32c_.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 3932
+      },
+      {
+        "_path": "lib/python3.13/site-packages/zarr/codecs/__pycache__/gzip.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 4720
+      },
+      {
+        "_path": "lib/python3.13/site-packages/zarr/codecs/numcodecs/__pycache__/__init__.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 937
+      },
+      {
+        "_path": "lib/python3.13/site-packages/zarr/codecs/numcodecs/__pycache__/_codecs.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 24677
+      },
+      {
+        "_path": "lib/python3.13/site-packages/zarr/codecs/__pycache__/scale_offset.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 23285
+      },
+      {
+        "_path": "lib/python3.13/site-packages/zarr/codecs/__pycache__/sharding.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 80991
+      },
+      {
+        "_path": "lib/python3.13/site-packages/zarr/codecs/__pycache__/transpose.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 8098
+      },
+      {
+        "_path": "lib/python3.13/site-packages/zarr/codecs/__pycache__/vlen_utf8.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 7301
+      },
+      {
+        "_path": "lib/python3.13/site-packages/zarr/codecs/__pycache__/zstd.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 5595
+      },
+      {
+        "_path": "lib/python3.13/site-packages/zarr/core/__pycache__/__init__.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 462
+      },
+      {
+        "_path": "lib/python3.13/site-packages/zarr/core/__pycache__/_coalesce.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 10480
+      },
+      {
+        "_path": "lib/python3.13/site-packages/zarr/core/__pycache__/_info.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 6716
+      },
+      {
+        "_path": "lib/python3.13/site-packages/zarr/core/__pycache__/_json.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 5751
+      },
+      {
+        "_path": "lib/python3.13/site-packages/zarr/core/__pycache__/_tree.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 5811
+      },
+      {
+        "_path": "lib/python3.13/site-packages/zarr/core/__pycache__/array.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 221648
+      },
+      {
+        "_path": "lib/python3.13/site-packages/zarr/core/__pycache__/array_spec.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 8991
+      },
+      {
+        "_path": "lib/python3.13/site-packages/zarr/core/__pycache__/attributes.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 3375
+      },
+      {
+        "_path": "lib/python3.13/site-packages/zarr/core/buffer/__pycache__/__init__.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 509
+      },
+      {
+        "_path": "lib/python3.13/site-packages/zarr/core/buffer/__pycache__/core.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 24798
+      },
+      {
+        "_path": "lib/python3.13/site-packages/zarr/core/buffer/__pycache__/cpu.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 13643
+      },
+      {
+        "_path": "lib/python3.13/site-packages/zarr/core/buffer/__pycache__/gpu.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 10062
+      },
+      {
+        "_path": "lib/python3.13/site-packages/zarr/core/__pycache__/chunk_grids.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 47290
+      },
+      {
+        "_path": "lib/python3.13/site-packages/zarr/core/__pycache__/chunk_key_encodings.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 7499
+      },
+      {
+        "_path": "lib/python3.13/site-packages/zarr/core/__pycache__/chunk_utils.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 15720
+      },
+      {
+        "_path": "lib/python3.13/site-packages/zarr/core/__pycache__/codec_pipeline.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 56914
+      },
+      {
+        "_path": "lib/python3.13/site-packages/zarr/core/__pycache__/common.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 36650
+      },
+      {
+        "_path": "lib/python3.13/site-packages/zarr/core/__pycache__/config.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 6620
+      },
+      {
+        "_path": "lib/python3.13/site-packages/zarr/core/__pycache__/context.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 4891
+      },
+      {
+        "_path": "lib/python3.13/site-packages/zarr/core/__pycache__/decode_limit.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 18744
+      },
+      {
+        "_path": "lib/python3.13/site-packages/zarr/core/dtype/__pycache__/__init__.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 8770
+      },
+      {
+        "_path": "lib/python3.13/site-packages/zarr/core/dtype/__pycache__/common.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 11730
+      },
+      {
+        "_path": "lib/python3.13/site-packages/zarr/core/dtype/npy/__pycache__/__init__.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 157
+      },
+      {
+        "_path": "lib/python3.13/site-packages/zarr/core/dtype/npy/__pycache__/bool.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 10007
+      },
+      {
+        "_path": "lib/python3.13/site-packages/zarr/core/dtype/npy/__pycache__/bytes.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 43523
+      },
+      {
+        "_path": "lib/python3.13/site-packages/zarr/core/dtype/npy/__pycache__/common.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 16176
+      },
+      {
+        "_path": "lib/python3.13/site-packages/zarr/core/dtype/npy/__pycache__/complex.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 14833
+      },
+      {
+        "_path": "lib/python3.13/site-packages/zarr/core/dtype/npy/__pycache__/float.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 15665
+      },
+      {
+        "_path": "lib/python3.13/site-packages/zarr/core/dtype/npy/__pycache__/int.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 48289
+      },
+      {
+        "_path": "lib/python3.13/site-packages/zarr/core/dtype/npy/__pycache__/string.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 24533
+      },
+      {
+        "_path": "lib/python3.13/site-packages/zarr/core/dtype/npy/__pycache__/structured.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 34804
+      },
+      {
+        "_path": "lib/python3.13/site-packages/zarr/core/dtype/npy/__pycache__/time.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 31906
+      },
+      {
+        "_path": "lib/python3.13/site-packages/zarr/core/dtype/__pycache__/registry.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 11045
+      },
+      {
+        "_path": "lib/python3.13/site-packages/zarr/core/dtype/__pycache__/wrapper.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 11283
+      },
+      {
+        "_path": "lib/python3.13/site-packages/zarr/core/__pycache__/group.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 151037
+      },
+      {
+        "_path": "lib/python3.13/site-packages/zarr/core/__pycache__/indexing.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 85797
+      },
+      {
+        "_path": "lib/python3.13/site-packages/zarr/core/__pycache__/json_parse.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 3580
+      },
+      {
+        "_path": "lib/python3.13/site-packages/zarr/core/metadata/__pycache__/__init__.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 559
+      },
+      {
+        "_path": "lib/python3.13/site-packages/zarr/core/metadata/__pycache__/common.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 536
+      },
+      {
+        "_path": "lib/python3.13/site-packages/zarr/core/metadata/__pycache__/io.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 14416
+      },
+      {
+        "_path": "lib/python3.13/site-packages/zarr/core/metadata/__pycache__/repair.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 20649
+      },
+      {
+        "_path": "lib/python3.13/site-packages/zarr/core/metadata/__pycache__/v2.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 16738
+      },
+      {
+        "_path": "lib/python3.13/site-packages/zarr/core/metadata/__pycache__/v3.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 35682
+      },
+      {
+        "_path": "lib/python3.13/site-packages/zarr/core/__pycache__/sync.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 10754
+      },
+      {
+        "_path": "lib/python3.13/site-packages/zarr/core/__pycache__/sync_group.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 6327
+      },
+      {
+        "_path": "lib/python3.13/site-packages/zarr/__pycache__/dtype.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 2285
+      },
+      {
+        "_path": "lib/python3.13/site-packages/zarr/__pycache__/errors.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 7275
+      },
+      {
+        "_path": "lib/python3.13/site-packages/zarr/experimental/__pycache__/__init__.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 370
+      },
+      {
+        "_path": "lib/python3.13/site-packages/zarr/experimental/__pycache__/cache_store.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 26001
+      },
+      {
+        "_path": "lib/python3.13/site-packages/zarr/metadata/__pycache__/__init__.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 151
+      },
+      {
+        "_path": "lib/python3.13/site-packages/zarr/metadata/__pycache__/migrate_v3.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 13685
+      },
+      {
+        "_path": "lib/python3.13/site-packages/zarr/__pycache__/registry.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 30314
+      },
+      {
+        "_path": "lib/python3.13/site-packages/zarr/storage/__pycache__/__init__.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 2450
+      },
+      {
+        "_path": "lib/python3.13/site-packages/zarr/storage/__pycache__/_common.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 28796
+      },
+      {
+        "_path": "lib/python3.13/site-packages/zarr/storage/__pycache__/_fsspec.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 21047
+      },
+      {
+        "_path": "lib/python3.13/site-packages/zarr/storage/__pycache__/_local.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 20914
+      },
+      {
+        "_path": "lib/python3.13/site-packages/zarr/storage/__pycache__/_logging.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 16947
+      },
+      {
+        "_path": "lib/python3.13/site-packages/zarr/storage/__pycache__/_memory.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 30274
+      },
+      {
+        "_path": "lib/python3.13/site-packages/zarr/storage/__pycache__/_obstore.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 23699
+      },
+      {
+        "_path": "lib/python3.13/site-packages/zarr/storage/__pycache__/_url_pipeline.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 24299
+      },
+      {
+        "_path": "lib/python3.13/site-packages/zarr/storage/__pycache__/_utils.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 11390
+      },
+      {
+        "_path": "lib/python3.13/site-packages/zarr/storage/__pycache__/_wrapper.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 13932
+      },
+      {
+        "_path": "lib/python3.13/site-packages/zarr/storage/__pycache__/_zip.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 23597
+      },
+      {
+        "_path": "lib/python3.13/site-packages/zarr/testing/__pycache__/__init__.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 1010
+      },
+      {
+        "_path": "lib/python3.13/site-packages/zarr/testing/__pycache__/buffer.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 5029
+      },
+      {
+        "_path": "lib/python3.13/site-packages/zarr/testing/__pycache__/stateful.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 42299
+      },
+      {
+        "_path": "lib/python3.13/site-packages/zarr/testing/__pycache__/store.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 49441
+      },
+      {
+        "_path": "lib/python3.13/site-packages/zarr/testing/__pycache__/strategies.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 63385
+      },
+      {
+        "_path": "lib/python3.13/site-packages/zarr/testing/__pycache__/utils.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 2173
+      },
+      {
+        "_path": "lib/python3.13/site-packages/zarr/__pycache__/types.cpython-313.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 1525
+      }
+    ]
+  },
+  "link": {
+    "source": "/Users/adi/miniconda3/pkgs/zarr-3.5.0-pyhc364b38_0",
+    "type": 1
+  }
+}

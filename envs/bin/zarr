@@ -1,4 +1,6 @@
-#!/Users/adi/Documents/ClimateChangeOS/envs/bin/python
+#!/bin/sh
+'''exec' /Users/adi/Documents/ClimateChangeOS/envs/bin/python "$0" "$@"
+' '''
 import sys
 from zarr._cli.cli import app
 if __name__ == '__main__':

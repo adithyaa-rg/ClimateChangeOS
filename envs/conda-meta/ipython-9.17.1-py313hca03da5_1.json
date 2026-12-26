@@ -1,0 +1,2962 @@
+{
+  "name": "ipython",
+  "version": "9.17.1",
+  "build": "py313hca03da5_1",
+  "build_number": 1,
+  "channel": "https://repo.anaconda.com/pkgs/main/osx-arm64",
+  "subdir": "osx-arm64",
+  "fn": "ipython-9.17.1-py313hca03da5_1.conda",
+  "md5": "2a023ada2e8e6e27372c184aad2e9082",
+  "url": "https://repo.anaconda.com/pkgs/main/osx-arm64/ipython-9.17.1-py313hca03da5_1.conda",
+  "sha256": "3782955082bf7512e5be3997fbf69bd84ed9a96d255ef3e6b4d15f90b544426c",
+  "depends": [
+    "python_abi 3.13.* *_cp313",
+    "python >=3.13,<3.14.0a0",
+    "prompt_toolkit >=3.0.41,<3.1.0",
+    "traitlets >=5.13.0",
+    "ipython_pygments_lexers >=1.0.0",
+    "stack_data >=0.6.0",
+    "jedi >=0.18.2",
+    "matplotlib-inline >=0.1.6",
+    "pexpect >4.6",
+    "pygments >=2.14.0",
+    "psutil >=7"
+  ],
+  "constrains": [
+    "argcomplete >=3.0",
+    "matplotlib-base >3.9"
+  ],
+  "license": "BSD-3-Clause",
+  "timestamp": 1793714288000,
+  "size": 1358392,
+  "requested_spec": "None",
+  "package_tarball_full_path": "/Users/adi/miniconda3/pkgs/ipython-9.17.1-py313hca03da5_1.conda",
+  "extracted_package_dir": "/Users/adi/miniconda3/pkgs/ipython-9.17.1-py313hca03da5_1",
+  "files": [
+    "bin/ipython",
+    "bin/ipython3",
+    "lib/python3.13/site-packages/IPython/__init__.py",
+    "lib/python3.13/site-packages/IPython/__main__.py",
+    "lib/python3.13/site-packages/IPython/__pycache__/__init__.cpython-313.pyc",
+    "lib/python3.13/site-packages/IPython/__pycache__/__main__.cpython-313.pyc",
+    "lib/python3.13/site-packages/IPython/__pycache__/display.cpython-313.pyc",
+    "lib/python3.13/site-packages/IPython/__pycache__/paths.cpython-313.pyc",
+    "lib/python3.13/site-packages/IPython/core/__init__.py",
+    "lib/python3.13/site-packages/IPython/core/__pycache__/__init__.cpython-313.pyc",
+    "lib/python3.13/site-packages/IPython/core/__pycache__/_dunder_ops.cpython-313.pyc",
+    "lib/python3.13/site-packages/IPython/core/__pycache__/alias.cpython-313.pyc",
+    "lib/python3.13/site-packages/IPython/core/__pycache__/application.cpython-313.pyc",
+    "lib/python3.13/site-packages/IPython/core/__pycache__/async_helpers.cpython-313.pyc",
+    "lib/python3.13/site-packages/IPython/core/__pycache__/autocall.cpython-313.pyc",
+    "lib/python3.13/site-packages/IPython/core/__pycache__/builtin_trap.cpython-313.pyc",
+    "lib/python3.13/site-packages/IPython/core/__pycache__/compilerop.cpython-313.pyc",
+    "lib/python3.13/site-packages/IPython/core/__pycache__/completer.cpython-313.pyc",
+    "lib/python3.13/site-packages/IPython/core/__pycache__/completerlib.cpython-313.pyc",
+    "lib/python3.13/site-packages/IPython/core/__pycache__/crashhandler.cpython-313.pyc",
+    "lib/python3.13/site-packages/IPython/core/__pycache__/debugger.cpython-313.pyc",
+    "lib/python3.13/site-packages/IPython/core/__pycache__/debugger_backport.cpython-313.pyc",
+    "lib/python3.13/site-packages/IPython/core/__pycache__/display.cpython-313.pyc",
+    "lib/python3.13/site-packages/IPython/core/__pycache__/display_functions.cpython-313.pyc",
+    "lib/python3.13/site-packages/IPython/core/__pycache__/display_trap.cpython-313.pyc",
+    "lib/python3.13/site-packages/IPython/core/__pycache__/displayhook.cpython-313.pyc",
+    "lib/python3.13/site-packages/IPython/core/__pycache__/displaypub.cpython-313.pyc",
+    "lib/python3.13/site-packages/IPython/core/__pycache__/doctb.cpython-313.pyc",
+    "lib/python3.13/site-packages/IPython/core/__pycache__/error.cpython-313.pyc",
+    "lib/python3.13/site-packages/IPython/core/__pycache__/events.cpython-313.pyc",
+    "lib/python3.13/site-packages/IPython/core/__pycache__/extensions.cpython-313.pyc",
+    "lib/python3.13/site-packages/IPython/core/__pycache__/formatters.cpython-313.pyc",
+    "lib/python3.13/site-packages/IPython/core/__pycache__/getipython.cpython-313.pyc",
+    "lib/python3.13/site-packages/IPython/core/__pycache__/guarded_eval.cpython-313.pyc",
+    "lib/python3.13/site-packages/IPython/core/__pycache__/history.cpython-313.pyc",
+    "lib/python3.13/site-packages/IPython/core/__pycache__/historyapp.cpython-313.pyc",
+    "lib/python3.13/site-packages/IPython/core/__pycache__/hooks.cpython-313.pyc",
+    "lib/python3.13/site-packages/IPython/core/__pycache__/inputtransformer2.cpython-313.pyc",
+    "lib/python3.13/site-packages/IPython/core/__pycache__/interactiveshell.cpython-313.pyc",
+    "lib/python3.13/site-packages/IPython/core/__pycache__/kitty.cpython-313.pyc",
+    "lib/python3.13/site-packages/IPython/core/__pycache__/latex_symbols.cpython-313.pyc",
+    "lib/python3.13/site-packages/IPython/core/__pycache__/logger.cpython-313.pyc",
+    "lib/python3.13/site-packages/IPython/core/__pycache__/macro.cpython-313.pyc",
+    "lib/python3.13/site-packages/IPython/core/__pycache__/magic.cpython-313.pyc",
+    "lib/python3.13/site-packages/IPython/core/__pycache__/magic_arguments.cpython-313.pyc",
+    "lib/python3.13/site-packages/IPython/core/__pycache__/oinspect.cpython-313.pyc",
+    "lib/python3.13/site-packages/IPython/core/__pycache__/page.cpython-313.pyc",
+    "lib/python3.13/site-packages/IPython/core/__pycache__/payload.cpython-313.pyc",
+    "lib/python3.13/site-packages/IPython/core/__pycache__/payloadpage.cpython-313.pyc",
+    "lib/python3.13/site-packages/IPython/core/__pycache__/prefilter.cpython-313.pyc",
+    "lib/python3.13/site-packages/IPython/core/__pycache__/profileapp.cpython-313.pyc",
+    "lib/python3.13/site-packages/IPython/core/__pycache__/profiledir.cpython-313.pyc",
+    "lib/python3.13/site-packages/IPython/core/__pycache__/pylabtools.cpython-313.pyc",
+    "lib/python3.13/site-packages/IPython/core/__pycache__/release.cpython-313.pyc",
+    "lib/python3.13/site-packages/IPython/core/__pycache__/shellapp.cpython-313.pyc",
+    "lib/python3.13/site-packages/IPython/core/__pycache__/splitinput.cpython-313.pyc",
+    "lib/python3.13/site-packages/IPython/core/__pycache__/tbtools.cpython-313.pyc",
+    "lib/python3.13/site-packages/IPython/core/__pycache__/tips.cpython-313.pyc",
+    "lib/python3.13/site-packages/IPython/core/__pycache__/ultratb.cpython-313.pyc",
+    "lib/python3.13/site-packages/IPython/core/__pycache__/usage.cpython-313.pyc",
+    "lib/python3.13/site-packages/IPython/core/_dunder_ops.py",
+    "lib/python3.13/site-packages/IPython/core/alias.py",
+    "lib/python3.13/site-packages/IPython/core/application.py",
+    "lib/python3.13/site-packages/IPython/core/async_helpers.py",
+    "lib/python3.13/site-packages/IPython/core/autocall.py",
+    "lib/python3.13/site-packages/IPython/core/builtin_trap.py",
+    "lib/python3.13/site-packages/IPython/core/compilerop.py",
+    "lib/python3.13/site-packages/IPython/core/completer.py",
+    "lib/python3.13/site-packages/IPython/core/completerlib.py",
+    "lib/python3.13/site-packages/IPython/core/crashhandler.py",
+    "lib/python3.13/site-packages/IPython/core/debugger.py",
+    "lib/python3.13/site-packages/IPython/core/debugger_backport.py",
+    "lib/python3.13/site-packages/IPython/core/display.py",
+    "lib/python3.13/site-packages/IPython/core/display_functions.py",
+    "lib/python3.13/site-packages/IPython/core/display_trap.py",
+    "lib/python3.13/site-packages/IPython/core/displayhook.py",
+    "lib/python3.13/site-packages/IPython/core/displaypub.py",
+    "lib/python3.13/site-packages/IPython/core/doctb.py",
+    "lib/python3.13/site-packages/IPython/core/error.py",
+    "lib/python3.13/site-packages/IPython/core/events.py",
+    "lib/python3.13/site-packages/IPython/core/extensions.py",
+    "lib/python3.13/site-packages/IPython/core/formatters.py",
+    "lib/python3.13/site-packages/IPython/core/getipython.py",
+    "lib/python3.13/site-packages/IPython/core/guarded_eval.py",
+    "lib/python3.13/site-packages/IPython/core/history.py",
+    "lib/python3.13/site-packages/IPython/core/historyapp.py",
+    "lib/python3.13/site-packages/IPython/core/hooks.py",
+    "lib/python3.13/site-packages/IPython/core/inputtransformer2.py",
+    "lib/python3.13/site-packages/IPython/core/interactiveshell.py",
+    "lib/python3.13/site-packages/IPython/core/kitty.py",
+    "lib/python3.13/site-packages/IPython/core/latex_symbols.py",
+    "lib/python3.13/site-packages/IPython/core/logger.py",
+    "lib/python3.13/site-packages/IPython/core/macro.py",
+    "lib/python3.13/site-packages/IPython/core/magic.py",
+    "lib/python3.13/site-packages/IPython/core/magic_arguments.py",
+    "lib/python3.13/site-packages/IPython/core/magics/__init__.py",
+    "lib/python3.13/site-packages/IPython/core/magics/__pycache__/__init__.cpython-313.pyc",
+    "lib/python3.13/site-packages/IPython/core/magics/__pycache__/_table.cpython-313.pyc",
+    "lib/python3.13/site-packages/IPython/core/magics/__pycache__/ast_mod.cpython-313.pyc",
+    "lib/python3.13/site-packages/IPython/core/magics/__pycache__/auto.cpython-313.pyc",
+    "lib/python3.13/site-packages/IPython/core/magics/__pycache__/basic.cpython-313.pyc",
+    "lib/python3.13/site-packages/IPython/core/magics/__pycache__/code.cpython-313.pyc",
+    "lib/python3.13/site-packages/IPython/core/magics/__pycache__/config.cpython-313.pyc",
+    "lib/python3.13/site-packages/IPython/core/magics/__pycache__/display.cpython-313.pyc",
+    "lib/python3.13/site-packages/IPython/core/magics/__pycache__/execution.cpython-313.pyc",
+    "lib/python3.13/site-packages/IPython/core/magics/__pycache__/extension.cpython-313.pyc",
+    "lib/python3.13/site-packages/IPython/core/magics/__pycache__/history.cpython-313.pyc",
+    "lib/python3.13/site-packages/IPython/core/magics/__pycache__/logging.cpython-313.pyc",
+    "lib/python3.13/site-packages/IPython/core/magics/__pycache__/namespace.cpython-313.pyc",
+    "lib/python3.13/site-packages/IPython/core/magics/__pycache__/osm.cpython-313.pyc",
+    "lib/python3.13/site-packages/IPython/core/magics/__pycache__/packaging.cpython-313.pyc",
+    "lib/python3.13/site-packages/IPython/core/magics/__pycache__/pylab.cpython-313.pyc",
+    "lib/python3.13/site-packages/IPython/core/magics/__pycache__/script.cpython-313.pyc",
+    "lib/python3.13/site-packages/IPython/core/magics/_table.py",
+    "lib/python3.13/site-packages/IPython/core/magics/ast_mod.py",
+    "lib/python3.13/site-packages/IPython/core/magics/auto.py",
+    "lib/python3.13/site-packages/IPython/core/magics/basic.py",
+    "lib/python3.13/site-packages/IPython/core/magics/code.py",
+    "lib/python3.13/site-packages/IPython/core/magics/config.py",
+    "lib/python3.13/site-packages/IPython/core/magics/display.py",
+    "lib/python3.13/site-packages/IPython/core/magics/execution.py",
+    "lib/python3.13/site-packages/IPython/core/magics/extension.py",
+    "lib/python3.13/site-packages/IPython/core/magics/history.py",
+    "lib/python3.13/site-packages/IPython/core/magics/logging.py",
+    "lib/python3.13/site-packages/IPython/core/magics/namespace.py",
+    "lib/python3.13/site-packages/IPython/core/magics/osm.py",
+    "lib/python3.13/site-packages/IPython/core/magics/packaging.py",
+    "lib/python3.13/site-packages/IPython/core/magics/pylab.py",
+    "lib/python3.13/site-packages/IPython/core/magics/script.py",
+    "lib/python3.13/site-packages/IPython/core/oinspect.py",
+    "lib/python3.13/site-packages/IPython/core/page.py",
+    "lib/python3.13/site-packages/IPython/core/payload.py",
+    "lib/python3.13/site-packages/IPython/core/payloadpage.py",
+    "lib/python3.13/site-packages/IPython/core/prefilter.py",
+    "lib/python3.13/site-packages/IPython/core/profile/README_STARTUP",
+    "lib/python3.13/site-packages/IPython/core/profileapp.py",
+    "lib/python3.13/site-packages/IPython/core/profiledir.py",
+    "lib/python3.13/site-packages/IPython/core/pylabtools.py",
+    "lib/python3.13/site-packages/IPython/core/release.py",
+    "lib/python3.13/site-packages/IPython/core/shellapp.py",
+    "lib/python3.13/site-packages/IPython/core/splitinput.py",
+    "lib/python3.13/site-packages/IPython/core/tbtools.py",
+    "lib/python3.13/site-packages/IPython/core/tips.py",
+    "lib/python3.13/site-packages/IPython/core/ultratb.py",
+    "lib/python3.13/site-packages/IPython/core/usage.py",
+    "lib/python3.13/site-packages/IPython/display.py",
+    "lib/python3.13/site-packages/IPython/extensions/__init__.py",
+    "lib/python3.13/site-packages/IPython/extensions/__pycache__/__init__.cpython-313.pyc",
+    "lib/python3.13/site-packages/IPython/extensions/__pycache__/autoreload.cpython-313.pyc",
+    "lib/python3.13/site-packages/IPython/extensions/__pycache__/storemagic.cpython-313.pyc",
+    "lib/python3.13/site-packages/IPython/extensions/autoreload.py",
+    "lib/python3.13/site-packages/IPython/extensions/deduperreload/__init__.py",
+    "lib/python3.13/site-packages/IPython/extensions/deduperreload/__pycache__/__init__.cpython-313.pyc",
+    "lib/python3.13/site-packages/IPython/extensions/deduperreload/__pycache__/deduperreload.cpython-313.pyc",
+    "lib/python3.13/site-packages/IPython/extensions/deduperreload/__pycache__/deduperreload_patching.cpython-313.pyc",
+    "lib/python3.13/site-packages/IPython/extensions/deduperreload/deduperreload.py",
+    "lib/python3.13/site-packages/IPython/extensions/deduperreload/deduperreload_patching.py",
+    "lib/python3.13/site-packages/IPython/extensions/storemagic.py",
+    "lib/python3.13/site-packages/IPython/external/__init__.py",
+    "lib/python3.13/site-packages/IPython/external/__pycache__/__init__.cpython-313.pyc",
+    "lib/python3.13/site-packages/IPython/external/__pycache__/pickleshare.cpython-313.pyc",
+    "lib/python3.13/site-packages/IPython/external/__pycache__/qt_for_kernel.cpython-313.pyc",
+    "lib/python3.13/site-packages/IPython/external/__pycache__/qt_loaders.cpython-313.pyc",
+    "lib/python3.13/site-packages/IPython/external/pickleshare.py",
+    "lib/python3.13/site-packages/IPython/external/qt_for_kernel.py",
+    "lib/python3.13/site-packages/IPython/external/qt_loaders.py",
+    "lib/python3.13/site-packages/IPython/lib/__init__.py",
+    "lib/python3.13/site-packages/IPython/lib/__pycache__/__init__.cpython-313.pyc",
+    "lib/python3.13/site-packages/IPython/lib/__pycache__/backgroundjobs.cpython-313.pyc",
+    "lib/python3.13/site-packages/IPython/lib/__pycache__/clipboard.cpython-313.pyc",
+    "lib/python3.13/site-packages/IPython/lib/__pycache__/deepreload.cpython-313.pyc",
+    "lib/python3.13/site-packages/IPython/lib/__pycache__/demo.cpython-313.pyc",
+    "lib/python3.13/site-packages/IPython/lib/__pycache__/display.cpython-313.pyc",
+    "lib/python3.13/site-packages/IPython/lib/__pycache__/editorhooks.cpython-313.pyc",
+    "lib/python3.13/site-packages/IPython/lib/__pycache__/guisupport.cpython-313.pyc",
+    "lib/python3.13/site-packages/IPython/lib/__pycache__/latextools.cpython-313.pyc",
+    "lib/python3.13/site-packages/IPython/lib/__pycache__/lexers.cpython-313.pyc",
+    "lib/python3.13/site-packages/IPython/lib/__pycache__/pretty.cpython-313.pyc",
+    "lib/python3.13/site-packages/IPython/lib/backgroundjobs.py",
+    "lib/python3.13/site-packages/IPython/lib/clipboard.py",
+    "lib/python3.13/site-packages/IPython/lib/deepreload.py",
+    "lib/python3.13/site-packages/IPython/lib/demo.py",
+    "lib/python3.13/site-packages/IPython/lib/display.py",
+    "lib/python3.13/site-packages/IPython/lib/editorhooks.py",
+    "lib/python3.13/site-packages/IPython/lib/guisupport.py",
+    "lib/python3.13/site-packages/IPython/lib/latextools.py",
+    "lib/python3.13/site-packages/IPython/lib/lexers.py",
+    "lib/python3.13/site-packages/IPython/lib/pretty.py",
+    "lib/python3.13/site-packages/IPython/paths.py",
+    "lib/python3.13/site-packages/IPython/py.typed",
+    "lib/python3.13/site-packages/IPython/sphinxext/__init__.py",
+    "lib/python3.13/site-packages/IPython/sphinxext/__pycache__/__init__.cpython-313.pyc",
+    "lib/python3.13/site-packages/IPython/sphinxext/__pycache__/custom_doctests.cpython-313.pyc",
+    "lib/python3.13/site-packages/IPython/sphinxext/__pycache__/ipython_console_highlighting.cpython-313.pyc",
+    "lib/python3.13/site-packages/IPython/sphinxext/__pycache__/ipython_directive.cpython-313.pyc",
+    "lib/python3.13/site-packages/IPython/sphinxext/custom_doctests.py",
+    "lib/python3.13/site-packages/IPython/sphinxext/ipython_console_highlighting.py",
+    "lib/python3.13/site-packages/IPython/sphinxext/ipython_directive.py",
+    "lib/python3.13/site-packages/IPython/sphinxext/tests/__init__.py",
+    "lib/python3.13/site-packages/IPython/sphinxext/tests/__pycache__/__init__.cpython-313.pyc",
+    "lib/python3.13/site-packages/IPython/sphinxext/tests/__pycache__/test_ansi_stripping.cpython-313.pyc",
+    "lib/python3.13/site-packages/IPython/sphinxext/tests/test_ansi_stripping.py",
+    "lib/python3.13/site-packages/IPython/terminal/__init__.py",
+    "lib/python3.13/site-packages/IPython/terminal/__pycache__/__init__.cpython-313.pyc",
+    "lib/python3.13/site-packages/IPython/terminal/__pycache__/debugger.cpython-313.pyc",
+    "lib/python3.13/site-packages/IPython/terminal/__pycache__/embed.cpython-313.pyc",
+    "lib/python3.13/site-packages/IPython/terminal/__pycache__/interactiveshell.cpython-313.pyc",
+    "lib/python3.13/site-packages/IPython/terminal/__pycache__/ipapp.cpython-313.pyc",
+    "lib/python3.13/site-packages/IPython/terminal/__pycache__/magics.cpython-313.pyc",
+    "lib/python3.13/site-packages/IPython/terminal/__pycache__/prompts.cpython-313.pyc",
+    "lib/python3.13/site-packages/IPython/terminal/__pycache__/ptutils.cpython-313.pyc",
+    "lib/python3.13/site-packages/IPython/terminal/debugger.py",
+    "lib/python3.13/site-packages/IPython/terminal/embed.py",
+    "lib/python3.13/site-packages/IPython/terminal/interactiveshell.py",
+    "lib/python3.13/site-packages/IPython/terminal/ipapp.py",
+    "lib/python3.13/site-packages/IPython/terminal/magics.py",
+    "lib/python3.13/site-packages/IPython/terminal/prompts.py",
+    "lib/python3.13/site-packages/IPython/terminal/pt_inputhooks/__init__.py",
+    "lib/python3.13/site-packages/IPython/terminal/pt_inputhooks/__pycache__/__init__.cpython-313.pyc",
+    "lib/python3.13/site-packages/IPython/terminal/pt_inputhooks/__pycache__/asyncio.cpython-313.pyc",
+    "lib/python3.13/site-packages/IPython/terminal/pt_inputhooks/__pycache__/glut.cpython-313.pyc",
+    "lib/python3.13/site-packages/IPython/terminal/pt_inputhooks/__pycache__/gtk.cpython-313.pyc",
+    "lib/python3.13/site-packages/IPython/terminal/pt_inputhooks/__pycache__/gtk3.cpython-313.pyc",
+    "lib/python3.13/site-packages/IPython/terminal/pt_inputhooks/__pycache__/gtk4.cpython-313.pyc",
+    "lib/python3.13/site-packages/IPython/terminal/pt_inputhooks/__pycache__/osx.cpython-313.pyc",
+    "lib/python3.13/site-packages/IPython/terminal/pt_inputhooks/__pycache__/pyglet.cpython-313.pyc",
+    "lib/python3.13/site-packages/IPython/terminal/pt_inputhooks/__pycache__/qt.cpython-313.pyc",
+    "lib/python3.13/site-packages/IPython/terminal/pt_inputhooks/__pycache__/tk.cpython-313.pyc",
+    "lib/python3.13/site-packages/IPython/terminal/pt_inputhooks/__pycache__/wx.cpython-313.pyc",
+    "lib/python3.13/site-packages/IPython/terminal/pt_inputhooks/asyncio.py",
+    "lib/python3.13/site-packages/IPython/terminal/pt_inputhooks/glut.py",
+    "lib/python3.13/site-packages/IPython/terminal/pt_inputhooks/gtk.py",
+    "lib/python3.13/site-packages/IPython/terminal/pt_inputhooks/gtk3.py",
+    "lib/python3.13/site-packages/IPython/terminal/pt_inputhooks/gtk4.py",
+    "lib/python3.13/site-packages/IPython/terminal/pt_inputhooks/osx.py",
+    "lib/python3.13/site-packages/IPython/terminal/pt_inputhooks/pyglet.py",
+    "lib/python3.13/site-packages/IPython/terminal/pt_inputhooks/qt.py",
+    "lib/python3.13/site-packages/IPython/terminal/pt_inputhooks/tk.py",
+    "lib/python3.13/site-packages/IPython/terminal/pt_inputhooks/wx.py",
+    "lib/python3.13/site-packages/IPython/terminal/ptutils.py",
+    "lib/python3.13/site-packages/IPython/terminal/shortcuts/__init__.py",
+    "lib/python3.13/site-packages/IPython/terminal/shortcuts/__pycache__/__init__.cpython-313.pyc",
+    "lib/python3.13/site-packages/IPython/terminal/shortcuts/__pycache__/auto_match.cpython-313.pyc",
+    "lib/python3.13/site-packages/IPython/terminal/shortcuts/__pycache__/auto_suggest.cpython-313.pyc",
+    "lib/python3.13/site-packages/IPython/terminal/shortcuts/__pycache__/filters.cpython-313.pyc",
+    "lib/python3.13/site-packages/IPython/terminal/shortcuts/auto_match.py",
+    "lib/python3.13/site-packages/IPython/terminal/shortcuts/auto_suggest.py",
+    "lib/python3.13/site-packages/IPython/terminal/shortcuts/filters.py",
+    "lib/python3.13/site-packages/IPython/terminal/tests/__init__.py",
+    "lib/python3.13/site-packages/IPython/terminal/tests/__pycache__/__init__.cpython-313.pyc",
+    "lib/python3.13/site-packages/IPython/terminal/tests/__pycache__/test_ptutils.cpython-313.pyc",
+    "lib/python3.13/site-packages/IPython/terminal/tests/test_ptutils.py",
+    "lib/python3.13/site-packages/IPython/testing/__init__.py",
+    "lib/python3.13/site-packages/IPython/testing/__pycache__/__init__.cpython-313.pyc",
+    "lib/python3.13/site-packages/IPython/testing/__pycache__/decorators.cpython-313.pyc",
+    "lib/python3.13/site-packages/IPython/testing/__pycache__/globalipapp.cpython-313.pyc",
+    "lib/python3.13/site-packages/IPython/testing/__pycache__/ipunittest.cpython-313.pyc",
+    "lib/python3.13/site-packages/IPython/testing/__pycache__/skipdoctest.cpython-313.pyc",
+    "lib/python3.13/site-packages/IPython/testing/__pycache__/tools.cpython-313.pyc",
+    "lib/python3.13/site-packages/IPython/testing/decorators.py",
+    "lib/python3.13/site-packages/IPython/testing/globalipapp.py",
+    "lib/python3.13/site-packages/IPython/testing/ipunittest.py",
+    "lib/python3.13/site-packages/IPython/testing/plugin/__init__.py",
+    "lib/python3.13/site-packages/IPython/testing/plugin/__pycache__/__init__.cpython-313.pyc",
+    "lib/python3.13/site-packages/IPython/testing/plugin/__pycache__/dtexample.cpython-313.pyc",
+    "lib/python3.13/site-packages/IPython/testing/plugin/__pycache__/ipdoctest.cpython-313.pyc",
+    "lib/python3.13/site-packages/IPython/testing/plugin/__pycache__/pytest_ipdoctest.cpython-313.pyc",
+    "lib/python3.13/site-packages/IPython/testing/plugin/__pycache__/setup.cpython-313.pyc",
+    "lib/python3.13/site-packages/IPython/testing/plugin/__pycache__/simple.cpython-313.pyc",
+    "lib/python3.13/site-packages/IPython/testing/plugin/__pycache__/simplevars.cpython-313.pyc",
+    "lib/python3.13/site-packages/IPython/testing/plugin/__pycache__/test_ipdoctest.cpython-313.pyc",
+    "lib/python3.13/site-packages/IPython/testing/plugin/__pycache__/test_refs.cpython-313.pyc",
+    "lib/python3.13/site-packages/IPython/testing/plugin/dtexample.py",
+    "lib/python3.13/site-packages/IPython/testing/plugin/ipdoctest.py",
+    "lib/python3.13/site-packages/IPython/testing/plugin/pytest_ipdoctest.py",
+    "lib/python3.13/site-packages/IPython/testing/plugin/setup.py",
+    "lib/python3.13/site-packages/IPython/testing/plugin/simple.py",
+    "lib/python3.13/site-packages/IPython/testing/plugin/simplevars.py",
+    "lib/python3.13/site-packages/IPython/testing/plugin/test_combo.txt",
+    "lib/python3.13/site-packages/IPython/testing/plugin/test_example.txt",
+    "lib/python3.13/site-packages/IPython/testing/plugin/test_exampleip.txt",
+    "lib/python3.13/site-packages/IPython/testing/plugin/test_ipdoctest.py",
+    "lib/python3.13/site-packages/IPython/testing/plugin/test_refs.py",
+    "lib/python3.13/site-packages/IPython/testing/skipdoctest.py",
+    "lib/python3.13/site-packages/IPython/testing/tools.py",
+    "lib/python3.13/site-packages/IPython/utils/PyColorize.py",
+    "lib/python3.13/site-packages/IPython/utils/__init__.py",
+    "lib/python3.13/site-packages/IPython/utils/__pycache__/PyColorize.cpython-313.pyc",
+    "lib/python3.13/site-packages/IPython/utils/__pycache__/__init__.cpython-313.pyc",
+    "lib/python3.13/site-packages/IPython/utils/__pycache__/_process_common.cpython-313.pyc",
+    "lib/python3.13/site-packages/IPython/utils/__pycache__/_process_emscripten.cpython-313.pyc",
+    "lib/python3.13/site-packages/IPython/utils/__pycache__/_process_posix.cpython-313.pyc",
+    "lib/python3.13/site-packages/IPython/utils/__pycache__/_process_win32.cpython-313.pyc",
+    "lib/python3.13/site-packages/IPython/utils/__pycache__/_sysinfo.cpython-313.pyc",
+    "lib/python3.13/site-packages/IPython/utils/__pycache__/capture.cpython-313.pyc",
+    "lib/python3.13/site-packages/IPython/utils/__pycache__/coloransi.cpython-313.pyc",
+    "lib/python3.13/site-packages/IPython/utils/__pycache__/contexts.cpython-313.pyc",
+    "lib/python3.13/site-packages/IPython/utils/__pycache__/data.cpython-313.pyc",
+    "lib/python3.13/site-packages/IPython/utils/__pycache__/decorators.cpython-313.pyc",
+    "lib/python3.13/site-packages/IPython/utils/__pycache__/dir2.cpython-313.pyc",
+    "lib/python3.13/site-packages/IPython/utils/__pycache__/docs.cpython-313.pyc",
+    "lib/python3.13/site-packages/IPython/utils/__pycache__/encoding.cpython-313.pyc",
+    "lib/python3.13/site-packages/IPython/utils/__pycache__/frame.cpython-313.pyc",
+    "lib/python3.13/site-packages/IPython/utils/__pycache__/generics.cpython-313.pyc",
+    "lib/python3.13/site-packages/IPython/utils/__pycache__/importstring.cpython-313.pyc",
+    "lib/python3.13/site-packages/IPython/utils/__pycache__/io.cpython-313.pyc",
+    "lib/python3.13/site-packages/IPython/utils/__pycache__/ipstruct.cpython-313.pyc",
+    "lib/python3.13/site-packages/IPython/utils/__pycache__/module_paths.cpython-313.pyc",
+    "lib/python3.13/site-packages/IPython/utils/__pycache__/openpy.cpython-313.pyc",
+    "lib/python3.13/site-packages/IPython/utils/__pycache__/path.cpython-313.pyc",
+    "lib/python3.13/site-packages/IPython/utils/__pycache__/process.cpython-313.pyc",
+    "lib/python3.13/site-packages/IPython/utils/__pycache__/sentinel.cpython-313.pyc",
+    "lib/python3.13/site-packages/IPython/utils/__pycache__/strdispatch.cpython-313.pyc",
+    "lib/python3.13/site-packages/IPython/utils/__pycache__/sysinfo.cpython-313.pyc",
+    "lib/python3.13/site-packages/IPython/utils/__pycache__/syspathcontext.cpython-313.pyc",
+    "lib/python3.13/site-packages/IPython/utils/__pycache__/tempdir.cpython-313.pyc",
+    "lib/python3.13/site-packages/IPython/utils/__pycache__/terminal.cpython-313.pyc",
+    "lib/python3.13/site-packages/IPython/utils/__pycache__/text.cpython-313.pyc",
+    "lib/python3.13/site-packages/IPython/utils/__pycache__/timing.cpython-313.pyc",
+    "lib/python3.13/site-packages/IPython/utils/__pycache__/tokenutil.cpython-313.pyc",
+    "lib/python3.13/site-packages/IPython/utils/__pycache__/wildcard.cpython-313.pyc",
+    "lib/python3.13/site-packages/IPython/utils/_process_common.py",
+    "lib/python3.13/site-packages/IPython/utils/_process_emscripten.py",
+    "lib/python3.13/site-packages/IPython/utils/_process_posix.py",
+    "lib/python3.13/site-packages/IPython/utils/_process_win32.py",
+    "lib/python3.13/site-packages/IPython/utils/_sysinfo.py",
+    "lib/python3.13/site-packages/IPython/utils/capture.py",
+    "lib/python3.13/site-packages/IPython/utils/coloransi.py",
+    "lib/python3.13/site-packages/IPython/utils/contexts.py",
+    "lib/python3.13/site-packages/IPython/utils/data.py",
+    "lib/python3.13/site-packages/IPython/utils/decorators.py",
+    "lib/python3.13/site-packages/IPython/utils/dir2.py",
+    "lib/python3.13/site-packages/IPython/utils/docs.py",
+    "lib/python3.13/site-packages/IPython/utils/encoding.py",
+    "lib/python3.13/site-packages/IPython/utils/frame.py",
+    "lib/python3.13/site-packages/IPython/utils/generics.py",
+    "lib/python3.13/site-packages/IPython/utils/importstring.py",
+    "lib/python3.13/site-packages/IPython/utils/io.py",
+    "lib/python3.13/site-packages/IPython/utils/ipstruct.py",
+    "lib/python3.13/site-packages/IPython/utils/module_paths.py",
+    "lib/python3.13/site-packages/IPython/utils/openpy.py",
+    "lib/python3.13/site-packages/IPython/utils/path.py",
+    "lib/python3.13/site-packages/IPython/utils/process.py",
+    "lib/python3.13/site-packages/IPython/utils/sentinel.py",
+    "lib/python3.13/site-packages/IPython/utils/strdispatch.py",
+    "lib/python3.13/site-packages/IPython/utils/sysinfo.py",
+    "lib/python3.13/site-packages/IPython/utils/syspathcontext.py",
+    "lib/python3.13/site-packages/IPython/utils/tempdir.py",
+    "lib/python3.13/site-packages/IPython/utils/terminal.py",
+    "lib/python3.13/site-packages/IPython/utils/text.py",
+    "lib/python3.13/site-packages/IPython/utils/timing.py",
+    "lib/python3.13/site-packages/IPython/utils/tokenutil.py",
+    "lib/python3.13/site-packages/IPython/utils/wildcard.py",
+    "lib/python3.13/site-packages/ipython-9.17.1.dist-info/INSTALLER",
+    "lib/python3.13/site-packages/ipython-9.17.1.dist-info/METADATA",
+    "lib/python3.13/site-packages/ipython-9.17.1.dist-info/RECORD",
+    "lib/python3.13/site-packages/ipython-9.17.1.dist-info/REQUESTED",
+    "lib/python3.13/site-packages/ipython-9.17.1.dist-info/WHEEL",
+    "lib/python3.13/site-packages/ipython-9.17.1.dist-info/direct_url.json",
+    "lib/python3.13/site-packages/ipython-9.17.1.dist-info/entry_points.txt",
+    "lib/python3.13/site-packages/ipython-9.17.1.dist-info/licenses/COPYING.rst",
+    "lib/python3.13/site-packages/ipython-9.17.1.dist-info/licenses/LICENSE",
+    "lib/python3.13/site-packages/ipython-9.17.1.dist-info/top_level.txt",
+    "share/man/man1/ipython.1"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "bin/ipython",
+        "prefix_placeholder": "/Users/ec2-user/croot/ipython_1793714260178/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_plac",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "9c2e992fa02a4ca60b28ca2991924da1052a6db7ee58c977add5c2e3371d93ab",
+        "size_in_bytes": 478,
+        "sha256_in_prefix": "bc2dc7a0415495d714e87f55d09dacbaa97d1ede7c33bdd82e3d32525bc65e84"
+      },
+      {
+        "_path": "bin/ipython3",
+        "prefix_placeholder": "/Users/ec2-user/croot/ipython_1793714260178/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_plac",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "9c2e992fa02a4ca60b28ca2991924da1052a6db7ee58c977add5c2e3371d93ab",
+        "size_in_bytes": 478,
+        "sha256_in_prefix": "bc2dc7a0415495d714e87f55d09dacbaa97d1ede7c33bdd82e3d32525bc65e84"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "5fc67e18c59d2966e00b0bb3b1f71211d73dcf98c58b18c4d36a9006ed412a84",
+        "size_in_bytes": 8324,
+        "sha256_in_prefix": "5fc67e18c59d2966e00b0bb3b1f71211d73dcf98c58b18c4d36a9006ed412a84"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/__main__.py",
+        "path_type": "hardlink",
+        "sha256": "5cb83d613b46ecca0b1bba349c5a2f913c62457166566304f07bfd47a05fac91",
+        "size_in_bytes": 471,
+        "sha256_in_prefix": "5cb83d613b46ecca0b1bba349c5a2f913c62457166566304f07bfd47a05fac91"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/__pycache__/__init__.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "68d6312ef4ca7f4754ee648c97cc6539eeee66ed810451568f55e9decede9882",
+        "size_in_bytes": 5321,
+        "sha256_in_prefix": "68d6312ef4ca7f4754ee648c97cc6539eeee66ed810451568f55e9decede9882"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/__pycache__/__main__.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "7aeab6c8f3013037c5ac355bc164ee0da1fee91c468d9a5be6b36a68ca92eeec",
+        "size_in_bytes": 267,
+        "sha256_in_prefix": "7aeab6c8f3013037c5ac355bc164ee0da1fee91c468d9a5be6b36a68ca92eeec"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/__pycache__/display.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "598144a4187700c19a0b3f08dd4ceb9b5926041ce83eeb0df8a36a70d741d4e8",
+        "size_in_bytes": 855,
+        "sha256_in_prefix": "598144a4187700c19a0b3f08dd4ceb9b5926041ce83eeb0df8a36a70d741d4e8"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/__pycache__/paths.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "08c866c4615b2f35aa410f07dfaa6a3cb8c1a521011dbbda178099c94ff2dd64",
+        "size_in_bytes": 5613,
+        "sha256_in_prefix": "08c866c4615b2f35aa410f07dfaa6a3cb8c1a521011dbbda178099c94ff2dd64"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/core/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/core/__pycache__/__init__.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "b68f903100708e1a6aee510d397ab151d7271029dd7d7199b9447bfdb8a64e4a",
+        "size_in_bytes": 150,
+        "sha256_in_prefix": "b68f903100708e1a6aee510d397ab151d7271029dd7d7199b9447bfdb8a64e4a"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/core/__pycache__/_dunder_ops.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "384948e4e6902a0734a9f6464d97da6ca9368c6c6487431380c51a237eb3c285",
+        "size_in_bytes": 2991,
+        "sha256_in_prefix": "384948e4e6902a0734a9f6464d97da6ca9368c6c6487431380c51a237eb3c285"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/core/__pycache__/alias.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "13d60d7a56fc4d77bf18f6d3b9299ca4fc9734cab0a82caedcbb9b9e040ee373",
+        "size_in_bytes": 10699,
+        "sha256_in_prefix": "13d60d7a56fc4d77bf18f6d3b9299ca4fc9734cab0a82caedcbb9b9e040ee373"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/core/__pycache__/application.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "ef2cc54261ffa3d4b54bb30822aef9d72130d97cfc73644381fae6e4e0400c78",
+        "size_in_bytes": 23086,
+        "sha256_in_prefix": "ef2cc54261ffa3d4b54bb30822aef9d72130d97cfc73644381fae6e4e0400c78"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/core/__pycache__/async_helpers.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "02f141e4f6295c73ce331a33bec3c833aa16c812cb80c369ac65ae3ca74a2800",
+        "size_in_bytes": 6154,
+        "sha256_in_prefix": "02f141e4f6295c73ce331a33bec3c833aa16c812cb80c369ac65ae3ca74a2800"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/core/__pycache__/autocall.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "428426e2b73b5a794ac5389bff37eef3e667468d175aa1418b45e2a24da0f8bb",
+        "size_in_bytes": 2358,
+        "sha256_in_prefix": "428426e2b73b5a794ac5389bff37eef3e667468d175aa1418b45e2a24da0f8bb"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/core/__pycache__/builtin_trap.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "ff1b28408ab1ed0385c447e3dc80eff4d5212ed8dc228bb41dc9b1c9f3f22ed4",
+        "size_in_bytes": 4462,
+        "sha256_in_prefix": "ff1b28408ab1ed0385c447e3dc80eff4d5212ed8dc228bb41dc9b1c9f3f22ed4"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/core/__pycache__/compilerop.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "7ce7fa84fcaadf4e8c08be726ada915a8cadd6bb82327f4d2036e7bf59df086b",
+        "size_in_bytes": 6251,
+        "sha256_in_prefix": "7ce7fa84fcaadf4e8c08be726ada915a8cadd6bb82327f4d2036e7bf59df086b"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/core/__pycache__/completer.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "0a436b33d731da68fa1bd449cec40dafc78c8e35ff6a911e156727b7076f24f7",
+        "size_in_bytes": 139349,
+        "sha256_in_prefix": "0a436b33d731da68fa1bd449cec40dafc78c8e35ff6a911e156727b7076f24f7"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/core/__pycache__/completerlib.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "703b9c031a0f2f0191bfbba65d1a58623b8f335102b7a0296a82e105365876b0",
+        "size_in_bytes": 14708,
+        "sha256_in_prefix": "703b9c031a0f2f0191bfbba65d1a58623b8f335102b7a0296a82e105365876b0"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/core/__pycache__/crashhandler.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "dfed856e70155cd47592909d873f73a8a57cc1a3aa93aee05721bad28fa6d7c2",
+        "size_in_bytes": 9126,
+        "sha256_in_prefix": "dfed856e70155cd47592909d873f73a8a57cc1a3aa93aee05721bad28fa6d7c2"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/core/__pycache__/debugger.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "d44cbfd6e193c930cdaf7dc4daf56a8f7585935dca08f9db92a5822677bee610",
+        "size_in_bytes": 54853,
+        "sha256_in_prefix": "d44cbfd6e193c930cdaf7dc4daf56a8f7585935dca08f9db92a5822677bee610"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/core/__pycache__/debugger_backport.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "73d2ecef8b91feaea2da897b6b100e9711b3efc298dd9719f7a6c90755a07148",
+        "size_in_bytes": 9031,
+        "sha256_in_prefix": "73d2ecef8b91feaea2da897b6b100e9711b3efc298dd9719f7a6c90755a07148"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/core/__pycache__/display.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "d872ad01f894eb7c59bbf4aff61f139f89de034fadd6e3565b49f421e22b7f23",
+        "size_in_bytes": 48458,
+        "sha256_in_prefix": "d872ad01f894eb7c59bbf4aff61f139f89de034fadd6e3565b49f421e22b7f23"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/core/__pycache__/display_functions.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "e68347a47e1204181cc6039e928235d847a38705df1a64ba7040b02fb9283d75",
+        "size_in_bytes": 12145,
+        "sha256_in_prefix": "e68347a47e1204181cc6039e928235d847a38705df1a64ba7040b02fb9283d75"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/core/__pycache__/display_trap.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "1e144933171bf7370fa0ce401d21c90e9879407ff6c13cf458a4318efcc4c395",
+        "size_in_bytes": 2547,
+        "sha256_in_prefix": "1e144933171bf7370fa0ce401d21c90e9879407ff6c13cf458a4318efcc4c395"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/core/__pycache__/displayhook.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "acb80507d2860c094961a56aef410a94c40002d6b2c3ef8bae823e2483b9c48b",
+        "size_in_bytes": 15486,
+        "sha256_in_prefix": "acb80507d2860c094961a56aef410a94c40002d6b2c3ef8bae823e2483b9c48b"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/core/__pycache__/displaypub.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "50d273fb731c6d575634f7a099d336e182af68a020b6345a51837325e9cd2d75",
+        "size_in_bytes": 8094,
+        "sha256_in_prefix": "50d273fb731c6d575634f7a099d336e182af68a020b6345a51837325e9cd2d75"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/core/__pycache__/doctb.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "e4b1808ac125bb2bc2e2fd5c0470061f57e97c12d01bb7a04c4306e7ff010e28",
+        "size_in_bytes": 16767,
+        "sha256_in_prefix": "e4b1808ac125bb2bc2e2fd5c0470061f57e97c12d01bb7a04c4306e7ff010e28"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/core/__pycache__/error.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "4ec73070e2b7c61456c7f980af0286c55b39d9d7d260460ca72e40d17c5d8e61",
+        "size_in_bytes": 1856,
+        "sha256_in_prefix": "4ec73070e2b7c61456c7f980af0286c55b39d9d7d260460ca72e40d17c5d8e61"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/core/__pycache__/events.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "edaef104648f0577c530d12d8ee269d6ab9fa2918c68e37f8e78168ac4a3dcef",
+        "size_in_bytes": 6883,
+        "sha256_in_prefix": "edaef104648f0577c530d12d8ee269d6ab9fa2918c68e37f8e78168ac4a3dcef"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/core/__pycache__/extensions.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "8f6f42adbdcbc9f54a95f7bff609df560393952d4c41626048bae2d432f40eeb",
+        "size_in_bytes": 6226,
+        "sha256_in_prefix": "8f6f42adbdcbc9f54a95f7bff609df560393952d4c41626048bae2d432f40eeb"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/core/__pycache__/formatters.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "4f9e06eda46baeb71c7e59038fc37f30db0804e5f4139a27da7e8764176b50ef",
+        "size_in_bytes": 39589,
+        "sha256_in_prefix": "4f9e06eda46baeb71c7e59038fc37f30db0804e5f4139a27da7e8764176b50ef"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/core/__pycache__/getipython.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "11db386f64f84b5faf8a5e0dd7f4813ed00655fb71173d85728ca4f0bab20ad1",
+        "size_in_bytes": 793,
+        "sha256_in_prefix": "11db386f64f84b5faf8a5e0dd7f4813ed00655fb71173d85728ca4f0bab20ad1"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/core/__pycache__/guarded_eval.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "ef36a6e61d870f1cb6c073c699027bda71596d1f9aa655f81a3e483368a386eb",
+        "size_in_bytes": 67096,
+        "sha256_in_prefix": "ef36a6e61d870f1cb6c073c699027bda71596d1f9aa655f81a3e483368a386eb"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/core/__pycache__/history.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "f1182331052ff843bd6e295a67adfcee86294c5ca4bb79f6e94317a6e37810bc",
+        "size_in_bytes": 55208,
+        "sha256_in_prefix": "f1182331052ff843bd6e295a67adfcee86294c5ca4bb79f6e94317a6e37810bc"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/core/__pycache__/historyapp.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "e150bf742d7d26f079316ef2d002d86d1f3db4670005f6fcbce3d257b2b30b19",
+        "size_in_bytes": 7988,
+        "sha256_in_prefix": "e150bf742d7d26f079316ef2d002d86d1f3db4670005f6fcbce3d257b2b30b19"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/core/__pycache__/hooks.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "9208a5386f2719990b3b7c5174f1d72af3a4a667482481d14370c2cca2e833dd",
+        "size_in_bytes": 6056,
+        "sha256_in_prefix": "9208a5386f2719990b3b7c5174f1d72af3a4a667482481d14370c2cca2e833dd"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/core/__pycache__/inputtransformer2.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "20a7cf3df4937c7d94c09bedb2604064f468cea2180880606490ed11751730ad",
+        "size_in_bytes": 39313,
+        "sha256_in_prefix": "20a7cf3df4937c7d94c09bedb2604064f468cea2180880606490ed11751730ad"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/core/__pycache__/interactiveshell.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "203fa09af85c1003873935e2b8b7ef283f25c9c784e24a7c1fd02e31442852f9",
+        "size_in_bytes": 156607,
+        "sha256_in_prefix": "203fa09af85c1003873935e2b8b7ef283f25c9c784e24a7c1fd02e31442852f9"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/core/__pycache__/kitty.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "d12d74ff3ff7545efdae42846c0ca69054570233e744082653c2cec193a2aae8",
+        "size_in_bytes": 7050,
+        "sha256_in_prefix": "d12d74ff3ff7545efdae42846c0ca69054570233e744082653c2cec193a2aae8"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/core/__pycache__/latex_symbols.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "6ec28fa3785b4e10aad6f9260a18f50591080eb5e4b004ae0fad59dd55cfce6c",
+        "size_in_bytes": 53945,
+        "sha256_in_prefix": "6ec28fa3785b4e10aad6f9260a18f50591080eb5e4b004ae0fad59dd55cfce6c"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/core/__pycache__/logger.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "ee911b5e07b5e63e01b2be973150d465753bacc58a3314a40b0a7a4889a965d0",
+        "size_in_bytes": 9470,
+        "sha256_in_prefix": "ee911b5e07b5e63e01b2be973150d465753bacc58a3314a40b0a7a4889a965d0"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/core/__pycache__/macro.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "f03384a08acf0a10fd7aa0284b3decb92ccec43ee452c0bd3bdccc53da816472",
+        "size_in_bytes": 2627,
+        "sha256_in_prefix": "f03384a08acf0a10fd7aa0284b3decb92ccec43ee452c0bd3bdccc53da816472"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/core/__pycache__/magic.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "d3f6ee6bd09813a3f09168e08954abd8d3ade2d4d5b2f5a8dfb349a9ebad2d98",
+        "size_in_bytes": 38117,
+        "sha256_in_prefix": "d3f6ee6bd09813a3f09168e08954abd8d3ade2d4d5b2f5a8dfb349a9ebad2d98"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/core/__pycache__/magic_arguments.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "e9522152ed57053c9323322e7d5f0b2f5168ad69efe4985c29eede167b586fb0",
+        "size_in_bytes": 12046,
+        "sha256_in_prefix": "e9522152ed57053c9323322e7d5f0b2f5168ad69efe4985c29eede167b586fb0"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/core/__pycache__/oinspect.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "a4fff99edde42ce79e13180aa4b55c1161bea9c2f73bb380293ff14081669a39",
+        "size_in_bytes": 41095,
+        "sha256_in_prefix": "a4fff99edde42ce79e13180aa4b55c1161bea9c2f73bb380293ff14081669a39"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/core/__pycache__/page.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "a03c2b48846ec147242063aaa4f7269701fc1d0f64492c7eb48609b49f2f626d",
+        "size_in_bytes": 12637,
+        "sha256_in_prefix": "a03c2b48846ec147242063aaa4f7269701fc1d0f64492c7eb48609b49f2f626d"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/core/__pycache__/payload.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "d13694acc96f1032797e88ce4bf0c83611f55ac67da1ebed9d955af3fa2d6015",
+        "size_in_bytes": 1858,
+        "sha256_in_prefix": "d13694acc96f1032797e88ce4bf0c83611f55ac67da1ebed9d955af3fa2d6015"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/core/__pycache__/payloadpage.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "bf61add75b2440d69e2c5f666085405595e0ded9317d77c4db75801676195085",
+        "size_in_bytes": 1161,
+        "sha256_in_prefix": "bf61add75b2440d69e2c5f666085405595e0ded9317d77c4db75801676195085"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/core/__pycache__/prefilter.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "69ef8af561c23074426a1d9b314e1840a36c154e9cacb6a6112e42f2822efedb",
+        "size_in_bytes": 29151,
+        "sha256_in_prefix": "69ef8af561c23074426a1d9b314e1840a36c154e9cacb6a6112e42f2822efedb"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/core/__pycache__/profileapp.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "d4e6a5452b3e1f011107325c4086af72289dde3b64a400227918a1a58424ebcf",
+        "size_in_bytes": 13379,
+        "sha256_in_prefix": "d4e6a5452b3e1f011107325c4086af72289dde3b64a400227918a1a58424ebcf"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/core/__pycache__/profiledir.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "126e7bb66ea990b1033af6e06176529521a6effb426154c16d26d147676d0c78",
+        "size_in_bytes": 10766,
+        "sha256_in_prefix": "126e7bb66ea990b1033af6e06176529521a6effb426154c16d26d147676d0c78"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/core/__pycache__/pylabtools.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "1fb171df675cf7d9c2878cdc44418ab84a38dfef9739e338cd84e04337efd850",
+        "size_in_bytes": 15646,
+        "sha256_in_prefix": "1fb171df675cf7d9c2878cdc44418ab84a38dfef9739e338cd84e04337efd850"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/core/__pycache__/release.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "8105c8346ff2254c37c405949a9f84826668864b1fa75fc5fdeb9c99562f8359",
+        "size_in_bytes": 818,
+        "sha256_in_prefix": "8105c8346ff2254c37c405949a9f84826668864b1fa75fc5fdeb9c99562f8359"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/core/__pycache__/shellapp.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "a48721b33db8abbec83e87ca92d11996c02430623daefc0d78a825fa40036075",
+        "size_in_bytes": 24590,
+        "sha256_in_prefix": "a48721b33db8abbec83e87ca92d11996c02430623daefc0d78a825fa40036075"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/core/__pycache__/splitinput.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "49e195646d48134f7a219cbecf4f563e028b43f9f9c3ef20faf8ac4ecb8e1e5f",
+        "size_in_bytes": 5542,
+        "sha256_in_prefix": "49e195646d48134f7a219cbecf4f563e028b43f9f9c3ef20faf8ac4ecb8e1e5f"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/core/__pycache__/tbtools.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "862a1adf6fc21b01884f7da14c824434979ba3284cf095f1f34cc484f430c464",
+        "size_in_bytes": 20973,
+        "sha256_in_prefix": "862a1adf6fc21b01884f7da14c824434979ba3284cf095f1f34cc484f430c464"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/core/__pycache__/tips.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "cca0c16acae3865777a880c5dd1bd72cae9b64d4c9475a542f0396fa7abb2fcd",
+        "size_in_bytes": 4737,
+        "sha256_in_prefix": "cca0c16acae3865777a880c5dd1bd72cae9b64d4c9475a542f0396fa7abb2fcd"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/core/__pycache__/ultratb.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "518e8b0b26a8dec7e3982b489af7bdcdb2044bba07c4c1f6aa2272904f34d5e1",
+        "size_in_bytes": 49369,
+        "sha256_in_prefix": "518e8b0b26a8dec7e3982b489af7bdcdb2044bba07c4c1f6aa2272904f34d5e1"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/core/__pycache__/usage.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "c3ede834a7bf2555df907283452ee129493eb37a010e44f6b29eb63d2f0f88f9",
+        "size_in_bytes": 13311,
+        "sha256_in_prefix": "c3ede834a7bf2555df907283452ee129493eb37a010e44f6b29eb63d2f0f88f9"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/core/_dunder_ops.py",
+        "path_type": "hardlink",
+        "sha256": "edd7a736bfc4914664f342d945049b75087477cac5971ed385024d0ea2728d12",
+        "size_in_bytes": 1982,
+        "sha256_in_prefix": "edd7a736bfc4914664f342d945049b75087477cac5971ed385024d0ea2728d12"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/core/alias.py",
+        "path_type": "hardlink",
+        "sha256": "8efdbe82b009946ffa996fa30c78db1b610b47750fdb6bd4f8b182709b31b187",
+        "size_in_bytes": 10209,
+        "sha256_in_prefix": "8efdbe82b009946ffa996fa30c78db1b610b47750fdb6bd4f8b182709b31b187"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/core/application.py",
+        "path_type": "hardlink",
+        "sha256": "52cb56eb4880ff58e8c1987338a33ce4dfff96ec12ebfa05560406b00837cfca",
+        "size_in_bytes": 19274,
+        "sha256_in_prefix": "52cb56eb4880ff58e8c1987338a33ce4dfff96ec12ebfa05560406b00837cfca"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/core/async_helpers.py",
+        "path_type": "hardlink",
+        "sha256": "74066b9977c62cb87bf929ed9d454d11cb52098a6ed03dc73a1c072671a2ef2a",
+        "size_in_bytes": 4407,
+        "sha256_in_prefix": "74066b9977c62cb87bf929ed9d454d11cb52098a6ed03dc73a1c072671a2ef2a"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/core/autocall.py",
+        "path_type": "hardlink",
+        "sha256": "5c46424d938af7919c90063609e8cc316796f47a9f5bf09ee9418c64ddc9cb7f",
+        "size_in_bytes": 1941,
+        "sha256_in_prefix": "5c46424d938af7919c90063609e8cc316796f47a9f5bf09ee9418c64ddc9cb7f"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/core/builtin_trap.py",
+        "path_type": "hardlink",
+        "sha256": "6528208c18fda2a613d3a066f379cd8cd6a8f0104e0cb2b5817137027cc56088",
+        "size_in_bytes": 3249,
+        "sha256_in_prefix": "6528208c18fda2a613d3a066f379cd8cd6a8f0104e0cb2b5817137027cc56088"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/core/compilerop.py",
+        "path_type": "hardlink",
+        "sha256": "bde97605ecc7c110186037ceafd0b362b02ecf15c831666ace696198aba3ee48",
+        "size_in_bytes": 7265,
+        "sha256_in_prefix": "bde97605ecc7c110186037ceafd0b362b02ecf15c831666ace696198aba3ee48"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/core/completer.py",
+        "path_type": "hardlink",
+        "sha256": "562d15e31029718b6798d76966550dfee17acff808003ff70d5a4fdf2de0b47c",
+        "size_in_bytes": 138107,
+        "sha256_in_prefix": "562d15e31029718b6798d76966550dfee17acff808003ff70d5a4fdf2de0b47c"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/core/completerlib.py",
+        "path_type": "hardlink",
+        "sha256": "4ae01e11737b5374b8ea4429b2d5584ee10946d1cf38246e238dcbd8fc67f390",
+        "size_in_bytes": 12626,
+        "sha256_in_prefix": "4ae01e11737b5374b8ea4429b2d5584ee10946d1cf38246e238dcbd8fc67f390"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/core/crashhandler.py",
+        "path_type": "hardlink",
+        "sha256": "42b64bafc2c730063e36bbd04d7683adab5f9a5cbb9acd60238354d41fccd164",
+        "size_in_bytes": 8877,
+        "sha256_in_prefix": "42b64bafc2c730063e36bbd04d7683adab5f9a5cbb9acd60238354d41fccd164"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/core/debugger.py",
+        "path_type": "hardlink",
+        "sha256": "8ef099dab3d47255549f5e48c54b01dbb91afda7e7e520d84bcca5ba619805c7",
+        "size_in_bytes": 50999,
+        "sha256_in_prefix": "8ef099dab3d47255549f5e48c54b01dbb91afda7e7e520d84bcca5ba619805c7"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/core/debugger_backport.py",
+        "path_type": "hardlink",
+        "sha256": "4667ac187c392330ae0b357d45661104cb5024f445fb32a3912196d129e6d07d",
+        "size_in_bytes": 8226,
+        "sha256_in_prefix": "4667ac187c392330ae0b357d45661104cb5024f445fb32a3912196d129e6d07d"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/core/display.py",
+        "path_type": "hardlink",
+        "sha256": "ed881ffcee6ee9b9ae3b7e608d6df1e944fe781b3c26b8ddd66a6f60929063d2",
+        "size_in_bytes": 40851,
+        "sha256_in_prefix": "ed881ffcee6ee9b9ae3b7e608d6df1e944fe781b3c26b8ddd66a6f60929063d2"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/core/display_functions.py",
+        "path_type": "hardlink",
+        "sha256": "b129577b01d6bbd0ee2f1d5af2808bb883d52ec21a4992284dadedd4847c99b7",
+        "size_in_bytes": 12341,
+        "sha256_in_prefix": "b129577b01d6bbd0ee2f1d5af2808bb883d52ec21a4992284dadedd4847c99b7"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/core/display_trap.py",
+        "path_type": "hardlink",
+        "sha256": "61df1d0852f5518cf10d2c943f8c437bf1189cffbb77880c8b8ae8d1408d2343",
+        "size_in_bytes": 2149,
+        "sha256_in_prefix": "61df1d0852f5518cf10d2c943f8c437bf1189cffbb77880c8b8ae8d1408d2343"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/core/displayhook.py",
+        "path_type": "hardlink",
+        "sha256": "d13b02d997ef47bc3f2e145c1f98026fb7d982c7c9a355b2ac88edd91839a9da",
+        "size_in_bytes": 13225,
+        "sha256_in_prefix": "d13b02d997ef47bc3f2e145c1f98026fb7d982c7c9a355b2ac88edd91839a9da"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/core/displaypub.py",
+        "path_type": "hardlink",
+        "sha256": "694cbd19e95ab5d78ad234e98797eb5bb5b8a41c9a33ae0d6331606144ad5ab1",
+        "size_in_bytes": 6841,
+        "sha256_in_prefix": "694cbd19e95ab5d78ad234e98797eb5bb5b8a41c9a33ae0d6331606144ad5ab1"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/core/doctb.py",
+        "path_type": "hardlink",
+        "sha256": "27bdb8f4665c895aaf7a9d32c8dd203b12ad29554f5d4c16df91bd72edb997e2",
+        "size_in_bytes": 16333,
+        "sha256_in_prefix": "27bdb8f4665c895aaf7a9d32c8dd203b12ad29554f5d4c16df91bd72edb997e2"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/core/error.py",
+        "path_type": "hardlink",
+        "sha256": "43b4615fd2fa3ea34c9395444f1fdc353065f708fa30335cf2441d771d71b083",
+        "size_in_bytes": 1716,
+        "sha256_in_prefix": "43b4615fd2fa3ea34c9395444f1fdc353065f708fa30335cf2441d771d71b083"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/core/events.py",
+        "path_type": "hardlink",
+        "sha256": "df1aaa65f185a533b4c5e2465a59f4c41f914b53993852ca63f2e9e7a33845ca",
+        "size_in_bytes": 6017,
+        "sha256_in_prefix": "df1aaa65f185a533b4c5e2465a59f4c41f914b53993852ca63f2e9e7a33845ca"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/core/extensions.py",
+        "path_type": "hardlink",
+        "sha256": "cbde733468141e378f60a259aca1f84deec27e2817a23476a636a88f9b17a50a",
+        "size_in_bytes": 4980,
+        "sha256_in_prefix": "cbde733468141e378f60a259aca1f84deec27e2817a23476a636a88f9b17a50a"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/core/formatters.py",
+        "path_type": "hardlink",
+        "sha256": "789c956ed7b91c8ad367e2eb9ed76231027a72d633c2be5d9a864162df503a83",
+        "size_in_bytes": 36429,
+        "sha256_in_prefix": "789c956ed7b91c8ad367e2eb9ed76231027a72d633c2be5d9a864162df503a83"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/core/getipython.py",
+        "path_type": "hardlink",
+        "sha256": "218a5e2a8b82ccfbc9d61dea93ec5345278116b2cac11ed655348ced3b27ba76",
+        "size_in_bytes": 1042,
+        "sha256_in_prefix": "218a5e2a8b82ccfbc9d61dea93ec5345278116b2cac11ed655348ced3b27ba76"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/core/guarded_eval.py",
+        "path_type": "hardlink",
+        "sha256": "cf634f32193764cb4987faf1335acf30f757d3c75d3101edb9ecc733f8092ce7",
+        "size_in_bytes": 56701,
+        "sha256_in_prefix": "cf634f32193764cb4987faf1335acf30f757d3c75d3101edb9ecc733f8092ce7"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/core/history.py",
+        "path_type": "hardlink",
+        "sha256": "9051d3332d9800f33a7662b92474e3a24c5f0829fabaa01a881a3a77bba8fb34",
+        "size_in_bytes": 47475,
+        "sha256_in_prefix": "9051d3332d9800f33a7662b92474e3a24c5f0829fabaa01a881a3a77bba8fb34"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/core/historyapp.py",
+        "path_type": "hardlink",
+        "sha256": "cd6648300a5aef50c526ceea1f1839def28fb1631213593ea823c1e16d6e36d6",
+        "size_in_bytes": 6162,
+        "sha256_in_prefix": "cd6648300a5aef50c526ceea1f1839def28fb1631213593ea823c1e16d6e36d6"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/core/hooks.py",
+        "path_type": "hardlink",
+        "sha256": "65ae2d9cc9527e1723bbd42d064ab2218d78abda60b2e89dd59bc7ac6a1e7388",
+        "size_in_bytes": 5452,
+        "sha256_in_prefix": "65ae2d9cc9527e1723bbd42d064ab2218d78abda60b2e89dd59bc7ac6a1e7388"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/core/inputtransformer2.py",
+        "path_type": "hardlink",
+        "sha256": "8a03a67d9727b8bdf3f48bddc56300e99af055c0a1f8feb50eeaec53b81b7560",
+        "size_in_bytes": 33166,
+        "sha256_in_prefix": "8a03a67d9727b8bdf3f48bddc56300e99af055c0a1f8feb50eeaec53b81b7560"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/core/interactiveshell.py",
+        "path_type": "hardlink",
+        "sha256": "47bb9bf682b0de7501da6424852994b1de8339dd40e7cdc7f6321c3bacf6ae4b",
+        "size_in_bytes": 165042,
+        "sha256_in_prefix": "47bb9bf682b0de7501da6424852994b1de8339dd40e7cdc7f6321c3bacf6ae4b"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/core/kitty.py",
+        "path_type": "hardlink",
+        "sha256": "85078c8a95b8be9408daf1f0f6d6b0840bc5af25092cc8cb9f3a6422d4c67351",
+        "size_in_bytes": 5928,
+        "sha256_in_prefix": "85078c8a95b8be9408daf1f0f6d6b0840bc5af25092cc8cb9f3a6422d4c67351"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/core/latex_symbols.py",
+        "path_type": "hardlink",
+        "sha256": "a8b2ab96367f8c12467ca618131519655e53cd845cd2bfc4afaf275d7dfe43fb",
+        "size_in_bytes": 30108,
+        "sha256_in_prefix": "a8b2ab96367f8c12467ca618131519655e53cd845cd2bfc4afaf275d7dfe43fb"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/core/logger.py",
+        "path_type": "hardlink",
+        "sha256": "38cab143d014d6ac62b12ab15ae204f3f1c1938c9cd55c18ba79a0c750d3f49d",
+        "size_in_bytes": 8523,
+        "sha256_in_prefix": "38cab143d014d6ac62b12ab15ae204f3f1c1938c9cd55c18ba79a0c750d3f49d"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/core/macro.py",
+        "path_type": "hardlink",
+        "sha256": "169aa2ebac99dd5b4259c622d5d4efff478d1a355842d3eef0dde28244fff6c7",
+        "size_in_bytes": 1632,
+        "sha256_in_prefix": "169aa2ebac99dd5b4259c622d5d4efff478d1a355842d3eef0dde28244fff6c7"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/core/magic.py",
+        "path_type": "hardlink",
+        "sha256": "9d7ea126518f444e4861184cc19423f755cd1054725b0ca8a6df1668c683596c",
+        "size_in_bytes": 38161,
+        "sha256_in_prefix": "9d7ea126518f444e4861184cc19423f755cd1054725b0ca8a6df1668c683596c"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/core/magic_arguments.py",
+        "path_type": "hardlink",
+        "sha256": "5bcd140165f3fe9501e67b60fcd0111ecb885334d096831779e79778294125d9",
+        "size_in_bytes": 9749,
+        "sha256_in_prefix": "5bcd140165f3fe9501e67b60fcd0111ecb885334d096831779e79778294125d9"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/core/magics/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "a5b9c7296e81404369a719d7712b060348dff868a70b93a36267c9a287e3e67e",
+        "size_in_bytes": 2541,
+        "sha256_in_prefix": "a5b9c7296e81404369a719d7712b060348dff868a70b93a36267c9a287e3e67e"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/core/magics/__pycache__/__init__.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "317d4615d4adefee5cedcc2b535a324b12b17b7af02cbda0433222bfa0d754aa",
+        "size_in_bytes": 2606,
+        "sha256_in_prefix": "317d4615d4adefee5cedcc2b535a324b12b17b7af02cbda0433222bfa0d754aa"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/core/magics/__pycache__/_table.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "460f7ea35c5d2c3b9a7c1d474409ef2382f37df933a86bcd3031075822f0d443",
+        "size_in_bytes": 6247,
+        "sha256_in_prefix": "460f7ea35c5d2c3b9a7c1d474409ef2382f37df933a86bcd3031075822f0d443"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/core/magics/__pycache__/ast_mod.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "3cadf55c0ec9918b11fdbfe44447b1c2ff66a473bf48fd0d7bdb065e984d2c69",
+        "size_in_bytes": 13318,
+        "sha256_in_prefix": "3cadf55c0ec9918b11fdbfe44447b1c2ff66a473bf48fd0d7bdb065e984d2c69"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/core/magics/__pycache__/auto.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "fbcc478501edd6673a37ab8d14b08da7cd6c2621d1d496a4ed7c222115902ca8",
+        "size_in_bytes": 5193,
+        "sha256_in_prefix": "fbcc478501edd6673a37ab8d14b08da7cd6c2621d1d496a4ed7c222115902ca8"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/core/magics/__pycache__/basic.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "35a0bb12604d20f5b003c607c06a519f569137667324d4c75a587fcd86770b1b",
+        "size_in_bytes": 32635,
+        "sha256_in_prefix": "35a0bb12604d20f5b003c607c06a519f569137667324d4c75a587fcd86770b1b"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/core/magics/__pycache__/code.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "b9273abc3bfd7096ef6ceb9b8f59198887a51aebc6bac195a9e96779aeb4b0ee",
+        "size_in_bytes": 28432,
+        "sha256_in_prefix": "b9273abc3bfd7096ef6ceb9b8f59198887a51aebc6bac195a9e96779aeb4b0ee"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/core/magics/__pycache__/config.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "c613f196e43b7f61f39357572852e77b86eaf6184f7b69c76627e0ebabf7246a",
+        "size_in_bytes": 4955,
+        "sha256_in_prefix": "c613f196e43b7f61f39357572852e77b86eaf6184f7b69c76627e0ebabf7246a"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/core/magics/__pycache__/display.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "b1eb87958a6d3f630035307d9db1baa719cf0a886194787853cce1cfbefea45a",
+        "size_in_bytes": 3571,
+        "sha256_in_prefix": "b1eb87958a6d3f630035307d9db1baa719cf0a886194787853cce1cfbefea45a"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/core/magics/__pycache__/execution.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "ef73ffad7ec70222282c314ebc652e116357c8d355cde2f6cc25dd6e40cf59f0",
+        "size_in_bytes": 64846,
+        "sha256_in_prefix": "ef73ffad7ec70222282c314ebc652e116357c8d355cde2f6cc25dd6e40cf59f0"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/core/magics/__pycache__/extension.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "a72f98cf3a67fd78c86b0302b5ef2fcf1c1f960984d03e83f3f444f761039b92",
+        "size_in_bytes": 2636,
+        "sha256_in_prefix": "a72f98cf3a67fd78c86b0302b5ef2fcf1c1f960984d03e83f3f444f761039b92"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/core/magics/__pycache__/history.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "53768b4403fad17c7063be7233cb02d9242bcfd7adff7c8817f2ada911e8fa6f",
+        "size_in_bytes": 13530,
+        "sha256_in_prefix": "53768b4403fad17c7063be7233cb02d9242bcfd7adff7c8817f2ada911e8fa6f"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/core/magics/__pycache__/logging.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "e0b042c39ca3fa0d7d6e83a287141c7363614d604db5bb5386127c1bd40c8aaa",
+        "size_in_bytes": 6874,
+        "sha256_in_prefix": "e0b042c39ca3fa0d7d6e83a287141c7363614d604db5bb5386127c1bd40c8aaa"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/core/magics/__pycache__/namespace.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "859fb683248df209e35084141c16409a6c16d471ca9bb06c5af0c62fc7fd4bc7",
+        "size_in_bytes": 25199,
+        "sha256_in_prefix": "859fb683248df209e35084141c16409a6c16d471ca9bb06c5af0c62fc7fd4bc7"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/core/magics/__pycache__/osm.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "136e578afe9c8d4f642dce7cca6b119a9fc70235b65ebc026a89c59ddea2dbf6",
+        "size_in_bytes": 34847,
+        "sha256_in_prefix": "136e578afe9c8d4f642dce7cca6b119a9fc70235b65ebc026a89c59ddea2dbf6"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/core/magics/__pycache__/packaging.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "eb16b10d1c7c242c647c0e092e7e702f0fa8e51bede29caaceb0931e2e3c72eb",
+        "size_in_bytes": 6949,
+        "sha256_in_prefix": "eb16b10d1c7c242c647c0e092e7e702f0fa8e51bede29caaceb0931e2e3c72eb"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/core/magics/__pycache__/pylab.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "10ae68fd7aaf660253cf4ef5d95121f83dfeb67bb6fa8184f023a6b69fbcc732",
+        "size_in_bytes": 6622,
+        "sha256_in_prefix": "10ae68fd7aaf660253cf4ef5d95121f83dfeb67bb6fa8184f023a6b69fbcc732"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/core/magics/__pycache__/script.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "9a68f20961ab6a5561a2e4a9a1718761f0c5de2cbdc9bcba66895fdb84e29b1b",
+        "size_in_bytes": 19733,
+        "sha256_in_prefix": "9a68f20961ab6a5561a2e4a9a1718761f0c5de2cbdc9bcba66895fdb84e29b1b"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/core/magics/_table.py",
+        "path_type": "hardlink",
+        "sha256": "cd780293625a10cb6aae04ea140810969a9b22a3855f2362abf4a8b7ced6efdb",
+        "size_in_bytes": 9341,
+        "sha256_in_prefix": "cd780293625a10cb6aae04ea140810969a9b22a3855f2362abf4a8b7ced6efdb"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/core/magics/ast_mod.py",
+        "path_type": "hardlink",
+        "sha256": "012c1415b36d95daf6c501f159ff6222206f8bcdcd3704e818d479ca6b564871",
+        "size_in_bytes": 10226,
+        "sha256_in_prefix": "012c1415b36d95daf6c501f159ff6222206f8bcdcd3704e818d479ca6b564871"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/core/magics/auto.py",
+        "path_type": "hardlink",
+        "sha256": "d5d55ffd3abad44718eaf5a4f94b22ae61e8bbe617066e0328c98d772891599c",
+        "size_in_bytes": 4835,
+        "sha256_in_prefix": "d5d55ffd3abad44718eaf5a4f94b22ae61e8bbe617066e0328c98d772891599c"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/core/magics/basic.py",
+        "path_type": "hardlink",
+        "sha256": "8e8e75b02c1d68c669fd36efa66e610306db6b2557c59bbca6ab14465165b935",
+        "size_in_bytes": 28423,
+        "sha256_in_prefix": "8e8e75b02c1d68c669fd36efa66e610306db6b2557c59bbca6ab14465165b935"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/core/magics/code.py",
+        "path_type": "hardlink",
+        "sha256": "fc5507a4fcbadd0aa13840d9c2f2c6a7225a6d43ee82bc03bd7a16e15bfc2002",
+        "size_in_bytes": 28359,
+        "sha256_in_prefix": "fc5507a4fcbadd0aa13840d9c2f2c6a7225a6d43ee82bc03bd7a16e15bfc2002"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/core/magics/config.py",
+        "path_type": "hardlink",
+        "sha256": "f0a8ae43e9ced29072f2222f00f3c3d0e4ca617af8908e87618c0516fb8ccaef",
+        "size_in_bytes": 4977,
+        "sha256_in_prefix": "f0a8ae43e9ced29072f2222f00f3c3d0e4ca617af8908e87618c0516fb8ccaef"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/core/magics/display.py",
+        "path_type": "hardlink",
+        "sha256": "49346aeba1a567072f1720716e4aac95c9693ffb3d2e7a83d1ec3d6774b8f89a",
+        "size_in_bytes": 3130,
+        "sha256_in_prefix": "49346aeba1a567072f1720716e4aac95c9693ffb3d2e7a83d1ec3d6774b8f89a"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/core/magics/execution.py",
+        "path_type": "hardlink",
+        "sha256": "bc4e755543daf2d308ea8f97e5d091f98a375436118e4f2e6971aa889da66251",
+        "size_in_bytes": 64413,
+        "sha256_in_prefix": "bc4e755543daf2d308ea8f97e5d091f98a375436118e4f2e6971aa889da66251"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/core/magics/extension.py",
+        "path_type": "hardlink",
+        "sha256": "dfdade544593fa82c2c2c3233055dde149f81dbbeda81a86280cf1fd073d5257",
+        "size_in_bytes": 2453,
+        "sha256_in_prefix": "dfdade544593fa82c2c2c3233055dde149f81dbbeda81a86280cf1fd073d5257"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/core/magics/history.py",
+        "path_type": "hardlink",
+        "sha256": "e3b1da86660605129c7a365eac84dea7d97f0979058fec17b50dc13ffcfdb383",
+        "size_in_bytes": 13297,
+        "sha256_in_prefix": "e3b1da86660605129c7a365eac84dea7d97f0979058fec17b50dc13ffcfdb383"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/core/magics/logging.py",
+        "path_type": "hardlink",
+        "sha256": "2b8d15708e0e0a19f8d276ba6dd96e55751e4721a4965e9ca180be860c578ef2",
+        "size_in_bytes": 6884,
+        "sha256_in_prefix": "2b8d15708e0e0a19f8d276ba6dd96e55751e4721a4965e9ca180be860c578ef2"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/core/magics/namespace.py",
+        "path_type": "hardlink",
+        "sha256": "13ef5825efc2a30f212e8c01b7a31b6bbadfeba4a4c5b023f93893aa51927a3b",
+        "size_in_bytes": 25296,
+        "sha256_in_prefix": "13ef5825efc2a30f212e8c01b7a31b6bbadfeba4a4c5b023f93893aa51927a3b"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/core/magics/osm.py",
+        "path_type": "hardlink",
+        "sha256": "7167b47451df700bce78fcb249d8b990a3f796ac16b8f7b889c7e3d40e851f7f",
+        "size_in_bytes": 30660,
+        "sha256_in_prefix": "7167b47451df700bce78fcb249d8b990a3f796ac16b8f7b889c7e3d40e851f7f"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/core/magics/packaging.py",
+        "path_type": "hardlink",
+        "sha256": "e66da9b756e4a2c31d890c41e3a843743e0a8ac7cf26936779b0aa327ca0a1d1",
+        "size_in_bytes": 6030,
+        "sha256_in_prefix": "e66da9b756e4a2c31d890c41e3a843743e0a8ac7cf26936779b0aa327ca0a1d1"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/core/magics/pylab.py",
+        "path_type": "hardlink",
+        "sha256": "04145ccd9d24868641e4d3e2a60bd5b4e598a5d90b6ad07d990158cf283ebe98",
+        "size_in_bytes": 6624,
+        "sha256_in_prefix": "04145ccd9d24868641e4d3e2a60bd5b4e598a5d90b6ad07d990158cf283ebe98"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/core/magics/script.py",
+        "path_type": "hardlink",
+        "sha256": "ebe50dfa45475821395bca8c441a484013e4d4c2c6fde7b6c6d76937106d42de",
+        "size_in_bytes": 15211,
+        "sha256_in_prefix": "ebe50dfa45475821395bca8c441a484013e4d4c2c6fde7b6c6d76937106d42de"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/core/oinspect.py",
+        "path_type": "hardlink",
+        "sha256": "7c1bd15dff10aeca4bf69de3d47c4a7d7b56616c5c283584c74cc13dc7f1037f",
+        "size_in_bytes": 39539,
+        "sha256_in_prefix": "7c1bd15dff10aeca4bf69de3d47c4a7d7b56616c5c283584c74cc13dc7f1037f"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/core/page.py",
+        "path_type": "hardlink",
+        "sha256": "25078acd09bba9301873d634fb6edaf33111bb757e0fac102bf671f1ed4168c1",
+        "size_in_bytes": 11793,
+        "sha256_in_prefix": "25078acd09bba9301873d634fb6edaf33111bb757e0fac102bf671f1ed4168c1"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/core/payload.py",
+        "path_type": "hardlink",
+        "sha256": "49989c115113bef17ea7cae9814f46460889f5f2dd0466ac80a96d4afb8f76c5",
+        "size_in_bytes": 1739,
+        "sha256_in_prefix": "49989c115113bef17ea7cae9814f46460889f5f2dd0466ac80a96d4afb8f76c5"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/core/payloadpage.py",
+        "path_type": "hardlink",
+        "sha256": "c46cf83aff36fb496684a48894cfa4c886b9d023a4fa88c1eed5cb9062119cfc",
+        "size_in_bytes": 1177,
+        "sha256_in_prefix": "c46cf83aff36fb496684a48894cfa4c886b9d023a4fa88c1eed5cb9062119cfc"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/core/prefilter.py",
+        "path_type": "hardlink",
+        "sha256": "99c02722d6bc698e4d4a5d2c7e80d3dcf9b4cf38cc57581226c0d2e8f64c2f3e",
+        "size_in_bytes": 25717,
+        "sha256_in_prefix": "99c02722d6bc698e4d4a5d2c7e80d3dcf9b4cf38cc57581226c0d2e8f64c2f3e"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/core/profile/README_STARTUP",
+        "path_type": "hardlink",
+        "sha256": "638ec6b584245b2ea977392aca550d2fa7814993142111b04f15cf505fc10417",
+        "size_in_bytes": 371,
+        "sha256_in_prefix": "638ec6b584245b2ea977392aca550d2fa7814993142111b04f15cf505fc10417"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/core/profileapp.py",
+        "path_type": "hardlink",
+        "sha256": "89e95c807687aebd6d5db5c5101b893891d8882e13e993d1d09f6bdd480943fd",
+        "size_in_bytes": 10603,
+        "sha256_in_prefix": "89e95c807687aebd6d5db5c5101b893891d8882e13e993d1d09f6bdd480943fd"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/core/profiledir.py",
+        "path_type": "hardlink",
+        "sha256": "27378449b93d09d7daf40a39e730cecc0702168038e7a4f236683b5c06fe3084",
+        "size_in_bytes": 8278,
+        "sha256_in_prefix": "27378449b93d09d7daf40a39e730cecc0702168038e7a4f236683b5c06fe3084"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/core/pylabtools.py",
+        "path_type": "hardlink",
+        "sha256": "61af6f5643fcf359895fd9f865ada1e8d87def709b5cbf83f13b959231e97d84",
+        "size_in_bytes": 16932,
+        "sha256_in_prefix": "61af6f5643fcf359895fd9f865ada1e8d87def709b5cbf83f13b959231e97d84"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/core/release.py",
+        "path_type": "hardlink",
+        "sha256": "07fd8fcb46e2839d8abd9516c0ffff531ff1e4a0cfb349fd91cc605290104053",
+        "size_in_bytes": 1482,
+        "sha256_in_prefix": "07fd8fcb46e2839d8abd9516c0ffff531ff1e4a0cfb349fd91cc605290104053"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/core/shellapp.py",
+        "path_type": "hardlink",
+        "sha256": "bfed40fa514f50f8be9b9a50fcfe0a380d145c17e2e52cd3497ae491202e26aa",
+        "size_in_bytes": 19596,
+        "sha256_in_prefix": "bfed40fa514f50f8be9b9a50fcfe0a380d145c17e2e52cd3497ae491202e26aa"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/core/splitinput.py",
+        "path_type": "hardlink",
+        "sha256": "bfc20f8386391ea4b5f1518351b620807e5b9ecad40eba8e977724c262726370",
+        "size_in_bytes": 5048,
+        "sha256_in_prefix": "bfc20f8386391ea4b5f1518351b620807e5b9ecad40eba8e977724c262726370"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/core/tbtools.py",
+        "path_type": "hardlink",
+        "sha256": "698d059d30b1823404840c683d49c117b74174469463068c3e15737620a2e830",
+        "size_in_bytes": 18241,
+        "sha256_in_prefix": "698d059d30b1823404840c683d49c117b74174469463068c3e15737620a2e830"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/core/tips.py",
+        "path_type": "hardlink",
+        "sha256": "39e44139a00e00d090b8b493e94e34776cf48fdcf974d4ff8edac235c7d4ab69",
+        "size_in_bytes": 6907,
+        "sha256_in_prefix": "39e44139a00e00d090b8b493e94e34776cf48fdcf974d4ff8edac235c7d4ab69"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/core/ultratb.py",
+        "path_type": "hardlink",
+        "sha256": "2d22f38520982c81fd0bbcf74e91f0866511e0f099621ce654ce13f7aefd0309",
+        "size_in_bytes": 51349,
+        "sha256_in_prefix": "2d22f38520982c81fd0bbcf74e91f0866511e0f099621ce654ce13f7aefd0309"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/core/usage.py",
+        "path_type": "hardlink",
+        "sha256": "0824e840cc8b9fd52bd394e59f33ac2ce08c388164269201f66fd021e23fc624",
+        "size_in_bytes": 13382,
+        "sha256_in_prefix": "0824e840cc8b9fd52bd394e59f33ac2ce08c388164269201f66fd021e23fc624"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/display.py",
+        "path_type": "hardlink",
+        "sha256": "3d9dfe209d693d71a54e5a4987463f0749e16455960382cc38411ef6c4aac71f",
+        "size_in_bytes": 1392,
+        "sha256_in_prefix": "3d9dfe209d693d71a54e5a4987463f0749e16455960382cc38411ef6c4aac71f"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/extensions/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "d9082d4df9a6c78ad413f97fe4e1ac426748f3f963b19a397cf028a254cdbfde",
+        "size_in_bytes": 54,
+        "sha256_in_prefix": "d9082d4df9a6c78ad413f97fe4e1ac426748f3f963b19a397cf028a254cdbfde"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/extensions/__pycache__/__init__.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "ed29b04aa3072f8f3368cefc1b5c19a0216267810ea4fd2736e5bb9071cf5c48",
+        "size_in_bytes": 218,
+        "sha256_in_prefix": "ed29b04aa3072f8f3368cefc1b5c19a0216267810ea4fd2736e5bb9071cf5c48"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/extensions/__pycache__/autoreload.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "8396fcd8db67c39e67236d8e0b18a4e76856574b168aad0f2bab8578ec5f978e",
+        "size_in_bytes": 34058,
+        "sha256_in_prefix": "8396fcd8db67c39e67236d8e0b18a4e76856574b168aad0f2bab8578ec5f978e"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/extensions/__pycache__/storemagic.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "363be77cb574bdc72dc5c5c60acf2d149d2d4efb83d1c5bd1daf74a4497c3be0",
+        "size_in_bytes": 10052,
+        "sha256_in_prefix": "363be77cb574bdc72dc5c5c60acf2d149d2d4efb83d1c5bd1daf74a4497c3be0"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/extensions/autoreload.py",
+        "path_type": "hardlink",
+        "sha256": "3e612dcc047494967c064d9572412585c18524dc3823d808b9f65a3a37d995bb",
+        "size_in_bytes": 32208,
+        "sha256_in_prefix": "3e612dcc047494967c064d9572412585c18524dc3823d808b9f65a3a37d995bb"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/extensions/deduperreload/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/extensions/deduperreload/__pycache__/__init__.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "a9f1fb3c6f41ddb9f806c10b21cdd19a4208d576511740b41665b5b3378f9d40",
+        "size_in_bytes": 170,
+        "sha256_in_prefix": "a9f1fb3c6f41ddb9f806c10b21cdd19a4208d576511740b41665b5b3378f9d40"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/extensions/deduperreload/__pycache__/deduperreload.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "03fb4fdd02978bf465d7db0869d990823003be136059eca99547412774e82de4",
+        "size_in_bytes": 34147,
+        "sha256_in_prefix": "03fb4fdd02978bf465d7db0869d990823003be136059eca99547412774e82de4"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/extensions/deduperreload/__pycache__/deduperreload_patching.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "cafe0488e7a8980d9a451a8096cd8973104855764bd7a1b874e31b32bfa9e160",
+        "size_in_bytes": 6821,
+        "sha256_in_prefix": "cafe0488e7a8980d9a451a8096cd8973104855764bd7a1b874e31b32bfa9e160"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/extensions/deduperreload/deduperreload.py",
+        "path_type": "hardlink",
+        "sha256": "30682e14a7ce06b76dc6216e95bad5c85899e98a3993fb51b7fa4271a62a8ae6",
+        "size_in_bytes": 26301,
+        "sha256_in_prefix": "30682e14a7ce06b76dc6216e95bad5c85899e98a3993fb51b7fa4271a62a8ae6"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/extensions/deduperreload/deduperreload_patching.py",
+        "path_type": "hardlink",
+        "sha256": "f8287b99eff6fb38bd826c2cb4b1725e5e502f4198537713cae357e2af72ed59",
+        "size_in_bytes": 4974,
+        "sha256_in_prefix": "f8287b99eff6fb38bd826c2cb4b1725e5e502f4198537713cae357e2af72ed59"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/extensions/storemagic.py",
+        "path_type": "hardlink",
+        "sha256": "c016e503eef1d5cbf860bada546e66c4bc6bd26627150c7ce61a7fb7cb74676b",
+        "size_in_bytes": 8141,
+        "sha256_in_prefix": "c016e503eef1d5cbf860bada546e66c4bc6bd26627150c7ce61a7fb7cb74676b"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/external/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "945e04d7163e2521d20c0d3d62cf1f34c3cd1d14e850aae7a4c5c9ef18633bf2",
+        "size_in_bytes": 101,
+        "sha256_in_prefix": "945e04d7163e2521d20c0d3d62cf1f34c3cd1d14e850aae7a4c5c9ef18633bf2"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/external/__pycache__/__init__.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "de9e3d90e72c53bc0a8020e0b2ac0bf410be21249ff1ef71288a9a2c847f246e",
+        "size_in_bytes": 320,
+        "sha256_in_prefix": "de9e3d90e72c53bc0a8020e0b2ac0bf410be21249ff1ef71288a9a2c847f246e"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/external/__pycache__/pickleshare.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "d8fb7884d47acd7454a266a74650ad174c5de3ac7e68de3475cc96630edbb395",
+        "size_in_bytes": 13106,
+        "sha256_in_prefix": "d8fb7884d47acd7454a266a74650ad174c5de3ac7e68de3475cc96630edbb395"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/external/__pycache__/qt_for_kernel.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "3e1bd8b066380b3085b33d4daf2a5b43d42a492e3a7e6cbff17c1407c009cb9f",
+        "size_in_bytes": 3688,
+        "sha256_in_prefix": "3e1bd8b066380b3085b33d4daf2a5b43d42a492e3a7e6cbff17c1407c009cb9f"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/external/__pycache__/qt_loaders.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "b4805974637e9d9f8b34e5cb5a186e4d3be3d8e8ca836622b158dc3222e5d47e",
+        "size_in_bytes": 14188,
+        "sha256_in_prefix": "b4805974637e9d9f8b34e5cb5a186e4d3be3d8e8ca836622b158dc3222e5d47e"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/external/pickleshare.py",
+        "path_type": "hardlink",
+        "sha256": "4b093eafe15782f44717aa4bb0890c6876099d27bb2dba8f161bcfeebdbb96d8",
+        "size_in_bytes": 8701,
+        "sha256_in_prefix": "4b093eafe15782f44717aa4bb0890c6876099d27bb2dba8f161bcfeebdbb96d8"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/external/qt_for_kernel.py",
+        "path_type": "hardlink",
+        "sha256": "44e2df37e35c03f87e66066c9bda415b5cb9ec8fe0c6726639da51c2fa70f030",
+        "size_in_bytes": 3442,
+        "sha256_in_prefix": "44e2df37e35c03f87e66066c9bda415b5cb9ec8fe0c6726639da51c2fa70f030"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/external/qt_loaders.py",
+        "path_type": "hardlink",
+        "sha256": "766fb00e805be5d2782225da3acf43a13bf5e8997029ba7e671f813328e7d748",
+        "size_in_bytes": 11867,
+        "sha256_in_prefix": "766fb00e805be5d2782225da3acf43a13bf5e8997029ba7e671f813328e7d748"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/lib/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "cd920f66c086be22a1fe85cd54b5f36f826b802b82ec5cb1eaa01b44340f5e7e",
+        "size_in_bytes": 393,
+        "sha256_in_prefix": "cd920f66c086be22a1fe85cd54b5f36f826b802b82ec5cb1eaa01b44340f5e7e"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/lib/__pycache__/__init__.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "b44730870cfaff928c9f5f6bced71b68a6d82dd30e37c78609386e43de38d4e8",
+        "size_in_bytes": 198,
+        "sha256_in_prefix": "b44730870cfaff928c9f5f6bced71b68a6d82dd30e37c78609386e43de38d4e8"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/lib/__pycache__/backgroundjobs.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "59aa9edca24cab6ba2f6b737691e454fa417f4b933cc250b98183cb126812b4c",
+        "size_in_bytes": 21258,
+        "sha256_in_prefix": "59aa9edca24cab6ba2f6b737691e454fa417f4b933cc250b98183cb126812b4c"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/lib/__pycache__/clipboard.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "90275396bbb34c58fa6de0f5e1aa9f52b8bda7e9030ce5587ad7d8bd912da6a9",
+        "size_in_bytes": 5084,
+        "sha256_in_prefix": "90275396bbb34c58fa6de0f5e1aa9f52b8bda7e9030ce5587ad7d8bd912da6a9"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/lib/__pycache__/deepreload.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "686db24c906890104530d9cb9b81624626774161ebe26335df0f568bf9f84285",
+        "size_in_bytes": 9331,
+        "sha256_in_prefix": "686db24c906890104530d9cb9b81624626774161ebe26335df0f568bf9f84285"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/lib/__pycache__/demo.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "c820b7e14fa21c87b611a1bdb20035af324eae7132a76c973f8ef5af005cf38c",
+        "size_in_bytes": 29169,
+        "sha256_in_prefix": "c820b7e14fa21c87b611a1bdb20035af324eae7132a76c973f8ef5af005cf38c"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/lib/__pycache__/display.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "e15334df42137b986b924e04c4ddf68d492a9b5a7d7e1618fc72f208b39dc105",
+        "size_in_bytes": 29091,
+        "sha256_in_prefix": "e15334df42137b986b924e04c4ddf68d492a9b5a7d7e1618fc72f208b39dc105"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/lib/__pycache__/editorhooks.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "3f219cafbc1e57abdc3589b15ec18ead40545070e7ba8a7cb53453297a61e189",
+        "size_in_bytes": 4828,
+        "sha256_in_prefix": "3f219cafbc1e57abdc3589b15ec18ead40545070e7ba8a7cb53453297a61e189"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/lib/__pycache__/guisupport.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "6bf31ce76ee7b29673ffddd479525228815f88bc737793e150deb7e95dc37a6f",
+        "size_in_bytes": 5975,
+        "sha256_in_prefix": "6bf31ce76ee7b29673ffddd479525228815f88bc737793e150deb7e95dc37a6f"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/lib/__pycache__/latextools.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "9ece9d95c322ab9e63fad6340ff4b34641c659c05630caa3d0a65a7059172bfc",
+        "size_in_bytes": 10201,
+        "sha256_in_prefix": "9ece9d95c322ab9e63fad6340ff4b34641c659c05630caa3d0a65a7059172bfc"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/lib/__pycache__/lexers.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "33ec70530956155d178bffaa7d7e881f78dbc91c45c66c912e16775ee5d184d6",
+        "size_in_bytes": 574,
+        "sha256_in_prefix": "33ec70530956155d178bffaa7d7e881f78dbc91c45c66c912e16775ee5d184d6"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/lib/__pycache__/pretty.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "102a21d34088d0ef9e5a1edb47ee5c277e537733a7a4fae64bb781b8d30ce68b",
+        "size_in_bytes": 44647,
+        "sha256_in_prefix": "102a21d34088d0ef9e5a1edb47ee5c277e537733a7a4fae64bb781b8d30ce68b"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/lib/backgroundjobs.py",
+        "path_type": "hardlink",
+        "sha256": "682947a041efc9219b432d17eef2e5773e3d44e5f3159ca7038554254fbdc59f",
+        "size_in_bytes": 17574,
+        "sha256_in_prefix": "682947a041efc9219b432d17eef2e5773e3d44e5f3159ca7038554254fbdc59f"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/lib/clipboard.py",
+        "path_type": "hardlink",
+        "sha256": "cf979fdf9628fc76ceec542250ae11c91a94f20af15a276a2574ad7bfcf2d93b",
+        "size_in_bytes": 3159,
+        "sha256_in_prefix": "cf979fdf9628fc76ceec542250ae11c91a94f20af15a276a2574ad7bfcf2d93b"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/lib/deepreload.py",
+        "path_type": "hardlink",
+        "sha256": "2ec95b4e4ebceef7749d1884be89c4098b05a11c573efd8a062816bc1ef970c6",
+        "size_in_bytes": 9436,
+        "sha256_in_prefix": "2ec95b4e4ebceef7749d1884be89c4098b05a11c573efd8a062816bc1ef970c6"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/lib/demo.py",
+        "path_type": "hardlink",
+        "sha256": "fefe7b131ec0c966d0852ede79bee995eefd5e63c62102a8fe64dd76beaa9a6a",
+        "size_in_bytes": 24451,
+        "sha256_in_prefix": "fefe7b131ec0c966d0852ede79bee995eefd5e63c62102a8fe64dd76beaa9a6a"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/lib/display.py",
+        "path_type": "hardlink",
+        "sha256": "8a19485bb75b6a59e0e6d10a784c00621aea4a56ce351e39b6af25cc3205e126",
+        "size_in_bytes": 24982,
+        "sha256_in_prefix": "8a19485bb75b6a59e0e6d10a784c00621aea4a56ce351e39b6af25cc3205e126"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/lib/editorhooks.py",
+        "path_type": "hardlink",
+        "sha256": "871d045bcff4114056a33151c891e89361bd94eefa375ed828294a414e2b5d26",
+        "size_in_bytes": 3925,
+        "sha256_in_prefix": "871d045bcff4114056a33151c891e89361bd94eefa375ed828294a414e2b5d26"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/lib/guisupport.py",
+        "path_type": "hardlink",
+        "sha256": "dad853b757e0542e3a570da7e4c17c2a7b713c12fd00d0586b1355398073a12c",
+        "size_in_bytes": 6284,
+        "sha256_in_prefix": "dad853b757e0542e3a570da7e4c17c2a7b713c12fd00d0586b1355398073a12c"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/lib/latextools.py",
+        "path_type": "hardlink",
+        "sha256": "d52689010f63e8aea619d5a67109fc56dadb27cd532f95a5476e943e56e1321b",
+        "size_in_bytes": 8040,
+        "sha256_in_prefix": "d52689010f63e8aea619d5a67109fc56dadb27cd532f95a5476e943e56e1321b"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/lib/lexers.py",
+        "path_type": "hardlink",
+        "sha256": "7b28d1ce6f3c6d96c7c9833ee2b75981524c2b5a10fe22f5a116a60631c04d21",
+        "size_in_bytes": 841,
+        "sha256_in_prefix": "7b28d1ce6f3c6d96c7c9833ee2b75981524c2b5a10fe22f5a116a60631c04d21"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/lib/pretty.py",
+        "path_type": "hardlink",
+        "sha256": "b4ea3a60fcdb76d9603fc5927ea30920bb81dd533a303f0ab5aac545a0e16a39",
+        "size_in_bytes": 30889,
+        "sha256_in_prefix": "b4ea3a60fcdb76d9603fc5927ea30920bb81dd533a303f0ab5aac545a0e16a39"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/paths.py",
+        "path_type": "hardlink",
+        "sha256": "88998a9b471468723fbd4845206d7aa74c757a81a48462d0b7a646725274c796",
+        "size_in_bytes": 4153,
+        "sha256_in_prefix": "88998a9b471468723fbd4845206d7aa74c757a81a48462d0b7a646725274c796"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/py.typed",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/sphinxext/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/sphinxext/__pycache__/__init__.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "63d12e5040c7b01b2a977feaf9afec208fcb5e8dda6cedb3c252c22838988679",
+        "size_in_bytes": 155,
+        "sha256_in_prefix": "63d12e5040c7b01b2a977feaf9afec208fcb5e8dda6cedb3c252c22838988679"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/sphinxext/__pycache__/custom_doctests.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "7c95efba0b4664643921579194ccbd364d97c3712680ebf68b2bcc828cd4f88a",
+        "size_in_bytes": 4813,
+        "sha256_in_prefix": "7c95efba0b4664643921579194ccbd364d97c3712680ebf68b2bcc828cd4f88a"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/sphinxext/__pycache__/ipython_console_highlighting.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "cf687d4fccef66bc38ee98dd49d049934636404a6cf8ca35e7fb99cf68cd06fe",
+        "size_in_bytes": 732,
+        "sha256_in_prefix": "cf687d4fccef66bc38ee98dd49d049934636404a6cf8ca35e7fb99cf68cd06fe"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/sphinxext/__pycache__/ipython_directive.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "b410ac19ca38a5deeea2ad5e5a7be801f9a07d5f10cd5f846bef4a38fcd347db",
+        "size_in_bytes": 41722,
+        "sha256_in_prefix": "b410ac19ca38a5deeea2ad5e5a7be801f9a07d5f10cd5f846bef4a38fcd347db"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/sphinxext/custom_doctests.py",
+        "path_type": "hardlink",
+        "sha256": "189b25515e26206a4c897a1ce139345a702d92fe24949fdc356c922e94e002a2",
+        "size_in_bytes": 4631,
+        "sha256_in_prefix": "189b25515e26206a4c897a1ce139345a702d92fe24949fdc356c922e94e002a2"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/sphinxext/ipython_console_highlighting.py",
+        "path_type": "hardlink",
+        "sha256": "57397290dee0bb3ddd415f6716e64cff1d8cf7cc8364fddec8b843a797c9df02",
+        "size_in_bytes": 895,
+        "sha256_in_prefix": "57397290dee0bb3ddd415f6716e64cff1d8cf7cc8364fddec8b843a797c9df02"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/sphinxext/ipython_directive.py",
+        "path_type": "hardlink",
+        "sha256": "d4dc8351c8463b7695ae0d30999f8283c13938193c965860add9ea3165fb82f5",
+        "size_in_bytes": 45961,
+        "sha256_in_prefix": "d4dc8351c8463b7695ae0d30999f8283c13938193c965860add9ea3165fb82f5"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/sphinxext/tests/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/sphinxext/tests/__pycache__/__init__.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "8cc34653b1208b4a9dbfd70f54e047a082e0900a9794dca639e294a0a1992301",
+        "size_in_bytes": 161,
+        "sha256_in_prefix": "8cc34653b1208b4a9dbfd70f54e047a082e0900a9794dca639e294a0a1992301"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/sphinxext/tests/__pycache__/test_ansi_stripping.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "830bbff05b01ba22e871ff503f73bfe10c753ce7628d552c5af0aa52047249b2",
+        "size_in_bytes": 1535,
+        "sha256_in_prefix": "830bbff05b01ba22e871ff503f73bfe10c753ce7628d552c5af0aa52047249b2"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/sphinxext/tests/test_ansi_stripping.py",
+        "path_type": "hardlink",
+        "sha256": "a7452c06a26007672c31a3e3d3a15715ac35250ef592f45140332292b51d395b",
+        "size_in_bytes": 845,
+        "sha256_in_prefix": "a7452c06a26007672c31a3e3d3a15715ac35250ef592f45140332292b51d395b"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/terminal/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/terminal/__pycache__/__init__.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "fd495756df80b27bcaf3094cbc35a0d38ebeb127a915fdb6c25a3df89c648c45",
+        "size_in_bytes": 154,
+        "sha256_in_prefix": "fd495756df80b27bcaf3094cbc35a0d38ebeb127a915fdb6c25a3df89c648c45"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/terminal/__pycache__/debugger.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "4da79efb4ef09d12bc18a65613a2b2b8080cc4f888c8d076ff1d588d0a6681be",
+        "size_in_bytes": 9034,
+        "sha256_in_prefix": "4da79efb4ef09d12bc18a65613a2b2b8080cc4f888c8d076ff1d588d0a6681be"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/terminal/__pycache__/embed.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "f41b91bfeed3a93c71916a0f52e04b7830eee916584fc0d976b50c9b7e050a5a",
+        "size_in_bytes": 19990,
+        "sha256_in_prefix": "f41b91bfeed3a93c71916a0f52e04b7830eee916584fc0d976b50c9b7e050a5a"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/terminal/__pycache__/interactiveshell.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "216956427fc3e6b6f0f02ba3ced3db5acacc14b9efa1ad5e82f55de9f44f1c1c",
+        "size_in_bytes": 48997,
+        "sha256_in_prefix": "216956427fc3e6b6f0f02ba3ced3db5acacc14b9efa1ad5e82f55de9f44f1c1c"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/terminal/__pycache__/ipapp.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "b24f34cf5a6fc70fc6ccd288c02204ecb83fc47b91a64014b3840ff02fcc71c2",
+        "size_in_bytes": 14448,
+        "sha256_in_prefix": "b24f34cf5a6fc70fc6ccd288c02204ecb83fc47b91a64014b3840ff02fcc71c2"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/terminal/__pycache__/magics.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "0dd4df482c4cfa56bbf013936a1e708336fd1744c46512b8ac192b4a5f94e6f5",
+        "size_in_bytes": 9672,
+        "sha256_in_prefix": "0dd4df482c4cfa56bbf013936a1e708336fd1744c46512b8ac192b4a5f94e6f5"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/terminal/__pycache__/prompts.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "d42ea9ce21bb3c8f3abfe737789bc9e9227013bec97fe657370c065206afca42",
+        "size_in_bytes": 8633,
+        "sha256_in_prefix": "d42ea9ce21bb3c8f3abfe737789bc9e9227013bec97fe657370c065206afca42"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/terminal/__pycache__/ptutils.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "1e40b53c26a646803894ff05ce6d9d3a7095226ae615a60ae5f46f27cc9627d8",
+        "size_in_bytes": 10868,
+        "sha256_in_prefix": "1e40b53c26a646803894ff05ce6d9d3a7095226ae615a60ae5f46f27cc9627d8"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/terminal/debugger.py",
+        "path_type": "hardlink",
+        "sha256": "c0f0133c9ec749b53b12a81df184814a592f7c862ea1ac28d7a6510ca32a6157",
+        "size_in_bytes": 6910,
+        "sha256_in_prefix": "c0f0133c9ec749b53b12a81df184814a592f7c862ea1ac28d7a6510ca32a6157"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/terminal/embed.py",
+        "path_type": "hardlink",
+        "sha256": "73941d061553e81dba5b2f804395f0ba2c4dba142558cfda6750e6121e60413e",
+        "size_in_bytes": 18917,
+        "sha256_in_prefix": "73941d061553e81dba5b2f804395f0ba2c4dba142558cfda6750e6121e60413e"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/terminal/interactiveshell.py",
+        "path_type": "hardlink",
+        "sha256": "ee8b9657f08891c5e21b2e2c96bed24a0fa4b8bf19d4132ae655fd9e302bc393",
+        "size_in_bytes": 41842,
+        "sha256_in_prefix": "ee8b9657f08891c5e21b2e2c96bed24a0fa4b8bf19d4132ae655fd9e302bc393"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/terminal/ipapp.py",
+        "path_type": "hardlink",
+        "sha256": "8cf0f19bd1c7ca0253cb8563bef7e37bae854b57b332eff719885fdb7b6d614b",
+        "size_in_bytes": 12619,
+        "sha256_in_prefix": "8cf0f19bd1c7ca0253cb8563bef7e37bae854b57b332eff719885fdb7b6d614b"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/terminal/magics.py",
+        "path_type": "hardlink",
+        "sha256": "7d54aab92559429457c498e8d8d9262250d36f500c9aef123498f1b07fadaf8b",
+        "size_in_bytes": 7638,
+        "sha256_in_prefix": "7d54aab92559429457c498e8d8d9262250d36f500c9aef123498f1b07fadaf8b"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/terminal/prompts.py",
+        "path_type": "hardlink",
+        "sha256": "f28724996e5da6016f245e595561b894d59a507498acc55fbf9181be89d5aec4",
+        "size_in_bytes": 4821,
+        "sha256_in_prefix": "f28724996e5da6016f245e595561b894d59a507498acc55fbf9181be89d5aec4"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/terminal/pt_inputhooks/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "342a7b577b08ed6433212fa9c8447116673b52793560369320d70339620b2040",
+        "size_in_bytes": 3608,
+        "sha256_in_prefix": "342a7b577b08ed6433212fa9c8447116673b52793560369320d70339620b2040"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/terminal/pt_inputhooks/__pycache__/__init__.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "85ce2bfb003a26648dc885b809ef628ed178b0270004fadbf8423df1b03050da",
+        "size_in_bytes": 4519,
+        "sha256_in_prefix": "85ce2bfb003a26648dc885b809ef628ed178b0270004fadbf8423df1b03050da"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/terminal/pt_inputhooks/__pycache__/asyncio.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "42ada9153ecde25d1d224d09452af7a57fea83a8eb4c4b9912c3c26fa6f52161",
+        "size_in_bytes": 1209,
+        "sha256_in_prefix": "42ada9153ecde25d1d224d09452af7a57fea83a8eb4c4b9912c3c26fa6f52161"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/terminal/pt_inputhooks/__pycache__/glut.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "c84e049d02ed1cf154e07c565ed886026f5094ff8129f1a46718de666ebc0534",
+        "size_in_bytes": 4253,
+        "sha256_in_prefix": "c84e049d02ed1cf154e07c565ed886026f5094ff8129f1a46718de666ebc0534"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/terminal/pt_inputhooks/__pycache__/gtk.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "eb51e5e106204784587f61fe8209d608f08f9a2e651b3003081d6ce663db82be",
+        "size_in_bytes": 1220,
+        "sha256_in_prefix": "eb51e5e106204784587f61fe8209d608f08f9a2e651b3003081d6ce663db82be"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/terminal/pt_inputhooks/__pycache__/gtk3.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "ff323d2a2e59d96736dae9167c955fbfa5af9ad6a1bc1e866d77c56b74a0e030",
+        "size_in_bytes": 862,
+        "sha256_in_prefix": "ff323d2a2e59d96736dae9167c955fbfa5af9ad6a1bc1e866d77c56b74a0e030"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/terminal/pt_inputhooks/__pycache__/gtk4.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "2caa1b8a0ea6dae826cba3dad7ac46b9571c695329f8e30ec177a8909a09804e",
+        "size_in_bytes": 1625,
+        "sha256_in_prefix": "2caa1b8a0ea6dae826cba3dad7ac46b9571c695329f8e30ec177a8909a09804e"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/terminal/pt_inputhooks/__pycache__/osx.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "fda82e868e38ede21a3a36a0b28b14f1aa9572d9276badd52d1a9fe0fdcad002",
+        "size_in_bytes": 5614,
+        "sha256_in_prefix": "fda82e868e38ede21a3a36a0b28b14f1aa9572d9276badd52d1a9fe0fdcad002"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/terminal/pt_inputhooks/__pycache__/pyglet.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "60f33bf9266c96a66441af2a57a18445ac0702485b762e9c4f085b704d7de17d",
+        "size_in_bytes": 2255,
+        "sha256_in_prefix": "60f33bf9266c96a66441af2a57a18445ac0702485b762e9c4f085b704d7de17d"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/terminal/pt_inputhooks/__pycache__/qt.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "b254b1d6556750decb29095b74696cac93d2c5b2c598ca2b8155ef741f838e0b",
+        "size_in_bytes": 4033,
+        "sha256_in_prefix": "b254b1d6556750decb29095b74696cac93d2c5b2c598ca2b8155ef741f838e0b"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/terminal/pt_inputhooks/__pycache__/tk.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "a3a4ead9754ff314457d3a2065ad823c2dac17daf1de94e2f17c6ffb7bc47064",
+        "size_in_bytes": 2889,
+        "sha256_in_prefix": "a3a4ead9754ff314457d3a2065ad823c2dac17daf1de94e2f17c6ffb7bc47064"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/terminal/pt_inputhooks/__pycache__/wx.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "4de2e6d724e6a4ca720b8f1f64edc0d43f1a1bebdf8933e9a97864b671e6b8bf",
+        "size_in_bytes": 8623,
+        "sha256_in_prefix": "4de2e6d724e6a4ca720b8f1f64edc0d43f1a1bebdf8933e9a97864b671e6b8bf"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/terminal/pt_inputhooks/asyncio.py",
+        "path_type": "hardlink",
+        "sha256": "7dfc558edd1122c874c98cdc3c3a524eb856bf9243351053a1fd0e949824b055",
+        "size_in_bytes": 1271,
+        "sha256_in_prefix": "7dfc558edd1122c874c98cdc3c3a524eb856bf9243351053a1fd0e949824b055"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/terminal/pt_inputhooks/glut.py",
+        "path_type": "hardlink",
+        "sha256": "09c872ce991f02a572b4bcee2affd75ac538ae60095c2831064b0008cd9b936b",
+        "size_in_bytes": 4999,
+        "sha256_in_prefix": "09c872ce991f02a572b4bcee2affd75ac538ae60095c2831064b0008cd9b936b"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/terminal/pt_inputhooks/gtk.py",
+        "path_type": "hardlink",
+        "sha256": "ab1d0e4ed0dd8a7c77f5b0fd15b7fa9b42595815e6ba8ca9af9eb25084c5b5f1",
+        "size_in_bytes": 2427,
+        "sha256_in_prefix": "ab1d0e4ed0dd8a7c77f5b0fd15b7fa9b42595815e6ba8ca9af9eb25084c5b5f1"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/terminal/pt_inputhooks/gtk3.py",
+        "path_type": "hardlink",
+        "sha256": "fccb9922366e2ec5b68b8bef52335087dbb8c4853c91c213c89a573621f666ed",
+        "size_in_bytes": 279,
+        "sha256_in_prefix": "fccb9922366e2ec5b68b8bef52335087dbb8c4853c91c213c89a573621f666ed"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/terminal/pt_inputhooks/gtk4.py",
+        "path_type": "hardlink",
+        "sha256": "aff331093edad274c766dab2b99a4f8025b60a5ee2ba8982d0f8e016d7922fd7",
+        "size_in_bytes": 557,
+        "sha256_in_prefix": "aff331093edad274c766dab2b99a4f8025b60a5ee2ba8982d0f8e016d7922fd7"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/terminal/pt_inputhooks/osx.py",
+        "path_type": "hardlink",
+        "sha256": "da09bfcf49e50505e05ff27e9f63c334ef1f1e4997170877b24c1c9802622f5e",
+        "size_in_bytes": 4420,
+        "sha256_in_prefix": "da09bfcf49e50505e05ff27e9f63c334ef1f1e4997170877b24c1c9802622f5e"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/terminal/pt_inputhooks/pyglet.py",
+        "path_type": "hardlink",
+        "sha256": "c030d00e08a5bcaf6ecf0181dd7c80a9c7fc2df2abf8b73f34c033ba764cbbf6",
+        "size_in_bytes": 2371,
+        "sha256_in_prefix": "c030d00e08a5bcaf6ecf0181dd7c80a9c7fc2df2abf8b73f34c033ba764cbbf6"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/terminal/pt_inputhooks/qt.py",
+        "path_type": "hardlink",
+        "sha256": "7c4e2cc374c9f92b81f2b52c6bf1dde5786abc4d129fa249c2a52b574b5c2b8f",
+        "size_in_bytes": 3495,
+        "sha256_in_prefix": "7c4e2cc374c9f92b81f2b52c6bf1dde5786abc4d129fa249c2a52b574b5c2b8f"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/terminal/pt_inputhooks/tk.py",
+        "path_type": "hardlink",
+        "sha256": "1637a3bedc1bbe978164ba0109c8b5443a3f8d60f9a8494ccbb3cff9ab5df23e",
+        "size_in_bytes": 3651,
+        "sha256_in_prefix": "1637a3bedc1bbe978164ba0109c8b5443a3f8d60f9a8494ccbb3cff9ab5df23e"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/terminal/pt_inputhooks/wx.py",
+        "path_type": "hardlink",
+        "sha256": "f72239da50d26773bfe46c30ff721e7a7124ff73dea4b20c1373a78785f7916d",
+        "size_in_bytes": 7126,
+        "sha256_in_prefix": "f72239da50d26773bfe46c30ff721e7a7124ff73dea4b20c1373a78785f7916d"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/terminal/ptutils.py",
+        "path_type": "hardlink",
+        "sha256": "2b8e48076a1d1e37d25b9f2387d30de2cfa59f1f5a6275da7d35709b32f188ae",
+        "size_in_bytes": 9136,
+        "sha256_in_prefix": "2b8e48076a1d1e37d25b9f2387d30de2cfa59f1f5a6275da7d35709b32f188ae"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/terminal/shortcuts/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "71bd38148ec322a43ad57d63ebe5e4898b70aae2d7a1e6dd19f20c9c5410c7cb",
+        "size_in_bytes": 18609,
+        "sha256_in_prefix": "71bd38148ec322a43ad57d63ebe5e4898b70aae2d7a1e6dd19f20c9c5410c7cb"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/terminal/shortcuts/__pycache__/__init__.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "8934b8c506c5b8d027193cb33baa80ff23a5f99b97b89400ba1f478f2f607746",
+        "size_in_bytes": 22277,
+        "sha256_in_prefix": "8934b8c506c5b8d027193cb33baa80ff23a5f99b97b89400ba1f478f2f607746"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/terminal/shortcuts/__pycache__/auto_match.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "ef582dfba08af423aee3c6aa99cc447b7c5a9eea9b56fd9797a3052ec440003e",
+        "size_in_bytes": 4811,
+        "sha256_in_prefix": "ef582dfba08af423aee3c6aa99cc447b7c5a9eea9b56fd9797a3052ec440003e"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/terminal/shortcuts/__pycache__/auto_suggest.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "2954d9c524a34a2bd01365a41d0806cf3a6f8c976bfe6e426e51aff733453988",
+        "size_in_bytes": 30228,
+        "sha256_in_prefix": "2954d9c524a34a2bd01365a41d0806cf3a6f8c976bfe6e426e51aff733453988"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/terminal/shortcuts/__pycache__/filters.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "0f5fafd56565faec56a9741ef240111526c60b489c16fb9ca50e72ab3a8460a0",
+        "size_in_bytes": 13883,
+        "sha256_in_prefix": "0f5fafd56565faec56a9741ef240111526c60b489c16fb9ca50e72ab3a8460a0"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/terminal/shortcuts/auto_match.py",
+        "path_type": "hardlink",
+        "sha256": "f6e4f57c36fe738130ed3488b3fcc44f58d2c4395b7d61a5bb17d6fe98f7f6d9",
+        "size_in_bytes": 3066,
+        "sha256_in_prefix": "f6e4f57c36fe738130ed3488b3fcc44f58d2c4395b7d61a5bb17d6fe98f7f6d9"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/terminal/shortcuts/auto_suggest.py",
+        "path_type": "hardlink",
+        "sha256": "6bf104a8a0594b67a64a83ece2e1b829011bef19712836bbab86f1a5f74ca2c3",
+        "size_in_bytes": 23945,
+        "sha256_in_prefix": "6bf104a8a0594b67a64a83ece2e1b829011bef19712836bbab86f1a5f74ca2c3"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/terminal/shortcuts/filters.py",
+        "path_type": "hardlink",
+        "sha256": "f09be8bd80c0c6650455ed39cd7fd8fccfd5a115882eb49e332280902937833b",
+        "size_in_bytes": 11069,
+        "sha256_in_prefix": "f09be8bd80c0c6650455ed39cd7fd8fccfd5a115882eb49e332280902937833b"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/terminal/tests/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/terminal/tests/__pycache__/__init__.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "42fbc096d03f478cbb10053c0b1bc32034b898035ddf2914c4a2b6954e0b98e6",
+        "size_in_bytes": 160,
+        "sha256_in_prefix": "42fbc096d03f478cbb10053c0b1bc32034b898035ddf2914c4a2b6954e0b98e6"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/terminal/tests/__pycache__/test_ptutils.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "87dcb68ace346233aef7cf0c3a2eb7e41aa8877bc09caf26638672d36acec6f2",
+        "size_in_bytes": 3981,
+        "sha256_in_prefix": "87dcb68ace346233aef7cf0c3a2eb7e41aa8877bc09caf26638672d36acec6f2"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/terminal/tests/test_ptutils.py",
+        "path_type": "hardlink",
+        "sha256": "791e7bbc02a12114713a823bba70807536a91e44be134bec7c6e09cdbaed3201",
+        "size_in_bytes": 3139,
+        "sha256_in_prefix": "791e7bbc02a12114713a823bba70807536a91e44be134bec7c6e09cdbaed3201"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/testing/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "f6df7b5ced37133f4675903915665899fc8766dd9cdc0a907b6763ff40223c96",
+        "size_in_bytes": 784,
+        "sha256_in_prefix": "f6df7b5ced37133f4675903915665899fc8766dd9cdc0a907b6763ff40223c96"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/testing/__pycache__/__init__.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "fb8e5ac4e0f32146dba64a2220c27ca008ea972952532b088366376617f0d45e",
+        "size_in_bytes": 377,
+        "sha256_in_prefix": "fb8e5ac4e0f32146dba64a2220c27ca008ea972952532b088366376617f0d45e"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/testing/__pycache__/decorators.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "c332497d3b4fc543e0611319b8b5ec251e0c992e10fd1a45a4525baeefd3b2d7",
+        "size_in_bytes": 5123,
+        "sha256_in_prefix": "c332497d3b4fc543e0611319b8b5ec251e0c992e10fd1a45a4525baeefd3b2d7"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/testing/__pycache__/globalipapp.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "6504d863eace59c631f863766ff50a7da2ef15de099e8bbe07f5b043c50fccbb",
+        "size_in_bytes": 3842,
+        "sha256_in_prefix": "6504d863eace59c631f863766ff50a7da2ef15de099e8bbe07f5b043c50fccbb"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/testing/__pycache__/ipunittest.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "44de36cb61542c0ff5f43160802c664b4b489bd15a0207dee043ba8fdbfad3e6",
+        "size_in_bytes": 7497,
+        "sha256_in_prefix": "44de36cb61542c0ff5f43160802c664b4b489bd15a0207dee043ba8fdbfad3e6"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/testing/__pycache__/skipdoctest.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "d605489684279f576f80d5eadca210f27342f08d30d399cfe945cff0ff5aa4ff",
+        "size_in_bytes": 967,
+        "sha256_in_prefix": "d605489684279f576f80d5eadca210f27342f08d30d399cfe945cff0ff5aa4ff"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/testing/__pycache__/tools.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "1b9cb1c37ef94d67c4b3c67687f18f244f6d508969ef99f3c0f85681b7d7bd7c",
+        "size_in_bytes": 17502,
+        "sha256_in_prefix": "1b9cb1c37ef94d67c4b3c67687f18f244f6d508969ef99f3c0f85681b7d7bd7c"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/testing/decorators.py",
+        "path_type": "hardlink",
+        "sha256": "215773a334d423098c04db29573ff1751a03975a1cab60c9db4e41484cb26714",
+        "size_in_bytes": 4805,
+        "sha256_in_prefix": "215773a334d423098c04db29573ff1751a03975a1cab60c9db4e41484cb26714"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/testing/globalipapp.py",
+        "path_type": "hardlink",
+        "sha256": "99268388b6608b1fbd44b69b846927ca49948956d8c2aa31563c30dcc93298f9",
+        "size_in_bytes": 3944,
+        "sha256_in_prefix": "99268388b6608b1fbd44b69b846927ca49948956d8c2aa31563c30dcc93298f9"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/testing/ipunittest.py",
+        "path_type": "hardlink",
+        "sha256": "42538edcc814856b7d1d8d94ec1c08411f5dcb1da90c6b05a9312f87e165a2de",
+        "size_in_bytes": 6710,
+        "sha256_in_prefix": "42538edcc814856b7d1d8d94ec1c08411f5dcb1da90c6b05a9312f87e165a2de"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/testing/plugin/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/testing/plugin/__pycache__/__init__.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "1337c390348c7eeb90381b642502a3acb164f65a599151ccd8eab9bb04a52477",
+        "size_in_bytes": 160,
+        "sha256_in_prefix": "1337c390348c7eeb90381b642502a3acb164f65a599151ccd8eab9bb04a52477"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/testing/plugin/__pycache__/dtexample.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "dfebc91e446f93bb2b389ed825311671f5876768a38b169b2913f6ef64722910",
+        "size_in_bytes": 3193,
+        "sha256_in_prefix": "dfebc91e446f93bb2b389ed825311671f5876768a38b169b2913f6ef64722910"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/testing/plugin/__pycache__/ipdoctest.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "7dc3761b36a0404ec764f43d313d18e3d2a5cffb5ce761ffcef86112bc38a218",
+        "size_in_bytes": 11731,
+        "sha256_in_prefix": "7dc3761b36a0404ec764f43d313d18e3d2a5cffb5ce761ffcef86112bc38a218"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/testing/plugin/__pycache__/pytest_ipdoctest.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "7c9af75e57842a973416f10a1c6c64917e7c2cdd201021629b52b2de791079f3",
+        "size_in_bytes": 38535,
+        "sha256_in_prefix": "7c9af75e57842a973416f10a1c6c64917e7c2cdd201021629b52b2de791079f3"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/testing/plugin/__pycache__/setup.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "1022e61db79bbb335b5cc3ec9992ddb68b374b1384ceb5d265cfd5e1b05f81e4",
+        "size_in_bytes": 628,
+        "sha256_in_prefix": "1022e61db79bbb335b5cc3ec9992ddb68b374b1384ceb5d265cfd5e1b05f81e4"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/testing/plugin/__pycache__/simple.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "cab26b0939de8a71621f2c9784c0cae65759c26eefd9f434fb39f7aa2e89a1e2",
+        "size_in_bytes": 930,
+        "sha256_in_prefix": "cab26b0939de8a71621f2c9784c0cae65759c26eefd9f434fb39f7aa2e89a1e2"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/testing/plugin/__pycache__/simplevars.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "641d3f1e5c1de4475df408bd798e49fab29a00468f521c79f63ea924f9c417e1",
+        "size_in_bytes": 218,
+        "sha256_in_prefix": "641d3f1e5c1de4475df408bd798e49fab29a00468f521c79f63ea924f9c417e1"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/testing/plugin/__pycache__/test_ipdoctest.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "86e6df0e3f2f1264096dd45b8c722d08a466c1739ecec5cffb96467b45972550",
+        "size_in_bytes": 2223,
+        "sha256_in_prefix": "86e6df0e3f2f1264096dd45b8c722d08a466c1739ecec5cffb96467b45972550"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/testing/plugin/__pycache__/test_refs.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "954b788dc81d8a4dfe57e700a420400455da7a8b8fae63121d7cfe74ba97d647",
+        "size_in_bytes": 971,
+        "sha256_in_prefix": "954b788dc81d8a4dfe57e700a420400455da7a8b8fae63121d7cfe74ba97d647"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/testing/plugin/dtexample.py",
+        "path_type": "hardlink",
+        "sha256": "9e6afe7093eed79830383918922331bf801a5df95905e55d316613eb8babfa39",
+        "size_in_bytes": 2916,
+        "sha256_in_prefix": "9e6afe7093eed79830383918922331bf801a5df95905e55d316613eb8babfa39"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/testing/plugin/ipdoctest.py",
+        "path_type": "hardlink",
+        "sha256": "de9aeebe7b6bcd18634a5ee7cfa0813108b8fb881bdce1ecbe2972692df41f77",
+        "size_in_bytes": 11861,
+        "sha256_in_prefix": "de9aeebe7b6bcd18634a5ee7cfa0813108b8fb881bdce1ecbe2972692df41f77"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/testing/plugin/pytest_ipdoctest.py",
+        "path_type": "hardlink",
+        "sha256": "1391c9bd233bc37aceed0da989c61f4e219e02fdd764e7f6f2a0f5c3562dd36e",
+        "size_in_bytes": 29873,
+        "sha256_in_prefix": "1391c9bd233bc37aceed0da989c61f4e219e02fdd764e7f6f2a0f5c3562dd36e"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/testing/plugin/setup.py",
+        "path_type": "hardlink",
+        "sha256": "f78e5ad3d666d87596bee91de48559e2fe69d5ccd03c97d596be7f21d7b2d800",
+        "size_in_bytes": 539,
+        "sha256_in_prefix": "f78e5ad3d666d87596bee91de48559e2fe69d5ccd03c97d596be7f21d7b2d800"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/testing/plugin/simple.py",
+        "path_type": "hardlink",
+        "sha256": "17b7b7663fc2739f71764842916db16a87181861b94ff1870e547075493bfaaa",
+        "size_in_bytes": 727,
+        "sha256_in_prefix": "17b7b7663fc2739f71764842916db16a87181861b94ff1870e547075493bfaaa"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/testing/plugin/simplevars.py",
+        "path_type": "hardlink",
+        "sha256": "6199c3bc5a90b8572b8339209a6fa4a154492839c709fd36efc6394bfb722378",
+        "size_in_bytes": 24,
+        "sha256_in_prefix": "6199c3bc5a90b8572b8339209a6fa4a154492839c709fd36efc6394bfb722378"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/testing/plugin/test_combo.txt",
+        "path_type": "hardlink",
+        "sha256": "aeb5e374e95187d0e5b45bb71a9b96b83d07a23b63e1041c1013a6e76677f9d1",
+        "size_in_bytes": 923,
+        "sha256_in_prefix": "aeb5e374e95187d0e5b45bb71a9b96b83d07a23b63e1041c1013a6e76677f9d1"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/testing/plugin/test_example.txt",
+        "path_type": "hardlink",
+        "sha256": "08633c6992181e578f0dd027475c97dcc7c31aed0e71e66952223f638b5919a5",
+        "size_in_bytes": 730,
+        "sha256_in_prefix": "08633c6992181e578f0dd027475c97dcc7c31aed0e71e66952223f638b5919a5"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/testing/plugin/test_exampleip.txt",
+        "path_type": "hardlink",
+        "sha256": "e602dc8fc88293e582386cf439ba50a6e64c846c12d6350cc87de6a2e1b14092",
+        "size_in_bytes": 814,
+        "sha256_in_prefix": "e602dc8fc88293e582386cf439ba50a6e64c846c12d6350cc87de6a2e1b14092"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/testing/plugin/test_ipdoctest.py",
+        "path_type": "hardlink",
+        "sha256": "ec1aeeeb1d9d5a7bb6b31fbb83f849f2623c4f5933a893ad7b054504db7d6c4b",
+        "size_in_bytes": 1884,
+        "sha256_in_prefix": "ec1aeeeb1d9d5a7bb6b31fbb83f849f2623c4f5933a893ad7b054504db7d6c4b"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/testing/plugin/test_refs.py",
+        "path_type": "hardlink",
+        "sha256": "ce5c3ca674b8afcd5715ec58751eb0c5a8d869b99a72e7f92ea42d32c2b5cf76",
+        "size_in_bytes": 700,
+        "sha256_in_prefix": "ce5c3ca674b8afcd5715ec58751eb0c5a8d869b99a72e7f92ea42d32c2b5cf76"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/testing/skipdoctest.py",
+        "path_type": "hardlink",
+        "sha256": "7222b0c7d253e5236d037890889c65551caf50195794b2480fe4016f3694b8f4",
+        "size_in_bytes": 788,
+        "sha256_in_prefix": "7222b0c7d253e5236d037890889c65551caf50195794b2480fe4016f3694b8f4"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/testing/tools.py",
+        "path_type": "hardlink",
+        "sha256": "d6cb57ef722f24e060fb128149455d967dec4854f3ae1544bb98ad0713bb721b",
+        "size_in_bytes": 13312,
+        "sha256_in_prefix": "d6cb57ef722f24e060fb128149455d967dec4854f3ae1544bb98ad0713bb721b"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/utils/PyColorize.py",
+        "path_type": "hardlink",
+        "sha256": "3673171ad9ae8c5dbe5ed614df14bff3088063a15a61c2e554ecb2fbed97a78b",
+        "size_in_bytes": 21193,
+        "sha256_in_prefix": "3673171ad9ae8c5dbe5ed614df14bff3088063a15a61c2e554ecb2fbed97a78b"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/utils/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/utils/__pycache__/PyColorize.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "8663938c43ef5e7cec48f7fc99f989058ee9d1acd3918f5327119547f76b2c24",
+        "size_in_bytes": 25614,
+        "sha256_in_prefix": "8663938c43ef5e7cec48f7fc99f989058ee9d1acd3918f5327119547f76b2c24"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/utils/__pycache__/__init__.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "daae66f9bbbf4e66e918914afebe2b0c47d739719bd3f3ad098018c2fe20bc45",
+        "size_in_bytes": 151,
+        "sha256_in_prefix": "daae66f9bbbf4e66e918914afebe2b0c47d739719bd3f3ad098018c2fe20bc45"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/utils/__pycache__/_process_common.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "abe241bbd3a79a41dda8bb75aaaf46e08e084b7e8b39804695728e4703e28997",
+        "size_in_bytes": 10168,
+        "sha256_in_prefix": "abe241bbd3a79a41dda8bb75aaaf46e08e084b7e8b39804695728e4703e28997"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/utils/__pycache__/_process_emscripten.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "417d8d4402140998f6f17f562e2d6117950913a27b13ac3842c0d6f36c2c5d9b",
+        "size_in_bytes": 809,
+        "sha256_in_prefix": "417d8d4402140998f6f17f562e2d6117950913a27b13ac3842c0d6f36c2c5d9b"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/utils/__pycache__/_process_posix.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "5d6f9fc67f0d921546bfd10aceda76a28cd9e13c2269173df158e8e87d2cd454",
+        "size_in_bytes": 6066,
+        "sha256_in_prefix": "5d6f9fc67f0d921546bfd10aceda76a28cd9e13c2269173df158e8e87d2cd454"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/utils/__pycache__/_process_win32.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "ad1fbdbc4233eac68d4ed6b60a71927d657e48d427cd72fb985832ae16c2372d",
+        "size_in_bytes": 8369,
+        "sha256_in_prefix": "ad1fbdbc4233eac68d4ed6b60a71927d657e48d427cd72fb985832ae16c2372d"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/utils/__pycache__/_sysinfo.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "6eaee5112c0e961a5df87ebe2a914b46d9f0501be744e6be4e9e8931f7f5efbc",
+        "size_in_bytes": 174,
+        "sha256_in_prefix": "6eaee5112c0e961a5df87ebe2a914b46d9f0501be744e6be4e9e8931f7f5efbc"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/utils/__pycache__/capture.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "875750688b92a841855abdd371a52fea7549b5f13db02b3c559add3dd1dfee25",
+        "size_in_bytes": 8726,
+        "sha256_in_prefix": "875750688b92a841855abdd371a52fea7549b5f13db02b3c559add3dd1dfee25"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/utils/__pycache__/coloransi.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "a7b9b4a31a954ca17ab063fc04dea8daa1c77b5dd11fbae225f67cb2bbfab8ab",
+        "size_in_bytes": 425,
+        "sha256_in_prefix": "a7b9b4a31a954ca17ab063fc04dea8daa1c77b5dd11fbae225f67cb2bbfab8ab"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/utils/__pycache__/contexts.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "e97342279292d224b2da22275679f81b8f95ec7ead6b7cbffa7aea9ac9e41e01",
+        "size_in_bytes": 2513,
+        "sha256_in_prefix": "e97342279292d224b2da22275679f81b8f95ec7ead6b7cbffa7aea9ac9e41e01"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/utils/__pycache__/data.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "ba92e686db47b646d6481773c6d180d1a5f4d28aba1ed25a9c42fefea6f0dca9",
+        "size_in_bytes": 1900,
+        "sha256_in_prefix": "ba92e686db47b646d6481773c6d180d1a5f4d28aba1ed25a9c42fefea6f0dca9"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/utils/__pycache__/decorators.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "fd2c9bb46dfcbb549e6538ee5b894ab4a7c455863572a5aa5bfe4d25cb14c07c",
+        "size_in_bytes": 2832,
+        "sha256_in_prefix": "fd2c9bb46dfcbb549e6538ee5b894ab4a7c455863572a5aa5bfe4d25cb14c07c"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/utils/__pycache__/dir2.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "24d5e60778f7660e32c4b62be5d6b9dd7814edc85beecc321025b63e5f3adf8e",
+        "size_in_bytes": 2825,
+        "sha256_in_prefix": "24d5e60778f7660e32c4b62be5d6b9dd7814edc85beecc321025b63e5f3adf8e"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/utils/__pycache__/docs.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "f5edb54f7b5cf93b58b61f7a52250a69af270b93fe383685577891fab9623b38",
+        "size_in_bytes": 313,
+        "sha256_in_prefix": "f5edb54f7b5cf93b58b61f7a52250a69af270b93fe383685577891fab9623b38"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/utils/__pycache__/encoding.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "e784fd83fa9b48359670a7419b71f43488cde23cfb51a7417dc749ed9c399081",
+        "size_in_bytes": 2787,
+        "sha256_in_prefix": "e784fd83fa9b48359670a7419b71f43488cde23cfb51a7417dc749ed9c399081"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/utils/__pycache__/frame.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "a14b4b28d3492a7e423e1a9b8cb65d06a3f62c52a84f4328394a0ad0a13d1dfe",
+        "size_in_bytes": 902,
+        "sha256_in_prefix": "a14b4b28d3492a7e423e1a9b8cb65d06a3f62c52a84f4328394a0ad0a13d1dfe"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/utils/__pycache__/generics.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "dcbe51e64258a74bd42bb9355a68deb2891789dcfd7342cf8c6d5a4c11723df0",
+        "size_in_bytes": 1980,
+        "sha256_in_prefix": "dcbe51e64258a74bd42bb9355a68deb2891789dcfd7342cf8c6d5a4c11723df0"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/utils/__pycache__/importstring.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "bca65c4352ff8c4c0644fbd47b6e8a04ded4e87aa5cc8b883e342be3a527ef49",
+        "size_in_bytes": 1328,
+        "sha256_in_prefix": "bca65c4352ff8c4c0644fbd47b6e8a04ded4e87aa5cc8b883e342be3a527ef49"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/utils/__pycache__/io.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "121a7223c9e68ee05a8b8795cc568b56ad60e439e863b3c829ba937e308cda49",
+        "size_in_bytes": 5432,
+        "sha256_in_prefix": "121a7223c9e68ee05a8b8795cc568b56ad60e439e863b3c829ba937e308cda49"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/utils/__pycache__/ipstruct.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "c998094b1279f32bc823b495e1cd5e6871e12a9450f8e7bc1ea3b20fcac7f1a4",
+        "size_in_bytes": 11149,
+        "sha256_in_prefix": "c998094b1279f32bc823b495e1cd5e6871e12a9450f8e7bc1ea3b20fcac7f1a4"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/utils/__pycache__/module_paths.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "1d2fd4a7b5e90124cf69b6cf49a5ee9da4f2d517afecb26ca76b2fd060c45aef",
+        "size_in_bytes": 1695,
+        "sha256_in_prefix": "1d2fd4a7b5e90124cf69b6cf49a5ee9da4f2d517afecb26ca76b2fd060c45aef"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/utils/__pycache__/openpy.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "77ef44ee239a2751e5c46b21e9ea8040a861581d4b455f7329715629dd7c9838",
+        "size_in_bytes": 4824,
+        "sha256_in_prefix": "77ef44ee239a2751e5c46b21e9ea8040a861581d4b455f7329715629dd7c9838"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/utils/__pycache__/path.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "eb630d0eea5336007f2cd1149b70a8c87838b62c54df092a2e88cb5225567ff6",
+        "size_in_bytes": 14833,
+        "sha256_in_prefix": "eb630d0eea5336007f2cd1149b70a8c87838b62c54df092a2e88cb5225567ff6"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/utils/__pycache__/process.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "0de30122d6c071624d7b612e72447e1e6b33e0299f8b2b551097391828899478",
+        "size_in_bytes": 2705,
+        "sha256_in_prefix": "0de30122d6c071624d7b612e72447e1e6b33e0299f8b2b551097391828899478"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/utils/__pycache__/sentinel.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "46599562c8911da3d6afbad8587efcf25366ae4bf55c7a85a4a566fff6de0766",
+        "size_in_bytes": 1052,
+        "sha256_in_prefix": "46599562c8911da3d6afbad8587efcf25366ae4bf55c7a85a4a566fff6de0766"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/utils/__pycache__/strdispatch.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "f82cc8a2fce6d88d39305cf9e7f26bc493260313a69c605ec6d7f142798067ff",
+        "size_in_bytes": 3282,
+        "sha256_in_prefix": "f82cc8a2fce6d88d39305cf9e7f26bc493260313a69c605ec6d7f142798067ff"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/utils/__pycache__/sysinfo.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "23ee791e3035ccd400dd0a005b33cc4c92816028100289aa832c4418b8e98efd",
+        "size_in_bytes": 3917,
+        "sha256_in_prefix": "23ee791e3035ccd400dd0a005b33cc4c92816028100289aa832c4418b8e98efd"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/utils/__pycache__/syspathcontext.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "f28ac64ad8817b14438fd5976136f63361a526598ba76e95c8a456b79b08d9be",
+        "size_in_bytes": 1950,
+        "sha256_in_prefix": "f28ac64ad8817b14438fd5976136f63361a526598ba76e95c8a456b79b08d9be"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/utils/__pycache__/tempdir.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "9175a451a258676b71d126452bae3f6cf95e61b9e2db98bd6fc284af3ce79290",
+        "size_in_bytes": 3784,
+        "sha256_in_prefix": "9175a451a258676b71d126452bae3f6cf95e61b9e2db98bd6fc284af3ce79290"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/utils/__pycache__/terminal.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "925f8b91305a80783e5d5b4be0373f86a3943b70a3620e4dfd7ed4d36e7dcc60",
+        "size_in_bytes": 4443,
+        "sha256_in_prefix": "925f8b91305a80783e5d5b4be0373f86a3943b70a3620e4dfd7ed4d36e7dcc60"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/utils/__pycache__/text.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "030dc1f3e36ecebe6f45e0452954f6c3d5c468f8790be4451d371aed762be4e5",
+        "size_in_bytes": 21305,
+        "sha256_in_prefix": "030dc1f3e36ecebe6f45e0452954f6c3d5c468f8790be4451d371aed762be4e5"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/utils/__pycache__/timing.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "2afff60b7d7f45e045a627105b8c7fad39a36e142375c4fa2c3a0b34bba93bc7",
+        "size_in_bytes": 4755,
+        "sha256_in_prefix": "2afff60b7d7f45e045a627105b8c7fad39a36e142375c4fa2c3a0b34bba93bc7"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/utils/__pycache__/tokenutil.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "ace2c26ee227e98eeee61964151bd5ae2a9b1a58aad23a9eb0aacea7658cdf14",
+        "size_in_bytes": 7022,
+        "sha256_in_prefix": "ace2c26ee227e98eeee61964151bd5ae2a9b1a58aad23a9eb0aacea7658cdf14"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/utils/__pycache__/wildcard.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "9fc7a20adcd14b5eb9f51247bb6ddaba7d1299279f5009c223cdf75ac02e1d79",
+        "size_in_bytes": 4509,
+        "sha256_in_prefix": "9fc7a20adcd14b5eb9f51247bb6ddaba7d1299279f5009c223cdf75ac02e1d79"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/utils/_process_common.py",
+        "path_type": "hardlink",
+        "sha256": "19b718eefcec4ae3e1b49ad1d9bb48984c564cb3332f9031fb86c527130e96b7",
+        "size_in_bytes": 9445,
+        "sha256_in_prefix": "19b718eefcec4ae3e1b49ad1d9bb48984c564cb3332f9031fb86c527130e96b7"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/utils/_process_emscripten.py",
+        "path_type": "hardlink",
+        "sha256": "9462d06f622099a9cdb5be74d8a7e57ee288860385d75f498b7730a387e72588",
+        "size_in_bytes": 503,
+        "sha256_in_prefix": "9462d06f622099a9cdb5be74d8a7e57ee288860385d75f498b7730a387e72588"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/utils/_process_posix.py",
+        "path_type": "hardlink",
+        "sha256": "1db79278fee108a38cad036cdf2fca521d1e9b519c3589786ef6fbaf50af98cf",
+        "size_in_bytes": 7497,
+        "sha256_in_prefix": "1db79278fee108a38cad036cdf2fca521d1e9b519c3589786ef6fbaf50af98cf"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/utils/_process_win32.py",
+        "path_type": "hardlink",
+        "sha256": "7b75c8e00597d28e2e3028838fef3a77045264316293f879fdbb33bb089e3230",
+        "size_in_bytes": 6549,
+        "sha256_in_prefix": "7b75c8e00597d28e2e3028838fef3a77045264316293f879fdbb33bb089e3230"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/utils/_sysinfo.py",
+        "path_type": "hardlink",
+        "sha256": "0036914e99d7e6201b8ff51ede044fd94dcd4d9ccb918cab5fe0c3da1f598080",
+        "size_in_bytes": 43,
+        "sha256_in_prefix": "0036914e99d7e6201b8ff51ede044fd94dcd4d9ccb918cab5fe0c3da1f598080"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/utils/capture.py",
+        "path_type": "hardlink",
+        "sha256": "76fa8721f515ee72e1c18694101c83895558e5458bce1e7f6d8082e59e465684",
+        "size_in_bytes": 5448,
+        "sha256_in_prefix": "76fa8721f515ee72e1c18694101c83895558e5458bce1e7f6d8082e59e465684"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/utils/coloransi.py",
+        "path_type": "hardlink",
+        "sha256": "08c2fe4a4ccb6bba1a20ad6aca96f7bb071f3d70de287c59422309d085af518d",
+        "size_in_bytes": 293,
+        "sha256_in_prefix": "08c2fe4a4ccb6bba1a20ad6aca96f7bb071f3d70de287c59422309d085af518d"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/utils/contexts.py",
+        "path_type": "hardlink",
+        "sha256": "0d0a6022c108968e0dbd7e5a351021eda12fdadc830efb6902e8217ee8a97926",
+        "size_in_bytes": 1866,
+        "sha256_in_prefix": "0d0a6022c108968e0dbd7e5a351021eda12fdadc830efb6902e8217ee8a97926"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/utils/data.py",
+        "path_type": "hardlink",
+        "sha256": "4a327dc63a1140df234b019f0c6644cf393ac5d1112c7ad9703619a58fd44f73",
+        "size_in_bytes": 1689,
+        "sha256_in_prefix": "4a327dc63a1140df234b019f0c6644cf393ac5d1112c7ad9703619a58fd44f73"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/utils/decorators.py",
+        "path_type": "hardlink",
+        "sha256": "7ba8d6d70a8e35a4bb82b56cee6c49059acf2c72d48a0f3ef82770c5ba451d43",
+        "size_in_bytes": 3005,
+        "sha256_in_prefix": "7ba8d6d70a8e35a4bb82b56cee6c49059acf2c72d48a0f3ef82770c5ba451d43"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/utils/dir2.py",
+        "path_type": "hardlink",
+        "sha256": "4d0d03391139f5229f95af676e50bd8b5cf900bd4490d02eb9b1d18868c281a0",
+        "size_in_bytes": 2403,
+        "sha256_in_prefix": "4d0d03391139f5229f95af676e50bd8b5cf900bd4490d02eb9b1d18868c281a0"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/utils/docs.py",
+        "path_type": "hardlink",
+        "sha256": "418f27d1c16b4d2ea078f993dd3a69bfd4f381cdcfce57f7dd7bb3030884ff01",
+        "size_in_bytes": 86,
+        "sha256_in_prefix": "418f27d1c16b4d2ea078f993dd3a69bfd4f381cdcfce57f7dd7bb3030884ff01"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/utils/encoding.py",
+        "path_type": "hardlink",
+        "sha256": "2583a8fe37b73f3eb576184ea8325f3fa459fc0f08d719cd04a6e4cdf4c9b42d",
+        "size_in_bytes": 3461,
+        "sha256_in_prefix": "2583a8fe37b73f3eb576184ea8325f3fa459fc0f08d719cd04a6e4cdf4c9b42d"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/utils/frame.py",
+        "path_type": "hardlink",
+        "sha256": "ef78fbda614c36d3240ce637a20a1c69a5d819571c65512c242190c60102dff3",
+        "size_in_bytes": 1145,
+        "sha256_in_prefix": "ef78fbda614c36d3240ce637a20a1c69a5d819571c65512c242190c60102dff3"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/utils/generics.py",
+        "path_type": "hardlink",
+        "sha256": "0dd59bbf5159bdb0a062d9c78a1311f7d4ee33255b45f2c30146cb1bc813c6f0",
+        "size_in_bytes": 1498,
+        "sha256_in_prefix": "0dd59bbf5159bdb0a062d9c78a1311f7d4ee33255b45f2c30146cb1bc813c6f0"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/utils/importstring.py",
+        "path_type": "hardlink",
+        "sha256": "9e9b00ae11e22b867b596ed48d43737f9398fb694f03e9af1d498fbfea0b4d35",
+        "size_in_bytes": 1099,
+        "sha256_in_prefix": "9e9b00ae11e22b867b596ed48d43737f9398fb694f03e9af1d498fbfea0b4d35"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/utils/io.py",
+        "path_type": "hardlink",
+        "sha256": "47ab0ae1c59d14c38795351cd5380a972f4b49a1a7dc0d3c82c75266add9212b",
+        "size_in_bytes": 3951,
+        "sha256_in_prefix": "47ab0ae1c59d14c38795351cd5380a972f4b49a1a7dc0d3c82c75266add9212b"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/utils/ipstruct.py",
+        "path_type": "hardlink",
+        "sha256": "314b3b3d4b5d7e55b4021d5b59c4e25d0d9961775aae5950c3f821ff024bd861",
+        "size_in_bytes": 11927,
+        "sha256_in_prefix": "314b3b3d4b5d7e55b4021d5b59c4e25d0d9961775aae5950c3f821ff024bd861"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/utils/module_paths.py",
+        "path_type": "hardlink",
+        "sha256": "6ef7451b05c1c8f3e8231615ebdff5eb3951a0f1e3ae626ef5562bf1631a8e40",
+        "size_in_bytes": 2657,
+        "sha256_in_prefix": "6ef7451b05c1c8f3e8231615ebdff5eb3951a0f1e3ae626ef5562bf1631a8e40"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/utils/openpy.py",
+        "path_type": "hardlink",
+        "sha256": "eb9428c1ef059d5afacd305c034d7f2c67065302f7fbdc1f8a913afbe86f5351",
+        "size_in_bytes": 3605,
+        "sha256_in_prefix": "eb9428c1ef059d5afacd305c034d7f2c67065302f7fbdc1f8a913afbe86f5351"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/utils/path.py",
+        "path_type": "hardlink",
+        "sha256": "3e5999c52e2de257c6af26809a96c42f356e06960a5676f511498e487dcc7911",
+        "size_in_bytes": 11463,
+        "sha256_in_prefix": "3e5999c52e2de257c6af26809a96c42f356e06960a5676f511498e487dcc7911"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/utils/process.py",
+        "path_type": "hardlink",
+        "sha256": "e1094743759212c46ee2446830d9b825a5ce6a6467855bd1f3b231d04d1d0b91",
+        "size_in_bytes": 1922,
+        "sha256_in_prefix": "e1094743759212c46ee2446830d9b825a5ce6a6467855bd1f3b231d04d1d0b91"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/utils/sentinel.py",
+        "path_type": "hardlink",
+        "sha256": "27ac3c80c93cb87817ed090e8ccc8fa62c1454ffa9c8c824dd52d5346e1ea07c",
+        "size_in_bytes": 489,
+        "sha256_in_prefix": "27ac3c80c93cb87817ed090e8ccc8fa62c1454ffa9c8c824dd52d5346e1ea07c"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/utils/strdispatch.py",
+        "path_type": "hardlink",
+        "sha256": "54448cc0c4248a83f45daa57538a1b90c09ccafcdede62bbe4cd6740819e28da",
+        "size_in_bytes": 1893,
+        "sha256_in_prefix": "54448cc0c4248a83f45daa57538a1b90c09ccafcdede62bbe4cd6740819e28da"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/utils/sysinfo.py",
+        "path_type": "hardlink",
+        "sha256": "71aedd7426484c3e38fa8fc1fc674eb9aac8436619aadb08f5d4955cd8a31642",
+        "size_in_bytes": 3747,
+        "sha256_in_prefix": "71aedd7426484c3e38fa8fc1fc674eb9aac8436619aadb08f5d4955cd8a31642"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/utils/syspathcontext.py",
+        "path_type": "hardlink",
+        "sha256": "b1eb7890d40b0b09de360c46624329afcb63ad1daeab9413b037826b050efc9a",
+        "size_in_bytes": 947,
+        "sha256_in_prefix": "b1eb7890d40b0b09de360c46624329afcb63ad1daeab9413b037826b050efc9a"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/utils/tempdir.py",
+        "path_type": "hardlink",
+        "sha256": "2d956e15603d752bad2bfa30dbfe17a005515c708dea5e0ed9dc2696d3a14bae",
+        "size_in_bytes": 2094,
+        "sha256_in_prefix": "2d956e15603d752bad2bfa30dbfe17a005515c708dea5e0ed9dc2696d3a14bae"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/utils/terminal.py",
+        "path_type": "hardlink",
+        "sha256": "72f5bd301d592eacbf616add296d357519bc39849c45b885af81603fe31a9782",
+        "size_in_bytes": 3580,
+        "sha256_in_prefix": "72f5bd301d592eacbf616add296d357519bc39849c45b885af81603fe31a9782"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/utils/text.py",
+        "path_type": "hardlink",
+        "sha256": "2bf250d5ec249d2993748149f074908759a5a2c20ed33d73e4a2c831a31609a2",
+        "size_in_bytes": 17331,
+        "sha256_in_prefix": "2bf250d5ec249d2993748149f074908759a5a2c20ed33d73e4a2c831a31609a2"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/utils/timing.py",
+        "path_type": "hardlink",
+        "sha256": "de0423c6651e406d5f4ab2194da9af087b5ca7d27dedceb6b8487ce5c0445db3",
+        "size_in_bytes": 4600,
+        "sha256_in_prefix": "de0423c6651e406d5f4ab2194da9af087b5ca7d27dedceb6b8487ce5c0445db3"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/utils/tokenutil.py",
+        "path_type": "hardlink",
+        "sha256": "7ce97d0cf69c647d4027bc7e72017d7917c4e9a949d1e043517a7beddeaec4fb",
+        "size_in_bytes": 7029,
+        "sha256_in_prefix": "7ce97d0cf69c647d4027bc7e72017d7917c4e9a949d1e043517a7beddeaec4fb"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/IPython/utils/wildcard.py",
+        "path_type": "hardlink",
+        "sha256": "62109b7b92a30e05fc03560d1f241384ed51b4d9f01460284954c3595f1509cf",
+        "size_in_bytes": 4591,
+        "sha256_in_prefix": "62109b7b92a30e05fc03560d1f241384ed51b4d9f01460284954c3595f1509cf"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/ipython-9.17.1.dist-info/INSTALLER",
+        "path_type": "hardlink",
+        "sha256": "d0edee15f91b406f3f99726e44eb990be6e34fd0345b52b910c568e0eef6a2a8",
+        "size_in_bytes": 5,
+        "sha256_in_prefix": "d0edee15f91b406f3f99726e44eb990be6e34fd0345b52b910c568e0eef6a2a8"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/ipython-9.17.1.dist-info/METADATA",
+        "path_type": "hardlink",
+        "sha256": "e78cb2a71fde4012b32de9b2db8d3c50ba618a1bb1975acc1bf107453365a1be",
+        "size_in_bytes": 4608,
+        "sha256_in_prefix": "e78cb2a71fde4012b32de9b2db8d3c50ba618a1bb1975acc1bf107453365a1be"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/ipython-9.17.1.dist-info/RECORD",
+        "path_type": "hardlink",
+        "sha256": "301599f36b10a8a22f4867dfe6af7b4b3bfb3e01602cabf51850872ba1c200ed",
+        "size_in_bytes": 26527,
+        "sha256_in_prefix": "301599f36b10a8a22f4867dfe6af7b4b3bfb3e01602cabf51850872ba1c200ed"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/ipython-9.17.1.dist-info/REQUESTED",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/ipython-9.17.1.dist-info/WHEEL",
+        "path_type": "hardlink",
+        "sha256": "5fc741e6f3e4768e4a573671de8b856db96cb349cc110801425852524a93c403",
+        "size_in_bytes": 91,
+        "sha256_in_prefix": "5fc741e6f3e4768e4a573671de8b856db96cb349cc110801425852524a93c403"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/ipython-9.17.1.dist-info/direct_url.json",
+        "path_type": "hardlink",
+        "sha256": "84b1980f4add8950f8e2222efd8f82b0c2358d8b4a49d3406a92aa47315f175e",
+        "size_in_bytes": 82,
+        "sha256_in_prefix": "84b1980f4add8950f8e2222efd8f82b0c2358d8b4a49d3406a92aa47315f175e"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/ipython-9.17.1.dist-info/entry_points.txt",
+        "path_type": "hardlink",
+        "sha256": "cf9044128856820d121dd81d78d0017f84f77eefa5afd5ba17f6d63901cb755b",
+        "size_in_bytes": 83,
+        "sha256_in_prefix": "cf9044128856820d121dd81d78d0017f84f77eefa5afd5ba17f6d63901cb755b"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/ipython-9.17.1.dist-info/licenses/COPYING.rst",
+        "path_type": "hardlink",
+        "sha256": "8387aac32433e5b121c355aa9e6ce2b9a399da7edd59ab94b19d4f5326b1ced0",
+        "size_in_bytes": 1637,
+        "sha256_in_prefix": "8387aac32433e5b121c355aa9e6ce2b9a399da7edd59ab94b19d4f5326b1ced0"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/ipython-9.17.1.dist-info/licenses/LICENSE",
+        "path_type": "hardlink",
+        "sha256": "e0e390748ed440ab893ca1f135a88a920aaf5409dbb90a5b427c75c5e51268fb",
+        "size_in_bytes": 1720,
+        "sha256_in_prefix": "e0e390748ed440ab893ca1f135a88a920aaf5409dbb90a5b427c75c5e51268fb"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/ipython-9.17.1.dist-info/top_level.txt",
+        "path_type": "hardlink",
+        "sha256": "3ca8ef1ed342059f441d399dda6c09d49fe4de3d05e83d654c5cc87091453c45",
+        "size_in_bytes": 8,
+        "sha256_in_prefix": "3ca8ef1ed342059f441d399dda6c09d49fe4de3d05e83d654c5cc87091453c45"
+      },
+      {
+        "_path": "share/man/man1/ipython.1",
+        "path_type": "hardlink",
+        "sha256": "3d57503f6847987c94130ccb38f7206af9c27bd8d30d5accd63299b7872717f4",
+        "size_in_bytes": 2058,
+        "sha256_in_prefix": "3d57503f6847987c94130ccb38f7206af9c27bd8d30d5accd63299b7872717f4"
+      }
+    ]
+  },
+  "link": {
+    "source": "/Users/adi/miniconda3/pkgs/ipython-9.17.1-py313hca03da5_1",
+    "type": 1
+  }
+}

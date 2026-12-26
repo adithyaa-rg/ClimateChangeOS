@@ -1,0 +1,688 @@
+{
+  "name": "numcodecs",
+  "version": "0.18.0",
+  "build": "py313hae628f7_0",
+  "build_number": 0,
+  "channel": "https://conda.anaconda.org/conda-forge/osx-arm64",
+  "subdir": "osx-arm64",
+  "fn": "numcodecs-0.18.0-py313hae628f7_0.conda",
+  "md5": "b3e29fc9a023d5b977fe1f55433f8591",
+  "url": "https://conda.anaconda.org/conda-forge/osx-arm64/numcodecs-0.18.0-py313hae628f7_0.conda",
+  "sha256": "d625a7ddb189e821a2317e7d10bc782055ef02cac9e6b3624dd3bf84be6b643e",
+  "depends": [
+    "__osx >=11.0",
+    "msgpack-python",
+    "numpy >=1.25,<3",
+    "numpy >=2.0",
+    "packaging",
+    "python >=3.13,<3.14.0a0",
+    "python_abi 3.13.* *_cp313",
+    "typing_extensions"
+  ],
+  "constrains": [],
+  "license": "MIT",
+  "timestamp": 1798125958000,
+  "size": 2107846,
+  "requested_spec": "None",
+  "package_tarball_full_path": "/Users/adi/miniconda3/pkgs/numcodecs-0.18.0-py313hae628f7_0.conda",
+  "extracted_package_dir": "/Users/adi/miniconda3/pkgs/numcodecs-0.18.0-py313hae628f7_0",
+  "files": [
+    "lib/python3.13/site-packages/numcodecs-0.18.0.dist-info/INSTALLER",
+    "lib/python3.13/site-packages/numcodecs-0.18.0.dist-info/METADATA",
+    "lib/python3.13/site-packages/numcodecs-0.18.0.dist-info/RECORD",
+    "lib/python3.13/site-packages/numcodecs-0.18.0.dist-info/REQUESTED",
+    "lib/python3.13/site-packages/numcodecs-0.18.0.dist-info/WHEEL",
+    "lib/python3.13/site-packages/numcodecs-0.18.0.dist-info/direct_url.json",
+    "lib/python3.13/site-packages/numcodecs-0.18.0.dist-info/licenses/LICENSE.txt",
+    "lib/python3.13/site-packages/numcodecs-0.18.0.dist-info/licenses/c-blosc/LICENSE.txt",
+    "lib/python3.13/site-packages/numcodecs-0.18.0.dist-info/licenses/c-blosc/LICENSES/BITSHUFFLE.txt",
+    "lib/python3.13/site-packages/numcodecs-0.18.0.dist-info/licenses/c-blosc/LICENSES/FASTLZ.txt",
+    "lib/python3.13/site-packages/numcodecs-0.18.0.dist-info/licenses/c-blosc/LICENSES/LZ4.txt",
+    "lib/python3.13/site-packages/numcodecs-0.18.0.dist-info/licenses/c-blosc/LICENSES/SNAPPY.txt",
+    "lib/python3.13/site-packages/numcodecs-0.18.0.dist-info/licenses/c-blosc/LICENSES/STDINT.txt",
+    "lib/python3.13/site-packages/numcodecs-0.18.0.dist-info/licenses/c-blosc/LICENSES/ZLIB-NG.txt",
+    "lib/python3.13/site-packages/numcodecs-0.18.0.dist-info/licenses/c-blosc/LICENSES/ZLIB.txt",
+    "lib/python3.13/site-packages/numcodecs-0.18.0.dist-info/licenses/third_party/zstd-1.6.0/COPYING",
+    "lib/python3.13/site-packages/numcodecs-0.18.0.dist-info/licenses/third_party/zstd-1.6.0/LICENSE",
+    "lib/python3.13/site-packages/numcodecs/__init__.py",
+    "lib/python3.13/site-packages/numcodecs/__pycache__/__init__.cpython-313.pyc",
+    "lib/python3.13/site-packages/numcodecs/__pycache__/abc.cpython-313.pyc",
+    "lib/python3.13/site-packages/numcodecs/__pycache__/astype.cpython-313.pyc",
+    "lib/python3.13/site-packages/numcodecs/__pycache__/base64.cpython-313.pyc",
+    "lib/python3.13/site-packages/numcodecs/__pycache__/bitround.cpython-313.pyc",
+    "lib/python3.13/site-packages/numcodecs/__pycache__/bz2.cpython-313.pyc",
+    "lib/python3.13/site-packages/numcodecs/__pycache__/categorize.cpython-313.pyc",
+    "lib/python3.13/site-packages/numcodecs/__pycache__/checksum32.cpython-313.pyc",
+    "lib/python3.13/site-packages/numcodecs/__pycache__/compat.cpython-313.pyc",
+    "lib/python3.13/site-packages/numcodecs/__pycache__/delta.cpython-313.pyc",
+    "lib/python3.13/site-packages/numcodecs/__pycache__/errors.cpython-313.pyc",
+    "lib/python3.13/site-packages/numcodecs/__pycache__/fixedscaleoffset.cpython-313.pyc",
+    "lib/python3.13/site-packages/numcodecs/__pycache__/gzip.cpython-313.pyc",
+    "lib/python3.13/site-packages/numcodecs/__pycache__/json.cpython-313.pyc",
+    "lib/python3.13/site-packages/numcodecs/__pycache__/limits.cpython-313.pyc",
+    "lib/python3.13/site-packages/numcodecs/__pycache__/lzma.cpython-313.pyc",
+    "lib/python3.13/site-packages/numcodecs/__pycache__/msgpacks.cpython-313.pyc",
+    "lib/python3.13/site-packages/numcodecs/__pycache__/ndarray_like.cpython-313.pyc",
+    "lib/python3.13/site-packages/numcodecs/__pycache__/packbits.cpython-313.pyc",
+    "lib/python3.13/site-packages/numcodecs/__pycache__/pcodec.cpython-313.pyc",
+    "lib/python3.13/site-packages/numcodecs/__pycache__/pickles.cpython-313.pyc",
+    "lib/python3.13/site-packages/numcodecs/__pycache__/quantize.cpython-313.pyc",
+    "lib/python3.13/site-packages/numcodecs/__pycache__/registry.cpython-313.pyc",
+    "lib/python3.13/site-packages/numcodecs/__pycache__/shuffle.cpython-313.pyc",
+    "lib/python3.13/site-packages/numcodecs/__pycache__/version.cpython-313.pyc",
+    "lib/python3.13/site-packages/numcodecs/__pycache__/zarr3.cpython-313.pyc",
+    "lib/python3.13/site-packages/numcodecs/__pycache__/zfpy.cpython-313.pyc",
+    "lib/python3.13/site-packages/numcodecs/__pycache__/zlib.cpython-313.pyc",
+    "lib/python3.13/site-packages/numcodecs/_shuffle.cpython-313-darwin.so",
+    "lib/python3.13/site-packages/numcodecs/abc.py",
+    "lib/python3.13/site-packages/numcodecs/astype.py",
+    "lib/python3.13/site-packages/numcodecs/base64.py",
+    "lib/python3.13/site-packages/numcodecs/bitround.py",
+    "lib/python3.13/site-packages/numcodecs/blosc.cpython-313-darwin.so",
+    "lib/python3.13/site-packages/numcodecs/bz2.py",
+    "lib/python3.13/site-packages/numcodecs/categorize.py",
+    "lib/python3.13/site-packages/numcodecs/checksum32.py",
+    "lib/python3.13/site-packages/numcodecs/compat.py",
+    "lib/python3.13/site-packages/numcodecs/compat_ext.cpython-313-darwin.so",
+    "lib/python3.13/site-packages/numcodecs/delta.py",
+    "lib/python3.13/site-packages/numcodecs/errors.py",
+    "lib/python3.13/site-packages/numcodecs/fixedscaleoffset.py",
+    "lib/python3.13/site-packages/numcodecs/fletcher32.cpython-313-darwin.so",
+    "lib/python3.13/site-packages/numcodecs/gzip.py",
+    "lib/python3.13/site-packages/numcodecs/jenkins.cpython-313-darwin.so",
+    "lib/python3.13/site-packages/numcodecs/json.py",
+    "lib/python3.13/site-packages/numcodecs/limits.py",
+    "lib/python3.13/site-packages/numcodecs/lz4.cpython-313-darwin.so",
+    "lib/python3.13/site-packages/numcodecs/lzma.py",
+    "lib/python3.13/site-packages/numcodecs/msgpacks.py",
+    "lib/python3.13/site-packages/numcodecs/ndarray_like.py",
+    "lib/python3.13/site-packages/numcodecs/packbits.py",
+    "lib/python3.13/site-packages/numcodecs/pcodec.py",
+    "lib/python3.13/site-packages/numcodecs/pickles.py",
+    "lib/python3.13/site-packages/numcodecs/quantize.py",
+    "lib/python3.13/site-packages/numcodecs/registry.py",
+    "lib/python3.13/site-packages/numcodecs/shuffle.py",
+    "lib/python3.13/site-packages/numcodecs/version.py",
+    "lib/python3.13/site-packages/numcodecs/vlen.cpython-313-darwin.so",
+    "lib/python3.13/site-packages/numcodecs/zarr3.py",
+    "lib/python3.13/site-packages/numcodecs/zfpy.py",
+    "lib/python3.13/site-packages/numcodecs/zlib.py",
+    "lib/python3.13/site-packages/numcodecs/zstd.cpython-313-darwin.so"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "lib/python3.13/site-packages/numcodecs-0.18.0.dist-info/INSTALLER",
+        "path_type": "hardlink",
+        "sha256": "d0edee15f91b406f3f99726e44eb990be6e34fd0345b52b910c568e0eef6a2a8",
+        "size_in_bytes": 5,
+        "sha256_in_prefix": "d0edee15f91b406f3f99726e44eb990be6e34fd0345b52b910c568e0eef6a2a8"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/numcodecs-0.18.0.dist-info/METADATA",
+        "path_type": "hardlink",
+        "sha256": "441b996527d08f32859a49001dbc239e3c9068048b2224de7db534f815cdfef1",
+        "size_in_bytes": 3268,
+        "sha256_in_prefix": "441b996527d08f32859a49001dbc239e3c9068048b2224de7db534f815cdfef1"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/numcodecs-0.18.0.dist-info/RECORD",
+        "path_type": "hardlink",
+        "sha256": "2105b7bdbb79ab6ce708e714b6c559d64c915bc0529513339d08398064cbab86",
+        "size_in_bytes": 6138,
+        "sha256_in_prefix": "2105b7bdbb79ab6ce708e714b6c559d64c915bc0529513339d08398064cbab86"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/numcodecs-0.18.0.dist-info/REQUESTED",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/numcodecs-0.18.0.dist-info/WHEEL",
+        "path_type": "hardlink",
+        "sha256": "7cc7972b52914a3596e56fddb585b7c73f6164255f2a2b85e90fcbf1e85f0f1d",
+        "size_in_bytes": 93,
+        "sha256_in_prefix": "7cc7972b52914a3596e56fddb585b7c73f6164255f2a2b85e90fcbf1e85f0f1d"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/numcodecs-0.18.0.dist-info/direct_url.json",
+        "path_type": "hardlink",
+        "sha256": "00ac587545ed76d91d4821819e7a7e896a20236658e6fb0a4abc0164e33b971a",
+        "size_in_bytes": 77,
+        "sha256_in_prefix": "00ac587545ed76d91d4821819e7a7e896a20236658e6fb0a4abc0164e33b971a"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/numcodecs-0.18.0.dist-info/licenses/LICENSE.txt",
+        "path_type": "hardlink",
+        "sha256": "949cac68479e13b6c97924635150b4e1ef5e69766ad9e472ea85a08c1576bb96",
+        "size_in_bytes": 1124,
+        "sha256_in_prefix": "949cac68479e13b6c97924635150b4e1ef5e69766ad9e472ea85a08c1576bb96"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/numcodecs-0.18.0.dist-info/licenses/c-blosc/LICENSE.txt",
+        "path_type": "hardlink",
+        "sha256": "22623131a9b9f6a86a4dc6b9bccbb1d2aeb390df86bca00fc727af24735c2fae",
+        "size_in_bytes": 1644,
+        "sha256_in_prefix": "22623131a9b9f6a86a4dc6b9bccbb1d2aeb390df86bca00fc727af24735c2fae"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/numcodecs-0.18.0.dist-info/licenses/c-blosc/LICENSES/BITSHUFFLE.txt",
+        "path_type": "hardlink",
+        "sha256": "ef357c2061cf67db298f9f1565572ee229ad9263582a9f9d0ebff5094f5d10ac",
+        "size_in_bytes": 1148,
+        "sha256_in_prefix": "ef357c2061cf67db298f9f1565572ee229ad9263582a9f9d0ebff5094f5d10ac"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/numcodecs-0.18.0.dist-info/licenses/c-blosc/LICENSES/FASTLZ.txt",
+        "path_type": "hardlink",
+        "sha256": "cf52909e6ed770fe81511ba62d4ebee13185d30a37d0fd7de2b56685e288ab38",
+        "size_in_bytes": 1135,
+        "sha256_in_prefix": "cf52909e6ed770fe81511ba62d4ebee13185d30a37d0fd7de2b56685e288ab38"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/numcodecs-0.18.0.dist-info/licenses/c-blosc/LICENSES/LZ4.txt",
+        "path_type": "hardlink",
+        "sha256": "fe6dc1f27f68d9dd6b0192e39be1a8f1fbed0fe86e13540f618a7133971b10b3",
+        "size_in_bytes": 1312,
+        "sha256_in_prefix": "fe6dc1f27f68d9dd6b0192e39be1a8f1fbed0fe86e13540f618a7133971b10b3"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/numcodecs-0.18.0.dist-info/licenses/c-blosc/LICENSES/SNAPPY.txt",
+        "path_type": "hardlink",
+        "sha256": "5221a36a801b981fbdfda7b87db64cff231a3b88223a066c325411b539df796f",
+        "size_in_bytes": 1475,
+        "sha256_in_prefix": "5221a36a801b981fbdfda7b87db64cff231a3b88223a066c325411b539df796f"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/numcodecs-0.18.0.dist-info/licenses/c-blosc/LICENSES/STDINT.txt",
+        "path_type": "hardlink",
+        "sha256": "f2af03db562e88539f019b1ab0881878ee82d0c80f3bce68c650064652e25d7b",
+        "size_in_bytes": 1568,
+        "sha256_in_prefix": "f2af03db562e88539f019b1ab0881878ee82d0c80f3bce68c650064652e25d7b"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/numcodecs-0.18.0.dist-info/licenses/c-blosc/LICENSES/ZLIB-NG.txt",
+        "path_type": "hardlink",
+        "sha256": "f8ad3757bc2ae9f5a6af77e13b37a5721397421ce55ab16e1da49e4629264d2c",
+        "size_in_bytes": 893,
+        "sha256_in_prefix": "f8ad3757bc2ae9f5a6af77e13b37a5721397421ce55ab16e1da49e4629264d2c"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/numcodecs-0.18.0.dist-info/licenses/c-blosc/LICENSES/ZLIB.txt",
+        "path_type": "hardlink",
+        "sha256": "845efc77857d485d91fb3e0b884aaa929368c717ae8186b66fe1ed2495753243",
+        "size_in_bytes": 1002,
+        "sha256_in_prefix": "845efc77857d485d91fb3e0b884aaa929368c717ae8186b66fe1ed2495753243"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/numcodecs-0.18.0.dist-info/licenses/third_party/zstd-1.6.0/COPYING",
+        "path_type": "hardlink",
+        "sha256": "f9c375a1be4a41f7b70301dd83c91cb89e41567478859b77eef375a52d782505",
+        "size_in_bytes": 18091,
+        "sha256_in_prefix": "f9c375a1be4a41f7b70301dd83c91cb89e41567478859b77eef375a52d782505"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/numcodecs-0.18.0.dist-info/licenses/third_party/zstd-1.6.0/LICENSE",
+        "path_type": "hardlink",
+        "sha256": "7055266497633c9025b777c78eb7235af13922117480ed5c674677adc381c9d8",
+        "size_in_bytes": 1549,
+        "sha256_in_prefix": "7055266497633c9025b777c78eb7235af13922117480ed5c674677adc381c9d8"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/numcodecs/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "10df1d33a1c9e4b94f94cca50630baba21e46eae03b2802ae89f067fcb4f7a5d",
+        "size_in_bytes": 3149,
+        "sha256_in_prefix": "10df1d33a1c9e4b94f94cca50630baba21e46eae03b2802ae89f067fcb4f7a5d"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/numcodecs/__pycache__/__init__.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "16475996d8fb1951dc6dbe6aded9d385537a742178a0c56ae8fde43a1af629ec",
+        "size_in_bytes": 4110,
+        "sha256_in_prefix": "16475996d8fb1951dc6dbe6aded9d385537a742178a0c56ae8fde43a1af629ec"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/numcodecs/__pycache__/abc.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "9d94a4e974f8e6fc488af2aa926ec44d2d3acb83d7d1ccf63e7fe595c38c8529",
+        "size_in_bytes": 4685,
+        "sha256_in_prefix": "9d94a4e974f8e6fc488af2aa926ec44d2d3acb83d7d1ccf63e7fe595c38c8529"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/numcodecs/__pycache__/astype.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "619ba1bd0fe282f492253c53317b925d351f7b7e4f4e44ccc8bc235c12b9a542",
+        "size_in_bytes": 3835,
+        "sha256_in_prefix": "619ba1bd0fe282f492253c53317b925d351f7b7e4f4e44ccc8bc235c12b9a542"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/numcodecs/__pycache__/base64.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "a49de6cfd9d042610e26d6cf340e77a04f851dc0af7ed4ccc06aa39687e1b4af",
+        "size_in_bytes": 1216,
+        "sha256_in_prefix": "a49de6cfd9d042610e26d6cf340e77a04f851dc0af7ed4ccc06aa39687e1b4af"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/numcodecs/__pycache__/bitround.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "fba6369ef754ccb48c1323366125dd4d34e96ff301c52d06f0445760aa0c72ef",
+        "size_in_bytes": 3655,
+        "sha256_in_prefix": "fba6369ef754ccb48c1323366125dd4d34e96ff301c52d06f0445760aa0c72ef"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/numcodecs/__pycache__/bz2.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "cc6d5b5dde2d57e2132844f21b268c0cef0289900e13b5915babcf00d2a6e49d",
+        "size_in_bytes": 1483,
+        "sha256_in_prefix": "cc6d5b5dde2d57e2132844f21b268c0cef0289900e13b5915babcf00d2a6e49d"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/numcodecs/__pycache__/categorize.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "64d2ba71b7b6c6851e6a6157815092d3403b4db8e3c3a2c6cd9d2f8580651d40",
+        "size_in_bytes": 4465,
+        "sha256_in_prefix": "64d2ba71b7b6c6851e6a6157815092d3403b4db8e3c3a2c6cd9d2f8580651d40"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/numcodecs/__pycache__/checksum32.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "0ad5448485127288207a535babd5ac02753814201698ac0793109a688e9d7f88",
+        "size_in_bytes": 9360,
+        "sha256_in_prefix": "0ad5448485127288207a535babd5ac02753814201698ac0793109a688e9d7f88"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/numcodecs/__pycache__/compat.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "43fbc80a0c7d3213c96bfeda85dc69a7488f77bbbddab4a40275d2880efb5147",
+        "size_in_bytes": 10976,
+        "sha256_in_prefix": "43fbc80a0c7d3213c96bfeda85dc69a7488f77bbbddab4a40275d2880efb5147"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/numcodecs/__pycache__/delta.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "40d37bfd412f45c8e3be54a72c320916d843be4919de85e44830c74fad775a97",
+        "size_in_bytes": 4346,
+        "sha256_in_prefix": "40d37bfd412f45c8e3be54a72c320916d843be4919de85e44830c74fad775a97"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/numcodecs/__pycache__/errors.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "3ae3fd9d107e86c9e2bd5986b9db8e3da1f701723ad63672a3ba99e23353b6a7",
+        "size_in_bytes": 2581,
+        "sha256_in_prefix": "3ae3fd9d107e86c9e2bd5986b9db8e3da1f701723ad63672a3ba99e23353b6a7"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/numcodecs/__pycache__/fixedscaleoffset.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "a8b52ae39471293128beb4fd3c8a0fb772379bfd87718ae4b0ea50cd287e80ad",
+        "size_in_bytes": 5513,
+        "sha256_in_prefix": "a8b52ae39471293128beb4fd3c8a0fb772379bfd87718ae4b0ea50cd287e80ad"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/numcodecs/__pycache__/gzip.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "5a5797efecdd2c1911d970bac65eb14bb1aa2cc030ed596af1f67e3f7ec3452c",
+        "size_in_bytes": 2235,
+        "sha256_in_prefix": "5a5797efecdd2c1911d970bac65eb14bb1aa2cc030ed596af1f67e3f7ec3452c"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/numcodecs/__pycache__/json.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "de03f702a313efb283f14831ab9314ca326eb5860b7cc9be07cff584abf8173a",
+        "size_in_bytes": 8225,
+        "sha256_in_prefix": "de03f702a313efb283f14831ab9314ca326eb5860b7cc9be07cff584abf8173a"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/numcodecs/__pycache__/limits.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "36fa3b6bd0635abb6d5cec3a10806cb3c340939215c191f6103d2268819b4961",
+        "size_in_bytes": 1824,
+        "sha256_in_prefix": "36fa3b6bd0635abb6d5cec3a10806cb3c340939215c191f6103d2268819b4961"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/numcodecs/__pycache__/lzma.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "e72ceed243e0d4e829f0404cafca8de718f687dd03ae50d4246840a67ed1b1df",
+        "size_in_bytes": 2867,
+        "sha256_in_prefix": "e72ceed243e0d4e829f0404cafca8de718f687dd03ae50d4246840a67ed1b1df"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/numcodecs/__pycache__/msgpacks.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "7f4f55c07903c5364f24682f22ece5bdbe36500a8255b36a467da236196b3962",
+        "size_in_bytes": 3843,
+        "sha256_in_prefix": "7f4f55c07903c5364f24682f22ece5bdbe36500a8255b36a467da236196b3962"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/numcodecs/__pycache__/ndarray_like.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "5f0212c50bb1cefe3dd0fa6b651534e3e86002bdbae1b10a4fb33594ff715c49",
+        "size_in_bytes": 3711,
+        "sha256_in_prefix": "5f0212c50bb1cefe3dd0fa6b651534e3e86002bdbae1b10a4fb33594ff715c49"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/numcodecs/__pycache__/packbits.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "7bfb4d57701f55bc690ef77c1178558b1dc4cf24e86d578e45d41ed860a07715",
+        "size_in_bytes": 2379,
+        "sha256_in_prefix": "7bfb4d57701f55bc690ef77c1178558b1dc4cf24e86d578e45d41ed860a07715"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/numcodecs/__pycache__/pcodec.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "9453f4bcc32d044509b098779310b55b5343ae0167ebacf1381d015bd765cb7d",
+        "size_in_bytes": 5625,
+        "sha256_in_prefix": "9453f4bcc32d044509b098779310b55b5343ae0167ebacf1381d015bd765cb7d"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/numcodecs/__pycache__/pickles.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "a805497bee90fb3f185b836032d55228df6049b030b916e20bf36541b2732572",
+        "size_in_bytes": 5557,
+        "sha256_in_prefix": "a805497bee90fb3f185b836032d55228df6049b030b916e20bf36541b2732572"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/numcodecs/__pycache__/quantize.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "2f9069a40d05eecfd1a05a1cd662de47d42c2e14a0a1c477f0eface5961f10a1",
+        "size_in_bytes": 4482,
+        "sha256_in_prefix": "2f9069a40d05eecfd1a05a1cd662de47d42c2e14a0a1c477f0eface5961f10a1"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/numcodecs/__pycache__/registry.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "0bd2225a3c4d6a0bf7d86bbef9abee0eab0d3e282fd0a0277f712da4f7284913",
+        "size_in_bytes": 2742,
+        "sha256_in_prefix": "0bd2225a3c4d6a0bf7d86bbef9abee0eab0d3e282fd0a0277f712da4f7284913"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/numcodecs/__pycache__/shuffle.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "750fa11b390835578c5d1d9d56c95ca5ab1efdd14eddced7b982390f4ee80f0e",
+        "size_in_bytes": 2945,
+        "sha256_in_prefix": "750fa11b390835578c5d1d9d56c95ca5ab1efdd14eddced7b982390f4ee80f0e"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/numcodecs/__pycache__/version.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "a12ae7def43282c65aa6ae6e48ade09faa6b3a0c18fe65a70e52a5192b035e12",
+        "size_in_bytes": 334,
+        "sha256_in_prefix": "a12ae7def43282c65aa6ae6e48ade09faa6b3a0c18fe65a70e52a5192b035e12"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/numcodecs/__pycache__/zarr3.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "a0f96f1832d99f4f26e75743f2c0f28dc6198981970fba57d813b8e8dd5e45ee",
+        "size_in_bytes": 2173,
+        "sha256_in_prefix": "a0f96f1832d99f4f26e75743f2c0f28dc6198981970fba57d813b8e8dd5e45ee"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/numcodecs/__pycache__/zfpy.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "829e3fc8e7b67d596b297f6aaf64f45669b7a4ee51b1e03c532eb7fa8cfc0300",
+        "size_in_bytes": 4792,
+        "sha256_in_prefix": "829e3fc8e7b67d596b297f6aaf64f45669b7a4ee51b1e03c532eb7fa8cfc0300"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/numcodecs/__pycache__/zlib.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "1936c3309a9e4ac39a2652fad35107d3a31cbe15d88b4ec0bd52cd4aa87cea34",
+        "size_in_bytes": 1431,
+        "sha256_in_prefix": "1936c3309a9e4ac39a2652fad35107d3a31cbe15d88b4ec0bd52cd4aa87cea34"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/numcodecs/_shuffle.cpython-313-darwin.so",
+        "path_type": "hardlink",
+        "sha256": "d32500a64a1df50fabf33e1eee3240c45bbaf0a971da721a2698e938ef5fcb16",
+        "size_in_bytes": 172784,
+        "sha256_in_prefix": "d32500a64a1df50fabf33e1eee3240c45bbaf0a971da721a2698e938ef5fcb16"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/numcodecs/abc.py",
+        "path_type": "hardlink",
+        "sha256": "bcebe7e23f68b168d15e47ff427751e0a3c29ef2d4a3a121d54c3fea3a3547cd",
+        "size_in_bytes": 4472,
+        "sha256_in_prefix": "bcebe7e23f68b168d15e47ff427751e0a3c29ef2d4a3a121d54c3fea3a3547cd"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/numcodecs/astype.py",
+        "path_type": "hardlink",
+        "sha256": "546923f75959c026062af6a2af5edac4a60b89dba86720c19e00484f09fa45cf",
+        "size_in_bytes": 3058,
+        "sha256_in_prefix": "546923f75959c026062af6a2af5edac4a60b89dba86720c19e00484f09fa45cf"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/numcodecs/base64.py",
+        "path_type": "hardlink",
+        "sha256": "efd052a95be5a0a73c2587a75107ea74f9b46b424066177d66577b9390a9da57",
+        "size_in_bytes": 752,
+        "sha256_in_prefix": "efd052a95be5a0a73c2587a75107ea74f9b46b424066177d66577b9390a9da57"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/numcodecs/bitround.py",
+        "path_type": "hardlink",
+        "sha256": "e257a2dfd646e06d861a40f1975daadbd9d1e7ff1ae08731e13f8e80fd40d43e",
+        "size_in_bytes": 2845,
+        "sha256_in_prefix": "e257a2dfd646e06d861a40f1975daadbd9d1e7ff1ae08731e13f8e80fd40d43e"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/numcodecs/blosc.cpython-313-darwin.so",
+        "path_type": "hardlink",
+        "sha256": "fa835fe805667570d2726b16478e383cb5c655d2b5914ff73d3e9b6cc35ca925",
+        "size_in_bytes": 863056,
+        "sha256_in_prefix": "fa835fe805667570d2726b16478e383cb5c655d2b5914ff73d3e9b6cc35ca925"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/numcodecs/bz2.py",
+        "path_type": "hardlink",
+        "sha256": "e14a6cdc8315b23bc1957c9a79838d3dd135e1368af55fb82c7e4b48d7bb0067",
+        "size_in_bytes": 1174,
+        "sha256_in_prefix": "e14a6cdc8315b23bc1957c9a79838d3dd135e1368af55fb82c7e4b48d7bb0067"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/numcodecs/categorize.py",
+        "path_type": "hardlink",
+        "sha256": "f1bf2c0633ee1c7a327eb9c4845285601a0fd191009e552de019dbae3580d191",
+        "size_in_bytes": 2991,
+        "sha256_in_prefix": "f1bf2c0633ee1c7a327eb9c4845285601a0fd191009e552de019dbae3580d191"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/numcodecs/checksum32.py",
+        "path_type": "hardlink",
+        "sha256": "c9bc51b25cabb77cd4528ae17e6011a9099d2e15a027362a5d2a1c1a5b9adc1b",
+        "size_in_bytes": 6524,
+        "sha256_in_prefix": "c9bc51b25cabb77cd4528ae17e6011a9099d2e15a027362a5d2a1c1a5b9adc1b"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/numcodecs/compat.py",
+        "path_type": "hardlink",
+        "sha256": "b11a2bce78334c2dace7faa69f8aadfbd2a334c1abeeba781f60e3a0bea3da03",
+        "size_in_bytes": 10475,
+        "sha256_in_prefix": "b11a2bce78334c2dace7faa69f8aadfbd2a334c1abeeba781f60e3a0bea3da03"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/numcodecs/compat_ext.cpython-313-darwin.so",
+        "path_type": "hardlink",
+        "sha256": "2210c83f5d145a4a4f719de10f1e7340ca11589d7de21ad48c586ecc83bb64e6",
+        "size_in_bytes": 56304,
+        "sha256_in_prefix": "2210c83f5d145a4a4f719de10f1e7340ca11589d7de21ad48c586ecc83bb64e6"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/numcodecs/delta.py",
+        "path_type": "hardlink",
+        "sha256": "7d3c4626ff888c15129d38f9c6d9f49b28c1911460953c057cafc4cb7c85db52",
+        "size_in_bytes": 3107,
+        "sha256_in_prefix": "7d3c4626ff888c15129d38f9c6d9f49b28c1911460953c057cafc4cb7c85db52"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/numcodecs/errors.py",
+        "path_type": "hardlink",
+        "sha256": "fbcb998e3db4a3acf2fd8cfc63c0f9dd59b0ae0b4c2743c7a7d7090d16623ff1",
+        "size_in_bytes": 1692,
+        "sha256_in_prefix": "fbcb998e3db4a3acf2fd8cfc63c0f9dd59b0ae0b4c2743c7a7d7090d16623ff1"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/numcodecs/fixedscaleoffset.py",
+        "path_type": "hardlink",
+        "sha256": "c2047046a263913a5685c857c566dd0800fbf37eecc6cfc873a51516956c44e2",
+        "size_in_bytes": 4311,
+        "sha256_in_prefix": "c2047046a263913a5685c857c566dd0800fbf37eecc6cfc873a51516956c44e2"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/numcodecs/fletcher32.cpython-313-darwin.so",
+        "path_type": "hardlink",
+        "sha256": "1cb2fc4220922c370363f74464ec20d7929498f76227bda54e478d4fec82d22e",
+        "size_in_bytes": 194544,
+        "sha256_in_prefix": "1cb2fc4220922c370363f74464ec20d7929498f76227bda54e478d4fec82d22e"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/numcodecs/gzip.py",
+        "path_type": "hardlink",
+        "sha256": "0c9b9cf3b83c9deaa7f92604782110c0f49d10de6864680351a9fd31323a15be",
+        "size_in_bytes": 1436,
+        "sha256_in_prefix": "0c9b9cf3b83c9deaa7f92604782110c0f49d10de6864680351a9fd31323a15be"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/numcodecs/jenkins.cpython-313-darwin.so",
+        "path_type": "hardlink",
+        "sha256": "858dc140529385489a8800cac4229aaa5e863cf0f3ad35f65dca2a95111d0906",
+        "size_in_bytes": 176896,
+        "sha256_in_prefix": "858dc140529385489a8800cac4229aaa5e863cf0f3ad35f65dca2a95111d0906"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/numcodecs/json.py",
+        "path_type": "hardlink",
+        "sha256": "94e7e2b83a698e44b5fa2fa106933f1ca8464cefd5e90a85020310dbcc15bb7e",
+        "size_in_bytes": 6328,
+        "sha256_in_prefix": "94e7e2b83a698e44b5fa2fa106933f1ca8464cefd5e90a85020310dbcc15bb7e"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/numcodecs/limits.py",
+        "path_type": "hardlink",
+        "sha256": "1558675d161422726672d1410f6add8b43feb116f456f55dbdc17def138948f8",
+        "size_in_bytes": 2846,
+        "sha256_in_prefix": "1558675d161422726672d1410f6add8b43feb116f456f55dbdc17def138948f8"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/numcodecs/lz4.cpython-313-darwin.so",
+        "path_type": "hardlink",
+        "sha256": "fc027e02060032a3b01f4322f08dcbcfd3f5f02854c8ed32963f9dec7eb1cf8a",
+        "size_in_bytes": 185840,
+        "sha256_in_prefix": "fc027e02060032a3b01f4322f08dcbcfd3f5f02854c8ed32963f9dec7eb1cf8a"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/numcodecs/lzma.py",
+        "path_type": "hardlink",
+        "sha256": "02c2331ff5642ace948f7c683fdd3c8fcda9753ba0c625f73236918aa590c3c9",
+        "size_in_bytes": 2226,
+        "sha256_in_prefix": "02c2331ff5642ace948f7c683fdd3c8fcda9753ba0c625f73236918aa590c3c9"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/numcodecs/msgpacks.py",
+        "path_type": "hardlink",
+        "sha256": "5d433b24ab14ab9b3c0fde4e57b1ad3aeb45ba83fbefe61ea14ce09bdc343e8e",
+        "size_in_bytes": 2936,
+        "sha256_in_prefix": "5d433b24ab14ab9b3c0fde4e57b1ad3aeb45ba83fbefe61ea14ce09bdc343e8e"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/numcodecs/ndarray_like.py",
+        "path_type": "hardlink",
+        "sha256": "7d5ba9520fcafeb0d9351954993891a79dce985e981dbfb23728b124d151f0c1",
+        "size_in_bytes": 1883,
+        "sha256_in_prefix": "7d5ba9520fcafeb0d9351954993891a79dce985e981dbfb23728b124d151f0c1"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/numcodecs/packbits.py",
+        "path_type": "hardlink",
+        "sha256": "2fb80cfbc0104133c2d8838f6dab73369fad1faec4529d13a27c7f2526078dee",
+        "size_in_bytes": 1993,
+        "sha256_in_prefix": "2fb80cfbc0104133c2d8838f6dab73369fad1faec4529d13a27c7f2526078dee"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/numcodecs/pcodec.py",
+        "path_type": "hardlink",
+        "sha256": "70e48f988a4dc3e1ae5556412143e1dbd14b64cf0e7abb916d305631de10381e",
+        "size_in_bytes": 5197,
+        "sha256_in_prefix": "70e48f988a4dc3e1ae5556412143e1dbd14b64cf0e7abb916d305631de10381e"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/numcodecs/pickles.py",
+        "path_type": "hardlink",
+        "sha256": "904cd030edb05a930e7ea72c3d6693d49762cf6690db1c196e8a1a93019a1d67",
+        "size_in_bytes": 5101,
+        "sha256_in_prefix": "904cd030edb05a930e7ea72c3d6693d49762cf6690db1c196e8a1a93019a1d67"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/numcodecs/quantize.py",
+        "path_type": "hardlink",
+        "sha256": "79d2ba0638d978328fd3b090d20805c3073b458e88457c9b8e58325f93cc1ba0",
+        "size_in_bytes": 3059,
+        "sha256_in_prefix": "79d2ba0638d978328fd3b090d20805c3073b458e88457c9b8e58325f93cc1ba0"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/numcodecs/registry.py",
+        "path_type": "hardlink",
+        "sha256": "a1137db89b16228b196c064590e5b2528b37199fa1ff3abf70dfadfee3cb9340",
+        "size_in_bytes": 1864,
+        "sha256_in_prefix": "a1137db89b16228b196c064590e5b2528b37199fa1ff3abf70dfadfee3cb9340"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/numcodecs/shuffle.py",
+        "path_type": "hardlink",
+        "sha256": "798a6dc23361cbf3f5f20e201c2786fa7b649c490c56da940a3bf0c08e79347c",
+        "size_in_bytes": 1798,
+        "sha256_in_prefix": "798a6dc23361cbf3f5f20e201c2786fa7b649c490c56da940a3bf0c08e79347c"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/numcodecs/version.py",
+        "path_type": "hardlink",
+        "sha256": "ab84325f474936ff46552ce011404bced0d20fa6fe3798c7c93b20ffc8327693",
+        "size_in_bytes": 339,
+        "sha256_in_prefix": "ab84325f474936ff46552ce011404bced0d20fa6fe3798c7c93b20ffc8327693"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/numcodecs/vlen.cpython-313-darwin.so",
+        "path_type": "hardlink",
+        "sha256": "0063bc475a4410f0f9989fe55ff71d85c4e62a6db036bfb11398777ea5ce5585",
+        "size_in_bytes": 247360,
+        "sha256_in_prefix": "0063bc475a4410f0f9989fe55ff71d85c4e62a6db036bfb11398777ea5ce5585"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/numcodecs/zarr3.py",
+        "path_type": "hardlink",
+        "sha256": "8aaafa765f5fe2ba3f638534666ee27b4497f0f45de0bbaf9354dae1de58f1a2",
+        "size_in_bytes": 2130,
+        "sha256_in_prefix": "8aaafa765f5fe2ba3f638534666ee27b4497f0f45de0bbaf9354dae1de58f1a2"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/numcodecs/zfpy.py",
+        "path_type": "hardlink",
+        "sha256": "d797b0db3a282e6245229e1cc1e1112844905268bbf41010a16f75de6bbd17a3",
+        "size_in_bytes": 4070,
+        "sha256_in_prefix": "d797b0db3a282e6245229e1cc1e1112844905268bbf41010a16f75de6bbd17a3"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/numcodecs/zlib.py",
+        "path_type": "hardlink",
+        "sha256": "80b3d4202110739a7a0c8082ffade73ac6d4ab1cc91ffe729eecde9d3417cce4",
+        "size_in_bytes": 1049,
+        "sha256_in_prefix": "80b3d4202110739a7a0c8082ffade73ac6d4ab1cc91ffe729eecde9d3417cce4"
+      },
+      {
+        "_path": "lib/python3.13/site-packages/numcodecs/zstd.cpython-313-darwin.so",
+        "path_type": "hardlink",
+        "sha256": "0a505d9fa3a44c7b57fd8704e70b920b9a9b7229051548241c909d82b8869b06",
+        "size_in_bytes": 596688,
+        "sha256_in_prefix": "0a505d9fa3a44c7b57fd8704e70b920b9a9b7229051548241c909d82b8869b06"
+      }
+    ]
+  },
+  "link": {
+    "source": "/Users/adi/miniconda3/pkgs/numcodecs-0.18.0-py313hae628f7_0",
+    "type": 1
+  }
+}
